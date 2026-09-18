@@ -1,5 +1,11 @@
 # KA defect-nomination study — Jev on 24 synthetic fixtures
 
+> **STATUS: execution complete; semantic interpretation HELD pending reference/instruction review.**
+> See [VALIDITY-ADDENDUM.md](VALIDITY-ADDENDUM.md). Several fixture labels and two task instructions are
+> contested, my named failure mechanism is retracted, the lexical-shortcut dismissal was invalid, and the
+> predeclared heuristics had a parsing bug. The measurements below are agreement with **labels I authored**,
+> not a measure of substantive correctness. Numbers, labels, receipts and the run are unchanged.
+
 **Date:** 2026-09-18 · **Model:** `typesafe/jev-1.13-20260917` (returned and verified on all 72 responses)
 **72 requests · 3 repeats × 24 fixtures · 1 question each · 0 retries · $0.002708 · 31 s**
 Commissioned by pi-lab under a delegated bounded study. Diagnostic lead only — not qualification, not deployment, not a calibration claim.
