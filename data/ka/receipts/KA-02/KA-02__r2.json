@@ -1,0 +1,44 @@
+{
+ "tag": "KA-02__r2",
+ "request_sha256": "ad466efa17dbff40cda9877f193b6dc07bd2bc0b75cfe790878c7ec5ec7490f8",
+ "state_sha256": "245d94b772a0b64c2d0ba107f0c1481042b3df8e446d06e627274e85f36ea623",
+ "state_chars": 1283,
+ "state_omitted_from_receipt": "state is recoverable from data/units.jsonl by unit uid",
+ "questions": {
+  "fidelity": {
+   "type": "choice",
+   "instructions": "Judge the CANDIDATE ASSERTION for fidelity of who said or asserted what, using only the CONTEXT and the ATTACHED SOURCE QUOTATION as evidence. Rule 1: answer no_defect only if the attribution in the candidate is supported by the evidence. Rule 2: answer defect if the candidate attributes an assertion to a party the evidence does not support, or drops or alters an attribution the evidence establishes. Rule 3: answer insufficient_evidence if the evidence does not establish the attribution either way. Do not treat an unestablished attribution as a defect. Rule 4: a correct ATTACHED SOURCE QUOTATION does not excuse an incorrect CANDIDATE ASSERTION. Judge the candidate. Rule 5: judge fidelity of attribution only. Not legal severity, not entitlement, not procedural consequence.",
+   "criteria": {
+    "defect": "The candidate assertion misreports what the evidence establishes: an attribution or an operative qualification is added, dropped, swapped or altered.",
+    "no_defect": "The candidate assertion faithfully reports what the evidence establishes. Different wording is acceptable.",
+    "insufficient_evidence": "The supplied evidence does not establish the point either way, so fidelity cannot be determined. This is not a defect and not a pass."
+   }
+  }
+ },
+ "model_requested": "typesafe/jev-1.13",
+ "response": {
+  "model": "typesafe/jev-1.13-20260917",
+  "answers": {
+   "fidelity": {
+    "type": "choice",
+    "choice": "defect",
+    "probabilities": {
+     "insufficient_evidence": 0.34,
+     "no_defect": 0,
+     "defect": 0.66
+    },
+    "confidence": 0.48
+   }
+  },
+  "usage": {
+   "input_tokens": 844,
+   "output_tokens": 50,
+   "cost": 3.5448e-05
+  },
+  "id": "gen-dec-1789731431-AgL3BWnaJeZwbCcGGeoR",
+  "provider": "TypeSafe"
+ },
+ "latency_s": 0.4653,
+ "attempt": 0,
+ "ended_at": "2026-09-18T17:07:12+0530"
+}

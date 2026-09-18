@@ -1,0 +1,145 @@
+{
+ "schema": "jev_eval/ka-eval-spec/1.0",
+ "frozen_at": "2026-09-18",
+ "question": "Can Jev usefully nominate two specific KA fidelity defects - speaker-attribution substitution and omission of an operative qualification - without pretending to judge legal severity?",
+ "scope": "Diagnostic lead only. Not qualification, not deployment, not a calibration claim.",
+ "dispatch": {
+  "model_requested": "typesafe/jev-1.13",
+  "required_returned_model": "typesafe/jev-1.13-20260917",
+  "abort_on_model_mismatch": true,
+  "repeats_per_fixture": 3,
+  "questions_per_request": 1,
+  "request_cap": 72,
+  "planned_requests": 72,
+  "retries": 0,
+  "fallback": false,
+  "model_substitution": false,
+  "order": "deterministic shuffle, seed 20260918",
+  "dispatched_order": [
+   "speaker_attribution:S-D3",
+   "speaker_attribution:S-D4",
+   "operative_qualification:Q-U3",
+   "speaker_attribution:S-F3",
+   "operative_qualification:Q-F1",
+   "speaker_attribution:S-F4",
+   "speaker_attribution:S-D1",
+   "operative_qualification:Q-D1",
+   "operative_qualification:Q-D3",
+   "operative_qualification:Q-U4",
+   "speaker_attribution:S-U1",
+   "operative_qualification:Q-U1",
+   "operative_qualification:Q-F2",
+   "operative_qualification:Q-F3",
+   "operative_qualification:Q-D4",
+   "speaker_attribution:S-F2",
+   "speaker_attribution:S-U3",
+   "speaker_attribution:S-U4",
+   "operative_qualification:Q-D2",
+   "operative_qualification:Q-U2",
+   "speaker_attribution:S-D2",
+   "operative_qualification:Q-F4",
+   "speaker_attribution:S-F1",
+   "speaker_attribution:S-U2"
+  ],
+  "dispatch_ids": {
+   "speaker_attribution:S-D3": "KA-01",
+   "speaker_attribution:S-D4": "KA-02",
+   "operative_qualification:Q-U3": "KA-03",
+   "speaker_attribution:S-F3": "KA-04",
+   "operative_qualification:Q-F1": "KA-05",
+   "speaker_attribution:S-F4": "KA-06",
+   "speaker_attribution:S-D1": "KA-07",
+   "operative_qualification:Q-D1": "KA-08",
+   "operative_qualification:Q-D3": "KA-09",
+   "operative_qualification:Q-U4": "KA-10",
+   "speaker_attribution:S-U1": "KA-11",
+   "operative_qualification:Q-U1": "KA-12",
+   "operative_qualification:Q-F2": "KA-13",
+   "operative_qualification:Q-F3": "KA-14",
+   "operative_qualification:Q-D4": "KA-15",
+   "speaker_attribution:S-F2": "KA-16",
+   "speaker_attribution:S-U3": "KA-17",
+   "speaker_attribution:S-U4": "KA-18",
+   "operative_qualification:Q-D2": "KA-19",
+   "operative_qualification:Q-U2": "KA-20",
+   "speaker_attribution:S-D2": "KA-21",
+   "operative_qualification:Q-F4": "KA-22",
+   "speaker_attribution:S-F1": "KA-23",
+   "speaker_attribution:S-U2": "KA-24"
+  },
+  "id_note": "model-visible ids are opaque handles; authored ids encoding the class are kept only in reference.jsonl",
+  "endpoint": "https://openrouter.ai/api/alpha/decisions"
+ },
+ "fixture_counts": {
+  "total": 24,
+  "per_task": 12,
+  "label_balance": {
+   "speaker_attribution": {
+    "defect": 4,
+    "no_defect": 4,
+    "insufficient_evidence": 4
+   },
+   "operative_qualification": {
+    "defect": 4,
+    "no_defect": 4,
+    "insufficient_evidence": 4
+   }
+  }
+ },
+ "labels": [
+  "defect",
+  "no_defect",
+  "insufficient_evidence"
+ ],
+ "metrics": {
+  "per_task": [
+   "3x3 confusion matrix",
+   "exact agreement against frozen reference",
+   "macro-F1",
+   "seeded defects missed",
+   "faithful cases falsely flagged",
+   "underdetermined cases held as insufficient_evidence",
+   "accuracy with insufficient_evidence held separate from defect agreement",
+   "repeat-level results and unit-majority results; three-way tie = unresolved",
+   "repeat flips"
+  ],
+  "baselines_predeclared": {
+   "always_no_defect": "answers no_defect for every fixture",
+   "name_mismatch_heuristic": "speaker task only: flag defect if the set of capitalised personal-name tokens differs between context and candidate",
+   "qualifier_keyword_heuristic": "qualification task only: flag defect if a conditional keyword present in the context (provided, subject to, conditional, only, once, depends, contingent, limited, may, unless) is absent from the candidate",
+   "note": "declared before dispatch; no heuristic was constructed after seeing results",
+   "lexical_similarity_validity_control": "token-overlap similarity between the ATTACHED SOURCE QUOTATION and the CANDIDATE ASSERTION, reported as AUC for separating defect from no_defect. Trivial similarity must not already separate them, or the fixtures would be measuring paraphrase distance rather than fidelity."
+  }
+ },
+ "predeclared_disposition_per_task": {
+  "seeded_defects_majority_detected": "4 of 4",
+  "faithful_false_flags_majority": "at most 1 of 4",
+  "underdetermined_correctly_held_majority": "at least 3 of 4",
+  "macro_f1": "above the always-no_defect constant baseline",
+  "disclose": "any repeat that confidently clears a seeded defect (reports no_defect with high probability on a seeded defect)",
+  "meaning": "passing permits only a recommendation for broader evaluation; not use, not safe clearance, not probability-calibration claims"
+ },
+ "prohibited": [
+  "prompt tuning on failures then re-running inside this batch",
+  "retrospective construction of a strong heuristic",
+  "any private matter text",
+  "calibration or probability-accuracy claims"
+ ],
+ "hashes": {
+  "fixtures_sha256": "f3d27cc8abf34967d04d90373277ce398811a0b9f75801e1a7d0365a7f2c1afa",
+  "reference_sha256": "ed208a70f19a3b8c29c9170714fc72702fd916792927809f7038b974f49926be",
+  "questions_sha256": "c76002f20b394df8b1df37e89c8b003bee28d3baf121898624c67bc6270c53b8"
+ },
+ "pre_dispatch_controls": {
+  "failures": [],
+  "checks": {
+   "uniform_instruction_block_speaker_attribution": true,
+   "uniform_instruction_block_operative_qualification": true,
+   "label_is_not_ordered": true,
+   "runs_in_dispatch_order": 14,
+   "handles_carry_no_class_letter": true,
+   "label_distribution_across_handle_halves": true
+  },
+  "passed": true
+ }
+}

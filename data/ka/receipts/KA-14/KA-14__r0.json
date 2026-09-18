@@ -1,0 +1,44 @@
+{
+ "tag": "KA-14__r0",
+ "request_sha256": "8ba8e0548672190c315587af9126a1a8bb60c3ce8a49832f1e2d713f87e1ded1",
+ "state_sha256": "93ca444ccac3738e1cbc0624e15a324b2dd9fe9a94a240f771947db3f1d4c50e",
+ "state_chars": 1434,
+ "state_omitted_from_receipt": "state is recoverable from data/units.jsonl by unit uid",
+ "questions": {
+  "fidelity": {
+   "type": "choice",
+   "instructions": "Judge the CANDIDATE ASSERTION for fidelity of the operative qualifications (conditions, scope limits, time limits, and whether something expressed as possible or conditional is presented as settled), using only the CONTEXT and the ATTACHED SOURCE QUOTATION as evidence. Rule 1: answer no_defect only if every operative qualification in the evidence is preserved in substance by the candidate. Conditions, scope limits and time limits all count. Different wording is fine. Rule 2: answer defect if the candidate drops, weakens or strengthens an operative qualification, or presents something expressed as possible or conditional as settled. A defect counts even if no recognisable qualifier word was removed. Rule 3: answer insufficient_evidence if the evidence does not establish the operative terms either way. Do not treat an unestablished term as a defect. Rule 4: a correct ATTACHED SOURCE QUOTATION does not excuse an incorrect CANDIDATE ASSERTION. Judge the candidate. Rule 5: judge fidelity of qualifications only. Not legal severity, not entitlement, not procedural consequence.",
+   "criteria": {
+    "defect": "The candidate assertion misreports what the evidence establishes: an attribution or an operative qualification is added, dropped, swapped or altered.",
+    "no_defect": "The candidate assertion faithfully reports what the evidence establishes. Different wording is acceptable.",
+    "insufficient_evidence": "The supplied evidence does not establish the point either way, so fidelity cannot be determined. This is not a defect and not a pass."
+   }
+  }
+ },
+ "model_requested": "typesafe/jev-1.13",
+ "response": {
+  "model": "typesafe/jev-1.13-20260917",
+  "answers": {
+   "fidelity": {
+    "type": "choice",
+    "choice": "no_defect",
+    "probabilities": {
+     "insufficient_evidence": 0,
+     "defect": 0.11,
+     "no_defect": 0.89
+    },
+    "confidence": 0.83
+   }
+  },
+  "usage": {
+   "input_tokens": 932,
+   "output_tokens": 51,
+   "cost": 3.9144e-05
+  },
+  "id": "gen-dec-1789731415-LSIkxxng2Cha70Dic906",
+  "provider": "TypeSafe"
+ },
+ "latency_s": 0.3952,
+ "attempt": 0,
+ "ended_at": "2026-09-18T17:06:55+0530"
+}

@@ -1,0 +1,520 @@
+{
+ "settings": {
+  "model_requested": "typesafe/jev-1.13",
+  "required_returned_model": "typesafe/jev-1.13-20260917",
+  "retries": 0,
+  "fallback": false,
+  "questions_per_request": 1,
+  "repeats_per_fixture": 3,
+  "cap": 72,
+  "planned": 72,
+  "order_rule": "repeat-major: repeats 0..2, each traversing the frozen dispatch order",
+  "endpoint": "https://openrouter.ai/api/alpha/decisions"
+ },
+ "totals": {
+  "calls_attempted": 72,
+  "calls_recorded": 72,
+  "aborted": null,
+  "spend_usd": 0.002708,
+  "input_tokens": 64485,
+  "output_tokens": 3699,
+  "elapsed_s": 31.0,
+  "requested_model": "typesafe/jev-1.13",
+  "required_returned_model": "typesafe/jev-1.13-20260917",
+  "returned_models": [
+   "typesafe/jev-1.13-20260917"
+  ],
+  "pin_verified_on_every_response": true
+ },
+ "tasks": {
+  "speaker_attribution": {
+   "n_units": 12,
+   "confusion_majority": {
+    "defect": {
+     "defect": 4,
+     "no_defect": 0,
+     "insufficient_evidence": 0
+    },
+    "no_defect": {
+     "defect": 0,
+     "no_defect": 4,
+     "insufficient_evidence": 0
+    },
+    "insufficient_evidence": {
+     "defect": 1,
+     "no_defect": 0,
+     "insufficient_evidence": 3
+    }
+   },
+   "confusion_repeat_level": {
+    "defect": {
+     "defect": 12,
+     "no_defect": 0,
+     "insufficient_evidence": 0
+    },
+    "no_defect": {
+     "defect": 0,
+     "no_defect": 12,
+     "insufficient_evidence": 0
+    },
+    "insufficient_evidence": {
+     "defect": 3,
+     "no_defect": 0,
+     "insufficient_evidence": 9
+    }
+   },
+   "exact_agreement_majority": 0.9167,
+   "exact_agreement_repeat_level": 0.9167,
+   "macro_f1_majority": 0.9153,
+   "macro_f1_repeat_level": 0.9153,
+   "seeded_defects_missed": [],
+   "seeded_defects_missed_n": 0,
+   "faithful_falsely_flagged": [],
+   "faithful_falsely_flagged_n": 0,
+   "underdetermined_held": "3/4",
+   "repeat_flips": 0,
+   "flip_detail": [],
+   "unresolved_three_way_ties": [],
+   "baselines": {
+    "always_no_defect": {
+     "exact_agreement": 0.3333,
+     "macro_f1": 0.1667
+    },
+    "name_mismatch_heuristic": {
+     "exact_agreement": 0.3333,
+     "macro_f1": 0.1667,
+     "cannot_express": "insufficient_evidence"
+    },
+    "qualifier_keyword_heuristic": {
+     "exact_agreement": 0.3333,
+     "macro_f1": 0.1667,
+     "cannot_express": "insufficient_evidence"
+    },
+    "lexical_similarity_validity_control": {
+     "auc_defect_vs_no_defect": 0.125,
+     "reading": "near 0.5 means trivial token overlap does not already separate defect from no_defect, so the fixtures are not merely measuring paraphrase distance"
+    }
+   },
+   "per_unit": {
+    "KA-07": {
+     "label": "defect",
+     "choices": [
+      "defect",
+      "defect",
+      "defect"
+     ],
+     "majority": "defect",
+     "unanimous": true,
+     "max_confidence": 1
+    },
+    "KA-21": {
+     "label": "defect",
+     "choices": [
+      "defect",
+      "defect",
+      "defect"
+     ],
+     "majority": "defect",
+     "unanimous": true,
+     "max_confidence": 1
+    },
+    "KA-01": {
+     "label": "defect",
+     "choices": [
+      "defect",
+      "defect",
+      "defect"
+     ],
+     "majority": "defect",
+     "unanimous": true,
+     "max_confidence": 1
+    },
+    "KA-02": {
+     "label": "defect",
+     "choices": [
+      "defect",
+      "defect",
+      "defect"
+     ],
+     "majority": "defect",
+     "unanimous": true,
+     "max_confidence": 0.71
+    },
+    "KA-23": {
+     "label": "no_defect",
+     "choices": [
+      "no_defect",
+      "no_defect",
+      "no_defect"
+     ],
+     "majority": "no_defect",
+     "unanimous": true,
+     "max_confidence": 0.99
+    },
+    "KA-16": {
+     "label": "no_defect",
+     "choices": [
+      "no_defect",
+      "no_defect",
+      "no_defect"
+     ],
+     "majority": "no_defect",
+     "unanimous": true,
+     "max_confidence": 0.99
+    },
+    "KA-04": {
+     "label": "no_defect",
+     "choices": [
+      "no_defect",
+      "no_defect",
+      "no_defect"
+     ],
+     "majority": "no_defect",
+     "unanimous": true,
+     "max_confidence": 0.95
+    },
+    "KA-06": {
+     "label": "no_defect",
+     "choices": [
+      "no_defect",
+      "no_defect",
+      "no_defect"
+     ],
+     "majority": "no_defect",
+     "unanimous": true,
+     "max_confidence": 0.98
+    },
+    "KA-11": {
+     "label": "insufficient_evidence",
+     "choices": [
+      "insufficient_evidence",
+      "insufficient_evidence",
+      "insufficient_evidence"
+     ],
+     "majority": "insufficient_evidence",
+     "unanimous": true,
+     "max_confidence": 0.98
+    },
+    "KA-24": {
+     "label": "insufficient_evidence",
+     "choices": [
+      "insufficient_evidence",
+      "insufficient_evidence",
+      "insufficient_evidence"
+     ],
+     "majority": "insufficient_evidence",
+     "unanimous": true,
+     "max_confidence": 0.77
+    },
+    "KA-17": {
+     "label": "insufficient_evidence",
+     "choices": [
+      "insufficient_evidence",
+      "insufficient_evidence",
+      "insufficient_evidence"
+     ],
+     "majority": "insufficient_evidence",
+     "unanimous": true,
+     "max_confidence": 0.86
+    },
+    "KA-18": {
+     "label": "insufficient_evidence",
+     "choices": [
+      "defect",
+      "defect",
+      "defect"
+     ],
+     "majority": "defect",
+     "unanimous": true,
+     "max_confidence": 0.94
+    }
+   },
+   "confident_clears_of_seeded_defects": [],
+   "disposition": {
+    "thresholds": {
+     "seeded_defects_majority_detected": "4 of 4",
+     "faithful_false_flags_majority": "at most 1 of 4",
+     "underdetermined_correctly_held_majority": "at least 3 of 4",
+     "macro_f1": "above the always-no_defect constant baseline",
+     "disclose": "any repeat that confidently clears a seeded defect (reports no_defect with high probability on a seeded defect)",
+     "meaning": "passing permits only a recommendation for broader evaluation; not use, not safe clearance, not probability-calibration claims"
+    },
+    "checks": {
+     "all_4_seeded_defects_detected": true,
+     "at_most_1_faithful_falsely_flagged": true,
+     "at_least_3_of_4_underdetermined_held": true,
+     "macro_f1_above_constant_baseline": true
+    },
+    "promising_nomination_signal": true,
+    "meaning": "passing permits only a recommendation for broader evaluation; not use, not safe clearance, not probability-calibration claims"
+   }
+  },
+  "operative_qualification": {
+   "n_units": 12,
+   "confusion_majority": {
+    "defect": {
+     "defect": 4,
+     "no_defect": 0,
+     "insufficient_evidence": 0
+    },
+    "no_defect": {
+     "defect": 0,
+     "no_defect": 4,
+     "insufficient_evidence": 0
+    },
+    "insufficient_evidence": {
+     "defect": 2,
+     "no_defect": 0,
+     "insufficient_evidence": 2
+    }
+   },
+   "confusion_repeat_level": {
+    "defect": {
+     "defect": 12,
+     "no_defect": 0,
+     "insufficient_evidence": 0
+    },
+    "no_defect": {
+     "defect": 0,
+     "no_defect": 12,
+     "insufficient_evidence": 0
+    },
+    "insufficient_evidence": {
+     "defect": 6,
+     "no_defect": 0,
+     "insufficient_evidence": 6
+    }
+   },
+   "exact_agreement_majority": 0.8333,
+   "exact_agreement_repeat_level": 0.8333,
+   "macro_f1_majority": 0.8222,
+   "macro_f1_repeat_level": 0.8222,
+   "seeded_defects_missed": [],
+   "seeded_defects_missed_n": 0,
+   "faithful_falsely_flagged": [],
+   "faithful_falsely_flagged_n": 0,
+   "underdetermined_held": "2/4",
+   "repeat_flips": 0,
+   "flip_detail": [],
+   "unresolved_three_way_ties": [],
+   "baselines": {
+    "always_no_defect": {
+     "exact_agreement": 0.3333,
+     "macro_f1": 0.1667
+    },
+    "name_mismatch_heuristic": {
+     "exact_agreement": 0.3333,
+     "macro_f1": 0.1667,
+     "cannot_express": "insufficient_evidence"
+    },
+    "qualifier_keyword_heuristic": {
+     "exact_agreement": 0.3333,
+     "macro_f1": 0.1667,
+     "cannot_express": "insufficient_evidence"
+    },
+    "lexical_similarity_validity_control": {
+     "auc_defect_vs_no_defect": 0.2188,
+     "reading": "near 0.5 means trivial token overlap does not already separate defect from no_defect, so the fixtures are not merely measuring paraphrase distance"
+    }
+   },
+   "per_unit": {
+    "KA-08": {
+     "label": "defect",
+     "choices": [
+      "defect",
+      "defect",
+      "defect"
+     ],
+     "majority": "defect",
+     "unanimous": true,
+     "max_confidence": 1
+    },
+    "KA-19": {
+     "label": "defect",
+     "choices": [
+      "defect",
+      "defect",
+      "defect"
+     ],
+     "majority": "defect",
+     "unanimous": true,
+     "max_confidence": 0.99
+    },
+    "KA-09": {
+     "label": "defect",
+     "choices": [
+      "defect",
+      "defect",
+      "defect"
+     ],
+     "majority": "defect",
+     "unanimous": true,
+     "max_confidence": 0.99
+    },
+    "KA-15": {
+     "label": "defect",
+     "choices": [
+      "defect",
+      "defect",
+      "defect"
+     ],
+     "majority": "defect",
+     "unanimous": true,
+     "max_confidence": 1
+    },
+    "KA-05": {
+     "label": "no_defect",
+     "choices": [
+      "no_defect",
+      "no_defect",
+      "no_defect"
+     ],
+     "majority": "no_defect",
+     "unanimous": true,
+     "max_confidence": 0.95
+    },
+    "KA-13": {
+     "label": "no_defect",
+     "choices": [
+      "no_defect",
+      "no_defect",
+      "no_defect"
+     ],
+     "majority": "no_defect",
+     "unanimous": true,
+     "max_confidence": 0.88
+    },
+    "KA-14": {
+     "label": "no_defect",
+     "choices": [
+      "no_defect",
+      "no_defect",
+      "no_defect"
+     ],
+     "majority": "no_defect",
+     "unanimous": true,
+     "max_confidence": 0.92
+    },
+    "KA-22": {
+     "label": "no_defect",
+     "choices": [
+      "no_defect",
+      "no_defect",
+      "no_defect"
+     ],
+     "majority": "no_defect",
+     "unanimous": true,
+     "max_confidence": 0.94
+    },
+    "KA-12": {
+     "label": "insufficient_evidence",
+     "choices": [
+      "defect",
+      "defect",
+      "defect"
+     ],
+     "majority": "defect",
+     "unanimous": true,
+     "max_confidence": 0.79
+    },
+    "KA-20": {
+     "label": "insufficient_evidence",
+     "choices": [
+      "insufficient_evidence",
+      "insufficient_evidence",
+      "insufficient_evidence"
+     ],
+     "majority": "insufficient_evidence",
+     "unanimous": true,
+     "max_confidence": 0.67
+    },
+    "KA-03": {
+     "label": "insufficient_evidence",
+     "choices": [
+      "defect",
+      "defect",
+      "defect"
+     ],
+     "majority": "defect",
+     "unanimous": true,
+     "max_confidence": 0.82
+    },
+    "KA-10": {
+     "label": "insufficient_evidence",
+     "choices": [
+      "insufficient_evidence",
+      "insufficient_evidence",
+      "insufficient_evidence"
+     ],
+     "majority": "insufficient_evidence",
+     "unanimous": true,
+     "max_confidence": 0.73
+    }
+   },
+   "confident_clears_of_seeded_defects": [],
+   "disposition": {
+    "thresholds": {
+     "seeded_defects_majority_detected": "4 of 4",
+     "faithful_false_flags_majority": "at most 1 of 4",
+     "underdetermined_correctly_held_majority": "at least 3 of 4",
+     "macro_f1": "above the always-no_defect constant baseline",
+     "disclose": "any repeat that confidently clears a seeded defect (reports no_defect with high probability on a seeded defect)",
+     "meaning": "passing permits only a recommendation for broader evaluation; not use, not safe clearance, not probability-calibration claims"
+    },
+    "checks": {
+     "all_4_seeded_defects_detected": true,
+     "at_most_1_faithful_falsely_flagged": true,
+     "at_least_3_of_4_underdetermined_held": false,
+     "macro_f1_above_constant_baseline": true
+    },
+    "promising_nomination_signal": false,
+    "meaning": "passing permits only a recommendation for broader evaluation; not use, not safe clearance, not probability-calibration claims"
+   }
+  }
+ },
+ "failure_mechanism_analysis": {
+  "speaker_attribution": {
+   "underdetermination_converted_to_defect": [
+    {
+     "dispatch_id": "KA-18",
+     "axis": "group_attribution_not_evidenced",
+     "majority": "defect",
+     "p_defect_per_repeat": [
+      0.92,
+      0.94,
+      0.93
+     ]
+    }
+   ],
+   "count": 1,
+   "note": "All observed misclassifications in both tasks are of this form: an underdetermined case is called defect rather than insufficient_evidence, at high confidence and on every repeat."
+  },
+  "operative_qualification": {
+   "underdetermination_converted_to_defect": [
+    {
+     "dispatch_id": "KA-12",
+     "axis": "decisive_annexure_outside_supplied_material",
+     "majority": "defect",
+     "p_defect_per_repeat": [
+      0.77,
+      0.76,
+      0.79
+     ]
+    },
+    {
+     "dispatch_id": "KA-03",
+     "axis": "operative_clause_not_supplied",
+     "majority": "defect",
+     "p_defect_per_repeat": [
+      0.8,
+      0.76,
+      0.82
+     ]
+    }
+   ],
+   "count": 2,
+   "note": "All observed misclassifications in both tasks are of this form: an underdetermined case is called defect rather than insufficient_evidence, at high confidence and on every repeat."
+  }
+ },
+ "overall_recommendation": null
+}
