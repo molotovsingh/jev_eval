@@ -16,7 +16,7 @@
 | | Result |
 |---|---|
 | **H1** | **Fails.** Verdict agreement 0.45–0.50 against a 0.65 always-`noncritical` baseline. Critical recall **1/7** (blind) and **2/7** (+requirement). Credit reproduction 0.637–0.645 against a 0.92 always-full-credit baseline. |
-| **H2** | **Passes on the credit question, fails as an operational gate.** Confidence predicts its own correctness: AUC 0.64 (blind) / 0.82 (+requirement), ECE 0.043 / 0.073, monotone reliability. But the threshold trade is unusable: catching all 7 criticals requires reviewing 18 of 20 units. |
+| **H2** | **Discrimination holds, calibration holds weakly, threshold utility fails.** AUC 0.685 (blind) / 0.834 (+requirement) with unique-unit bootstrap CIs excluding 0.5, and monotone reliability. But ECE's upper bound reaches 0.100, Brier is worse than both trivial baselines, and the threshold trade is unusable: catching all 7 criticals requires reviewing 18 of 20 units. |
 
 ---
 
@@ -44,9 +44,9 @@ Labels were kept in a separate file from states so reviewer rationales could not
 | `A_blind` | 0.45 | 0.65 | **1/7** | 4 |
 | `B_req` | 0.50 | 0.65 | **2/7** | 5 |
 
-Both arms score **below** a model that answers `noncritical` unconditionally. Jev is also not merely permissive — it flags 4–5 units the review passed.
+The point estimate is below a model that answers `noncritical` unconditionally — but at 20 units that difference is **not established**: the bootstrap CI on agreement is [0.25, 0.65] and the majority baseline (0.65) sits on its upper edge. What the test establishes is the **absence of any evidence of gate competence**, not a demonstrated deficit. Jev is also not merely permissive — it flags 4–5 units the review passed.
 
-> **Power limitation.** The gate's discriminating population is **7 unique critical units**. These figures are counts, not rates; no percentage here should be quoted with a confidence interval narrower than ±30 points.
+> **Power limitation.** The gate's discriminating population is **7 unique critical units**. Every gate figure is a count, not a rate; the CI on agreement is 0.40 wide and the CI on critical recall is [0.0, 0.5]. Nothing here should be quoted as a rate. All unit-level figures and intervals are in `data/uncertainty.json`.
 
 ### H1b — credit reproduction (251 units × 3 repeats)
 
@@ -75,7 +75,7 @@ Jev systematically gives credit the review withheld: units `E01` and `E02` were 
 
 Jev's verdict agrees with its own three rule answers on only **33% (blind) / 37% (+requirement)** of calls. The verdict question is **not** a function of the rule questions. Integration consequence: read the `noul`s and compose the verdict yourself; do not consume the `choice` as a summary.
 
-Composing the verdict as `max(rule p) > 0.5` raises critical recall to **6/7** — but agreement stays at 0.55, i.e. it becomes a trigger-happy detector, not a gate.
+Composing the verdict as `max(rule p) > 0.5` raises critical recall to **6/7** — but agreement stays at 0.55, i.e. it becomes a trigger-happy detector, not a gate. **This is a hypothesis, not a qualified fix:** the composition rule and the 0.5 cut were both chosen by looking at this corpus, so they are fitted, not validated. Any threshold or aggregation selected here needs separately authorised held-out evaluation before it is trusted.
 
 ---
 
@@ -83,19 +83,24 @@ Composing the verdict as `max(rule p) > 0.5` raises critical recall to **6/7** �
 
 ### H2a — does confidence predict correctness?
 
-Outcome = whether Jev's top credit level matches the recorded credit. Probability = Jev's mass on its chosen level.
+Outcome = whether Jev's top credit level matches the recorded credit. Probability = Jev's mass on its chosen level. **One observation per unique unit** (3 repeats collapsed to a unit-level majority and a mean distribution); intervals are cluster bootstraps over units, resampling a unit with its repeats intact, 4,000 iterations.
 
-| Arm | n | Top-1 accuracy | Mean confidence | Brier | AUC | ECE | Reliability 40–60 / 60–80 / 80–100% |
-|---|---|---|---|---|---|---|---|
-| `A_blind` | 753 | 0.665 | 0.683 | 0.469 | **0.640** | 0.043 | 0.531 / 0.656 / **0.849** |
-| `B_req` | 753 | 0.663 | 0.726 | 0.386 | **0.817** | 0.073 | 0.313 / 0.641 / **0.914** |
+The pooled call-level figures (753 samples) are retained in `data/analysis.json` but should not be quoted: the three repeats belong to the same unit, so pooling them understates uncertainty. The unit-level figures are the ones to use.
 
-**The probabilities are meaningful.** Reliability is monotone in both arms and ECE is low. A unit Jev reports at high confidence is genuinely more likely to be right, and confidence cleanly ranks right from wrong (AUC well above 0.5). This is the property that distinguishes it from a chat model dressed as a judge.
+| Arm | n units | Top-1 accuracy | AUC | Brier | ECE |
+|---|---|---|---|---|---|
+| `A_blind` | 251 | 0.641 [0.582, 0.701] | **0.685 [0.615, 0.752]** | 0.468 [0.414, 0.524] | 0.035 [0.016, 0.100] |
+| `B_req` | 251 | 0.653 [0.594, 0.713] | **0.834 [0.779, 0.886]** | 0.385 [0.333, 0.440] | 0.073 [0.042, 0.126] |
+| always-full-credit | — | 0.920 | — | 0.159 | — |
+| uniform guess | — | 0.333 | 0.500 | 0.667 | 0.000 |
 
-**Two caveats.**
+**Discrimination, calibration and threshold utility are three different claims, and only two survive.**
 
-1. **Good calibration is not good accuracy.** 92% of units are full credit; always answering "full credit" scores 0.92 accuracy (Brier 0.159) versus Jev's 0.665 (Brier 0.469). Jev's probabilities are honest about decisions that are frequently the wrong decision.
-2. **Accuracy and calibration move in opposite directions with state.** Adding the requirement text *improves* AUC (0.64 → 0.82) and Brier (0.47 → 0.39) while leaving top-1 accuracy flat and raising ECE (0.043 → 0.073).
+- **Discrimination — holds.** AUC excludes 0.5 under unique-unit uncertainty in both arms (0.685 and 0.834). Jev ranks its own right answers above its own wrong ones. Reliability is monotone in both arms (blind: 0.17 / 0.49 / 0.65 / 0.88 across increasing confidence bins).
+- **Calibration — holds, weakly.** ECE is low (0.035 blind) but its upper bound reaches 0.100, and Brier is **worse than both trivial baselines** (0.468 vs 0.667 uniform and 0.159 always-full-credit). Under this class imbalance a low ECE does not by itself establish that the probabilities are usable; it establishes that the confidence number is not meaningless.
+- **Threshold utility — fails.** See H2b. Discrimination without a usable operating point does not make a decision procedure.
+
+**Good calibration is not good accuracy.** 92% of units are full credit; the top-1 accuracy CI [0.582, 0.701] is decisively below the 0.920 constant. The probabilities are honest about decisions that are frequently the wrong decision.
 
 ### H2b — threshold sweep on P(critical), the operational question
 
@@ -119,7 +124,7 @@ There is no usable operating point. Every threshold that auto-clears a meaningfu
 | `A_blind` | 8.8% | 4.8% |
 | `B_req` | 4.8% | 6.0% |
 
-Adding the requirement paragraph changes the verdict on **17.1%** of units and the credit level on **23.9%**. These are ground-truth-free facts: any integration must pin the exact prompt, and any accuracy figure must be quoted with a ±5–9% self-inconsistency band.
+Adding the requirement paragraph changes the verdict on **17.1%** of units and the credit level on **23.9%**. These are ground-truth-free facts, and an integration must pin the exact prompt. Note the framing precisely: these are **descriptive run-to-run and run-to-prompt instability on this corpus**. They are not a confidence interval, and they do not transfer as an error bar onto metrics that do not repeat — the credit and gate intervals in `data/uncertainty.json` are bootstrap intervals over units, computed separately and for a different purpose.
 
 ---
 
@@ -139,6 +144,15 @@ Adding the requirement paragraph changes the verdict on **17.1%** of units and t
 - **State construction is a design choice, not a neutral act.** Units with no linked generated fact (M05, M13 — both boilerplate) present as "source proposition absent", which Jev reads as loss; and the 17–24% arm sensitivity shows framing materially drives the answer.
 - **4 duplicate legacy rows** re-judge units already labelled; they were collapsed to avoid double-counting.
 - **Labels are keyed by uid, not by entry name.** An entry name is unique only within a case, so keying by name would silently collapse a same-named unit across cases. No collision exists in this corpus, but the analysis no longer depends on that being true.
+- **Repeated calls are not independent samples.** The pooled 753-sample figures in `data/analysis.json` understate uncertainty; the unit-level figures and cluster-bootstrap intervals in `data/uncertainty.json` supersede them. Any figure quoted without a source file is unpinned.
+
+## Provider spend and authorisation basis
+
+**Spend scope.** $0.0973 across the 1,506 recorded calls (2,315,727 input tokens, mean $0.000065/call), reconciled 1:1 against 1,506 receipt files with no orphans. A separate ~$0.0002 across ~5 exploratory calls made before the runner existed is **unreceipted**, so total provider spend for the exercise is approximately **$0.0975**, not $0.0973. No call was made after the study closed.
+
+**Authorisation — stated precisely, and the gap named.** The basis relied on was: the owner commissioned this test directly and explicitly; the API key used was the owner's own, already resident in a local `.env`; and pi-lab already routes external model calls through OpenRouter for legal research with source material in evidence.
+
+**That basis is not sufficient on its own.** Read-only local access and a `.gitignore` boundary are custody controls on the *filesystem*; neither is a source- or provider-use authorisation. No matter-level permission for transmitting this specific matter text to OpenRouter, and thence to TypeSafe, and no provider retention or training-use basis for this trial, was separately identified or recorded before the calls were made. The relevant matter text is now known to have left the machine for a third-party provider under an alpha endpoint. This is recorded as an open governance gap for the owner to resolve; it is not resolved here, and no further private material should be transmitted on this basis.
 
 ## Reproduce
 
@@ -146,8 +160,10 @@ Adding the requirement paragraph changes the verdict on **17.1%** of units and t
 cd ~/projectless/jev_eval
 python3 -m jev_eval.extract      # rebuilds data/units.jsonl + data/labels.jsonl (labels separated)
 python3 -m jev_eval.run          # 1,506 calls, ~80 s, ~$0.10, appends data/results.jsonl, resumes
-python3 -m jev_eval.analyze      # H1/H2/H3  -> data/analysis.json
+python3 -m jev_eval.analyze      # H1/H2/H3 (call-level; superseded for H2) -> data/analysis.json
 python3 -m jev_eval.supplement   # composed verdict, baselines -> data/supplement.json
+python3 -m jev_eval.uncertainty  # unit-level cluster bootstrap CIs -> data/uncertainty.json
+python3 -m jev_eval.inspect UID  # per-unit source/output/reviewer/Jev dump
 ```
 
-Receipts (one per call, with `state_sha256` and the full response) are in `data/receipts/<arm>/`. pi-lab was read-only throughout.
+Receipts (one per call, with `state_sha256` and the full response) are in `data/receipts/<arm>/` — 1,506 files for 1,506 calls. pi-lab was read-only throughout; no file in pi-lab or `~/.local/share/pi-lab` was modified, and no packet was emitted into pi-lab.

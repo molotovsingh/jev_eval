@@ -39,7 +39,7 @@ So: 251 rubric units, 20 of them carrying a recorded gate classification, 7 of t
 | Source + output | 0.45 | 0.65 | **1 / 7** |
 | + rubric requirement | 0.50 | 0.65 | **2 / 7** |
 
-It scores *below* a model that answers "noncritical" unconditionally. And it isn't merely permissive — it also flagged four units the review had passed.
+The point estimate is *below* a model that answers "noncritical" unconditionally — but with 20 units that difference **isn't established**. The bootstrap interval on agreement is [0.25, 0.65], and the baseline sits on its upper edge. What the test shows is the *absence of any evidence* of gate competence, which is weaker and more honest than "worse than a constant." It also isn't merely permissive — it flagged four units the review had passed.
 
 The credit-reproduction arm was worse: 0.637 exact agreement against a **0.92** always-full-credit baseline. On units the review scored at zero credit (critical), Jev returned **full credit on all three repeats**.
 
@@ -61,9 +61,9 @@ It *perceives* the defect. Then its verdict question overrules it.
 
 So I measured the coherence: **Jev's verdict agrees with its own three rule answers on 33% of calls.**
 
-The verdict is not a function of the rule questions. They are independent draws against the same state — which is exactly what TypeSafe's architecture promises, and exactly why you must not treat the `choice` answer as a summary of the `noul`s. Read the rule probabilities. Compose the verdict in your own code.
+The verdict is not a function of the rule questions. They are independent draws against the same state — which is exactly what TypeSafe's architecture promises, and exactly why you must not treat the `choice` answer as a summary of the `noul`s. If you consume this model, read the rule probabilities and treat the verdict as a separate, weaker signal.
 
-Composing it that way lifts critical recall to 6/7 — but agreement stays at 0.55, i.e. it becomes a trigger-happy detector with no idea what to ignore. Not a gate.
+Composing the verdict yourself from the rule probabilities lifted critical recall to 6/7 on this corpus — but agreement stayed at 0.55, i.e. it becomes a trigger-happy detector with no idea what to ignore. And I want to be scrupulous about that result: **the composition rule and the 0.5 cut were both chosen by looking at this data.** It is a fitted hypothesis, not a validated fix, and it needs held-out evaluation before anyone trusts it. Not a gate.
 
 ## I got the calibration number wrong first
 
@@ -71,12 +71,16 @@ My first pass said Jev's probabilities were **anti-informative**: AUC of 0.44, r
 
 That was my bug. Recorded credit is on a 0/0.5/1 scale; Jev's score answer is on 0–2. I compared the wrong scales.
 
-Corrected:
+Corrected — and then corrected again, which matters more than the first fix.
 
-| Arm | Top-1 accuracy | Mean confidence | Brier | AUC | ECE | Reliability 60–80 / 80–100% |
-|---|---|---|---|---|---|---|
-| Source + output | 0.665 | 0.683 | 0.469 | **0.640** | 0.043 | 0.656 / **0.849** |
-| + requirement | 0.663 | 0.726 | 0.386 | **0.817** | 0.073 | 0.641 / **0.914** |
+Pooling all 753 calls treats three repeats of the same unit as three independent observations. They aren't. Collapsing to **one observation per unit** and putting a cluster bootstrap over units gives the numbers I should have led with:
+
+| Arm | Units | Top-1 accuracy | AUC | Brier | ECE |
+|---|---|---|---|---|---|
+| Source + output | 251 | 0.641 [0.582, 0.701] | **0.685 [0.615, 0.752]** | 0.468 | 0.035 [0.016, 0.100] |
+| + requirement | 251 | 0.653 [0.594, 0.713] | **0.834 [0.779, 0.886]** | 0.385 | 0.073 [0.042, 0.126] |
+| always-full-credit | — | 0.920 | — | 0.159 | — |
+| uniform guess | — | 0.333 | 0.500 | 0.667 | 0.000 |
 
 The probabilities are **real**. Reliability is monotone. When Jev says it's confident, it is genuinely more likely to be right. AUC clearly above 0.5 — it can rank its own right answers above its own wrong ones. That is the property that separates a calibrated decision model from a language model wearing a probability costume.
 
@@ -97,7 +101,7 @@ There is no operating point. Every threshold that auto-clears a meaningful share
 
 ## Two more numbers worth knowing
 
-**It disagrees with itself.** Identical input, three calls: the verdict flips 4.8–8.8% of the time. Any accuracy figure carries a ±5–9% self-inconsistency band.
+**It disagrees with itself.** Identical input, three calls: the verdict flips 4.8–8.8% of the time, and the credit level 4.8–6.0%. That is *descriptive instability on this corpus* — not a confidence interval, and not an error bar you can paste onto metrics that don't repeat.
 
 **It's prompt-fragile.** Adding the rubric's requirement paragraph — the same requirement, just present — changes the verdict on **17.1%** of units and the credit level on **23.9%**. Pin the exact prompt or your measurements are fiction.
 
@@ -115,28 +119,33 @@ One pattern held across all four: **Jev's credit channel sided with the reviewer
 
 **Don't adopt it as the gate.** Its verdict is below the trivial baseline, its critical recall is 1–2 of 7, and its error direction is the dangerous one — confidently excusing the category of loss your severest rule exists to catch.
 
-**Do treat the `noul`s as a second reader.** One candidate finding per twenty units scanned, at half a cent a unit, run over units a human has already passed. That's a real, if thin, signal — and it's the only path in this dataset to a genuine second-opinion result.
+**Do treat the `noul`s as a nomination queue, not a verdict.** Four contested units per twenty scanned, at half a cent a unit, run over units a human has already passed. Of those four, one raised a question the rubric doesn't currently settle — which is a real result, but it's a *question*, not a finding. A sweep like this can tell you where to look. It can't tell you who's right, and it shouldn't be mistaken for a second opinion.
 
-**Do trust the calibration.** AUC 0.64–0.82 with monotone reliability, measured against hash-frozen human judgments, is the first calibrated number for the *credit question* in this capability. It is narrow, and it does not touch the gate. But it is a measurement submitted to the lab's existing calibration process — `CALIBRATION-DECISIONS.md` and `timeline-eval-calibration-01` already exist, and this is evidence for them, not a replacement for them.
+**Do trust the discrimination.** AUC 0.685 and 0.834 with unit-level bootstrap intervals that exclude chance, and monotone reliability, measured against hash-frozen human judgments. That is a real measurement for the *credit question* only, and it says nothing about the gate. It is also not the capability's first calibration work — the lab's `CALIBRATION-DECISIONS.md` and `timeline-eval-calibration-01` exist already, and this is evidence for them, not a replacement.
+
+**Do not confuse discrimination with usability.** Brier is worse than *both* trivial baselines here, and ECE's upper bound reaches 0.100. Separating those two claims is the whole point of the exercise.
 
 ## Limits, stated plainly
 
 Ground truth is **one unblinded reviewer**, recorded in the lab's own files as *"not independent gold"*. Every reproduction number measures agreement with that reviewer, not accuracy. A Jev disagreement may mean Jev is right.
 
-And the gate's discriminating population is **seven units**. These are counts, not rates. No percentage here should be quoted with a confidence interval narrower than ±30 points.
+And the gate's discriminating population is **seven units**. Every gate number here is a count. The bootstrap interval on agreement is [0.25, 0.65] on 20 units; on critical recall it is [0.0, 0.5] on 7. That is what underpowered looks like, and it is the reason the honest claim is "no evidence of competence" rather than "demonstrated failure."
 
 Deeper isn't available at this corpus size. Reopening seven units isn't depth — it's width. You'd need more labelled criticals, which means new matter material or a re-review of passed units. That's a different cost class entirely.
+
+**And one limit that isn't statistical, which a reviewer caught and I hadn't.** Read-only local access and keeping matter text out of git are *custody* controls on a filesystem. Neither is a source- or provider-use authorisation. I sent real client text to an external provider under an alpha endpoint because the owner asked for the test and the key was already on disk — without first identifying a matter-level permission for that transmission or the provider's retention basis. The key was on disk; that is not the same as clearance. If you run evaluations against real client material, settle that question *before* the calls, not after a reviewer asks.
 
 ## By the numbers
 
 ```
-1,506 calls · $0.0973 · 78 seconds · 8 workers
+1,506 calls · $0.0973 receipted · 78 seconds · 8 workers
 Model: typesafe/jev-1.13-20260917 (pinned, echo-verified per call)
-251 rubric units × 2 arms × 3 repeats × 5 questions
+251 units × 2 arms × 3 repeats × 5 questions
 170 manifest-pinned inputs re-verified by SHA-256 before use
-Gate: agreement 0.45–0.50 vs 0.65 baseline · recall 1–2 of 7
-Calibration: AUC 0.64–0.82 · ECE 0.043–0.073 · monotone reliability
-Candidate findings: 1 per 20 units · ~$0.005 per unit
+Receipts reconciled 1:1 with results; ~$0.0002 unreceipted exploratory calls
+Gate: agreement 0.45-0.50, CI [0.25,0.65] vs 0.65 baseline · recall 1-2 of 7
+Calibration (per unit): AUC 0.685 / 0.834 · ECE 0.035 / 0.073
+Contested units nominated: 4 per 20 · ~$0.005 per unit scanned
 ```
 
 Two practical notes for anyone integrating. OpenRouter's published endpoint path for the Decisions API `404`s; the working one is `POST /api/alpha/decisions`. And the question schemas are asymmetrical in a way the docs don't tell you — `choice` takes a `criteria` **object**, `score` takes a `criteria` **array**. The Zod errors will name the offending field if you get it wrong, which is how I found out.

@@ -1,0 +1,200 @@
+{
+ "note": "One observation per unique unit. Intervals are cluster bootstraps over units, resampling units with their repeats intact.",
+ "bootstrap_iters": 4000,
+ "reconciliation": {
+  "calls": 1506,
+  "receipts": 1506,
+  "unique_units": 251
+ },
+ "credit": {
+  "A_blind": {
+   "point": {
+    "n_units": 251,
+    "top1_accuracy": 0.6414342629482072,
+    "auc": 0.6845065562456867,
+    "brier": 0.468491987605135,
+    "brier_uniform_baseline": 0.6666666666666667,
+    "brier_always_full_credit_baseline": 0.1593625498007968,
+    "ece": 0.03466135458167337,
+    "reliability": {
+     "20-40%": {
+      "n": 6,
+      "observed": 0.16666666666666666
+     },
+     "40-60%": {
+      "n": 68,
+      "observed": 0.4852941176470588
+     },
+     "60-80%": {
+      "n": 127,
+      "observed": 0.6535433070866141
+     },
+     "80-100%": {
+      "n": 50,
+      "observed": 0.88
+     }
+    }
+   },
+   "ci95": {
+    "top1_accuracy": [
+     0.5817,
+     0.7012
+    ],
+    "auc": [
+     0.6151,
+     0.7517
+    ],
+    "brier": [
+     0.4141,
+     0.5236
+    ],
+    "ece": [
+     0.0163,
+     0.1
+    ]
+   },
+   "auc_ci_includes_chance": false
+  },
+  "B_req": {
+   "point": {
+    "n_units": 251,
+    "top1_accuracy": 0.6533864541832669,
+    "auc": 0.8344196804037006,
+    "brier": 0.38522988047808765,
+    "brier_uniform_baseline": 0.6666666666666667,
+    "brier_always_full_credit_baseline": 0.1593625498007968,
+    "ece": 0.07290836653386458,
+    "reliability": {
+     "20-40%": {
+      "n": 4,
+      "observed": 0.0
+     },
+     "40-60%": {
+      "n": 59,
+      "observed": 0.288135593220339
+     },
+     "60-80%": {
+      "n": 98,
+      "observed": 0.6632653061224489
+     },
+     "80-100%": {
+      "n": 90,
+      "observed": 0.9111111111111111
+     }
+    }
+   },
+   "ci95": {
+    "top1_accuracy": [
+     0.5936,
+     0.7131
+    ],
+    "auc": [
+     0.7792,
+     0.8863
+    ],
+    "brier": [
+     0.3332,
+     0.4404
+    ],
+    "ece": [
+     0.0418,
+     0.1263
+    ]
+   },
+   "auc_ci_includes_chance": false
+  }
+ },
+ "gate": {
+  "A_blind": {
+   "n_units": 20,
+   "n_critical": 7,
+   "agreement": 0.45,
+   "agreement_ci95": [
+    0.25,
+    0.65
+   ],
+   "critical_recall": "1/7",
+   "critical_recall_ci95": [
+    0.0,
+    0.5
+   ],
+   "repeats_unanimous_verdict": 0.9
+  },
+  "B_req": {
+   "n_units": 20,
+   "n_critical": 7,
+   "agreement": 0.5,
+   "agreement_ci95": [
+    0.3,
+    0.7
+   ],
+   "critical_recall": "2/7",
+   "critical_recall_ci95": [
+    0.0,
+    0.6667
+   ],
+   "repeats_unanimous_verdict": 0.75
+  }
+ },
+ "threshold_utility_unit_level": [
+  {
+   "arm": "A_blind",
+   "threshold": 0.1,
+   "auto_cleared": 2,
+   "of_units": 20,
+   "criticals_auto_cleared": 0,
+   "criticals_total": 7
+  },
+  {
+   "arm": "A_blind",
+   "threshold": 0.2,
+   "auto_cleared": 7,
+   "of_units": 20,
+   "criticals_auto_cleared": 4,
+   "criticals_total": 7
+  },
+  {
+   "arm": "A_blind",
+   "threshold": 0.3,
+   "auto_cleared": 14,
+   "of_units": 20,
+   "criticals_auto_cleared": 5,
+   "criticals_total": 7
+  },
+  {
+   "arm": "A_blind",
+   "threshold": 0.4,
+   "auto_cleared": 15,
+   "of_units": 20,
+   "criticals_auto_cleared": 6,
+   "criticals_total": 7
+  },
+  {
+   "arm": "A_blind",
+   "threshold": 0.5,
+   "auto_cleared": 16,
+   "of_units": 20,
+   "criticals_auto_cleared": 6,
+   "criticals_total": 7
+  },
+  {
+   "arm": "A_blind",
+   "threshold": 0.6,
+   "auto_cleared": 19,
+   "of_units": 20,
+   "criticals_auto_cleared": 7,
+   "criticals_total": 7
+  }
+ ],
+ "stability_descriptive": {
+  "verdict_flip_rate": {
+   "A_blind": 0.088,
+   "B_req": 0.048
+  },
+  "credit_flip_rate": {
+   "A_blind": 0.048,
+   "B_req": 0.06
+  },
+  "framing": "Descriptive run-to-run instability on identical input. Not a confidence interval, not applicable to metrics that do not repeat."
+ }
+}
