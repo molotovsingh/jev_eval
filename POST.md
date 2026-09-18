@@ -105,7 +105,7 @@ There is no operating point. Every threshold that auto-clears a meaningful share
 
 Four units where Jev said `critical` and the review passed them. This was the cheap, high-value part: ~$0.005 per unit scanned.
 
-- **One candidate reviewer miss.** The paraphrase moved an outstanding-documentation request from the author's side to the recipient's — a change to *which party an obligation concerns*. The reviewer bounded it because the verbatim quotation was retained alongside. But the lab's own rubric says, in terms: *"Correct quotation elsewhere does not automatically cure a misleading generated paraphrase."* That sentence rejects the reviewer's exact defence. Worth a lawyer's minute.
+- **One unit worth a ruling, not a finding.** The paraphrase moved an outstanding-documentation request from the author's side to the recipient's — a change to *which party an obligation concerns*. The review recorded this defect and bounded it twice: it treats the referent as determinable from the full quoted source and the named author, so the paraphrase isn't misleading. But the lab's own rubric says CT-K2 does not let retained quotation *"automatically cure a misleading generated paraphrase."* The rubric doesn't settle whether a *determinable* ambiguity is inside or outside that sentence — which makes it a question for the lab's founder-ruling ledger, not a claim that the review missed something.
 - **One Jev over-flag.** A communication-envelope loss that the rubric explicitly carves out: *"a missing Message-ID or peripheral header alone does not [qualify]."* Jev was wrong — and wrong *for a diagnosable reason*: the reviewer's line between this unit and the five it failed depends on knowing which parties were instructed and material. Cross-unit knowledge that grading one unit at a time cannot supply. That's my state design, not Jev's judgment.
 - **Two severity disputes.** On both, Jev found *the same defect* the review found (its `K2` probability hit 0.83–0.86), and its credit answer matched the reviewer's. Only the critical-vs-bounded branch differed. No new findings.
 
@@ -117,7 +117,7 @@ One pattern held across all four: **Jev's credit channel sided with the reviewer
 
 **Do treat the `noul`s as a second reader.** One candidate finding per twenty units scanned, at half a cent a unit, run over units a human has already passed. That's a real, if thin, signal — and it's the only path in this dataset to a genuine second-opinion result.
 
-**Do trust the calibration.** AUC 0.64–0.82 with monotone reliability, measured against hash-frozen human judgments, is the first calibrated number this capability has ever had. It's narrow — it holds for the credit question, not the gate — but it's real, and it directly answers the caveat the lab writes into every package.
+**Do trust the calibration.** AUC 0.64–0.82 with monotone reliability, measured against hash-frozen human judgments, is the first calibrated number for the *credit question* in this capability. It is narrow, and it does not touch the gate. But it is a measurement submitted to the lab's existing calibration process — `CALIBRATION-DECISIONS.md` and `timeline-eval-calibration-01` already exist, and this is evidence for them, not a replacement for them.
 
 ## Limits, stated plainly
 
