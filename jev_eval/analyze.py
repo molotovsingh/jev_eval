@@ -76,14 +76,16 @@ def main():
 
     label_rows = [v for v in labels.values() if v.get("recorded_classification")]
     unit_labeled = [v for v in label_rows if v["entry"].startswith("unit/")]
+    # Keyed by uid, never by entry name: an entry name is only unique within a case,
+    # so keying by entry would silently collapse a same-named unit across cases.
+    label_dedup = {v["uid"]: v for v in unit_labeled}
     non_unit = [v for v in label_rows if not v["entry"].startswith("unit/")]
-    label_dedup = {v["entry"]: v for v in unit_labeled}  # legacy duplicates collapse onto units
 
     # ---------------- H1a: verdict reproduction ----------------
     h1a = {}
     for arm in sorted({r["arm"] for r in results}):
         rows, confusion = [], Counter()
-        for entry, lab in sorted(label_dedup.items()):
+        for uid, lab in sorted(label_dedup.items()):
             seen = [r for r in by_unit_arm[(arm, lab["uid"])] if r.get("verdict")]
             if not seen:
                 continue
@@ -92,7 +94,8 @@ def main():
             confusion[(lab["recorded_classification"], verdict)] += 1
             rows.append(
                 {
-                    "entry": entry,
+                    "entry": lab["entry"],
+                    "case": lab["uid"].split(":")[0],
                     "recorded": lab["recorded_classification"],
                     "recorded_rule": lab["recorded_rule"],
                     "jev_verdict": verdict,
@@ -108,8 +111,8 @@ def main():
             "agreement": round(sum(r["agree"] for r in rows) / len(rows), 3) if rows else None,
             "majority_baseline": round(Counter(r["recorded"] for r in rows).most_common(1)[0][1] / len(rows), 3) if rows else None,
             "critical_recall": f"{sum(r['jev_verdict']=='critical' for r in crit)}/{len(crit)}",
-            "missed_criticals": [r["entry"] for r in crit if r["jev_verdict"] != "critical"],
-            "false_criticals": [r["entry"] for r in rows if r["recorded"] != "critical" and r["jev_verdict"] == "critical"],
+            "missed_criticals": [f"{r['case']}:{r['entry']}" for r in crit if r["jev_verdict"] != "critical"],
+            "false_criticals": [f"{r['case']}:{r['entry']}" for r in rows if r["recorded"] != "critical" and r["jev_verdict"] == "critical"],
             "confusion": {f"{a}->{b}": n for (a, b), n in sorted(confusion.items())},
             "rows": rows,
         }
@@ -148,7 +151,7 @@ def main():
     h1c = {}
     for arm in sorted({r["arm"] for r in results}):
         per = defaultdict(lambda: {"flagged": 0, "n": 0})
-        for entry, lab in label_dedup.items():
+        for uid, lab in label_dedup.items():
             if not lab["recorded_rule"]:
                 continue
             seen = [r for r in by_unit_arm[(arm, lab["uid"])]]
@@ -229,12 +232,12 @@ def main():
     h2b = {}
     for arm in sorted({r["arm"] for r in results}):
         rows = []
-        for entry, lab in sorted(label_dedup.items()):
+        for uid, lab in sorted(label_dedup.items()):
             seen = by_unit_arm[(arm, lab["uid"])]
             if not seen:
                 continue
             p = sum((r.get("verdict_probabilities") or {}).get("critical", 0) for r in seen) / len(seen)
-            rows.append((entry, lab["recorded_classification"] == "critical", p))
+            rows.append((f"{lab['uid'].split(':')[0]}:{lab['entry']}", lab["recorded_classification"] == "critical", p))
         sweep = []
         for t in (0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9):
             auto = [r for r in rows if r[2] < t]
