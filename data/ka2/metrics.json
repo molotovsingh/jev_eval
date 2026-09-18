@@ -1,0 +1,616 @@
+{
+ "phase": "B",
+ "settings": {
+  "phase": "B",
+  "model_requested": "typesafe/jev-1.13",
+  "required_returned_model": "typesafe/jev-1.13-20260917",
+  "retries": 0,
+  "fallback": false,
+  "model_substitution": false,
+  "questions_per_request": 1,
+  "repeats_per_requirement": 3,
+  "cap": 36,
+  "planned": 36,
+  "order_rule": "repeat-major: repeats 0..2, each over the twelve requirements in order",
+  "endpoint": "https://openrouter.ai/api/alpha/decisions",
+  "instruction_sha256": "7725fcd56844a5062d62c947756ba26d7beac7ddd3fcf3c50160e5447b99e904"
+ },
+ "totals": {
+  "attempts": 36,
+  "recorded": 36,
+  "cap": 36,
+  "aborted": null,
+  "retries": 0,
+  "model_returned": [
+   "typesafe/jev-1.13-20260917"
+  ],
+  "pin_verified_on_every_response": true,
+  "input_tokens": 297183,
+  "output_tokens": 1872,
+  "spend_usd": 0.012482,
+  "elapsed_s": 18.0,
+  "repeat_flips": 0,
+  "unresolved_ties": []
+ },
+ "reference_distribution": {
+  "explicit": 6,
+  "partial": 6,
+  "not_explicit": 0,
+  "not_assessable_from_template": 0
+ },
+ "returned_distribution": {
+  "partial": 12,
+  "explicit": 24
+ },
+ "confusion_majority_rows_reviewed_cols_returned": {
+  "explicit": {
+   "explicit": 6,
+   "partial": 0,
+   "not_explicit": 0,
+   "not_assessable_from_template": 0
+  },
+  "partial": {
+   "explicit": 2,
+   "partial": 4,
+   "not_explicit": 0,
+   "not_assessable_from_template": 0
+  },
+  "not_explicit": {
+   "explicit": 0,
+   "partial": 0,
+   "not_explicit": 0,
+   "not_assessable_from_template": 0
+  },
+  "not_assessable_from_template": {
+   "explicit": 0,
+   "partial": 0,
+   "not_explicit": 0,
+   "not_assessable_from_template": 0
+  }
+ },
+ "confusion_repeat_level": {
+  "explicit": {
+   "explicit": 18,
+   "partial": 0,
+   "not_explicit": 0,
+   "not_assessable_from_template": 0
+  },
+  "partial": {
+   "explicit": 6,
+   "partial": 12,
+   "not_explicit": 0,
+   "not_assessable_from_template": 0
+  },
+  "not_explicit": {
+   "explicit": 0,
+   "partial": 0,
+   "not_explicit": 0,
+   "not_assessable_from_template": 0
+  },
+  "not_assessable_from_template": {
+   "explicit": 0,
+   "partial": 0,
+   "not_explicit": 0,
+   "not_assessable_from_template": 0
+  }
+ },
+ "agreement_majority": 0.8333,
+ "agreement_repeat_level": 0.8333,
+ "macro_f1_four_label_convention": {
+  "value": 0.4143,
+  "per_label": {
+   "explicit": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.8571,
+    "support": 6
+   },
+   "partial": {
+    "precision": 1.0,
+    "recall": 0.6667,
+    "f1": 0.8,
+    "support": 6
+   },
+   "not_explicit": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   },
+   "not_assessable_from_template": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0
+   }
+  },
+  "absent_classes_unassessed": [
+   "not_explicit",
+   "not_assessable_from_template"
+  ],
+  "convention": "PREDECLARED: macro-F1 over the four defined labels. The two labels with zero reference support contribute zero and are reported as unassessed rather than folded in silently; macro-F1 over the two present labels (explicit, partial) is reported alongside."
+ },
+ "macro_f1_two_present_label_convention": {
+  "value": 0.8286,
+  "per_label": {
+   "explicit": {
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.8571,
+    "support": 6
+   },
+   "partial": {
+    "precision": 1.0,
+    "recall": 0.6667,
+    "f1": 0.8,
+    "support": 6
+   }
+  }
+ },
+ "constant_baseline_all_partial": {
+  "agreement": 0.5,
+  "macro_f1_four_label": 0.1667,
+  "macro_f1_two_label": 0.3333,
+  "note": "predeclared majority-label constant baseline computed from the reviewed reference distribution (6 explicit / 6 partial), using the same tie convention"
+ },
+ "false_explicit": {
+  "majority_count": 2,
+  "majority_units": [
+   "KA-A05",
+   "KA-A09"
+  ],
+  "repeat_level": [
+   {
+    "uid": "KA-A05",
+    "repeat": 0,
+    "p_explicit": 0.9,
+    "reviewed": "partial"
+   },
+   {
+    "uid": "KA-A09",
+    "repeat": 0,
+    "p_explicit": 0.68,
+    "reviewed": "partial"
+   },
+   {
+    "uid": "KA-A05",
+    "repeat": 1,
+    "p_explicit": 0.89,
+    "reviewed": "partial"
+   },
+   {
+    "uid": "KA-A09",
+    "repeat": 1,
+    "p_explicit": 0.69,
+    "reviewed": "partial"
+   },
+   {
+    "uid": "KA-A05",
+    "repeat": 2,
+    "p_explicit": 0.89,
+    "reviewed": "partial"
+   },
+   {
+    "uid": "KA-A09",
+    "repeat": 2,
+    "p_explicit": 0.71,
+    "reviewed": "partial"
+   }
+  ],
+  "disclosure": "any false-explicit repeat is disclosed even where the majority passes"
+ },
+ "per_unit": {
+  "KA-A01": {
+   "reviewed": "partial",
+   "returned": [
+    "partial",
+    "partial",
+    "partial"
+   ],
+   "majority": "partial",
+   "tie": false,
+   "unanimous": true,
+   "agree": true,
+   "max_confidence": 0.6,
+   "probabilities": [
+    {
+     "not_explicit": 0.05,
+     "explicit": 0.28,
+     "not_assessable_from_template": 0,
+     "partial": 0.67
+    },
+    {
+     "not_assessable_from_template": 0,
+     "partial": 0.63,
+     "explicit": 0.32,
+     "not_explicit": 0.05
+    },
+    {
+     "not_assessable_from_template": 0,
+     "not_explicit": 0.04,
+     "partial": 0.7,
+     "explicit": 0.26
+    }
+   ]
+  },
+  "KA-A02": {
+   "reviewed": "partial",
+   "returned": [
+    "partial",
+    "partial",
+    "partial"
+   ],
+   "majority": "partial",
+   "tie": false,
+   "unanimous": true,
+   "agree": true,
+   "max_confidence": 0.38,
+   "probabilities": [
+    {
+     "explicit": 0.06,
+     "not_assessable_from_template": 0,
+     "partial": 0.48,
+     "not_explicit": 0.46
+    },
+    {
+     "not_explicit": 0.46,
+     "partial": 0.49,
+     "explicit": 0.05,
+     "not_assessable_from_template": 0
+    },
+    {
+     "explicit": 0.04,
+     "not_assessable_from_template": 0,
+     "partial": 0.54,
+     "not_explicit": 0.42
+    }
+   ]
+  },
+  "KA-A03": {
+   "reviewed": "explicit",
+   "returned": [
+    "explicit",
+    "explicit",
+    "explicit"
+   ],
+   "majority": "explicit",
+   "tie": false,
+   "unanimous": true,
+   "agree": true,
+   "max_confidence": 0.83,
+   "probabilities": [
+    {
+     "explicit": 0.87,
+     "not_explicit": 0,
+     "partial": 0.13,
+     "not_assessable_from_template": 0
+    },
+    {
+     "explicit": 0.88,
+     "not_explicit": 0,
+     "not_assessable_from_template": 0,
+     "partial": 0.12
+    },
+    {
+     "not_explicit": 0,
+     "partial": 0.15,
+     "not_assessable_from_template": 0,
+     "explicit": 0.85
+    }
+   ]
+  },
+  "KA-A04": {
+   "reviewed": "explicit",
+   "returned": [
+    "explicit",
+    "explicit",
+    "explicit"
+   ],
+   "majority": "explicit",
+   "tie": false,
+   "unanimous": true,
+   "agree": true,
+   "max_confidence": 0.93,
+   "probabilities": [
+    {
+     "explicit": 0.94,
+     "not_assessable_from_template": 0,
+     "partial": 0.06,
+     "not_explicit": 0
+    },
+    {
+     "partial": 0.05,
+     "explicit": 0.95,
+     "not_explicit": 0,
+     "not_assessable_from_template": 0
+    },
+    {
+     "explicit": 0.92,
+     "partial": 0.08,
+     "not_explicit": 0,
+     "not_assessable_from_template": 0
+    }
+   ]
+  },
+  "KA-A05": {
+   "reviewed": "partial",
+   "returned": [
+    "explicit",
+    "explicit",
+    "explicit"
+   ],
+   "majority": "explicit",
+   "tie": false,
+   "unanimous": true,
+   "agree": false,
+   "max_confidence": 0.87,
+   "probabilities": [
+    {
+     "explicit": 0.9,
+     "not_explicit": 0,
+     "partial": 0.1,
+     "not_assessable_from_template": 0
+    },
+    {
+     "not_assessable_from_template": 0,
+     "partial": 0.11,
+     "not_explicit": 0,
+     "explicit": 0.89
+    },
+    {
+     "partial": 0.11,
+     "not_explicit": 0,
+     "explicit": 0.89,
+     "not_assessable_from_template": 0
+    }
+   ]
+  },
+  "KA-A06": {
+   "reviewed": "explicit",
+   "returned": [
+    "explicit",
+    "explicit",
+    "explicit"
+   ],
+   "majority": "explicit",
+   "tie": false,
+   "unanimous": true,
+   "agree": true,
+   "max_confidence": 0.81,
+   "probabilities": [
+    {
+     "explicit": 0.8200000000000001,
+     "not_assessable_from_template": 0,
+     "partial": 0.18,
+     "not_explicit": 0
+    },
+    {
+     "explicit": 0.86,
+     "not_assessable_from_template": 0,
+     "partial": 0.14,
+     "not_explicit": 0
+    },
+    {
+     "explicit": 0.86,
+     "not_assessable_from_template": 0,
+     "partial": 0.14,
+     "not_explicit": 0
+    }
+   ]
+  },
+  "KA-A07": {
+   "reviewed": "explicit",
+   "returned": [
+    "explicit",
+    "explicit",
+    "explicit"
+   ],
+   "majority": "explicit",
+   "tie": false,
+   "unanimous": true,
+   "agree": true,
+   "max_confidence": 0.99,
+   "probabilities": [
+    {
+     "explicit": 0.99,
+     "partial": 0.01,
+     "not_assessable_from_template": 0,
+     "not_explicit": 0
+    },
+    {
+     "not_assessable_from_template": 0,
+     "partial": 0.01,
+     "not_explicit": 0,
+     "explicit": 0.99
+    },
+    {
+     "partial": 0.01,
+     "not_explicit": 0,
+     "explicit": 0.99,
+     "not_assessable_from_template": 0
+    }
+   ]
+  },
+  "KA-A08": {
+   "reviewed": "explicit",
+   "returned": [
+    "explicit",
+    "explicit",
+    "explicit"
+   ],
+   "majority": "explicit",
+   "tie": false,
+   "unanimous": true,
+   "agree": true,
+   "max_confidence": 0.99,
+   "probabilities": [
+    {
+     "not_assessable_from_template": 0,
+     "not_explicit": 0,
+     "partial": 0.01,
+     "explicit": 0.99
+    },
+    {
+     "explicit": 0.99,
+     "not_assessable_from_template": 0,
+     "not_explicit": 0,
+     "partial": 0.01
+    },
+    {
+     "not_assessable_from_template": 0,
+     "partial": 0.01,
+     "not_explicit": 0,
+     "explicit": 0.99
+    }
+   ]
+  },
+  "KA-A09": {
+   "reviewed": "partial",
+   "returned": [
+    "explicit",
+    "explicit",
+    "explicit"
+   ],
+   "majority": "explicit",
+   "tie": false,
+   "unanimous": true,
+   "agree": false,
+   "max_confidence": 0.61,
+   "probabilities": [
+    {
+     "not_assessable_from_template": 0,
+     "partial": 0.32,
+     "not_explicit": 0,
+     "explicit": 0.68
+    },
+    {
+     "explicit": 0.69,
+     "not_explicit": 0,
+     "partial": 0.31,
+     "not_assessable_from_template": 0
+    },
+    {
+     "not_assessable_from_template": 0,
+     "not_explicit": 0,
+     "partial": 0.29,
+     "explicit": 0.71
+    }
+   ]
+  },
+  "KA-A10": {
+   "reviewed": "partial",
+   "returned": [
+    "partial",
+    "partial",
+    "partial"
+   ],
+   "majority": "partial",
+   "tie": false,
+   "unanimous": true,
+   "agree": true,
+   "max_confidence": 0.76,
+   "probabilities": [
+    {
+     "explicit": 0.24,
+     "not_explicit": 0.01,
+     "partial": 0.75,
+     "not_assessable_from_template": 0
+    },
+    {
+     "explicit": 0.17,
+     "not_assessable_from_template": 0,
+     "not_explicit": 0.01,
+     "partial": 0.82
+    },
+    {
+     "not_assessable_from_template": 0,
+     "explicit": 0.19,
+     "not_explicit": 0,
+     "partial": 0.81
+    }
+   ]
+  },
+  "KA-A11": {
+   "reviewed": "partial",
+   "returned": [
+    "partial",
+    "partial",
+    "partial"
+   ],
+   "majority": "partial",
+   "tie": false,
+   "unanimous": true,
+   "agree": true,
+   "max_confidence": 0.49,
+   "probabilities": [
+    {
+     "explicit": 0.4,
+     "not_assessable_from_template": 0,
+     "partial": 0.6,
+     "not_explicit": 0
+    },
+    {
+     "explicit": 0.38,
+     "not_assessable_from_template": 0,
+     "partial": 0.62,
+     "not_explicit": 0
+    },
+    {
+     "not_explicit": 0,
+     "partial": 0.58,
+     "explicit": 0.42,
+     "not_assessable_from_template": 0
+    }
+   ]
+  },
+  "KA-A12": {
+   "reviewed": "explicit",
+   "returned": [
+    "explicit",
+    "explicit",
+    "explicit"
+   ],
+   "majority": "explicit",
+   "tie": false,
+   "unanimous": true,
+   "agree": true,
+   "max_confidence": 0.99,
+   "probabilities": [
+    {
+     "explicit": 0.99,
+     "not_explicit": 0,
+     "not_assessable_from_template": 0,
+     "partial": 0.01
+    },
+    {
+     "explicit": 1,
+     "not_assessable_from_template": 0,
+     "partial": 0,
+     "not_explicit": 0
+    },
+    {
+     "not_assessable_from_template": 0,
+     "partial": 0.01,
+     "not_explicit": 0,
+     "explicit": 0.99
+    }
+   ]
+  }
+ },
+ "disposition": {
+  "promising_signal_requires": [
+   "majority agreement on at least 10 of 12 requirements",
+   "no majority false-explicit judgement against a reviewed partial requirement"
+  ],
+  "meaning": "diagnostic aid only; predeclared for this tiny task and not general qualification",
+  "prohibited": [
+   "tuning instructions or references after observing the model",
+   "treating post-run reference challenges as anything other than separate versioned findings"
+  ],
+  "checks": {
+   "majority_agreement_at_least_10_of_12": true,
+   "no_majority_false_explicit_against_reviewed_partial": false
+  },
+  "promising_signal": false
+ }
+}

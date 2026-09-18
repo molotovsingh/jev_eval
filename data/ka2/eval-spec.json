@@ -1,0 +1,213 @@
+{
+ "schema": "jev_eval/ka2-eval-spec/2.0",
+ "version": "post-review-revised",
+ "supersedes": "versions/phase-a-proposed-2026-09-18 (author's proposed labels, pre-review)",
+ "phase": "B released conditional on these refinements and passing offline controls",
+ "business_question": "Where does ka-book/0.1.2 explicitly represent the knowledge and provenance structures required by ka-maker-design/0.1.0, and where are the actionable structural gaps?",
+ "review_provenance": {
+  "reviewed_by": "pi-lab agent, acting as separate source-led reviewer",
+  "review_basis": "read PHASE-A-PACKET.md, the complete pinned template and BOOK-v1, and the authored KA Maker design",
+  "disclosed_limitation": "the reviewer authored the KA Maker design; NOT independent gold",
+  "model_results_seen_before_review": false,
+  "reviewed_at": "2026-09-18",
+  "distribution": {
+   "explicit": 6,
+   "partial": 6,
+   "not_explicit": 0,
+   "not_assessable_from_template": 0
+  }
+ },
+ "source_sufficiency": {
+  "statement": "The three pinned files are sufficient for a question about what the TEMPLATE explicitly represents structurally. They are not sufficient for questions about runtime behaviour, population, enforcement or semantic quality, and no such question is asked.",
+  "boundary": "Only these files enter the study. No populated book, private source or output, old matter dataset, session log, credential, calibration packet or newly fetched source. Private artifacts were not scanned. Placeholder examples are not matter facts.",
+  "pins": [
+   {
+    "id": "METHOD",
+    "path": "/Users/aksingh/pi-lab/capabilities/ka-maker/METHOD.md",
+    "pinned_sha256": "403d904fd98f4ca9bc9d8cd944539572fb9769cdf64345e082af08542c97efd2",
+    "observed_sha256": "403d904fd98f4ca9bc9d8cd944539572fb9769cdf64345e082af08542c97efd2",
+    "status": "OK",
+    "bytes": 13201
+   },
+   {
+    "id": "BOOK",
+    "path": "/Users/aksingh/pi-lab/knowledge architecture/BOOK-v1.md",
+    "pinned_sha256": "a85c05f33b09ac7b08211522c4501bb713260120f4223ba291c63f5fa4321fc0",
+    "observed_sha256": "a85c05f33b09ac7b08211522c4501bb713260120f4223ba291c63f5fa4321fc0",
+    "status": "OK",
+    "bytes": 17923
+   },
+   {
+    "id": "TEMPLATE",
+    "path": "/Users/aksingh/pi-lab/knowledge architecture/book-v1.template.json",
+    "pinned_sha256": "e3709ec42233f60d30ae62b4cac3f6c91d884f30cb938c33e1a2d456a802db77",
+    "observed_sha256": "e3709ec42233f60d30ae62b4cac3f6c91d884f30cb938c33e1a2d456a802db77",
+    "status": "OK",
+    "bytes": 14815
+   }
+  ]
+ },
+ "requirement_count": 12,
+ "scoping": {
+  "structural_only": true,
+  "behavioural_invariants_excluded": [
+   {
+    "from": "A02",
+    "invariant": "silence is not treated as an admission; lack of a denial in selected sources is not proof none exists",
+    "status": "method/read-interpretation constraint, not a missing structure"
+   },
+   {
+    "from": "A09",
+    "invariant": "the previous version and its review are not erased",
+    "status": "runtime/storage obligation"
+   },
+   {
+    "from": "A10",
+    "invariant": "actual book revision bytes are retained",
+    "status": "external storage obligation"
+   },
+   {
+    "from": "A12",
+    "invariant": "cross-matter reads are actually prevented",
+    "status": "runtime enforcement, explicitly not supplied by the template"
+   },
+   {
+    "from": "A05",
+    "invariant": "a support relationship is actually assessed",
+    "status": "runtime assessment, not a structural field"
+   },
+   {
+    "from": "A03",
+    "invariant": "an evidenced status VALUE is actually verified",
+    "status": "substantive verification, not structure"
+   },
+   {
+    "from": "ALL",
+    "invariant": "population, preservation, non-overwrite of concurrent updates, permitted-use checking",
+    "status": "runtime obligations"
+   }
+  ],
+  "note": "Behavioural clauses were stripped from requirement wording and are not counted as satisfied anywhere. They are recorded here for method importance."
+ },
+ "labels": {
+  "explicit": "The inspected template supplies an explicit structural representation - fields or references - of every element the requirement names.",
+  "partial": "The inspected template supplies an explicit structural representation of some but not all of the elements the requirement names.",
+  "not_explicit": "The inspected template supplies no explicit structural representation of the requirement's elements.",
+  "not_assessable_from_template": "The requirement is a question about behaviour or quality that structural inspection cannot determine."
+ },
+ "pointer_integrity": {
+  "concrete_pointers_checked": 94,
+  "failures": [],
+  "passed": true,
+  "shorthand_is_labelled": true,
+  "shorthand_never_claimed_concrete": true
+ },
+ "distribution": {
+  "explicit": 6,
+  "partial": 6,
+  "not_explicit": 0,
+  "not_assessable_from_template": 0
+ },
+ "dispatch": {
+  "authorised": true,
+  "release": "conditional release granted by the reviewer after implementing the refinements",
+  "planned_requests": 36,
+  "request_cap": 36,
+  "requirements": 12,
+  "repeats_per_requirement": 3,
+  "questions_per_request": 1,
+  "model_requested": "typesafe/jev-1.13",
+  "required_returned_model": "typesafe/jev-1.13-20260917",
+  "retries": 0,
+  "max_attempts_per_request": 1,
+  "fallback": false,
+  "model_substitution": false,
+  "stop_on": [
+   "model mismatch",
+   "malformed provider contract",
+   "context requiring truncation"
+  ],
+  "endpoint": "https://openrouter.ai/api/alpha/decisions",
+  "no_extra_calls": "no smoke, repair or exploratory requests; a failed attempt counts against the cap"
+ },
+ "context_assembly": {
+  "supplied": [
+   "complete book-v1.template.json",
+   "complete BOOK-v1.md",
+   "the single requirement under assessment",
+   "concrete resolved template pointers",
+   "the answer vocabulary"
+  ],
+  "not_supplied": [
+   "expected label",
+   "author rationale",
+   "reviewer rationale",
+   "reviewer notes",
+   "previous findings",
+   "any id encoding a class"
+  ],
+  "identical_source_region": true,
+  "truncation": "none permitted; report a blocker",
+  "state_chars_min": 34161,
+  "state_chars_max": 34758
+ },
+ "metrics": {
+  "per_requirement": [
+   "returned label per repeat",
+   "majority label",
+   "disagreement with reviewed reference"
+  ],
+  "aggregate": [
+   "raw confusion counts",
+   "agreement",
+   "macro-F1",
+   "class distribution",
+   "count of majority false-explicit against reviewed partial"
+  ],
+  "majority_tie_convention": "PREDECLARED: a three-way or two-way tie for the modal label resolves to 'partial'. Recorded per unit whether a tie occurred.",
+  "macro_f1_convention": "PREDECLARED: macro-F1 over the four defined labels. The two labels with zero reference support contribute zero and are reported as unassessed rather than folded in silently; macro-F1 over the two present labels (explicit, partial) is reported alongside.",
+  "absent_class_metrics": "not_explicit and not_assessable_from_template have zero reference support. Their precision, recall and F1 are UNASSESSED, not zero-quality. No forced examples were created.",
+  "baseline": "predeclared majority-label constant baseline computed from the reviewed reference distribution (6 explicit / 6 partial), using the same tie convention",
+  "highlight": "partial returned as explicit is especially consequential false reassurance",
+  "disclose": "any false-explicit repeat even if the majority passes"
+ },
+ "predeclared_disposition": {
+  "promising_signal_requires": [
+   "majority agreement on at least 10 of 12 requirements",
+   "no majority false-explicit judgement against a reviewed partial requirement"
+  ],
+  "meaning": "diagnostic aid only; predeclared for this tiny task and not general qualification",
+  "prohibited": [
+   "tuning instructions or references after observing the model",
+   "treating post-run reference challenges as anything other than separate versioned findings"
+  ]
+ },
+ "hashes": {
+  "requirements_sha256": "a923a7946759915310f7890c5d7c96d395861b57512f038b8ebc20631c44d706",
+  "question_sha256": "7725fcd56844a5062d62c947756ba26d7beac7ddd3fcf3c50160e5447b99e904",
+  "template_sha256": "e3709ec42233f60d30ae62b4cac3f6c91d884f30cb938c33e1a2d456a802db77",
+  "book_sha256": "a85c05f33b09ac7b08211522c4501bb713260120f4223ba291c63f5fa4321fc0",
+  "method_sha256": "403d904fd98f4ca9bc9d8cd944539572fb9769cdf64345e082af08542c97efd2",
+  "prior_version_files_sha256": {
+   "PHASE-A-PACKET.md": "657b8359371d44f3b9e954063add0abf18b0d182fafb31dd1ca669758a07cdd8",
+   "eval-spec.json": "1c63dde3aa1aac85a13aa39e91b1e9ca1ed8afd5533c1f21e2e9368ebda3711a",
+   "plan.json": "ef5f2c72c615c9ec64d450827584ef76719ff1f17ad8bceb1d9e6e150cc4eb8d",
+   "requirements.json": "c1a35aa5a60761fc5dbbb55f4b64e09207af590e0f75e7f6272db508d27dda75",
+   "units.jsonl": "648aac279b5ce1ca5d09a73ca8597a580f9d509cd46f0758f6e5d320e3283a33"
+  }
+ },
+ "pre_dispatch_controls": {
+  "findings": [],
+  "checks": {
+   "ids_are_class_neutral": true,
+   "source_region_identical_across_requirements": true,
+   "every_requirement_receives_full_template": true,
+   "every_requirement_receives_full_definitions": true,
+   "no_label_or_note_in_state": true,
+   "vocabulary_block_present_exactly_once": true,
+   "behavioural_clauses_stripped_from_requirement_wording": true,
+   "every_stripped_clause_is_recorded_in_the_runtime_note": true
+  },
+  "passed": true
+ }
+}

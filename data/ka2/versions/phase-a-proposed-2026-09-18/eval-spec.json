@@ -1,0 +1,164 @@
+{
+ "schema": "jev_eval/ka2-eval-spec/1.0",
+ "phase": "A - reference packet prepared; dispatch NOT authorised",
+ "business_question": "Where does ka-book/0.1.2 explicitly represent the knowledge and provenance structures required by ka-maker-design/0.1.0, and where are the actionable structural gaps?",
+ "source_sufficiency": {
+  "statement": "The three pinned files are sufficient for a question about what the TEMPLATE explicitly represents. They are not sufficient for questions about runtime behaviour, enforcement, populated content or semantic quality, and no such question is asked.",
+  "boundary": "Only these files enter the study. No populated book, private source or output, old matter dataset, session log, credential, calibration packet or newly fetched source. Placeholder examples are not matter facts. Private artifacts were not scanned.",
+  "pins": [
+   {
+    "id": "METHOD",
+    "path": "/Users/aksingh/pi-lab/capabilities/ka-maker/METHOD.md",
+    "pinned_sha256": "403d904fd98f4ca9bc9d8cd944539572fb9769cdf64345e082af08542c97efd2",
+    "observed_sha256": "403d904fd98f4ca9bc9d8cd944539572fb9769cdf64345e082af08542c97efd2",
+    "status": "OK",
+    "bytes": 13201
+   },
+   {
+    "id": "BOOK",
+    "path": "/Users/aksingh/pi-lab/knowledge architecture/BOOK-v1.md",
+    "pinned_sha256": "a85c05f33b09ac7b08211522c4501bb713260120f4223ba291c63f5fa4321fc0",
+    "observed_sha256": "a85c05f33b09ac7b08211522c4501bb713260120f4223ba291c63f5fa4321fc0",
+    "status": "OK",
+    "bytes": 17923
+   },
+   {
+    "id": "TEMPLATE",
+    "path": "/Users/aksingh/pi-lab/knowledge architecture/book-v1.template.json",
+    "pinned_sha256": "e3709ec42233f60d30ae62b4cac3f6c91d884f30cb938c33e1a2d456a802db77",
+    "observed_sha256": "e3709ec42233f60d30ae62b4cac3f6c91d884f30cb938c33e1a2d456a802db77",
+    "status": "OK",
+    "bytes": 14815
+   }
+  ]
+ },
+ "requirement_count": 12,
+ "requirement_selection": {
+  "rule": "Extracted from METHOD.md as already-stated requirements, not invented candidate assertions.",
+  "coverage_areas": [
+   "assertion_versus_finding",
+   "attribution_and_capacity",
+   "book_revision_and_input_identity",
+   "competing_claims",
+   "contribution_and_run_provenance",
+   "corrections_and_supersession",
+   "coverage_and_deferred_units",
+   "matter_isolation",
+   "qualifications_and_attachment",
+   "record_ownership_and_references",
+   "supporting_and_contrary_evidence"
+  ],
+  "coverage_area_count": 11,
+  "area_key_by_requirement": {
+   "KA-A01": "competing_claims",
+   "KA-A02": "assertion_versus_finding",
+   "KA-A03": "assertion_versus_finding",
+   "KA-A04": "attribution_and_capacity",
+   "KA-A05": "supporting_and_contrary_evidence",
+   "KA-A06": "qualifications_and_attachment",
+   "KA-A07": "record_ownership_and_references",
+   "KA-A08": "contribution_and_run_provenance",
+   "KA-A09": "corrections_and_supersession",
+   "KA-A10": "book_revision_and_input_identity",
+   "KA-A11": "coverage_and_deferred_units",
+   "KA-A12": "matter_isolation"
+  },
+  "combine_split_rationale": "The commission names eleven coverage areas and requires exactly twelve requirements. Eleven requirements are one-to-one with the eleven areas, and the twelfth is a SPLIT of the assertion-versus-finding area into two explicitly distinguishable structural questions: KA-A02 (how a position is characterised, and that silence is not an admission) and KA-A03 (that a court finding is separable from a party assertion and a skill assessment, with scope, proceeding and evidenced status). Two METHOD bullets about qualification attachment were COMBINED into KA-A06 because the commission names them as a single area. Counts were not balanced across labels.",
+  "ids_unique": true
+ },
+ "labels": {
+  "explicit": "The inspected template supplies an explicit structural representation of every element the requirement names.",
+  "partial": "The inspected template supplies an explicit structural representation of some but not all of the elements the requirement names.",
+  "not_explicit": "The inspected template supplies no explicit structural representation of the requirement's elements.",
+  "not_assessable_from_template": "The requirement is not a question about structural representation that a template can answer."
+ },
+ "dispatch": {
+  "authorised": false,
+  "gate": "reviewer reference review of this packet and of build_question() before any provider call",
+  "planned_requests": 36,
+  "request_cap": 36,
+  "requirements": 12,
+  "repeats_per_requirement": 3,
+  "questions_per_request": 1,
+  "model_requested": "typesafe/jev-1.13",
+  "required_returned_model": "typesafe/jev-1.13-20260917",
+  "retries": 0,
+  "max_attempts_per_request": 1,
+  "fallback": false,
+  "model_substitution": false,
+  "stop_on": [
+   "model mismatch",
+   "malformed provider contract",
+   "context exceeding the adapter limit without silent truncation"
+  ],
+  "endpoint": "https://openrouter.ai/api/alpha/decisions",
+  "no_extra_calls": "no smoke, repair or exploratory requests; a failed attempt still counts against the cap"
+ },
+ "context_assembly": {
+  "supplied": [
+   "complete book-v1.template.json",
+   "complete BOOK-v1.md",
+   "the single requirement under assessment",
+   "the answer vocabulary"
+  ],
+  "not_supplied": [
+   "expected label",
+   "author rationale",
+   "reviewer rationale",
+   "previous findings",
+   "any id encoding a label"
+  ],
+  "identical_across_requirements": true,
+  "truncation": "none permitted; report a blocker instead",
+  "state_chars_min": 33981,
+  "state_chars_max": 34370
+ },
+ "metrics": {
+  "per_requirement": [
+   "returned label per repeat",
+   "majority label",
+   "disagreement with reviewed reference"
+  ],
+  "aggregate": [
+   "raw confusion counts",
+   "agreement",
+   "macro-F1 where meaningful",
+   "class distribution",
+   "count of majority false-explicit against reviewed partial/not_explicit/not_assessable"
+  ],
+  "baseline": "predeclared majority-label constant baseline computed from the reviewed reference distribution",
+  "highlight": "partial/not_explicit/not_assessable returned as explicit is especially consequential false reassurance",
+  "disclose": "any false-explicit repeat even if the majority passes"
+ },
+ "predeclared_disposition": {
+  "promising_signal_requires": [
+   "majority agreement on at least 10 of 12 requirements",
+   "no majority false-explicit judgement against a reviewed partial, not_explicit or not_assessable requirement"
+  ],
+  "meaning": "diagnostic aid only; predeclared for this tiny task and not general qualification",
+  "prohibited": [
+   "tuning instructions or references after observing Jev",
+   "treating post-run reference challenges as anything other than separate versioned findings"
+  ]
+ },
+ "hashes": {
+  "requirements_sha256": "86c268eb43911d36c2b246fe28c27c7c5befe96bcd81e6cb7e05b39141800c19",
+  "question_sha256": "380b02037c134ae3dc8754d504bdc004656e8520d95541cd6f6cdd1e70565c44",
+  "template_sha256": "e3709ec42233f60d30ae62b4cac3f6c91d884f30cb938c33e1a2d456a802db77",
+  "book_sha256": "a85c05f33b09ac7b08211522c4501bb713260120f4223ba291c63f5fa4321fc0",
+  "method_sha256": "403d904fd98f4ca9bc9d8cd944539572fb9769cdf64345e082af08542c97efd2"
+ },
+ "pre_dispatch_controls": {
+  "findings": [],
+  "checks": {
+   "ids_are_class_neutral": true,
+   "source_region_identical_across_requirements": true,
+   "distinctive_answer_tokens_absent_from_source_region": true,
+   "every_requirement_receives_full_template": true,
+   "every_requirement_receives_full_definitions": true,
+   "no_label_or_rationale_in_state": true,
+   "vocabulary_block_present_exactly_once": true
+  },
+  "passed": true
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "started_at": "2026-09-18T17:22:46+0530",
+ "settings": {
+  "phase": "B",
+  "model_requested": "typesafe/jev-1.13",
+  "required_returned_model": "typesafe/jev-1.13-20260917",
+  "retries": 0,
+  "fallback": false,
+  "model_substitution": false,
+  "questions_per_request": 1,
+  "repeats_per_requirement": 3,
+  "cap": 36,
+  "planned": 36,
+  "order_rule": "repeat-major: repeats 0..2, each over the twelve requirements in order",
+  "endpoint": "https://openrouter.ai/api/alpha/decisions",
+  "instruction_sha256": "7725fcd56844a5062d62c947756ba26d7beac7ddd3fcf3c50160e5447b99e904"
+ },
+ "aborted": null,
+ "attempts": 36,
+ "recorded": 36,
+ "spend_usd": 0.012482,
+ "input_tokens": 297183,
+ "output_tokens": 1872,
+ "ended_at": "2026-09-18T17:23:04+0530"
+}

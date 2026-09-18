@@ -18,6 +18,14 @@ data/labels.jsonl
 data/analysis.json
 data/supplement.json
 
+# The KA Maker audit embeds the complete text of two Pi Lab design documents
+# (BOOK-v1.md and book-v1.template.json) inside every model-visible state. They belong to
+# another repository which has not committed them either, so they stay out of this history.
+# Regenerable offline, with no provider call:
+#     python3 -m jev_eval.ka2_audit
+data/ka2/units.jsonl
+data/ka2/versions/*/units.jsonl
+
 __pycache__/
 *.pyc
 .DS_Store

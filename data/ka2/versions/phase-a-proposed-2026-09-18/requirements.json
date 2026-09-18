@@ -1,0 +1,225 @@
+[
+ {
+  "id": "KA-A01",
+  "area": "competing claims, denials and alternative arguments",
+  "requirement": "A disputed issue has one canonical identity that can carry multiple incompatible positions, each of which is retained.",
+  "quotation": "A disputed issue has one canonical identity; it can have multiple incompatible positions. Each position retains:",
+  "quote_location": "METHOD.md §4 'SSOT of competing legal claims', first line",
+  "pointers": [
+   "/positions/party_positions/{position_id}",
+   "/positions/party_positions/{position_id}/opposing_position_refs",
+   "/positions/party_positions/{position_id}/prior_position_refs",
+   "/record/assertions/{assertion_id}",
+   "/open_items/conflicts/{conflict_id}/affected_record_refs"
+  ],
+  "excerpt": "'<position_id>': { ... 'opposing_position_refs': [], 'prior_position_refs': [] } ; '<conflict_id>': { 'affected_record_refs': [], 'description': '<competing_accounts_or_candidate_inconsistency>', 'check_scope': '<records_and_versions_actually_checked>', 'finding_status': 'not_assessed' }",
+  "proposed_label": "partial",
+  "rationale": "Multiple incompatible positions are explicitly representable and cross-linked (a keyed map of positions with opposing_position_refs and prior_position_refs), so the multiplicity element is explicit. What is absent is an explicit home for the canonical identity OF THE DISPUTED ISSUE: no issue or disputed-proposition record exists that positions attach to as one identity.",
+  "unresolved": "open_items.conflicts is the nearest candidate home and BOOK-v1 §7 places conflict findings there 'for v1's proposed test only'. If conflicts is intended as the canonical disputed-issue identity then this becomes explicit; its field set (description, comparison_basis, check_scope, finding_status) reads as a check RESULT rather than an issue identity. Left unresolved for the reviewer."
+ },
+ {
+  "id": "KA-A02",
+  "area": "assertion versus finding; characterisation of a position",
+  "requirement": "Each retained position records whether it is an allegation, denial, admission, alternative argument, generated hypothesis or finding, and silence is not treated as an admission.",
+  "quotation": "Whether it is an allegation, denial, admission, alternative argument, generated hypothesis or finding. Silence is not an admission; lack of a denial in selected sources is not proof none exists.",
+  "quote_location": "METHOD.md §4, bullet 2 of 'Each position retains:'",
+  "pointers": [
+   "/positions/party_positions/{position_id}/position",
+   "/record_envelope_template/kind",
+   "/record_envelope_template/state/evidential_status",
+   "/positions/party_positions/{position_id}/assertion_refs",
+   "/proceedings/orders/{order_id}/finding_assertion_refs",
+   "/analyses/records/{analysis_id}"
+  ],
+  "excerpt": "'position': '<attributed_party_position_not_generated_advice>' ; envelope 'kind': '<record_kind>' and 'evidential_status': 'not_assessed' ; order 'finding_assertion_refs': []",
+  "proposed_label": "partial",
+  "rationale": "Separate homes exist for three of the six categories: a party position (positions.party_positions), a generated hypothesis (analyses.records), and a court finding (proceedings.orders.finding_assertion_refs). Within party positions, allegation, denial, admission and alternative argument share one free-text 'position' field with no enumerated taxonomy. 'Silence is not an admission' has no structural representation.",
+  "unresolved": "A generic envelope 'kind' could carry the values without an enumerated field, and the task definition says a missing dedicated field does not by itself prove absence if a defined generic mechanism represents it. Judged partial rather than not_explicit on that basis; the reviewer may prefer not_explicit if the taxonomy itself is the requirement."
+ },
+ {
+  "id": "KA-A03",
+  "area": "assertion versus finding",
+  "requirement": "A court's finding is structurally distinguishable from a party assertion and from a skill's assessment, and carries its scope, proceeding and evidenced status.",
+  "quotation": "A court's finding is distinguishable from a party assertion and a skill's assessment; record its scope, proceeding and evidenced status.",
+  "quote_location": "METHOD.md §4, paragraph after the position bullets",
+  "pointers": [
+   "/proceedings/orders/{order_id}/finding_assertion_refs",
+   "/proceedings/orders/{order_id}/proceeding_refs",
+   "/proceedings/orders/{order_id}/operative_directions",
+   "/proceedings/orders/{order_id}/status_basis_refs",
+   "/record/assertions",
+   "/analyses/records/{analysis_id}"
+  ],
+  "excerpt": "order: { 'proceeding_refs': [], 'operative_directions': '<source_faithful_directions_and_conditions>', 'finding_assertion_refs': [], 'operation_status': '<stay_modification_or_status_unknown>', 'status_basis_refs': [] }",
+  "proposed_label": "explicit",
+  "rationale": "Three separate homes exist (orders, assertions, analyses), so the distinction is structural rather than a field value. Scope and proceeding are carried by proceeding_refs and operative_directions; evidenced status by finding_assertion_refs and status_basis_refs.",
+  "unresolved": "No field labels a finding as 'evidenced'; evidence is represented by reference arrays. Whether reference presence satisfies 'evidenced status' is a definitional point for the reviewer."
+ },
+ {
+  "id": "KA-A04",
+  "area": "attribution and capacity",
+  "requirement": "Each position and record records who advances it, in what capacity and procedural context, with unknown capacity remaining explicit rather than filled.",
+  "quotation": "Who advances it, in what capacity and procedural context; unknown capacity stays unknown.",
+  "quote_location": "METHOD.md §4, bullet 1 of 'Each position retains:'",
+  "pointers": [
+   "/record_envelope_template/attribution/asserted_by",
+   "/record_envelope_template/attribution/recorded_by",
+   "/participants/roles/{role_id}/role",
+   "/participants/roles/{role_id}/capacity_limitations",
+   "/participants/roles/{role_id}/proceeding_refs",
+   "/participants/entities/{entity_id}/identity_uncertainty",
+   "/positions/party_positions/{position_id}/procedural_stage"
+  ],
+  "excerpt": "'attribution': { 'asserted_by': '<speaker_or_author_reference_or_unknown>', 'recorded_by': '<extractor_or_skill_reference_or_unknown>' } ; role: { 'role': '<role_in_this_matter_or_proceeding>', 'capacity_limitations': '<asserted_versus_established_capacity>' }",
+  "proposed_label": "explicit",
+  "rationale": "Attribution is explicit and separates the asserting party from the recording party. Capacity has a dedicated home with a dedicated limitations field, procedural context has both procedural_stage and proceeding_refs, and unknown capacity is representable through capacity_limitations and identity_uncertainty.",
+  "unresolved": "None identified."
+ },
+ {
+  "id": "KA-A05",
+  "area": "supporting and contrary evidence",
+  "requirement": "Each position records supporting and contrary evidence or authorities, the actual proposition each supports, and any support relationship that has not been assessed.",
+  "quotation": "Supporting and contrary evidence or authorities, with the actual proposition each supports and any unassessed support relationship.",
+  "quote_location": "METHOD.md §4, bullet 4 of 'Each position retains:'",
+  "pointers": [
+   "/record_envelope_template/links/supports",
+   "/record_envelope_template/links/opposes",
+   "/record_envelope_template/links/qualifies",
+   "/record/assertions/{assertion_id}/conflict_refs",
+   "/authorities/propositions/{legal_proposition_id}/support_assessment",
+   "/authorities/propositions/{legal_proposition_id}/contrary_authority_refs"
+  ],
+  "excerpt": "envelope 'links': { 'supports': [], 'opposes': [], 'qualifies': [], 'derived_from': [], 'supersedes': [] } ; proposition: { 'support_assessment': 'not_assessed', 'contrary_authority_refs': [] }",
+  "proposed_label": "partial",
+  "rationale": "Supporting and contrary links exist as typed arrays, and an unassessed support relationship has an explicit value on legal propositions (support_assessment: 'not_assessed'). What is missing is per-link basis: the link arrays are bare reference arrays, whereas BOOK-v1 §4 requires links 'with basis for the relationship'. support_assessment exists only on authorities.propositions, not at assertion level, so 'unassessed support' is representable for legal propositions only.",
+  "unresolved": "Whether the envelope's typed link arrays are intended to carry a basis sub-field later, or whether BOOK-v1's 'with basis' is satisfied by the link type alone."
+ },
+ {
+  "id": "KA-A06",
+  "area": "qualifications and ambiguous attachment",
+  "requirement": "Material qualifications are attached to the assertions they constrain so the relationship is available to the consumer, and uncertainty about a qualification's attachment is preserved rather than silently resolved.",
+  "quotation": "Keep material qualifications attached to the assertions they constrain. A distant caution entry alone is insufficient; the relationship must be available to the consumer. / Preserve uncertainty about a qualification's attachment rather than silently choosing one interpretation.",
+  "quote_location": "METHOD.md §5, bullets 5 and 6 (combined)",
+  "pointers": [
+   "/record/assertions/{assertion_id}/conditions",
+   "/record_envelope_template/links/qualifies",
+   "/record_envelope_template/state/qualifications",
+   "/record_envelope_template/state/uncertainties",
+   "/positions/party_positions/{position_id}/qualifications",
+   "/open_items/clarifications"
+  ],
+  "excerpt": "assertion: { 'proposition': '<complete_attributed_proposition_including_material_conditions>', 'conditions': '<all_material_conditions>' } ; envelope 'state': { 'qualifications': [], 'uncertainties': [] }",
+  "proposed_label": "partial",
+  "rationale": "Attachment is explicit: conditions live on the assertion itself, and a typed 'qualifies' link exists, so a distant caution is not the only mechanism. Preserved AMBIGUITY about attachment has no typed representation: links.qualifies is a definite link, and the only generic homes are untyped state.uncertainties and open_items.clarifications.",
+  "unresolved": "TWO METHOD bullets are combined into one requirement because the area list names them together. Split apart, attachment alone would read explicit and preserved ambiguity partial. Whether an unresolved-attachment link type is required, or untyped uncertainties suffice, is for the reviewer."
+ },
+ {
+  "id": "KA-A07",
+  "area": "authoritative record ownership and references",
+  "requirement": "One attributed proposition has one maintained canonical home, other chapters link to it rather than maintaining paraphrases, and references are not copies.",
+  "quotation": "Give the same attributed proposition one maintained canonical home. / Repeated references to a claim are not new claims. Other chapters link to its canonical record rather than independently maintain paraphrases. / Cross-references are not copies.",
+  "quote_location": "METHOD.md §5 bullets 1-2; BOOK-v1.md §4 'Address and reference convention'",
+  "pointers": [
+   "/record_envelope_template/canonical_address",
+   "/reference_template",
+   "/record_envelope_template/links/derived_from",
+   "/work_products/artifacts/{artifact_id}/derived_from_refs",
+   "(structural) every collection is a map keyed by stable record id, not an array of records"
+  ],
+  "excerpt": "'canonical_address': '<path_to_this_record>' ; reference_template: { 'path': '<canonical_record_path>', 'revision': '<target_record_revision>', 'snapshot_id': '<target_book_snapshot_id>' }",
+  "proposed_label": "explicit",
+  "rationale": "A canonical_address field is required on every record envelope, all collections are keyed by stable record id rather than array position, and cross-chapter references use a reference_template carrying path, revision and snapshot. That combination represents one home plus referencing without copying.",
+  "unresolved": "None identified."
+ },
+ {
+  "id": "KA-A08",
+  "area": "contribution and run provenance",
+  "requirement": "Contributions retain raw output, source references and execution identity, generated content carries run/method/profile identity, and source extraction, party assertion, user report, model inference, reviewer finding and procedural determination remain structurally distinguishable.",
+  "quotation": "Keep source extraction, party assertion, user report, model inference, reviewer finding and procedural determination distinguishable. / raw outputs + source references + execution identities / relevant run/method/profile identity for generated content, without inventing missing historic identities",
+  "quote_location": "METHOD.md §3 item 4; §1 architecture diagram; BOOK-v1.md §4 'Provenance' row",
+  "pointers": [
+   "/record_envelope_template/provenance",
+   "/sources/skill_outputs/{raw_output_id}",
+   "/sources/user_inputs/{user_input_id}",
+   "/sources/source_materials/{source_id}",
+   "/record/assertions",
+   "/analyses/records/{analysis_id}",
+   "/analyses/second_passes/{second_pass_id}",
+   "/proceedings/orders/{order_id}"
+  ],
+  "excerpt": "envelope 'provenance': { 'raw_source_refs': [], 'source_locators': [], 'run_id': null, 'method_version': null, 'execution_profile': null, 'transformation_notes': '<how_this_record_was_derived>' } ; skill_outputs: { 'skill': ..., 'run_id': ..., 'pass_role': '<first_record_intrinsic_second_pass_or_revision>', 'raw_output_handle': ..., 'sha256': ... }",
+  "proposed_label": "explicit",
+  "rationale": "All six kinds named by the requirement have their own collection: source_materials, assertions (party assertion), user_inputs, analyses.records, second_passes.findings and orders. Execution identity is explicit through run_id, method_version and execution_profile, with raw_output_handle and sha256 on retained outputs.",
+  "unresolved": "No field represents 'inventing missing historic identities' as a prohibition; that is a method rule, not a structure. Not counted against the requirement."
+ },
+ {
+  "id": "KA-A09",
+  "area": "corrections and supersession",
+  "requirement": "A correction creates a new version, a supersession record identifies precisely what changed and why, the previous version and its review are not erased, and correction, new development, competing position and unresolved relationship are distinguished before a change is applied.",
+  "quotation": "Corrections create new contribution versions. Supersession records identify precisely what changed and why; do not erase the previous version or its review. / Distinguish correction, new development, competing position and unresolved relationship before applying a change.",
+  "quote_location": "METHOD.md §3 item 2; §4 final paragraph",
+  "pointers": [
+   "/record_envelope_template/links/supersedes",
+   "/record_envelope_template/revision",
+   "/sources/skill_outputs/{raw_output_id}/previous_output_refs",
+   "/positions/party_positions/{position_id}/prior_position_refs",
+   "/analyses/records/{analysis_id}/prior_analysis_refs"
+  ],
+  "excerpt": "envelope 'links': { ... 'supersedes': [] }, 'revision': '<record_revision>' ; assertions/positions/analyses each carry a prior_* or previous_* reference array",
+  "proposed_label": "partial",
+  "rationale": "Versioning and non-erasure are explicit: every record carries a revision, a supersedes link exists, and prior_* arrays preserve earlier versions. What is absent is a supersession record that states what changed and why, and any enumerated distinction between correction, new development, competing position and unresolved relationship.",
+  "unresolved": "transformation_notes sits on the record envelope and could carry 'why', but it describes how the record was derived rather than what a supersession changed. Whether that is sufficient is for the reviewer."
+ },
+ {
+  "id": "KA-A10",
+  "area": "book revision, base and input identity",
+  "requirement": "Actual book revisions and their input manifests are preserved, and outputs identify the pinned input/base combination.",
+  "quotation": "Preserve actual book revisions and their input manifests. Model re-execution is not a byte-reproducible reconstruction guarantee. / Outputs must identify the pinned input/base combination",
+  "quote_location": "METHOD.md §3 item 3; §6 'Outputs must identify...'",
+  "pointers": [
+   "/instance/{book_id,snapshot_id,matter_id,as_of}",
+   "/reference_template/{path,revision,snapshot_id}",
+   "/work_products/artifacts/{artifact_id}/input_snapshot_id",
+   "/sources/skill_outputs/{raw_output_id}/input_snapshot_refs"
+  ],
+  "excerpt": "'instance': { 'book_id': '<book_id>', 'snapshot_id': '<snapshot_id>', 'matter_id': '<matter_id>', 'as_of': null }",
+  "proposed_label": "partial",
+  "rationale": "Book and snapshot identity are explicit at instance level, references pin path/revision/snapshot, and generated products record input_snapshot_id or input_snapshot_refs. There is no book-revision record and no per-revision input manifest, and no base_revision field, so 'its input manifests' has no structural home.",
+  "unresolved": "METHOD §2 requires a pinned base revision as an invocation input. That is a runtime input rather than a template structure, so it is not counted here; the reviewer may treat the invocation contract as a separate requirement."
+ },
+ {
+  "id": "KA-A11",
+  "area": "coverage and deferred units",
+  "requirement": "A contribution-to-record coverage map accounts for deferred, rejected and unprocessed units with reasons, and coverage is scoped to the declared input scope with absent, not supplied, not processed and unknown distinguished.",
+  "quotation": "Contribution-to-record coverage map, including deferred, rejected and unprocessed units with reasons. / Completeness means coverage of the declared input scope, not proof of whole-matter completeness. Distinguish absent, not supplied, not processed and unknown.",
+  "quote_location": "METHOD.md §6 output contract; §5 final bullet",
+  "pointers": [
+   "/coverage/{default_state,entries}",
+   "/coverage/entries/{coverage_id}/{collection_path,source_scope_refs,state,checked_by,checked_at,limitations}",
+   "/open_items/gaps/{gap_id}/{expected_knowledge,expected_address,source_availability,population_status,consequence}"
+  ],
+  "excerpt": "'coverage': { 'default_state': 'not_populated', 'entries': { '<coverage_id>': { 'collection_path': '<collection_being_assessed>', 'source_scope_refs': [], 'state': 'not_populated', 'limitations': '<what_has_and_has_not_been_processed>' } } }",
+  "proposed_label": "partial",
+  "rationale": "A coverage block exists and is per collection with a state, a limitations field and checked_by/checked_at, and gaps carry source_availability and population_status. What is absent is a contribution-to-record map: coverage is keyed by collection path, not by contribution unit, so a per-unit deferred, rejected or unprocessed reason has no structural home.",
+  "unresolved": "Whether per-collection coverage with a free-text limitations field is accepted as the map, or a per-contribution map is required."
+ },
+ {
+  "id": "KA-A12",
+  "area": "matter isolation",
+  "requirement": "Each matter has its own book, client association or shared metadata does not authorise cross-matter reads, and no client-level book contains matter books.",
+  "quotation": "Each matter has its own independent book. A client association or shared metadata never authorises cross-matter reads. No client-level book contains matter books.",
+  "quote_location": "METHOD.md §2 'Matter boundary and input contract', first lines",
+  "pointers": [
+   "/scope",
+   "/instance/matter_id",
+   "/record_envelope_template/matter_id",
+   "/record_envelope_template/access/{scope,permitted_uses,authorisation_reference}",
+   "/matter/metadata/client_links/{client_link_id}/{external_client_id,relationship_basis}",
+   "/template_instructions"
+  ],
+  "excerpt": "top level 'scope': 'one-matter-per-book' ; envelope 'access': { 'scope': 'this-matter-only', 'permitted_uses': [], 'authorisation_reference': null } ; client_links carry external_client_id and a relationship_basis placeholder '<source_of_client_association_not_assumed_authority>'",
+  "proposed_label": "explicit",
+  "rationale": "Isolation is structural rather than asserted: the template is declared one-matter-per-book, every instance and record carries a matter_id, the envelope default access scope is this-matter-only, and client linkage exists as an external reference with no client-level book node anywhere in the hierarchy.",
+  "unresolved": "This is structural representation only and says nothing about enforcement; the template itself states no access enforcement is supplied. The label must not be read as executable isolation."
+ }
+]

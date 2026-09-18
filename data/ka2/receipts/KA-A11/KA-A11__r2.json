@@ -1,0 +1,46 @@
+{
+ "tag": "KA-A11__r2",
+ "request_sha256": "291b5355621e6b6b435f5893c7073ad90572fc07342b0b6de6b12c67ccb01a9f",
+ "state_sha256": "ac49155a1ed89ed6dec0fd56e16fb0067f23cce1d31dc2b6a687b3642a6e0221",
+ "state_chars": 34471,
+ "state_omitted_from_receipt": "state is recoverable from data/units.jsonl by unit uid",
+ "questions": {
+  "representation": {
+   "type": "choice",
+   "instructions": "You are auditing one design template against one requirement from a design method. SOURCE A is the complete template. SOURCE B is the complete definitions document. Decide only whether the named STRUCTURAL requirement is represented in the template AS SUPPLIED, using the answer vocabulary exactly as defined. Rule 1: judge structural representation in the supplied template only; this is a question about fields and references for named information, not a check that anything actually happens. Rule 2: do not infer runtime enforcement, database behaviour, access control, validation, population or semantic quality from the existence of a field. Rule 3: BOOK-v1 defines the intended meaning and ownership of template fields. Its aspiration that some capability should exist is not evidence that an absent structure exists. Rule 4: conversely, a defined generic mechanism or a prose-valued field counts as representation when it actually represents the named element; require neither an enum nor a typed edge unless the requirement itself calls for one. Rule 5: a placeholder value is not verified knowledge, and reference presence does not establish the truth or verification of what is referenced. Rule 6: a question about behaviour or quality that structural inspection cannot determine is not_assessable_from_template. Rule 7: mixed behavioural clauses are excluded from this structural assessment rather than counted as satisfied.",
+   "criteria": {
+    "explicit": "The inspected template supplies an explicit structural representation - fields or references - of every element the requirement names.",
+    "partial": "The inspected template supplies an explicit structural representation of some but not all of the elements the requirement names.",
+    "not_explicit": "The inspected template supplies no explicit structural representation of the requirement's elements.",
+    "not_assessable_from_template": "The requirement is a question about behaviour or quality that structural inspection cannot determine."
+   }
+  }
+ },
+ "model_requested": "typesafe/jev-1.13",
+ "response": {
+  "model": "typesafe/jev-1.13-20260917",
+  "answers": {
+   "representation": {
+    "type": "choice",
+    "choice": "partial",
+    "probabilities": {
+     "not_explicit": 0,
+     "partial": 0.58,
+     "explicit": 0.42,
+     "not_assessable_from_template": 0
+    },
+    "confidence": 0.44
+   }
+  },
+  "usage": {
+   "input_tokens": 8296,
+   "output_tokens": 52,
+   "cost": 0.000348432
+  },
+  "id": "gen-dec-1789732383-6sZ3OlfVr40pKtGnpbsP",
+  "provider": "TypeSafe"
+ },
+ "latency_s": 0.5588,
+ "attempt": 0,
+ "ended_at": "2026-09-18T17:23:04+0530"
+}
