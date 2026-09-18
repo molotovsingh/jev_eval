@@ -41,6 +41,8 @@ So: 251 rubric units, 20 of them carrying a recorded gate classification, 7 of t
 
 The point estimate is *below* a model that answers "noncritical" unconditionally — but with 20 units that difference **isn't established**. The bootstrap interval on agreement is [0.25, 0.65], and the baseline sits on its upper edge. What the test shows is the *absence of any evidence* of gate competence, which is weaker and more honest than "worse than a constant." It also isn't merely permissive — it flagged four units the review had passed.
 
+On credit there's a correction worth stating precisely, because I got the direction wrong first. Jev *under*-credits in aggregate and *over*-credits the tail. Its scores sag toward the middle of the scale, so for the 92% of units the review scored at full credit, Jev's rounded answer is usually partial. Signed bias is −0.23 credit levels. But 98.4% of units land within **one** level of the recorded credit — the dominant error is a systematic one-level sag, not a wild miss. Exact-match accuracy hides that, and it inverts the operational reading: if your policy question is "full versus not full," the bias is decisive; if it's ordering, the model is close.
+
 The credit-reproduction arm was worse: 0.637 exact agreement against a **0.92** always-full-credit baseline. On units the review scored at zero credit (critical), Jev returned **full credit on all three repeats**.
 
 ## The finding I didn't expect
@@ -130,6 +132,8 @@ One pattern held across all four: **Jev's credit channel sided with the reviewer
 Ground truth is **one unblinded reviewer**, recorded in the lab's own files as *"not independent gold"*. Every reproduction number measures agreement with that reviewer, not accuracy. A Jev disagreement may mean Jev is right.
 
 And the gate's discriminating population is **seven units**. Every gate number here is a count. The bootstrap interval on agreement is [0.25, 0.65] on 20 units; on critical recall it is [0.0, 0.5] on 7. That is what underpowered looks like, and it is the reason the honest claim is "no evidence of competence" rather than "demonstrated failure."
+
+**And the units aren't independent either** — the correction I'd most want a reader to take away. Those 251 units come from **six source documents**, and one generated fact can serve several units. Cluster the bootstrap by document instead of by unit and the credit intervals roughly triple in width. The discrimination result survives (AUC [0.611, 0.747] and [0.758, 0.890], still excluding chance) — but the narrow form is the true one: *on six documents*, this model's confidence ranks its own correctness above chance. Six documents is not a calibration study. It's a signal that a calibration study is worth running.
 
 Deeper isn't available at this corpus size. Reopening seven units isn't depth — it's width. You'd need more labelled criticals, which means new matter material or a re-review of passed units. That's a different cost class entirely.
 
