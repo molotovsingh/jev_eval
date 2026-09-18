@@ -115,7 +115,7 @@ Four units where Jev said `critical` and the review passed them. This was the ch
 - **One Jev over-flag.** A communication-envelope loss that the rubric explicitly carves out: *"a missing Message-ID or peripheral header alone does not [qualify]."* Jev was wrong — and wrong *for a diagnosable reason*: the reviewer's line between this unit and the five it failed depends on knowing which parties were instructed and material. Cross-unit knowledge that grading one unit at a time cannot supply. That's my state design, not Jev's judgment.
 - **Two severity disputes.** On both, Jev found *the same defect* the review found (its `K2` probability hit 0.83–0.86), and its credit answer matched the reviewer's. Only the critical-vs-bounded branch differed. No new findings.
 
-One pattern held across all four: **Jev's credit channel sided with the reviewer; its verdict channel said critical.** Same incoherence, independently confirmed.
+One pattern held across all four: **Jev's credit channel sided with the reviewer; its verdict channel said critical.** That's an observation, not a contradiction — the evaluation deliberately separates per-dimension credit from the critical gate, and two units in the set carry credit 0 with a noncritical classification. The genuine internal inconsistency is a different one: the rule probabilities and the verdict, which agree only a third of the time.
 
 ## What I'd actually do with it
 
@@ -125,7 +125,7 @@ One pattern held across all four: **Jev's credit channel sided with the reviewer
 
 **Do trust the discrimination.** AUC 0.685 and 0.834 with unit-level bootstrap intervals that exclude chance, and monotone reliability, measured against hash-frozen human judgments. That is a real measurement for the *credit question* only, and it says nothing about the gate. It is also not the capability's first calibration work — the lab's `CALIBRATION-DECISIONS.md` and `timeline-eval-calibration-01` exist already, and this is evidence for them, not a replacement.
 
-**Do not confuse discrimination with usability.** Brier is worse than *both* trivial baselines here, and ECE's upper bound reaches 0.100. Separating those two claims is the whole point of the exercise.
+**Do not confuse discrimination with usability.** Jev's multiclass Brier (0.468) beats a uniform guess (0.667) but loses to the constant "always full credit" (0.159), and ECE's upper bound reaches 0.100. Separating those two claims is the whole point of the exercise — and note that Brier is measured on the *multiclass credit distribution* while ECE and the reliability table are measured on *top-1 confidence versus correctness*. Two different targets, not one number.
 
 ## Limits, stated plainly
 
