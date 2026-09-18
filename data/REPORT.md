@@ -108,13 +108,14 @@ Outcome = whether Jev's top credit level matches the recorded credit. Probabilit
 
 The pooled call-level figures (753 samples) are retained in `data/analysis.json` but should not be quoted: the three repeats belong to the same unit, so pooling them understates uncertainty. The unit-level figures are the ones to use.
 
-| Arm | n units | Top-1 accuracy | AUC | Brier | ECE |
-|---|---|---|---|---|---|
-| `A_blind` | 251 | 0.641 [0.582, 0.701] | **0.685 [0.615, 0.752]** | 0.468 [0.414, 0.524] | 0.035 [0.016, 0.100] |
-| `A_blind`, clustered by (matter, source) | 251 | 0.665 | **0.644 [0.505, 0.709]** | — | — |
-| `B_req` | 251 | 0.653 [0.594, 0.713] | **0.834 [0.779, 0.886]** | 0.385 [0.333, 0.440] | 0.073 [0.042, 0.126] |
-| always-full-credit | — | 0.920 | — | 0.159 | — |
-| uniform guess | — | 0.333 | 0.500 | 0.667 | 0.000 |
+| Arm | n units | Top-1 accuracy | AUC, unit-clustered | AUC, **matter+source-clustered** | Brier | ECE |
+|---|---|---|---|---|---|---|
+| `A_blind` | 251 | 0.641 | 0.685 [0.615, 0.752] | **0.644 [0.505, 0.709]** | 0.468 | 0.035 [0.016, 0.100] |
+| `B_req` | 251 | 0.653 | 0.834 [0.779, 0.886] | **0.800 [0.702, 0.863]** | 0.385 | 0.073 [0.042, 0.126] |
+| always-full-credit | — | 0.920 | — | — | 0.159 | — |
+| uniform guess | — | 0.333 | 0.500 | — | 0.667 | 0.000 |
+
+**The right-hand AUC column is the one to use.** It widens the intervals and, in the blind arm, crosses chance.
 
 **Discrimination, calibration and threshold utility are three different claims, and only two survive.**
 
