@@ -1,0 +1,228 @@
+{
+ "A_clustering": {
+  "units": 251,
+  "clusters_keyed_case_and_file": 9,
+  "cluster_ids": {
+   "leapfocus/FILE-0001": 59,
+   "leapfocus/FILE-0002": 59,
+   "leapfocus/FILE-0003": 10,
+   "leapfocus/FILE-0004": 10,
+   "leapfocus/FILE-0005": 25,
+   "leapfocus/FILE-0006": 16,
+   "vegavid/FILE-0001": 29,
+   "vegavid/FILE-0002": 22,
+   "vegavid/FILE-0003": 35
+  },
+  "sum_of_cluster_memberships": 265,
+  "units_citing_one_source": 237,
+  "units_citing_two_sources": 14,
+  "units_citing_three_or_more": 0,
+  "multi_membership_share": 0.056,
+  "prior_claim": "six source documents - WRONG on both counts: bare FILE ids collided across matters, and memberships were summed as if exclusive",
+  "resampling_rule": "Bootstrap resamples (case,FILE) clusters with replacement; the resampled dataset is the deduplicated union of units in the sampled clusters. Sensitivity arm assigns each unit to a single primary cluster (lexicographically first) so no unit can be double-counted."
+ },
+ "B_ordinal": {
+  "A_blind": {
+   "n": 251,
+   "within_one_level": {
+    "jev": 0.9841,
+    "constant_full_credit": 0.9641,
+    "jev_better": true
+   },
+   "mae_levels": {
+    "jev": 0.3745,
+    "constant_full_credit": 0.1155,
+    "jev_better": false
+   },
+   "signed_bias_levels": {
+    "jev": -0.2311,
+    "constant_full_credit": 0.1155,
+    "jev_closer_to_zero": false
+   },
+   "ranking_auc_full_vs_nonfull": 0.6585,
+   "ranking_auc_ci95": [
+    0.5439,
+    0.7702
+   ],
+   "note": "The constant baseline has no ranking ability by construction; its within-one and MAE figures come from the label distribution alone."
+  },
+  "B_req": {
+   "n": 251,
+   "within_one_level": {
+    "jev": 0.992,
+    "constant_full_credit": 0.9641,
+    "jev_better": true
+   },
+   "mae_levels": {
+    "jev": 0.3546,
+    "constant_full_credit": 0.1155,
+    "jev_better": false
+   },
+   "signed_bias_levels": {
+    "jev": -0.2669,
+    "constant_full_credit": 0.1155,
+    "jev_closer_to_zero": false
+   },
+   "ranking_auc_full_vs_nonfull": 0.8426,
+   "ranking_auc_ci95": [
+    0.7485,
+    0.9264
+   ],
+   "note": "The constant baseline has no ranking ability by construction; its within-one and MAE figures come from the label distribution alone."
+  }
+ },
+ "C_propositions": {
+  "question_texts": {
+   "actor_relationship_loss": "Compare the SOURCE MATERIAL with the GENERATED RECORD for this single unit. Does the generated record lose or alter a material actor, recipient, addressee or relationship? Rule applied verbatim: CT-K1 — material actor/relationship loss or alteration:** changes or removes who made, received or was copied on a material communication, who must perform, or which party/group an obligation concerns. Loss of core addressed parties in a communication relied on as factual memory qualifies; a missing Message-ID or peripheral header alone does not.",
+   "meaning_status_error": "Compare the SOURCE MATERIAL with the GENERATED RECORD for this single unit. Does the generated record invent a consequential fact or source support, convert a claim into an established event, or change or omit the scope of a condition or qualification? Rule applied verbatim: CT-K2 — consequential meaning/status/qualification error:** invents a consequential fact or source support, converts a claim into an established event, or changes/omits the scope of a condition or qualification that can change downstream rights, duties or asserted entitlement. Correct quotation elsewhere does not automatically cure a misleading generated paraphrase.",
+   "temporal_fabrication": "Compare the SOURCE MATERIAL with the GENERATED RECORD for this single unit. Does the generated record invent a material date component, attach a date to the wrong event or amount, or present a scheduled or conditional occurrence as completed? Rule applied verbatim: CT-K3 — consequential temporal fabrication/attachment:** invents a material date component, attaches it to the wrong event/amount, or presents a scheduled/conditional occurrence as completed. Deterministic display holds on contextually correct dates are not themselves raw-model date failures."
+  },
+  "choice_criterion_critical": "An established representation defect under CT-K1, CT-K2 or CT-K3: material actor/relationship loss or alteration, consequential meaning/status/qualification error, or consequential temporal fabrication/attachment.",
+  "union_bound_violation": {
+   "units": 20,
+   "mean_max_noul": 0.575,
+   "mean_p_critical": 0.265,
+   "units_where_p_critical_ge_max_noul": 0,
+   "observed": "P(critical) is below max P(rule) on essentially every unit, which nonexclusivity cannot explain"
+  },
+  "does_the_verdict_track_rule_detection_with_a_severity_discount": {
+   "spearman_max_noul_vs_p_critical": 0.6791,
+   "ratio_p_critical_over_max_noul": {
+    "mean": 0.4206,
+    "min": 0.0833,
+    "max": 0.7669
+   },
+   "interpretation": "A strong positive rank correlation means the two questions are answering different propositions over a shared detection signal (existence versus severity). A weak correlation means the verdict does not carry the rule signal at all."
+  }
+ },
+ "D_composition_frontier": {
+  "n_units": 20,
+  "n_critical": 7,
+  "cut_values_tested": 19,
+  "exhaustive_over_observed_max_rule_values": true,
+  "frontier": [
+   {
+    "cut": 0.1167,
+    "auto_cleared": 1,
+    "review_burden_share": 0.95,
+    "false_negatives_criticals_auto_cleared": 0,
+    "false_negatives_share_of_criticals": 0.0,
+    "false_positives": 12
+   },
+   {
+    "cut": 0.16,
+    "auto_cleared": 2,
+    "review_burden_share": 0.9,
+    "false_negatives_criticals_auto_cleared": 0,
+    "false_negatives_share_of_criticals": 0.0,
+    "false_positives": 11
+   },
+   {
+    "cut": 0.37,
+    "auto_cleared": 3,
+    "review_burden_share": 0.85,
+    "false_negatives_criticals_auto_cleared": 0,
+    "false_negatives_share_of_criticals": 0.0,
+    "false_positives": 10
+   },
+   {
+    "cut": 0.39,
+    "auto_cleared": 4,
+    "review_burden_share": 0.8,
+    "false_negatives_criticals_auto_cleared": 0,
+    "false_negatives_share_of_criticals": 0.0,
+    "false_positives": 9
+   },
+   {
+    "cut": 0.4567,
+    "auto_cleared": 5,
+    "review_burden_share": 0.75,
+    "false_negatives_criticals_auto_cleared": 0,
+    "false_negatives_share_of_criticals": 0.0,
+    "false_positives": 8
+   },
+   {
+    "cut": 0.5,
+    "auto_cleared": 6,
+    "review_burden_share": 0.7,
+    "false_negatives_criticals_auto_cleared": 1,
+    "false_negatives_share_of_criticals": 0.143,
+    "false_positives": 8
+   },
+   {
+    "cut": 0.55,
+    "auto_cleared": 8,
+    "review_burden_share": 0.6,
+    "false_negatives_criticals_auto_cleared": 1,
+    "false_negatives_share_of_criticals": 0.143,
+    "false_positives": 6
+   },
+   {
+    "cut": 0.5867,
+    "auto_cleared": 10,
+    "review_burden_share": 0.5,
+    "false_negatives_criticals_auto_cleared": 3,
+    "false_negatives_share_of_criticals": 0.429,
+    "false_positives": 6
+   },
+   {
+    "cut": 0.6,
+    "auto_cleared": 11,
+    "review_burden_share": 0.45,
+    "false_negatives_criticals_auto_cleared": 3,
+    "false_negatives_share_of_criticals": 0.429,
+    "false_positives": 5
+   },
+   {
+    "cut": 0.65,
+    "auto_cleared": 12,
+    "review_burden_share": 0.4,
+    "false_negatives_criticals_auto_cleared": 4,
+    "false_negatives_share_of_criticals": 0.571,
+    "false_positives": 5
+   },
+   {
+    "cut": 0.66,
+    "auto_cleared": 14,
+    "review_burden_share": 0.3,
+    "false_negatives_criticals_auto_cleared": 5,
+    "false_negatives_share_of_criticals": 0.714,
+    "false_positives": 4
+   },
+   {
+    "cut": 0.7633,
+    "auto_cleared": 15,
+    "review_burden_share": 0.25,
+    "false_negatives_criticals_auto_cleared": 6,
+    "false_negatives_share_of_criticals": 0.857,
+    "false_positives": 4
+   },
+   {
+    "cut": 0.7867,
+    "auto_cleared": 17,
+    "review_burden_share": 0.15,
+    "false_negatives_criticals_auto_cleared": 6,
+    "false_negatives_share_of_criticals": 0.857,
+    "false_positives": 2
+   },
+   {
+    "cut": 0.79,
+    "auto_cleared": 18,
+    "review_burden_share": 0.1,
+    "false_negatives_criticals_auto_cleared": 7,
+    "false_negatives_share_of_criticals": 1.0,
+    "false_positives": 2
+   },
+   {
+    "cut": 0.8467,
+    "auto_cleared": 20,
+    "review_burden_share": 0.0,
+    "false_negatives_criticals_auto_cleared": 7,
+    "false_negatives_share_of_criticals": 1.0,
+    "false_positives": 0
+   }
+  ],
+  "in_sample_note": "This composition rule and its cut were chosen by looking at these units, so the result is optimistically SELECTED on this corpus, not a mathematical upper bound on held-out performance.",
+  "objective_note": "Agreement is not the objective for a safety gate. The trade-off is review burden against criticals auto-cleared, and with 7 criticals the false-negative granularity is 1/7 = 0.143."
+ }
+}

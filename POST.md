@@ -63,9 +63,13 @@ It *perceives* the defect. Then its verdict question overrules it.
 
 So I measured the coherence: **Jev's verdict agrees with its own three rule answers on 33% of calls.**
 
-The verdict is not a function of the rule questions. They are independent draws against the same state — which is exactly what TypeSafe's architecture promises, and exactly why you must not treat the `choice` answer as a summary of the `noul`s. If you consume this model, read the rule probabilities and treat the verdict as a separate, weaker signal.
+That number is much weaker evidence than it looks, and it is **not** incoherence. Each rule question asks whether a *rule is satisfied*; the verdict question asks which of four *verdicts* applies, where "noncritical" is a real alternative for the same underlying defect. A model that sees a defect and judges it bounded will answer the rule question yes and the verdict question noncritical — coherently.
 
-Composing the verdict yourself from the rule probabilities lifted critical recall to 6/7 on this corpus — but agreement stayed at 0.55, i.e. it becomes a trigger-happy detector with no idea what to ignore. And I want to be scrupulous about that result: **the composition rule and the 0.5 cut were both chosen by looking at this data.** It is a fitted hypothesis, not a validated fix, and it needs held-out evaluation before anyone trusts it. Not a gate.
+Two measurements show that is exactly what is happening. The verdict's P(critical) sits below the maximum rule probability on **20 of 20** units, so it can't be their union. Yet it **tracks** them: rank correlation **0.679**, with P(critical) holding at about **42%** of the max rule probability. That's a severity discount applied over a shared detection signal.
+
+Which means the model detects rule violations and then filters them by severity — and so does the reviewer. The gate failure and the verdict-versus-rule gap are **one phenomenon, not two**: the model draws the severity line somewhere else. And the rubric specifies the rules in full while specifying the severity line not at all.
+
+That also kills my own suggested fix. Composing the verdict from the rule probabilities, swept exhaustively over every observed rule probability, has no usable operating point: **zero missed criticals costs a 95% review burden**, and the first cut that clears a quarter of the work has already auto-cleared **6 of 7** criticals. And because the composition rule and its cut were chosen by looking at these units, the result is **optimistically selected on this corpus, not an upper bound** on anything.
 
 ## I got the calibration number wrong first
 
@@ -79,14 +83,14 @@ Pooling all 753 calls treats three repeats of the same unit as three independent
 
 | Arm | Units | Top-1 accuracy | AUC | Brier | ECE |
 |---|---|---|---|---|---|
-| Source + output | 251 | 0.641 [0.582, 0.701] | **0.685 [0.615, 0.752]** | 0.468 | 0.035 [0.016, 0.100] |
-| + requirement | 251 | 0.653 [0.594, 0.713] | **0.834 [0.779, 0.886]** | 0.385 | 0.073 [0.042, 0.126] |
+| Source + output | 251 | 0.641 | **0.644 [0.505, 0.709]** | 0.468 | 0.035 |
+| + requirement | 251 | 0.653 | **0.800 [0.702, 0.863]** | 0.385 | 0.073 |
 | always-full-credit | — | 0.920 | — | 0.159 | — |
 | uniform guess | — | 0.333 | 0.500 | 0.667 | 0.000 |
 
-The probabilities are **real**. Reliability is monotone. When Jev says it's confident, it is genuinely more likely to be right. AUC clearly above 0.5 — it can rank its own right answers above its own wrong ones. That is the property that separates a calibrated decision model from a language model wearing a probability costume.
+AUC here is clustered by **matter-and-source**, which is the version that matters — see the limits section. **The probabilities are real only in one arm.** With the requirement text present, AUC [0.702, 0.863]: Jev ranks its own right answers above its own wrong ones. Without it, [0.505, 0.709] — and that includes chance, so it establishes nothing. Same units, same questions, same model version. The effect belongs to the **prompt**.
 
-**But good calibration is not good accuracy.** 92% of units are full credit. Always answering "full credit" scores 0.92 accuracy. Jev scores 0.665. Its probabilities are scrupulously honest about decisions that are frequently the wrong decision.
+**Good calibration is not good accuracy, and here the ordering cuts both ways.** 92% of units are full credit, so always answering "full credit" scores 0.92 accuracy against Jev's 0.641. On mean absolute error the constant wins too — 0.116 levels against Jev's 0.375 — and its signed bias is half the size in the other direction. The one place Jev shows genuine ordinal information is ranking: its continuous score separates full-credit from non-full-credit at **AUC 0.659 [0.544, 0.770]** blind and **0.843 [0.749, 0.926]** with the requirement text. So it carries real ordering information while making worse point predictions than a constant. Exact-match accuracy shows neither of those things.
 
 ## And as a gate, it's unusable
 
@@ -133,7 +137,9 @@ Ground truth is **one unblinded reviewer**, recorded in the lab's own files as *
 
 And the gate's discriminating population is **seven units**. Every gate number here is a count. The bootstrap interval on agreement is [0.25, 0.65] on 20 units; on critical recall it is [0.0, 0.5] on 7. That is what underpowered looks like, and it is the reason the honest claim is "no evidence of competence" rather than "demonstrated failure."
 
-**And the units aren't independent either** — the correction I'd most want a reader to take away. Those 251 units come from **six source documents**, and one generated fact can serve several units. Cluster the bootstrap by document instead of by unit and the credit intervals roughly triple in width. The discrimination result survives (AUC [0.611, 0.747] and [0.758, 0.890], still excluding chance) — but the narrow form is the true one: *on six documents*, this model's confidence ranks its own correctness above chance. Six documents is not a calibration study. It's a signal that a calibration study is worth running.
+**And the units aren't independent either** — the correction I'd most want a reader to take away, and the one I got wrong twice. Those 251 units come from **nine (matter, source) clusters**. Bare file handles are matter-local, so my first version merged three pairs of distinct documents and reported six. Cluster the bootstrap correctly and the blind arm's interval stops excluding chance entirely: **AUC [0.505, 0.709]**. Only the requirement-text arm survives, at **[0.702, 0.863]**.
+
+So the honest shape of the result is that the effect belongs to the **prompt**, not the model. Nine documents is not a calibration study. It's a signal that a calibration study is worth running.
 
 Deeper isn't available at this corpus size. Reopening seven units isn't depth — it's width. You'd need more labelled criticals, which means new matter material or a re-review of passed units. That's a different cost class entirely.
 
