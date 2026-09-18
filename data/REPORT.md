@@ -55,7 +55,11 @@ The point estimate is below a model that answers `noncritical` unconditionally �
 | `A_blind` | 0.637 | 0.92 | 0.317 |
 | `B_req` | 0.645 | 0.92 | 0.483 |
 
-Jev systematically gives credit the review withheld: units `E01` and `E02` were recorded at **credit 0 (critical)** and Jev returned **full credit (1.0)** on all three repeats.
+Jev gives credit the review withheld on the non-full-credit minority: units `E01` and `E02` were recorded at **credit 0 (critical)** and Jev returned **full credit (1.0)** on all three repeats.
+
+**But the aggregate bias runs the other way, and this is the more important fact.** Jev's credit estimate is compressed toward the middle: its scores cluster around 1.4–1.6 on a 0–2 scale rather than landing on 2.0, so for the 92% of units the review scored at *full* credit, Jev's rounded level is usually **partial**. Signed bias is therefore **−0.23 credit levels** (blind) / **−0.27** (+requirement) — it **under**-credits in aggregate while over-crediting the zero-credit tail.
+
+**Ordinal view, which exact-match accuracy hides:** 98.4% of units are within **one** level of the recorded credit (mean absolute error 0.375 levels ≈ 0.19 credit). The dominant error is not a wild miss but a systematic one-level sag. This matters operationally: if the policy question is "full versus not full," the bias is decisive; if the question is ordering, Jev is close. Exact agreement alone cannot distinguish those, and `data/deep.json` carries both views.
 
 ### H1c — per-rule detail (the most diagnostic table)
 
@@ -96,7 +100,8 @@ The pooled call-level figures (753 samples) are retained in `data/analysis.json`
 
 **Discrimination, calibration and threshold utility are three different claims, and only two survive.**
 
-- **Discrimination — holds.** AUC excludes 0.5 under unique-unit uncertainty in both arms (0.685 and 0.834). Jev ranks its own right answers above its own wrong ones. Reliability is monotone in both arms (blind: 0.17 / 0.49 / 0.65 / 0.88 across increasing confidence bins).
+- **Discrimination — holds, and holds under the harshest clustering.** AUC excludes 0.5 whether clustered by unit (0.685 / 0.834) or by source file (0.611–0.747 / 0.758–0.890), and reliability is monotone in both arms (blind: 0.17 / 0.49 / 0.65 / 0.88 across increasing confidence bins). The claim is about **top-1 confidence calibration**: when Jev is 88% confident in its chosen level, that level is right about 88% of the time — on 50 units.
+- **Calibration is about confidence in the chosen answer, not about the answer.** The chosen answer is systematically biased low (see H1b). Jev can be well calibrated about its own accuracy and still wrong about the credit, because calibration measures whether its stated probability matches its hit rate, not whether the hit rate is acceptable.
 - **Calibration — holds, weakly.** ECE is low (0.035 blind) but its upper bound reaches 0.100, and Brier is **worse than both trivial baselines** (0.468 vs 0.667 uniform and 0.159 always-full-credit). Under this class imbalance a low ECE does not by itself establish that the probabilities are usable; it establishes that the confidence number is not meaningless.
 - **Threshold utility — fails.** See H2b. Discrimination without a usable operating point does not make a decision procedure.
 
@@ -145,6 +150,8 @@ Adding the requirement paragraph changes the verdict on **17.1%** of units and t
 - **4 duplicate legacy rows** re-judge units already labelled; they were collapsed to avoid double-counting.
 - **Labels are keyed by uid, not by entry name.** An entry name is unique only within a case, so keying by name would silently collapse a same-named unit across cases. No collision exists in this corpus, but the analysis no longer depends on that being true.
 - **Repeated calls are not independent samples.** The pooled 753-sample figures in `data/analysis.json` understate uncertainty; the unit-level figures and cluster-bootstrap intervals in `data/uncertainty.json` supersede them. Any figure quoted without a source file is unpinned.
+- **Units are not independent either — and this is the largest uncertainty correction in the study.** The 251 units derive from only **6 source files** (FILE-0001: 88 units, FILE-0002: 81, FILE-0003: 45, FILE-0005: 25, FILE-0006: 16, FILE-0004: 10), and a single generated fact can serve several units. Bootstrapping by *source file* instead of by unit widens the credit intervals substantially (top-1 [0.533, 0.700] vs [0.643, 0.674]). **The discrimination claim survives even this**: AUC by source file is [0.611, 0.747] blind and [0.758, 0.890] with the requirement text, both excluding chance. See `data/deep.json`.
+- **Averaging repeats did not inflate the calibration.** Recomputing on the first repeat only — a single draw, no averaging — gives AUC 0.681 vs 0.685 blind, and 0.855 vs 0.834 with the requirement text. The units are too few for the averaged version to flatter the result.
 
 ## Provider spend and authorisation basis
 
@@ -163,6 +170,7 @@ python3 -m jev_eval.run          # 1,506 calls, ~80 s, ~$0.10, appends data/resu
 python3 -m jev_eval.analyze      # H1/H2/H3 (call-level; superseded for H2) -> data/analysis.json
 python3 -m jev_eval.supplement   # composed verdict, baselines -> data/supplement.json
 python3 -m jev_eval.uncertainty  # unit-level cluster bootstrap CIs -> data/uncertainty.json
+python3 -m jev_eval.deep         # source-file clustering, composition errors, ordinal view -> data/deep.json
 python3 -m jev_eval.inspect UID  # per-unit source/output/reviewer/Jev dump
 ```
 

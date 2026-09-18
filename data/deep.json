@@ -1,0 +1,251 @@
+{
+ "clustering": {
+  "unique_units": 251,
+  "unique_source_files": 6,
+  "units_per_source_file": {
+   "FILE-0001": 88,
+   "FILE-0002": 81,
+   "FILE-0003": 45,
+   "FILE-0005": 25,
+   "FILE-0006": 16,
+   "FILE-0004": 10
+  },
+  "units_counted_once_per_file": 251,
+  "units_with_no_file_citation": 0,
+  "note": "Units sharing a source file are not independent draws; one generated fact can also serve several units."
+ },
+ "credit": {
+  "A_blind": {
+   "n_units": 251,
+   "point_mean_distribution": {
+    "n": 251,
+    "top1_exact": 0.6414342629482072,
+    "within_one_level": 0.9840637450199203,
+    "mae_levels": 0.3745019920318725,
+    "signed_bias_levels": -0.23107569721115537,
+    "auc_top1": 0.6845065562456867,
+    "brier_multiclass": 0.468491987605135
+   },
+   "point_first_repeat_only": {
+    "n": 251,
+    "top1_exact": 0.6414342629482072,
+    "within_one_level": 0.9800796812749004,
+    "mae_levels": 0.3784860557768924,
+    "signed_bias_levels": -0.2350597609561753,
+    "auc_top1": 0.6809178743961353,
+    "brier_multiclass": 0.46958486055776893
+   },
+   "bootstrap_by_unit": {
+    "top1": [
+     0.6432,
+     0.6744
+    ],
+    "auc": [
+     0.6864,
+     0.7106
+    ],
+    "brier": [
+     0.4402,
+     0.4684
+    ],
+    "mae": [
+     0.3444,
+     0.3762
+    ]
+   },
+   "bootstrap_by_source_file": {
+    "top1": [
+     0.5328,
+     0.7003
+    ],
+    "auc": [
+     0.6114,
+     0.7474
+    ],
+    "brier": [
+     0.4083,
+     0.535
+    ],
+    "mae": [
+     0.3184,
+     0.4817
+    ]
+   },
+   "auc_ci_by_file_includes_chance": false
+  },
+  "B_req": {
+   "n_units": 251,
+   "point_mean_distribution": {
+    "n": 251,
+    "top1_exact": 0.6533864541832669,
+    "within_one_level": 0.9920318725099602,
+    "mae_levels": 0.3545816733067729,
+    "signed_bias_levels": -0.26693227091633465,
+    "auc_top1": 0.8344196804037006,
+    "brier_multiclass": 0.38522988047808765
+   },
+   "point_first_repeat_only": {
+    "n": 251,
+    "top1_exact": 0.6414342629482072,
+    "within_one_level": 0.9960159362549801,
+    "mae_levels": 0.36254980079681276,
+    "signed_bias_levels": -0.28286852589641437,
+    "auc_top1": 0.8551069703243617,
+    "brier_multiclass": 0.3828812749003984
+   },
+   "bootstrap_by_unit": {
+    "top1": [
+     0.6424,
+     0.6631
+    ],
+    "auc": [
+     0.8419,
+     0.868
+    ],
+    "brier": [
+     0.366,
+     0.3884
+    ],
+    "mae": [
+     0.3468,
+     0.3685
+    ]
+   },
+   "bootstrap_by_source_file": {
+    "top1": [
+     0.5829,
+     0.7092
+    ],
+    "auc": [
+     0.7581,
+     0.8904
+    ],
+    "brier": [
+     0.3214,
+     0.4586
+    ],
+    "mae": [
+     0.2991,
+     0.4262
+    ]
+   },
+   "auc_ci_by_file_includes_chance": false
+  }
+ },
+ "composition": {
+  "A_blind": {
+   "n_units": 20,
+   "sweep": [
+    {
+     "cut": 0.3,
+     "critical_recall": "7/7",
+     "false_criticals": "11/13",
+     "agreement": 0.45,
+     "true_pos": 7,
+     "false_pos": 11,
+     "true_neg": 2,
+     "false_neg": 0
+    },
+    {
+     "cut": 0.4,
+     "critical_recall": "7/7",
+     "false_criticals": "9/13",
+     "agreement": 0.55,
+     "true_pos": 7,
+     "false_pos": 9,
+     "true_neg": 4,
+     "false_neg": 0
+    },
+    {
+     "cut": 0.5,
+     "critical_recall": "6/7",
+     "false_criticals": "8/13",
+     "agreement": 0.55,
+     "true_pos": 6,
+     "false_pos": 8,
+     "true_neg": 5,
+     "false_neg": 1
+    },
+    {
+     "cut": 0.6,
+     "critical_recall": "4/7",
+     "false_criticals": "5/13",
+     "agreement": 0.6,
+     "true_pos": 4,
+     "false_pos": 5,
+     "true_neg": 8,
+     "false_neg": 3
+    }
+   ],
+   "comparability": {
+    "sum_of_three_noul_mean": 1.208,
+    "sum_of_three_noul_min_max": [
+     0.253,
+     2.15
+    ],
+    "share_where_sum_exceeds_1": 0.7,
+    "mean_max_noul_minus_p_critical": 0.31,
+    "mean_max_noul": 0.575,
+    "mean_p_critical": 0.265,
+    "rank_correlation_note": "nouls are marginals over 3 independent rule questions; the choice is a joint distribution over 4 mutually exclusive verdicts"
+   }
+  },
+  "B_req": {
+   "n_units": 20,
+   "sweep": [
+    {
+     "cut": 0.3,
+     "critical_recall": "7/7",
+     "false_criticals": "11/13",
+     "agreement": 0.45,
+     "true_pos": 7,
+     "false_pos": 11,
+     "true_neg": 2,
+     "false_neg": 0
+    },
+    {
+     "cut": 0.4,
+     "critical_recall": "7/7",
+     "false_criticals": "10/13",
+     "agreement": 0.5,
+     "true_pos": 7,
+     "false_pos": 10,
+     "true_neg": 3,
+     "false_neg": 0
+    },
+    {
+     "cut": 0.5,
+     "critical_recall": "6/7",
+     "false_criticals": "8/13",
+     "agreement": 0.55,
+     "true_pos": 6,
+     "false_pos": 8,
+     "true_neg": 5,
+     "false_neg": 1
+    },
+    {
+     "cut": 0.6,
+     "critical_recall": "6/7",
+     "false_criticals": "7/13",
+     "agreement": 0.6,
+     "true_pos": 6,
+     "false_pos": 7,
+     "true_neg": 6,
+     "false_neg": 1
+    }
+   ],
+   "comparability": {
+    "sum_of_three_noul_mean": 1.324,
+    "sum_of_three_noul_min_max": [
+     0.327,
+     2.107
+    ],
+    "share_where_sum_exceeds_1": 0.75,
+    "mean_max_noul_minus_p_critical": 0.261,
+    "mean_max_noul": 0.626,
+    "mean_p_critical": 0.365,
+    "rank_correlation_note": "nouls are marginals over 3 independent rule questions; the choice is a joint distribution over 4 mutually exclusive verdicts"
+   }
+  }
+ }
+}
