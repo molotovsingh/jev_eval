@@ -1,0 +1,23 @@
+# Confidentiality boundary
+#
+# `units.jsonl` and `labels.jsonl` contain verbatim source quotations and reviewer
+# rationales taken from real client matters (Vegavid, LeapFocus). pi-lab keeps the
+# equivalent artifacts outside git for the same reason: only the anonymised
+# projection of the review is tracked there (capabilities/case-timeline/.../review.json).
+#
+# Both files are fully regenerable from local evidence that is already hash-pinned:
+#     python3 -m jev_eval.extract
+# which reads pi-lab's tracked review.json plus the assessment/unit-manifest files
+# under ~/.local/share/pi-lab/experiments/. `labels.anon.jsonl` is the tracked,
+# non-confidential projection and is what analyze.py and supplement.py consume, so
+# every number in data/REPORT.md is reproducible from this repository alone.
+data/units.jsonl
+data/labels.jsonl
+
+# Regenerated from the recorded calls in data/results.jsonl by analyze.py.
+data/analysis.json
+data/supplement.json
+
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,37 @@
+{
+ "cases": {
+  "vegavid": {
+   "units": 86,
+   "no_facts": 0,
+   "no_source": 0,
+   "over_limit": 0,
+   "index_basis": {
+    "fact_indices": 86
+   },
+   "labels_matched": 9,
+   "labels_unmatched": [
+    "vegavid|legacy/2"
+   ]
+  },
+  "leapfocus": {
+   "units": 165,
+   "no_facts": 2,
+   "no_source": 0,
+   "over_limit": 0,
+   "index_basis": {
+    "fact_indices": 163,
+    "no_match": 2
+   },
+   "labels_matched": 15,
+   "labels_unmatched": [
+    "leapfocus|legacy/2",
+    "leapfocus|legacy/3",
+    "leapfocus|legacy/4"
+   ]
+  }
+ },
+ "warnings": [],
+ "labels_total": 28,
+ "labels_seen": 28,
+ "labels_not_mapped": []
+}
