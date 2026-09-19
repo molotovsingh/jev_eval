@@ -91,7 +91,7 @@ by recomposing from earlier prose.
 corrective proposal — do not grow an analysis programme or keep polishing a failed claim. Deliver one
 concise report with limits and reproducible pointers. Escalate a real blocker; do not send serial
 self-correction narratives.
-
+**13. To communicate to users always use TLDR format replies 
 ---
 
 **Try to falsify your headline before reporting it.** Find the strongest counterexample in the actual
