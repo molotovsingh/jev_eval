@@ -141,6 +141,7 @@ Per the repo's evaluation discipline — freeze a contract before dispatch. Cand
 | 2026-09-19 | Initial document created from Cloudflare AI docs, Beam Agentic Insights, tao.media, Michał Chromiak blog |
 | 2026-09-19 | Added Exa/TinyFish expanded research: LangChain guardrail pattern, ActionBox HITL gate, composite scoring, cascade pattern, browser-agent sub-second routing. Added auditability caveats, enterprise deployment notes, `daf-jev` toolkit reference |
 | 2026-09-19 | Added real-world evaluation findings from Juan Macías (X/Twitter): Spanish legal corpus test (544 docs, 98.2% agreement, Brier 0.030), task-tracking AUC 0.977, calibration-band design pattern, 33k token ceiling, batching effects, prompt-injection resistance, Cohere Rerank 3.5 head-to-head |
+| 2026-09-20 | Added "Adjacent model class" section: Jev clone wave (Laya, Bespoke Nimble, Kev-0.5B, Jevlike, OpenJev/SemIf, DiffusionGemmaJev) and adjacent same-species models (Needle 3, CUA-S1-FORMS, parallel constrained decoding, ProgramAsWeights). Includes cataloguing contradictions — Laya's own tables disagree on ECE; all Jev figures in clone comparisons are third-party published, not measured head-to-head |
 
 ---
 
@@ -216,6 +217,63 @@ Both findings below come from the same researcher (Juan Macías) testing Jev on 
 
 **Sources:** [juanmacias on X — Legal Corpus](https://x.com/juanmacias/status/2100463318209048850), [juanmacias on X — Task Tracking](https://x.com/juanmacias/status/2100475612586545412)
 
+## Adjacent model class: non-generative decision models (the post-Jev wave)
+
+**Added:** 2026-09-20. **Evidence status:** catalogued from public sources only. Nothing in this section was measured, replicated or independently verified by this repo.
+
+Jev did not arrive alone. Within roughly 48 hours of launch, at least six independent open-source models appeared that reproduce the **shape** of a non-generative decision model: declare the caller's allowed options up front, read their scores in one forward pass, return a probability per option, never generate text. The category is now referred to as **non-generative** or **discriminative decision models**. "System One Model" remains TypeSafe's coinage, though at least one adjacent project (trycua's `CUA-S1-FORMS`) has adopted the term.
+
+**Evidence labels used below** — deliberately kept separate, per this repo's provenance rules:
+- `[vendor]` — first-party claim about its own model
+- `[self-reported]` — clone/downstream author's own numbers, not reproduced by anyone else
+- `[third-party published]` — measured by someone other than the model's author
+
+### Why the class was replicable this fast
+
+The interface is the easy part, and at least one clone says so plainly. OpenJev's README: it *"reproduces that interface pattern with open models; it does not reproduce Jev's undisclosed model or training."*
+
+What is reproducible from outside is: (a) declaring options up front, (b) scoring them from a frozen model's logits instead of sampling tokens, and (c) softmaxing to a distribution. What is **not** reproducible from outside is RLCD — the claim that the probabilities are *honest*. That is precisely the claim this repo tested on Jev and found only conditionally supported (see H2 in the cross-check table above).
+
+### The clone wave
+
+| Model | Base / method | Primitives | Calibration claim | Evidence |
+|---|---|---|---|---|
+| **Laya** (Convai Innovations) | ModernBERT-large, 421M, +2-layer decision head; RLCD with strictly proper scoring rules | choice / score / noul | Claims RLCD; ECE 0.081 in one table, 0.213 in another | `[self-reported]` |
+| **Bespoke Nimble** | LoRA on Qwen3.5-9B, synthetic contrastive data curation, constrained decoding | choice | 66%→90% after curation (Jev 93%); ~100ms on H100 | `[self-reported]` |
+| **Kev-0.5B** | LoRA + readout head on Qwen2.5-0.5B | choice | none claimed; pitched as MacBook-local | `[self-reported]` |
+| **Jevlike** | ~40KB byte-embedding option-attention scorer, trained on your labels | choice | none claimed; no HTTP server | `[self-reported]` |
+| **OpenJev / SemIf** | Qwen3.5-4B and 35B-A3B as a 3-class NLI cross-encoder on the last token | entail/contradict/neutral | none claimed; ranking by argmax entailment | `[self-reported]` |
+| **DiffusionGemmaJev** | DiffusionGemma basis; an open vLLM PR makes it a "calibrated multiple-choice machine" | yes/no, choice, scale | confidence from logprobs + entropy | `[self-reported]` |
+
+Also in the wave: **OpenJev** logit-readout variants (`TheoLeeCJ` on RTX 3090; kotobalabs `open-jev-deberta-v3-large` trained on banking77 / SST-5 / BoolQ), **mini-jev** (Qwen3-4B, reads the option letter's logits, CLINC150), and a **browser-only OpenJev** that runs both paths side by side.
+
+### Adjacent — same species, not clones
+
+| Project | What it is | Relevance |
+|---|---|---|
+| **Cactus Needle 3** | 8–29 MB on-device automation model; tool calls + structured extraction; byte-level grammar constrains every token; calibrated confidence head with a 0.1 floor | Same "refuses to chat" shape, different question (which tool + arguments, not what is true). Ships a confidence signal as the primary control surface, like Jev |
+| **CUA-S1-FORMS** (trycua) | "First in a family of small System One computer-use models" | Adopts TypeSafe's term for a computer-use agent model |
+| **Parallel constrained decoding** (MLX, Apple Silicon) | Prefill context once into KV cache, broadcast across schema fields, softmax over valid candidate tokens only | Non-generative structured extraction. Reports latency only (5.6× / 7.0×) and **no accuracy numbers** |
+| **ProgramAsWeights** | Compile an English-specified AI function once, run a small neural program locally on CPU | Adjacent direction: small, specialised, locally runnable rather than one universal chat model |
+
+### Contradictions and caveats found while cataloguing
+
+Recorded because they would be easy to flatten into a false summary:
+
+1. **Laya's own tables disagree with each other.** One table reports Calibration ECE as *Jev 0.246 vs Laya 0.081*; another reports *Jev 0.144 vs Laya 0.213*. Same comparison, opposite winner, on pages in the same project. The routed table also lists Jev typed-decisions accuracy as 0.727 while another lists 0.580 soft accuracy — do not mix rows across tables.
+2. **Laya's calibration mechanism is described two incompatible ways.** Latent.Space reports Laya's confidence as "entropy-based, not calibrated" and notes the author "claims RLCD without justification"; Laya's own model card claims RLCD with strictly proper scoring rules (log + spherical, plus ranked probability score for ordinal). Unresolved.
+3. **Every Jev figure in the clone comparisons is `[third-party published]`, never measured head-to-head.** Laya states explicitly it had "no TypeSafe API access" and that "sample sizes and prompts differ; treat as indicative, not a controlled head-to-head." Comparisons against a proxy are not comparisons against the model.
+4. **There is still no standard benchmark for this category.** The substantive criticism raised in the ecosystem is that demos emphasised speed more than quality.
+5. **Training data is acknowledged to be 100% synthetic** in several of these projects — including Laya. Synthetic corpora are a fixture property, not a neutral detail.
+6. **A priority dispute exists and is not adjudicated.** Laya's author cites arXiv:2503.23303 (March 2025) and open weights predating Jev, and characterises Jev as the same concept launched "without technical papers, without open weights, and with zero open training datasets." That is a claim by one party; this repo takes no position.
+
+### Relevance to jev_eval
+
+- These clones have **no `verdict` channel at all** — they stop at the probability distribution. That structurally sidesteps the exact defect this repo found in Jev (`verdict` agreed with its own rule answers only 33% of the time).
+- The open question for the whole class is therefore the same one H2 asked: **are the probabilities usable downstream?** A clone gets the interface for free and inherits the calibration problem entirely.
+- **Open-weight clones are the only way to test that claim properly here.** Jev is a waitlisted closed API; Laya (`Apache-2.0`) and OpenJev (`MIT`) are not. If H2 is revisited, a frozen off-the-shelf encoder is a cleaner baseline than a prompt-wrapped LLM.
+- **Not yet a use case.** Nothing here belongs in the "Validated use cases" section above until a frozen contract exists and it has been run under this repo's gate methodology.
+
 ## Sources
 
 1. Cloudflare AI docs — https://developers.cloudflare.com/ai/models/typesafe/jev/
@@ -223,3 +281,8 @@ Both findings below come from the same researcher (Juan Macías) testing Jev on 
 3. tao.media — https://www.tao.media/jev-explained-the-ai-model-that-makes-decisions-instead-of-writing-answers/
 4. Michał Chromiak — https://mchromiak.github.io/articles/2026/Sep/17/Jev-Typed-Decisions-for-Enterprise-AI/
 5. TypeSafe AI (stealth) — https://typesafe.ai/
+6. Latent.Space — "Here are 6 Clones of Jev in 2 Days" — https://www.latent.space/p/ainews-here-are-6-clones-of-jev-in
+7. explainx.ai — "Six Jev Clones Shipped in Two Days" — https://www.explainx.ai/blog/six-jev-clones-two-days-2026
+8. Laya (Convai Innovations) — https://huggingface.co/convaiinnovations/laya · https://laya.convaiinnovations.com/
+9. OpenJev open-source alternatives roundup (Apidog) — https://apidog.com/blog/openjev-open-source-jev-alternatives/
+10. Cactus Needle 3 — https://cactuscompute.com/needle
