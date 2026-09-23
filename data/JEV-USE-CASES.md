@@ -142,6 +142,8 @@ Per the repo's evaluation discipline — freeze a contract before dispatch. Cand
 | 2026-09-19 | Added Exa/TinyFish expanded research: LangChain guardrail pattern, ActionBox HITL gate, composite scoring, cascade pattern, browser-agent sub-second routing. Added auditability caveats, enterprise deployment notes, `daf-jev` toolkit reference |
 | 2026-09-19 | Added real-world evaluation findings from Juan Macías (X/Twitter): Spanish legal corpus test (544 docs, 98.2% agreement, Brier 0.030), task-tracking AUC 0.977, calibration-band design pattern, 33k token ceiling, batching effects, prompt-injection resistance, Cohere Rerank 3.5 head-to-head |
 | 2026-09-20 | Added "Adjacent model class" section: Jev clone wave (Laya, Bespoke Nimble, Kev-0.5B, Jevlike, OpenJev/SemIf, DiffusionGemmaJev) and adjacent same-species models (Needle 3, CUA-S1-FORMS, parallel constrained decoding, ProgramAsWeights). Includes cataloguing contradictions — Laya's own tables disagree on ECE; all Jev figures in clone comparisons are third-party published, not measured head-to-head |
+| 2026-09-22 | Added "Ecosystem build-out" section: nine GitHub projects verified against the GitHub API (all created 2026-09-16/17, within 48h of launch) — browser-use/jev-ultrafast, jev-trader, jev-review, typesafe-mario, jev-browser, jev-drone, tsai-sc, openjev, awesome-typesafe. Includes the jev-ultrafast architecture discipline (model output never becomes a selector/coordinate/shell command; `DONE` never treated as success), the rtrvr.ai negative cost result (time −31–43%, cost +38–51%), and `pi-mcp-adapter`'s Jev client |
+| 2026-09-22 | Added "24-hour delta" section from a deliberate past-24-hours sweep. Corrected the now-false "no standard benchmark" claim (JevBench exists), recorded a three-way conflict in Jev's published context window (32k / ~33k observed / 64k), and added two use cases (context pruning and semantic linting in CI, task-acceptance verification). |
 
 ---
 
@@ -263,7 +265,7 @@ Recorded because they would be easy to flatten into a false summary:
 1. **Laya's own tables disagree with each other.** One table reports Calibration ECE as *Jev 0.246 vs Laya 0.081*; another reports *Jev 0.144 vs Laya 0.213*. Same comparison, opposite winner, on pages in the same project. The routed table also lists Jev typed-decisions accuracy as 0.727 while another lists 0.580 soft accuracy — do not mix rows across tables.
 2. **Laya's calibration mechanism is described two incompatible ways.** Latent.Space reports Laya's confidence as "entropy-based, not calibrated" and notes the author "claims RLCD without justification"; Laya's own model card claims RLCD with strictly proper scoring rules (log + spherical, plus ranked probability score for ordinal). Unresolved.
 3. **Every Jev figure in the clone comparisons is `[third-party published]`, never measured head-to-head.** Laya states explicitly it had "no TypeSafe API access" and that "sample sizes and prompts differ; treat as indicative, not a controlled head-to-head." Comparisons against a proxy are not comparisons against the model.
-4. **There is still no standard benchmark for this category.** The substantive criticism raised in the ecosystem is that demos emphasised speed more than quality.
+4. **There was no standard benchmark for this category at the time this list was written.** *Corrected 2026-09-22: one now exists — see JevBench in the 24-hour delta below.* The substantive criticism raised in the ecosystem was that demos emphasised speed more than quality.
 5. **Training data is acknowledged to be 100% synthetic** in several of these projects — including Laya. Synthetic corpora are a fixture property, not a neutral detail.
 6. **A priority dispute exists and is not adjudicated.** Laya's author cites arXiv:2503.23303 (March 2025) and open weights predating Jev, and characterises Jev as the same concept launched "without technical papers, without open weights, and with zero open training datasets." That is a claim by one party; this repo takes no position.
 
@@ -273,6 +275,160 @@ Recorded because they would be easy to flatten into a false summary:
 - The open question for the whole class is therefore the same one H2 asked: **are the probabilities usable downstream?** A clone gets the interface for free and inherits the calibration problem entirely.
 - **Open-weight clones are the only way to test that claim properly here.** Jev is a waitlisted closed API; Laya (`Apache-2.0`) and OpenJev (`MIT`) are not. If H2 is revisited, a frozen off-the-shelf encoder is a cleaner baseline than a prompt-wrapped LLM.
 - **Not yet a use case.** Nothing here belongs in the "Validated use cases" section above until a frozen contract exists and it has been run under this repo's gate methodology.
+
+## Ecosystem build-out — what is actually running on Jev
+
+**Added:** 2026-09-22. **Evidence status:** repo existence, star counts and creation dates verified directly against
+the GitHub API. Behaviour, timings and costs below are each project's **own README claim** unless marked
+otherwise. Nothing here is an independent evaluation of Jev's calibration.
+
+Every repository below was created on **2026-09-16 or 2026-09-17** — within 48 hours of Jev's 15 September
+launch. Star counts were read on **2026-09-22**, seven days after launch. They measure attention, not
+correctness. Star growth is itself a datum: the article this list was sourced from reported `jev-ultrafast` at
+**641 stars on 2026-09-17**; it read **17,097** five days later.
+
+| Project | ★ | What it does |
+|---|---|---|
+| `browser-use/jev-ultrafast` | 17,097 | Official Browser Use agent. Sees the page as a numbered element table, **no screenshots**; one Jev request returns both the operation and every candidate target ("speculative fan-out"), so two decisions cost one round trip. Options: CLICK, TYPE_TEXT, SELECT, SCROLL_UP/DOWN, WAIT, DONE, BLOCKED |
+| `TheoLeeCJ/openjev` | 3,503 | Reads typed option probabilities off a 4B open model's logits in one forward pass — the interface, not the training |
+| `jarrodwatts/jev-trader` | 1,937 | One trade decision **per Monad block** (~300 ms). Reads the Kuru MON-USDC book, answers buy/sell, posts a post-only limit order one tick inside the touch. ~81 ms model latency; exactly two RPC round trips per block. Ships a dry-run mode |
+| `devagrawal09/jev-review` | 519 | Staged code review: `noul` risk matrix → `choice`/`score` file profiles → evidence selection → severity → conditional routing |
+| `AbdelStark/awesome-typesafe` | 437 | Curated index that **labels which results rest on private data or on a single run** |
+| `fhshaik/typesafe-mario` | 343 | Plays Super Mario Bros from **emulator RAM** translated to object-centric JSON. No screenshots, same as the browser agent |
+| `jkudish/jev-browser` | 236 | MCP server driving a headless browser; an install prompt you paste into a coding agent rather than hand-editing config |
+| `RomanSlack/jev-drone` | 123 | Camera-only drone with judgment at ~2.5 Hz — **in MuJoCo simulation**, not on hardware |
+| `phyous/tsai-sc` | 22 | Drives original StarCraft shareware through keyboard and mouse across **421 decisions**, with a verification report |
+
+Also in the field: `jev-browser-use` (Chrome extension + MCP bridge), `Moritz Kremb`'s voice-driven browser, and
+TypeSafe's own agent skills (`claude plugin marketplace add typesafe-ai/skills`).
+
+### The architecture worth stealing
+
+`jev-ultrafast` is the most instructive of these, and its discipline is the part that generalises:
+
+- **Model output never becomes a selector, a coordinate, a shell command, or executable JavaScript.** Every
+executed target resolves from a node that was already observed in the page snapshot.
+- **The executor rechecks page freshness and click occlusion** before acting.
+- **`DONE` is explicitly never treated as evidence of success.** The flights example runs an *independent
+  checker* against the actual route, date and visible results. A model saying it finished is not a measurement
+  that it finished.
+- **Only `TYPE_TEXT` needs an LLM.** The rest of the loop is a typed decision.
+- The reported run: Zürich → London on real Google Flights in **7.073 s**, $0.0039, of which **98.4 % was Jev**.
+  `jkudish/jev-browser` reports Wikipedia's Coffee → Espresso in ~4 s for $0.0016.
+
+That last point in the list is the same rule this repo applies to itself, arrived at independently.
+
+### The negative result, which is more useful than the demos
+
+`rtrvr.ai` built Jev into a browser agent as part of a code-as-plan loop (GLM writes the plan, Jev selects the
+action) and published mixed numbers on LinkedIn and Amazon tests: **run time fell 31–43 % but cost rose
+38–51 %**, because scoring large pages costs more than the generative calls it replaced.
+
+This is the only cost-disconfirming result in the set and it should be read against the headline claims: Jev is
+cheap **per decision**, which is not the same as cheap **per task**. On a page with many candidate elements the
+scoring call is the expensive part, and a task that only needed a handful of generative calls can get more
+expensive overall. Any adoption argument has to be made per task shape, not per token price.
+
+### Where these sit against our own findings
+
+- They are **integrations, not evaluations.** None of them tests whether Jev's probabilities are honest. Star
+  counts are not evidence of calibration, and a project that ships and looks good is exactly the kind of signal
+  that must not be allowed to stand in for one.
+- **They do support the shape though.** Mario-from-RAM, a Monad block trader, a MuJoCo drone and a StarCraft
+  mission are all the *same* primitive — pick one action from a known set, cheaply, repeatedly. That is
+  use case #4 generalised past text, and it is the strongest available evidence that the pattern is real.
+- **They match our H2 reading.** Every one of these puts the model inside a loop that code owns, with budgets,
+  recovery and stop gates outside the model. None of them trusts a bare verdict to gate anything — which is
+  precisely what `data/REPORT.md` found when it failed H1.
+- `devagrawal09/jev-review` is the closest of the nine to a shape we could test here: staged, typed, and it
+  emits a risk matrix before it emits a verdict.
+
+## 24-hour delta — 2026-09-22
+
+**Added:** 2026-09-22. Material published on or after **2026-09-21**, found in a deliberate past-24-hours sweep.
+Everything above this section was written on 2026-09-20 and is unchanged by it.
+
+### JevBench — the "no standard benchmark" gap is now closed
+
+This document previously recorded, correctly at the time, that *"there is still no standard benchmark for this
+category."* **That is no longer true.** A benchmark for the class now exists, in several parallel
+implementations:
+
+| Project | ★ | Created | What it is |
+|---|---|---|---|
+| `fstandhartinger/jevbench` | 71 | 2026-09-19 | "JevBench v1 — a benchmark for Jev-class typed decision models" |
+| `rapidstartup/jevbench` | 0 | 2026-09-19 | Public leaderboard site, `jevbench.dev` |
+| `dhruvmehra/jevbench` | 2 | **2026-09-22** | Benchmarks Jev against **LLMs, fine-tuned BERT, Laya and zero-shot** |
+| `AnyEvalOrg/eval-jevbench` | 0 | 2026-09-20 | JevBench ported to the AnyEval / `inspect_ai` format |
+
+**The fine-tuned-BERT baseline is the part that matters here.** `MACHINE-PROJECT-TRIAGE.md` argued that a frozen
+off-the-shelf encoder is a cleaner comparator than a prompt-wrapped LLM. Someone has now built the benchmark
+that matches that argument, independently. It should be read before any new Jev evaluation is contracted.
+
+**Caveat: none of these has been inspected by this repo.** Existence is verified via the GitHub API; their
+content, methodology and labelling quality are not.
+
+### Simon Willison's write-up, 2026-09-21
+
+The strongest technical treatment so far, and it settles an open question in this document:
+
+- **"Noul" is Bernoulli.** The naming had been unexplained in every source previously read here; TypeSafe's CEO
+  confirmed the derivation on Hacker News.
+- He prefers **"decision models"** over "System One" (crediting Maggie Appleton) — which matches what the
+  "Adjacent model class" section above already reports the community calls them.
+- He uses Jev for **reranking** — pull 100 candidates with BM25, then have Jev score them for relevance against
+  the query. Same shape as the legal-corpus rerank result, arrived at independently.
+- He catalogs the deliberately absurd end of the ecosystem: `jevchat` (asks Jev "which symbol comes next?" to
+  simulate a chat model), `jev-leftpad` (implements left-pad as a 0–10-spaces `choice` query), and `jev-2048`.
+
+### Conflict: Jev's published context window
+
+Three sources, three numbers, no reconciliation. Recorded rather than resolved:
+
+| Source | Claim |
+|---|---|
+| OpenRouter model page | **32,000** tokens |
+| Legal-corpus test (observed behaviour) | **~33k hard ceiling** |
+| Tom's Hardware, 2026-09-21 | **64,000** tokens |
+
+The tested ceiling and the OpenRouter figure agree closely; the 64k claim is roughly double both. Until it is
+settled, treat the usable window as ~32k and do not plan against 64k.
+
+### Two use cases not previously in this document
+
+Both from a 2026-09-21 write-up, and both are new shapes rather than restatements:
+
+- **Context pruning and semantic linting in CI.** Trim a context window without losing what matters, and
+  enforce coding or writing conventions inside the pipeline. The CI framing is the interesting part — it treats
+  Jev as a build-step linter, not a runtime decision.
+- **Task-acceptance verification.** Judge whether a goal was met, identify the gaps, and score results across
+  repeated runs. This is the `DONE`-is-not-evidence problem from the build-out section, turned into an explicit
+  use case.
+
+### An agent-stack placement that matches our own conclusion
+
+A 2026-09-21 write-up diagrams the split as:
+
+```
+event → Jev (intent, risk, jailbreak, PII, difficulty)
+      → code routes (cheap LLM | big LLM | tools | human)
+      → LLM generates / plans / calls tools
+      → Jev verifies (citations, tool results, policy, self-check)
+      → code acts or escalates
+```
+
+Its framing — *"not one clever agent demo, millions of quiet checks"* — is the same division of labour this
+repo reached from the other direction when H1 failed: the model supplies typed judgment, the code owns the
+loop, thresholds and side effects.
+
+### Constraints confirmed in the last 24 hours
+
+- **Jev takes text, JSON and text arrays only — not images or audio.** Vision work needs a model upstream.
+- **No retained memory and no global knowledge base**; state is supplied per request.
+- **Extraneous context lowers accuracy.** Adding surrounding information beyond what the question needs makes
+  answers worse — worth stating plainly, because it inverts the usual "give the model more context" instinct.
+- Residual risks named by mainstream coverage: **adversarial inputs, misclassification, and answering the
+  literal wording rather than the meaning.**
 
 ## Sources
 
@@ -286,3 +442,24 @@ Recorded because they would be easy to flatten into a false summary:
 8. Laya (Convai Innovations) — https://huggingface.co/convaiinnovations/laya · https://laya.convaiinnovations.com/
 9. OpenJev open-source alternatives roundup (Apidog) — https://apidog.com/blog/openjev-open-source-jev-alternatives/
 10. Cactus Needle 3 — https://cactuscompute.com/needle
+11. `browser-use/jev-ultrafast` — https://github.com/browser-use/jev-ultrafast
+12. `jarrodwatts/jev-trader` — https://github.com/jarrodwatts/jev-trader
+13. `devagrawal09/jev-review` — https://github.com/devagrawal09/jev-review
+14. `fhshaik/typesafe-mario` — https://github.com/fhshaik/typesafe-mario
+15. `jkudish/jev-browser` — https://github.com/jkudish/jev-browser
+16. `RomanSlack/jev-drone` — https://github.com/RomanSlack/jev-drone
+17. `phyous/tsai-sc` — https://github.com/phyous/tsai-sc
+18. `AbdelStark/awesome-typesafe` — https://github.com/AbdelStark/awesome-typesafe
+19. Practical guide collecting the ecosystem (dev.to/valyuai) — https://dev.to/valyuai/how-to-use-jev-a-practical-guide-to-typesafes-system-one-model-g5e
+20. rtrvr.ai browser-agent benchmark (the negative cost result) — https://rtrvr.ai/blog/jev-browser-agent-benchmark
+21. creativeainews analysis of jev-ultrafast — https://www.creativeainews.com/articles/jev-ultrafast-browser-agent-latency-cost-2026/
+22. `pi-mcp-adapter` — ships a Jev client (`jev-client.ts`, pinned `jev-1.13.0`) used for MCP tool semantic search — https://github.com/nicobailon/pi-mcp-adapter
+
+**24-hour delta (2026-09-22)**
+23. Simon Willison — "Jev introduces a new shape of LLM—System One, aka Decision Models" (2026-09-21) — https://simonwillison.net/2026/Sep/21/jev/
+24. Tom's Hardware — 193x faster / 445x cheaper, 64k context claim (2026-09-21) — https://www.tomshardware.com/tech-industry/artificial-intelligence/typesafe-ais-jev-offers-an-alternative-to-llms-that-claims-to-be-193x-faster-and-445x-cheaper-system-one-type-model-is-bespoke-for-probabilistic-decision-making
+25. `fstandhartinger/jevbench` — https://github.com/fstandhartinger/jevbench · leaderboard https://jevbench.dev
+26. `dhruvmehra/jevbench` — https://github.com/dhruvmehra/jevbench
+27. Agent-stack placement, guardrails and map-reduce (2026-09-21) — https://cubed.run/blog/jev-in-agent-stacks-guardrails-routing-map-reduce
+28. Task verification, routing, semantic linting (2026-09-21) — https://www.wps.com/blog/what-is-jev-typesafe-s-system-one-model-and-its-best-use-cases/
+29. CometAPI — what Jev is, interfaces and boundaries (2026-09-21) — https://www.cometapi.com/what-is-jev/
