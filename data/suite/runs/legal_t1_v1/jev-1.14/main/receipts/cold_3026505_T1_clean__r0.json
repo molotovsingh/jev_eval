@@ -1,0 +1,29 @@
+{
+ "job": "cold:3026505:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "5f79422c1cb3f88b50cdb4cd5e81023c0c2507039b0d9c734eba9cbc15cd9110",
+ "state_chars": 893,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nGrove filed a second § 2241 habeas petition challenging the BOP’s most recent ineligibility determination. The district court, adopting the report and recommendation of the magistrate judge, concluded that the BOP should reconsider Grove’s situation under only the rules in existence at the time of its initial eligibility determination and the law of our Martin case, which would not allow consideration of the sentencing enhancement factor. The district court granted the writ and instructed the BOP to declare that Grove is not ineligible for a possible early release.\n\nCLAIM:\nGranting the writ on Grove's second § 2241 petition, the trial court adopted the magistrate judge's view that the BOP must reconsider Grove only under the rules in place at its initial eligibility decision and Martin, and ordered the BOP to declare Grove not ineligible for possible early release.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.89
+   }
+  },
+  "usage": {
+   "input_tokens": 512,
+   "output_tokens": 20,
+   "cost": 2.1504e-05
+  },
+  "id": "gen-dec-1792037136-b42cJYJxAVFg3Z0PGoF0",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4817,
+ "error": null,
+ "ended_at": "2026-10-15T09:35:36+0530"
+}

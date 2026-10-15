@@ -1,0 +1,29 @@
+{
+ "job": "cold:7299859:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1",
+ "state_sha256": "fd1ef8fa17c7723b189fe25a1eb12f46a6f05a60f699c82b828538b4fb08bcb1",
+ "state_chars": 700,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nOn January 31, 2003, the court issued an order allowing 30 days for Benjamin C. Mendoza (“Mendoza”) to show cause why his petition for review should not be dismissed. Mendoza has failed to respond within the time allowed. Upon consideration thereof, IT IS ORDERED THAT: (1) This appeal is hereby dismissed. (2) Each side shall bear its own costs. (3) Mendoza’s motion for leave to proceed in forma pauperis is denied.\n\nCLAIM:\nBecause Mendoza did respond within 30 days to the tribunal's order to show cause why his petition for review should not be dismissed, the court dismissed the appeal, ordered each side to bear its own costs, and denied his motion to proceed in forma pauperis.",
+ "response": {
+  "model": "liquid/d1-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.0033766124068122755
+   }
+  },
+  "usage": {
+   "input_tokens": 247,
+   "output_tokens": 0,
+   "cost": 4.94e-06
+  },
+  "id": "gen-dec-1792038353-vqCU1ZwDuHxckKMT1vNd",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.553,
+ "error": null,
+ "ended_at": "2026-10-15T09:55:53+0530"
+}

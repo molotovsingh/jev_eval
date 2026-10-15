@@ -1,0 +1,29 @@
+{
+ "job": "cold:4592356:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v1.5",
+ "state_sha256": "ec313d40d1a1764d908f38885393d9b3561df28cd8327809283dd72acd1dcc51",
+ "state_chars": 316,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nChunn sued Amtrak, its officers, the DEA, and DEA agents for due process violations and conversion and agreed to dismiss the DEA claims; the district court allowed the Amtrak defendants summary judgment and allowed leave to add the officer who gave Chunn's property to the DEA.",
+ "response": {
+  "model": "nace-ai/drex-v1.5-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.1075
+   }
+  },
+  "usage": {
+   "input_tokens": 139,
+   "output_tokens": 22,
+   "cost": 5.56e-06
+  },
+  "id": "gen-dec-1792038147-bE9d1arvuPYF6olNqnsT",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.5192,
+ "error": null,
+ "ended_at": "2026-10-15T09:52:27+0530"
+}

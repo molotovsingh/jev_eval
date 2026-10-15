@@ -81,3 +81,8 @@ Observed vs explanation, kept separate:
 The owner's ruling above ("i have zero privacy concern for research") was stated generally. It is applied to sending
 case-timeline matter text to **OpenAI** (model `gpt-6-luna-decisions`, via OpenRouter), at the owner's request to test
 that model. Recorded here so every recipient of the matter text is on file: TypeSafe, ScaleDown, Perplexity, OpenAI.
+
+## Note 2026-10-15: further recipients under the same ruling
+
+At the owner's instruction to test the next four decision models, case-timeline matter text is also sent to:
+TypeSafe (Jev 1.14), **Inception** (Mercury Decide, free tier), **DeepInfra** (hosting Nace.AI Drex v1.5) and **Liquid AI** (d1).

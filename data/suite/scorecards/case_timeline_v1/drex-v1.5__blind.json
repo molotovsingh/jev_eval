@@ -1,0 +1,67 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.311,
+   "coherence": 0.726,
+   "credit_brier": 0.3799,
+   "credit_ece": 0.0595,
+   "credit_ece_ci95": [
+    0.0371,
+    0.1119
+   ],
+   "credit_exact": 0.6109,
+   "credit_exact_ci95": [
+    0.5511,
+    0.6707
+   ],
+   "credit_flip_rate": 0.008,
+   "credit_top1": 0.7317,
+   "credit_units": 251,
+   "critical_recall": "1/7",
+   "false_criticals": 0,
+   "gate_agreement": 0.5,
+   "gate_agreement_ci95": [
+    0.3,
+    0.7
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.143,
+   "verdict_flip_rate": 0.02
+  }
+ },
+ "mode": "blind",
+ "model_id": "drex-v1.5",
+ "ops": {
+  "builds": [
+   "nace-ai/drex-v1.5-20261009"
+  ],
+  "cost_per_call_usd": 4.6743e-05,
+  "cost_usd": 0.0351978,
+  "failed": 0,
+  "input_tokens_per_call": 1168.6,
+  "ok": 753,
+  "p50_latency_s": 0.593,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "1c88d4569fdf33f4bce55ed5dade218281bd59d702ac672c9216e7aa514f8847",
+ "run_manifest": {
+  "created": "2026-10-15T09:52:34+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Nace.AI Drex v1.5 9B, open weights; served on OpenRouter by DeepInfra. $0.04/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "request_model": "nace-ai/drex-v1.5",
+   "required_build": "nace-ai/drex-v1.5-20261009"
+  },
+  "pinned_build": "nace-ai/drex-v1.5-20261009"
+ },
+ "scorecard_version": 1
+}

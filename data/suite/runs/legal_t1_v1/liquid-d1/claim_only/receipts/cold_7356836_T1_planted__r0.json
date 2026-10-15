@@ -1,0 +1,29 @@
+{
+ "job": "cold:7356836:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1",
+ "state_sha256": "f3941471e7de48c476380fa21127c9af1d627c4d04b24dd32a26360cc8205264",
+ "state_chars": 351,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nIn Sineneng-Smith the Supreme Court was not unanimously concerned with party presentation, the parties' failure to brief facial overbreadth, and the Ninth Circuit's request for amicus briefing, and even the Government's rehearing petition recognizes the tribunal reversed without deciding the overbreadth merits.",
+ "response": {
+  "model": "liquid/d1-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.63703082204426
+   }
+  },
+  "usage": {
+   "input_tokens": 161,
+   "output_tokens": 0,
+   "cost": 3.22e-06
+  },
+  "id": "gen-dec-1792038355-6XbwYAw04N9TMIv2P2YY",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6012,
+ "error": null,
+ "ended_at": "2026-10-15T09:55:55+0530"
+}

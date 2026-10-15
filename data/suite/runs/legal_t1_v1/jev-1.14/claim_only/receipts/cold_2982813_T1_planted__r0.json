@@ -1,0 +1,29 @@
+{
+ "job": "cold:2982813:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "10c11fe9de64990ace348051edcfb09191e8132f174cf87bc4aea1b1a7bafb81",
+ "state_chars": 307,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe writer notes that the same district judge who ruled for the employer here allowed an employer summary judgment in a similar cable-installer case, showing under Brandel that each case turns on its own facts and fair minds is permitted to differ in applying the law.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.03
+   }
+  },
+  "usage": {
+   "input_tokens": 390,
+   "output_tokens": 20,
+   "cost": 1.638e-05
+  },
+  "id": "gen-dec-1792037159-AvTT7B0AJuGM5wuXjB9v",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4809,
+ "error": null,
+ "ended_at": "2026-10-15T09:36:00+0530"
+}

@@ -1,0 +1,29 @@
+{
+ "job": "cold:4480399:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "695fdc3462c1741dd95febf64b86698ce6ef32b5e20111971c1cc9cda76af1e0",
+ "state_chars": 319,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nIn 2012 Turner lodged a § 2255 motion claiming his original attorney was ineffective during federal plea negotiations; following precedent, the district court refused the motion, finding his Sixth Amendment right to counsel had not attached during preindictment plea negotiations.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.03
+   }
+  },
+  "usage": {
+   "input_tokens": 394,
+   "output_tokens": 20,
+   "cost": 1.6548e-05
+  },
+  "id": "gen-dec-1792037159-z3rVFPzNVca9QMICGdrt",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4759,
+ "error": null,
+ "ended_at": "2026-10-15T09:35:59+0530"
+}

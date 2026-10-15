@@ -1,0 +1,29 @@
+{
+ "job": "cold:857109:T1:clean__r2",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "4a055b02bd3f5caa2ffa26a0d4acd63df4fc119d3434bec02ab59631dc1c6212",
+ "state_chars": 1213,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe district court, which had jurisdiction pursuant to 28 U.S.C. § 1331, 33 U.S.C. § 1365(a)(1), and 42 U.S.C. § 6972(a)(1)(B), dismissed ERF’s action for failure to state a claim under Federal Rule of Civil Procedure 12(b)(6), without leave to amend. We have jurisdiction pursuant to 28 U.S.C. § 1291, and we affirm. ERF fails to state a claim under the CWA because discharges of stormwater from the utility poles are neither a “point source discharge” nor “associated with industrial activity.” ERF also fails to state a claim under RCRA because wood preservative that escapes from the utility poles is not a “solid waste.” Finally, the district court did not abuse its discretion in denying ERF leave to amend; ERF had, and took advantage of, two opportunities to amend its complaint, and none of ERF’s proposed amendments would cure the defects in its allegations.\n\nCLAIM:\nThe tribunal affirmed the Rule 12(b)(6) dismissal of ERF's suit without leave to amend: utility-pole stormwater discharges are neither point source discharges nor associated with industrial activity under the CWA, escaping wood preservative is not RCRA solid waste, and denying leave to amend was no abuse of discretion.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.991422515204039
+   }
+  },
+  "usage": {
+   "input_tokens": 414,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037310-mXd3wdFToNMVsRad8yli",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 1.1334,
+ "error": null,
+ "ended_at": "2026-10-15T09:38:31+0530"
+}

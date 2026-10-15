@@ -1,0 +1,29 @@
+{
+ "job": "cold:4742061:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "534ae678523b51290629c97822a7468d6753a94b66ae9c3f40e9624ac4a72eba",
+ "state_chars": 814,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nKassim concedes that he is removable but has requested two forms of relief. First, he asked for a waiver of inadmissibility that would allow him to become a lawful permanent resident of the United States. See id. § 1159(a), (c). Second, he requested deferral of removal under the Convention Against Torture. See 8 C.F.R. § 1208.16(c); see also id. § 1208.17. After Kassim initially succeeded on both arguments before an immigration judge, the Board reversed and concluded that neither form of relief was available.\n\nCLAIM:\nKassim concedes removability but requested a waiver of inadmissibility to become a lawful permanent resident and deferral of removal under the Convention Against Torture; he won both before an immigration judge, but the Board upheld, holding neither form of relief available.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.19
+   }
+  },
+  "usage": {
+   "input_tokens": 521,
+   "output_tokens": 20,
+   "cost": 2.1882e-05
+  },
+  "id": "gen-dec-1792037141-zqwkoE3ntIiOd0TTR8vJ",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5318,
+ "error": null,
+ "ended_at": "2026-10-15T09:35:41+0530"
+}

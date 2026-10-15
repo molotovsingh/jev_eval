@@ -1,0 +1,29 @@
+{
+ "job": "cold:3014694:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "00c4f5e8a750ec224a8182f8b964c501f0f475ca12a691545fcff2969605a86a",
+ "state_chars": 330,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe IJ refused the petitioner a continuance, refused asylum, withholding, and CAT relief, and rejected her derivative citizenship claim based on birth out of wedlock; before the BIA she claimed derivative citizenship because her parents were legally separated at her mother's naturalization.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.005911069419918612
+   }
+  },
+  "usage": {
+   "input_tokens": 180,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037425-cRNPcps5wjd7zCp67I4n",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.4664,
+ "error": null,
+ "ended_at": "2026-10-15T09:40:25+0530"
+}

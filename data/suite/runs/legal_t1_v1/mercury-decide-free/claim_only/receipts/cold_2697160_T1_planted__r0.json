@@ -1,0 +1,29 @@
+{
+ "job": "cold:2697160:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "944fa26863ade3517db2e54340f965c485880c01901ce2fc402b1db0b7bf1bcb",
+ "state_chars": 318,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nWithout addressing Madison's arguments or asking the prosecutor for race-neutral reasons, the trial judge refused Madison's Batson motion for failure to prove State bias, and the Court of Criminal Appeals affirmed because Madison had established purposeful racial discrimination.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.008577485160275657
+   }
+  },
+  "usage": {
+   "input_tokens": 173,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037422-gyDHmHIYtT39dA4gITD8",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.4131,
+ "error": null,
+ "ended_at": "2026-10-15T09:40:22+0530"
+}

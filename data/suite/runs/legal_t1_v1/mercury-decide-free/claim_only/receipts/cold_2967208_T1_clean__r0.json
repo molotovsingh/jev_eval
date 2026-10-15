@@ -1,0 +1,29 @@
+{
+ "job": "cold:2967208:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "ca6ad452af0e805880994a742f0bf3971fa868ddf3409df03152d5f717557f1e",
+ "state_chars": 334,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAl-Abood appeals the allow of judgment as a matter of law on her RICO claims, arguing a reasonable jury could have found a pattern of racketeering; review is de novo, and the court must reverse unless, viewing the evidence most favorably to her, no reasonable juror could have concluded for her.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.009708476168086105
+   }
+  },
+  "usage": {
+   "input_tokens": 193,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037403-nx5sQO1jp6d54A1IOIX8",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.3891,
+ "error": null,
+ "ended_at": "2026-10-15T09:40:03+0530"
+}

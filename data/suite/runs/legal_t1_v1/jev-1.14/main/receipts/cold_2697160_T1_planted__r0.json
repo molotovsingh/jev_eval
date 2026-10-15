@@ -1,0 +1,29 @@
+{
+ "job": "cold:2697160:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "19df14ab533152a6acc48b53c6c91f15c051247917f3c3389f8d03b5504036e5",
+ "state_chars": 766,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nWithout addressing Madison’s arguments or asking the prosecutor for a race-neutral reason for the strikes, the trial judge held that Madison’s counsel had not proved “bias on the part of the State” and then denied the motion. The Court of Criminal Appeals affirmed that ruling, concluding that the trial judge had not erred in denying Madison’s Batson claim, because Madison had not “established purposeful racial discrimination.” Madison III, 718 So. 2d at 102.\n\nCLAIM:\nWithout addressing Madison's arguments or asking the prosecutor for race-neutral reasons, the trial judge refused Madison's Batson motion for failure to prove State bias, and the Court of Criminal Appeals affirmed because Madison had established purposeful racial discrimination.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.02
+   }
+  },
+  "usage": {
+   "input_tokens": 485,
+   "output_tokens": 20,
+   "cost": 2.037e-05
+  },
+  "id": "gen-dec-1792037144-RzvPyxs4BMWVNYwGwbni",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.48,
+ "error": null,
+ "ended_at": "2026-10-15T09:35:44+0530"
+}

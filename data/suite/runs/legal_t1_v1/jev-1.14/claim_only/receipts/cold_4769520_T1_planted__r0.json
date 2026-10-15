@@ -1,0 +1,29 @@
+{
+ "job": "cold:4769520:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "eec6aa2523452bc6457f00e8b2d89a1a9431a36ebf5f323161b1c1f3d9ded002",
+ "state_chars": 300,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nEven if the case initially presented a justiciable controversy, it ended when Congress consented to Proposition 123's distribution formula, and when an intervening circumstance eliminates the Article III case or controversy, the action may be dismissed as moot.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.03
+   }
+  },
+  "usage": {
+   "input_tokens": 390,
+   "output_tokens": 20,
+   "cost": 1.638e-05
+  },
+  "id": "gen-dec-1792037153-1F7SmoaiQfTUlTZ81wZS",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4747,
+ "error": null,
+ "ended_at": "2026-10-15T09:35:54+0530"
+}

@@ -1,0 +1,29 @@
+{
+ "job": "cold:3176782:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "97a068f212bdc62c3892fac52008c99a2f35a82fa6c14a907a27fb4ca25cc19e",
+ "state_chars": 321,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nOn December 19, 2012, the court denied rehearing en banc and Moreland sought to stay the mandate pending a certiorari petition, while in district court he filed no objections to the recommendation that his Rule 60(b) motion be allowed without prejudice to renewal after the mandate.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.007577242927663081
+   }
+  },
+  "usage": {
+   "input_tokens": 190,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037427-bNpUkODBtL6JQUrTIrZZ",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.4019,
+ "error": null,
+ "ended_at": "2026-10-15T09:40:27+0530"
+}

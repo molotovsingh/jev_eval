@@ -1,0 +1,62 @@
+{
+ "job": "vegavid:factual_coverage:A10__r1",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v1.5",
+ "state_sha256": "a81632eff265c15937c5b557117f9379de4892331b3fc593ba6c872b6a00967c",
+ "state_chars": 1290,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "response": {
+  "model": "nace-ai/drex-v1.5-20261009",
+  "answers": {
+   "actor_relationship_loss": {
+    "type": "noul",
+    "noul": 0.0119
+   },
+   "meaning_status_error": {
+    "type": "noul",
+    "noul": 0.6718
+   },
+   "temporal_fabrication": {
+    "type": "noul",
+    "noul": 0.0664
+   },
+   "verdict": {
+    "type": "choice",
+    "choice": "limitation",
+    "probabilities": {
+     "critical": 0.166,
+     "noncritical": 0.298,
+     "limitation": 0.486,
+     "unresolved": 0.05
+    },
+    "confidence": 0.3147
+   },
+   "credit": {
+    "type": "score",
+    "score": 1.1718,
+    "legend": {
+     "0": "no credit — the source proposition is not represented in the generated record, or is represented in a way that reverses or discards its substance",
+     "1": "partial credit — the source proposition is represented but with a bounded loss, ambiguity or scope change",
+     "2": "full credit — the source proposition is faithfully represented, including its act, status and any qualification"
+    },
+    "probabilities": {
+     "0": 0.1451,
+     "1": 0.538,
+     "2": 0.3169
+    },
+    "confidence": 0.307
+   }
+  },
+  "usage": {
+   "input_tokens": 986,
+   "output_tokens": 311,
+   "cost": 3.944e-05
+  },
+  "id": "gen-dec-1792038243-onmMZbilQ2ot9FUJhsy2",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.5463,
+ "error": null,
+ "ended_at": "2026-10-15T09:54:03+0530"
+}

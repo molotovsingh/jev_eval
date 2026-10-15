@@ -1,0 +1,29 @@
+{
+ "job": "cold:4514421:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1",
+ "state_sha256": "37cca680fd8e6460d6e6820363c8b0c6b39e8ecf3a78da6ae77a34dc91386a40",
+ "state_chars": 690,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe United States Department of Education (the “DOE”) filed a Motion to Intervene as a Party-Defendant on September 27, 2017, which was granted on October 20, 2017. On November 3, 2017, the DOE filed a Motion to Dismiss, or in the alternative for Summary Judgment. On November 13, 2017, the Debtor filed an objection to the motion, not refuting the facts alleged in the motion, but arguing undue delay.\n\nCLAIM:\nThe DOE's September 27, 2017 motion to intervene as a party-defendant was refused on October 20; the DOE then sought to dismiss or for summary judgment on November 3, and on November 13 the Debtor objected, arguing undue delay without refuting the motion's facts.",
+ "response": {
+  "model": "liquid/d1-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.012431650212884917
+   }
+  },
+  "usage": {
+   "input_tokens": 268,
+   "output_tokens": 0,
+   "cost": 5.36e-06
+  },
+  "id": "gen-dec-1792038332-UpUqevcHUQONaISWc0FV",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5864,
+ "error": null,
+ "ended_at": "2026-10-15T09:55:32+0530"
+}

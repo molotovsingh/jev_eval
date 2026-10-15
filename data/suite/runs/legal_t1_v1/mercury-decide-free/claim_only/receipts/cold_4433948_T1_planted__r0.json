@@ -1,0 +1,29 @@
+{
+ "job": "cold:4433948:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "7d6cc4f4a634cc9ad40f97e693bf0f11add29722185ea24bc09f3f4b61c6741a",
+ "state_chars": 347,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAfter finding standing, the court dismissed the Equities Strategy claims as time-barred because the Plan was not fully in equities over six years before suit, concluded no plausibly alleged significant change in circumstances, and denied dismissal of the FAF Funds conflict and prohibited-transaction claims.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.004070136874030445
+   }
+  },
+  "usage": {
+   "input_tokens": 183,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037418-PABwHPCSn9sjc4d2m84R",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.404,
+ "error": null,
+ "ended_at": "2026-10-15T09:40:19+0530"
+}

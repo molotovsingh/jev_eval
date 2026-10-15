@@ -1,0 +1,29 @@
+{
+ "job": "cold:220565:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "c242ac4b67fe086b87d97a952d4cb7ab17f6dcb18e09b36d5c9444da92a239ae",
+ "state_chars": 295,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Trust requested a declaratory judgment that Continental's Policy obliges Continental to defend the Trust against the Vellumoid claims; at a hearing, the district court orally refused Continental's Rule 12(b)(6) motion to dismiss, and the Trust appeals.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.005220125913607441
+   }
+  },
+  "usage": {
+   "input_tokens": 180,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037421-kGnN2Vp7GZrr0nrK9iQu",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.4416,
+ "error": null,
+ "ended_at": "2026-10-15T09:40:21+0530"
+}

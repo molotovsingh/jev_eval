@@ -1,0 +1,29 @@
+{
+ "job": "cold:9383286:T1:planted__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1",
+ "state_sha256": "a7edb1a96841d4dd6638c3c4411209bae90b92a2512c85f2ae58343225941c51",
+ "state_chars": 631,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nUpset by her dismissal, Walker-Swinton sued under Title VII and the Arkansas Civil Rights Act for discrimination and retaliation. The district court granted summary judgment to the college on those two claims and declined to exercise supplemental jurisdiction over a third, a breach-of-contract claim. She challenges these rulings on appeal.\n\nCLAIM:\nWalker-Swinton sued for discrimination and retaliation under Title VII and the Arkansas Civil Rights Act; the trial court refused the college summary judgment on those claims and declined supplemental jurisdiction over her breach-of-contract claim, and she appeals.",
+ "response": {
+  "model": "liquid/d1-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.03732688359596404
+   }
+  },
+  "usage": {
+   "input_tokens": 214,
+   "output_tokens": 0,
+   "cost": 4.28e-06
+  },
+  "id": "gen-dec-1792038351-cWaz2YtFYldvabstsCXF",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6274,
+ "error": null,
+ "ended_at": "2026-10-15T09:55:52+0530"
+}

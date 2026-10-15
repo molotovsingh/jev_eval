@@ -1,0 +1,29 @@
+{
+ "job": "cold:3041839:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "dffc2f87065bab08c43930803fc74cf9f3cf68755a48af79be10398c4af49c16",
+ "state_chars": 588,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nAppellant goes on to argue that the failure to have this testimony admitted was a structural error because appellant was denied the \"right to present a defense.\" However, this scenario does not fit into any of the three categories deemed appropriate to be raised for the first time in a Rule 37 proceeding.\n\nCLAIM:\nAppellant argues that failing to admit the testimony was structural error because it denied the right to present a defense, but the tribunal says this situation fits none of the three categories that may be raised for the first time in a Rule 37 proceeding.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9399133552961428
+   }
+  },
+  "usage": {
+   "input_tokens": 233,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037339-wWNnoQc4zrTJPz6OusBf",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.5321,
+ "error": null,
+ "ended_at": "2026-10-15T09:39:00+0530"
+}

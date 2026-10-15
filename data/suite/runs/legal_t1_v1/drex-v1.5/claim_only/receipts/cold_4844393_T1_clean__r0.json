@@ -1,0 +1,29 @@
+{
+ "job": "cold:4844393:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v1.5",
+ "state_sha256": "4384398590de5081391357405bc884bc57931a9639de5c4972cd7388401b337c",
+ "state_chars": 342,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nFollowing the district court allowed Lugod summary judgment in his individual capacity, Beadle stopped meaningfully participating, and the magistrate judge ordered Beadle to show cause by August 30, 2019, why the case should not be dismissed for want of prosecution, warning of dismissal without notice.",
+ "response": {
+  "model": "nace-ai/drex-v1.5-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.1056
+   }
+  },
+  "usage": {
+   "input_tokens": 144,
+   "output_tokens": 22,
+   "cost": 5.76e-06
+  },
+  "id": "gen-dec-1792038152-sagB2PlJmTTLKw7aRN52",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.5417,
+ "error": null,
+ "ended_at": "2026-10-15T09:52:32+0530"
+}

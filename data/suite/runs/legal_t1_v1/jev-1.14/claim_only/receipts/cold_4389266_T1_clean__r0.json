@@ -1,0 +1,29 @@
+{
+ "job": "cold:4389266:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "a217d03718d4d5cd50f071dd1caafdc71432de8fdecb87a9894b557f8ad3af45",
+ "state_chars": 291,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nDeclining to address defendants' remaining arguments in detail, the district court noted that Lager's complaint lacked any specific instance of fraud and failed Rule 9(b), refused Lager's request to amend, and allowed the defendants' motion to dismiss.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.03
+   }
+  },
+  "usage": {
+   "input_tokens": 387,
+   "output_tokens": 20,
+   "cost": 1.6254e-05
+  },
+  "id": "gen-dec-1792037157-eC78D9zpwT85qWMM60C9",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4825,
+ "error": null,
+ "ended_at": "2026-10-15T09:35:58+0530"
+}

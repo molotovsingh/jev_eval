@@ -1,0 +1,29 @@
+{
+ "job": "cold:7293722:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "8974669ed38fd0cb48a5415859ea78a1b4e17ee87e13d4f3c0a411c5adc52696",
+ "state_chars": 361,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nOn the first day of trial the District Court dismissed, without objection, Jacobs's § 1985 claim for lack of alleged class-based or racial animus, plus claims against the non-suable Department of Correction and uninvolved officers; following Jacobs's case, it allowed a Rule 50 motion on the claim against officer Johnson.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.02
+   }
+  },
+  "usage": {
+   "input_tokens": 409,
+   "output_tokens": 20,
+   "cost": 1.7178e-05
+  },
+  "id": "gen-dec-1792037156-hkzLRWuZFfBoKdboVHYr",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4613,
+ "error": null,
+ "ended_at": "2026-10-15T09:35:57+0530"
+}

@@ -52,5 +52,29 @@
   "request_model": "openai/gpt-6-luna-decisions",
   "required_build": "openai/gpt-6-luna-decisions-20261006",
   "notes": "OpenAI GPT-6 Luna served through OpenAI's Decisions API, via OpenRouter. $0.10/M input listed. Case-timeline matter text sent to OpenAI under the owner's 2026-10-15 ruling 'i have zero privacy concern for research'."
+ },
+ "jev-1.14": {
+  "adapter": "openrouter_decisions",
+  "request_model": "typesafe/jev-1.14",
+  "required_build": "typesafe/jev-1.14-20261014",
+  "notes": "TypeSafe Jev 1.14, successor to jev-1.13. $0.042/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "mercury-decide-free": {
+  "adapter": "openrouter_decisions",
+  "request_model": "inception/mercury-decide:free",
+  "required_build": "inception/mercury-decide-20260930",
+  "notes": "Inception Mercury Decide, free tier (free endpoints may have different data-use terms and rate limits). Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "drex-v1.5": {
+  "adapter": "openrouter_decisions",
+  "request_model": "nace-ai/drex-v1.5",
+  "required_build": "nace-ai/drex-v1.5-20261009",
+  "notes": "Nace.AI Drex v1.5 9B, open weights; served on OpenRouter by DeepInfra. $0.04/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "liquid-d1": {
+  "adapter": "openrouter_decisions",
+  "request_model": "liquid/d1",
+  "required_build": "liquid/d1-20260930",
+  "notes": "Liquid AI d1. $0.02/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
  }
 }

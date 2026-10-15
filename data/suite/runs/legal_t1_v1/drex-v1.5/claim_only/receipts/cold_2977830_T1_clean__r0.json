@@ -1,0 +1,29 @@
+{
+ "job": "cold:2977830:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v1.5",
+ "state_sha256": "9c657e4e170b019e1287d9c5a27490a5291583da1decc973c779cd7a0d2a0eeb",
+ "state_chars": 361,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nSobh argues he was not bound by the second ends-of-justice continuance his attorney stipulated to without his consent, but the district court concluded the stipulation waived the challenge and the delay was excludable anyway, and § 3161(h)(8)(A) requires no defendant consent when the judge makes ends-of-justice findings.",
+ "response": {
+  "model": "nace-ai/drex-v1.5-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.4449
+   }
+  },
+  "usage": {
+   "input_tokens": 156,
+   "output_tokens": 22,
+   "cost": 6.24e-06
+  },
+  "id": "gen-dec-1792038151-paUFUNvnTqdlQunC6mbC",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.5067,
+ "error": null,
+ "ended_at": "2026-10-15T09:52:31+0530"
+}

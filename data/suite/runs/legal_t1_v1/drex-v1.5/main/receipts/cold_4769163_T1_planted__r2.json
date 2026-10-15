@@ -1,0 +1,29 @@
+{
+ "job": "cold:4769163:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v1.5",
+ "state_sha256": "3fdaac574e296a60e60aeb550b0bee6ee25ae9adecce043b4002865c32c17d90",
+ "state_chars": 923,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nSecond, we consider Harris’s argument that there was insufficient evidence to sustain his convictions on Counts 2, 3, and 5—distribution of a controlled substance resulting in death or serious bodily injury. “To sustain a conviction under 21 U.S.C. § 841(a)(1) with a serious bodily injury or death enhancement under § 841(b)(1)(C), the government must prove: (i) knowing or intentional distribution of heroin, and (ii) serious bodily injury or death caused by (‘resulting from’) the use of that drug.” United States v. Lewis, 895 F.3d 1004, 1009 (8th Cir. 2018), cert. denied, 139 S. Ct. 850 (2019) (internal quotation marks and alterations omitted).\n\nCLAIM:\nHarris argues the evidence was not insufficient for his convictions on Counts 2, 3, and 5; to sustain them, the government must prove knowing or intentional distribution of heroin and serious bodily injury or death resulting from use of that drug.",
+ "response": {
+  "model": "nace-ai/drex-v1.5-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.0983
+   }
+  },
+  "usage": {
+   "input_tokens": 316,
+   "output_tokens": 22,
+   "cost": 1.264e-05
+  },
+  "id": "gen-dec-1792038142-dTmz5HhvEFtb0gHOxj2z",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.5162,
+ "error": null,
+ "ended_at": "2026-10-15T09:52:23+0530"
+}

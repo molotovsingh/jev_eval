@@ -1,0 +1,29 @@
+{
+ "job": "cold:2982584:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v1.5",
+ "state_sha256": "de8cf28eeceae9e385d9495c7cd0da34d442685bb4d51cba029f298efda45670",
+ "state_chars": 278,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nA jury convicted Gillispie of nine counts of rape and three counts of kidnapping, among other counts, and he was sentenced to 22 to 56 years in prison; the Ohio Court of Appeals affirmed, and the Ohio Supreme Court refused leave to appeal.",
+ "response": {
+  "model": "nace-ai/drex-v1.5-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.1116
+   }
+  },
+  "usage": {
+   "input_tokens": 137,
+   "output_tokens": 22,
+   "cost": 5.48e-06
+  },
+  "id": "gen-dec-1792038152-m5B5aR47MtJ9DOT1kBCc",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.5655,
+ "error": null,
+ "ended_at": "2026-10-15T09:52:33+0530"
+}

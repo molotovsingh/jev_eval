@@ -1,0 +1,87 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.9545,
+   "auc_unsupported": 0.9922,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 32,
+   "pairs_scored": 33,
+   "pairs_tied": 1,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 30,
+   "unsupported_missed": 3
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.8594,
+    0.9844
+   ],
+   "all_item_accuracy": 0.9219,
+   "auc_ci95": [
+    0.9844,
+    1.0
+   ],
+   "auc_unsupported": 0.9951,
+   "flip_rate": 0.016,
+   "n_items": 64,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 32,
+   "pairs_scored": 32,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 27,
+   "unsupported_missed": 5
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "4/5",
+   "deny": "12/12",
+   "grant": "13/13",
+   "modal": "2/7",
+   "neg_insert": "11/13",
+   "neg_remove": "13/13",
+   "reverse": "2/2"
+  }
+ },
+ "mode": "main",
+ "model_id": "jev-1.14",
+ "ops": {
+  "builds": [
+   "typesafe/jev-1.14-20261014"
+  ],
+  "cost_per_call_usd": 2.2193e-05,
+  "cost_usd": 0.0086554,
+  "failed": 0,
+  "input_tokens_per_call": 528.4,
+  "ok": 390,
+  "p50_latency_s": 0.4769,
+  "requests": 390
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "138bf0cce08248fa0c7b2dd42ef7911bba628bc6c3f4e17ce5fe447b83d910f5",
+ "run_manifest": {
+  "created": "2026-10-15T09:35:25+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "TypeSafe Jev 1.14, successor to jev-1.13. $0.042/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "request_model": "typesafe/jev-1.14",
+   "required_build": "typesafe/jev-1.14-20261014"
+  },
+  "pinned_build": "typesafe/jev-1.14-20261014"
+ },
+ "scorecard_version": 1
+}

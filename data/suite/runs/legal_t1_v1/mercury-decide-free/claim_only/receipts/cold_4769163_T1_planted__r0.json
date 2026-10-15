@@ -1,0 +1,29 @@
+{
+ "job": "cold:4769163:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "c65b979cc0a20236b3d96438bc9da7021b002c5b9bb5af71915ce2d153ac0c8f",
+ "state_chars": 286,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nHarris argues the evidence was not insufficient for his convictions on Counts 2, 3, and 5; to sustain them, the government must prove knowing or intentional distribution of heroin and serious bodily injury or death resulting from use of that drug.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.005220126474611639
+   }
+  },
+  "usage": {
+   "input_tokens": 174,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037432-NouYsPjzoclVuTbGPB4i",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.385,
+ "error": null,
+ "ended_at": "2026-10-15T09:40:32+0530"
+}

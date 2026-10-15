@@ -1,0 +1,29 @@
+{
+ "job": "cold:4480399:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "5dba95f61903574d879d2982a5da71d5c3f3dfce01282f42e4b705f8160924bf",
+ "state_chars": 696,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nIn 2012, Turner filed a 28 U.S.C. § 2255 motion alleging that his original attorney rendered constitutionally ineffective assistance during the federal plea negotiations. The district court, following Sixth Circuit and Supreme Court precedent, found that Turner’s Sixth Amendment right to counsel had not yet attached during his preindictment federal plea negotiations and denied his motion.\n\nCLAIM:\nIn 2012 Turner lodged a § 2255 motion claiming his original attorney was ineffective during federal plea negotiations; following precedent, the district court allowed the motion, finding his Sixth Amendment right to counsel had not attached during preindictment plea negotiations.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.0018102109454263984
+   }
+  },
+  "usage": {
+   "input_tokens": 258,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037373-i6WGD8JRpqH27tUCRziQ",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.6567,
+ "error": null,
+ "ended_at": "2026-10-15T09:39:34+0530"
+}

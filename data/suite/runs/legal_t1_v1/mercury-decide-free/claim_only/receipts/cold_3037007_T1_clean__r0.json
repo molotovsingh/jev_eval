@@ -1,0 +1,29 @@
+{
+ "job": "cold:3037007:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "0a28590d19918f9cbcb99b1b38c82be702b4249a837a0e7ebd1c5a377f1e8df4",
+ "state_chars": 338,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nA jury concluded Mooney guilty on all counts and he was required to forfeit $70,000; the district court refused acquittal or a new trial and imposed 42 months in prison and a $150,000 fine, and Mooney appeals, alleging insufficient evidence, an evidentiary abuse of discretion, and sentencing error.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.007577242206314371
+   }
+  },
+  "usage": {
+   "input_tokens": 198,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037423-3JbIJVU0UMgygbA7vgVZ",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.4424,
+ "error": null,
+ "ended_at": "2026-10-15T09:40:23+0530"
+}

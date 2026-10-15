@@ -1,0 +1,29 @@
+{
+ "job": "cold:3024583:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v1.5",
+ "state_sha256": "e8082252b5c6a6c8a81bd16bd15e070a90307256b93cb4983895723fcc759f85",
+ "state_chars": 306,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nOfficer Leo's testimony matters only insofar as it bears on a particularized, objective basis for suspicion, and since all parties agree the officers could not see shoulder harnesses pulled down across the plaintiffs' bodies, its alleged falsity is of no consequence.",
+ "response": {
+  "model": "nace-ai/drex-v1.5-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.1206
+   }
+  },
+  "usage": {
+   "input_tokens": 135,
+   "output_tokens": 22,
+   "cost": 5.4e-06
+  },
+  "id": "gen-dec-1792038147-nKW3OtqyxIeYfrdHwLVS",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 1.3867,
+ "error": null,
+ "ended_at": "2026-10-15T09:52:28+0530"
+}

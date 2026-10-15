@@ -1,0 +1,87 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.9394,
+   "auc_unsupported": 0.9807,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 33,
+   "pairs_scored": 33,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 29,
+   "unsupported_missed": 4
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.875,
+    0.9844
+   ],
+   "all_item_accuracy": 0.9375,
+   "auc_ci95": [
+    0.9326,
+    1.0
+   ],
+   "auc_unsupported": 0.9727,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 32,
+   "pairs_scored": 32,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 28,
+   "unsupported_missed": 4
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "5/5",
+   "deny": "12/12",
+   "grant": "13/13",
+   "modal": "1/7",
+   "neg_insert": "11/13",
+   "neg_remove": "13/13",
+   "reverse": "2/2"
+  }
+ },
+ "mode": "main",
+ "model_id": "mercury-decide-free",
+ "ops": {
+  "builds": [
+   "inception/mercury-decide-20260930"
+  ],
+  "cost_per_call_usd": 0.0,
+  "cost_usd": 0.0,
+  "failed": 0,
+  "input_tokens_per_call": 304.2,
+  "ok": 390,
+  "p50_latency_s": 0.4356,
+  "requests": 390
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "ef334a30a440bceee803cb96338b2041110aeb9d8c44bbde0e37581d1f7b739c",
+ "run_manifest": {
+  "created": "2026-10-15T09:38:22+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Inception Mercury Decide, free tier (free endpoints may have different data-use terms and rate limits). Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "request_model": "inception/mercury-decide:free",
+   "required_build": "inception/mercury-decide-20260930"
+  },
+  "pinned_build": "inception/mercury-decide-20260930"
+ },
+ "scorecard_version": 1
+}

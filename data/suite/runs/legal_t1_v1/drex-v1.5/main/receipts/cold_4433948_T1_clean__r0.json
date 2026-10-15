@@ -1,0 +1,29 @@
+{
+ "job": "cold:4433948:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v1.5",
+ "state_sha256": "b7869398ad541cedf1cb641bdaa7a491e8721a4bf789f93c41c086e4dc46f765",
+ "state_chars": 1181,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nAfter concluding that the plaintiffs had standing, the court dismissed the Equities Strategy claims on statute-of-limitations grounds, concluding that because the Plan had become invested entirely in equities securities more than six years before the commencement of the suit, the claims were time-barred under 29 U.S.C. § 1113(1)(A). Adedipe I, 62 F. Supp. 3d at 898–99. The court further determined that the complaint did not plausibly allege a “significant” change in circumstances that would “trigger an obligation for fiduciaries to investigate whether altering an investment strategy previously decided upon would [be] in the best interests of the plan.” Id. at 899. Finally, the court denied the defendants’ motion to dismiss the plaintiffs’ FAF Funds claims based on the alleged conflicts of interest and prohibited transactions. Id. at 900–02.\n\nCLAIM:\nAfter finding standing, the court dismissed the Equities Strategy claims as time-barred because the Plan was fully in equities over six years before suit, concluded no plausibly alleged significant change in circumstances, and denied dismissal of the FAF Funds conflict and prohibited-transaction claims.",
+ "response": {
+  "model": "nace-ai/drex-v1.5-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9934
+   }
+  },
+  "usage": {
+   "input_tokens": 332,
+   "output_tokens": 22,
+   "cost": 1.328e-05
+  },
+  "id": "gen-dec-1792038131-ZDnMIsSlKuSeN3cGud29",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.5117,
+ "error": null,
+ "ended_at": "2026-10-15T09:52:11+0530"
+}

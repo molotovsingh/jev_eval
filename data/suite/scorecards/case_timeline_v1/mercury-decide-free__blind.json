@@ -1,0 +1,67 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.651,
+   "coherence": 0.406,
+   "credit_brier": 0.3818,
+   "credit_ece": 0.1439,
+   "credit_ece_ci95": [
+    0.1018,
+    0.1952
+   ],
+   "credit_exact": 0.753,
+   "credit_exact_ci95": [
+    0.6999,
+    0.8048
+   ],
+   "credit_flip_rate": 0.016,
+   "credit_top1": 0.7596,
+   "credit_units": 251,
+   "critical_recall": "1/7",
+   "false_criticals": 0,
+   "gate_agreement": 0.15,
+   "gate_agreement_ci95": [
+    0.0,
+    0.3
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.057,
+   "verdict_flip_rate": 0.032
+  }
+ },
+ "mode": "blind",
+ "model_id": "mercury-decide-free",
+ "ops": {
+  "builds": [
+   "inception/mercury-decide-20260930"
+  ],
+  "cost_per_call_usd": 0.0,
+  "cost_usd": 0.0,
+  "failed": 0,
+  "input_tokens_per_call": 724.2,
+  "ok": 753,
+  "p50_latency_s": 0.6702,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "de5d1b02f2f609ec2ae56319bb68cb0542b97fe32576f80d9352c5372e08a582",
+ "run_manifest": {
+  "created": "2026-10-15T09:40:33+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Inception Mercury Decide, free tier (free endpoints may have different data-use terms and rate limits). Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "request_model": "inception/mercury-decide:free",
+   "required_build": "inception/mercury-decide-20260930"
+  },
+  "pinned_build": "inception/mercury-decide-20260930"
+ },
+ "scorecard_version": 1
+}

@@ -1,0 +1,780 @@
+{"job": "cold:2645917:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:25"}
+{"job": "cold:2645917:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:25"}
+{"job": "cold:2645917:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:25"}
+{"job": "cold:2645917:T1:clean__r0", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:26"}
+{"job": "cold:4521325:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:26"}
+{"job": "cold:2645917:T1:clean__r1", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:26"}
+{"job": "cold:4521325:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:26"}
+{"job": "cold:2645917:T1:clean__r2", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:26"}
+{"job": "cold:4521325:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:26"}
+{"job": "cold:4521325:T1:planted__r1", "status": "ok", "cost": 2.3016e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:26"}
+{"job": "cold:3037007:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:26"}
+{"job": "cold:4521325:T1:planted__r0", "status": "ok", "cost": 2.3016e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:26"}
+{"job": "cold:3037007:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:26"}
+{"job": "cold:4521325:T1:planted__r2", "status": "ok", "cost": 2.3016e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:26"}
+{"job": "cold:3037007:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:26"}
+{"job": "cold:3037007:T1:planted__r0", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:27"}
+{"job": "cold:3037007:T1:planted__r1", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:27"}
+{"job": "cold:3037007:T1:planted__r2", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:27"}
+{"job": "cold:4665887:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4665887:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4665887:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4665887:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4665887:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4665887:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4259856:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4259856:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4259856:T1:clean__r1", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:27"}
+{"job": "cold:4259856:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4665887:T1:clean__r0", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:27"}
+{"job": "cold:4259856:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4665887:T1:clean__r2", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:27"}
+{"job": "cold:4259856:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4665887:T1:planted__r2", "status": "ok", "cost": 1.9278e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:27"}
+{"job": "cold:4259856:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:27"}
+{"job": "cold:4665887:T1:planted__r0", "status": "ok", "cost": 1.9278e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:4259856:T1:clean__r2", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:4259856:T1:planted__r0", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:4259856:T1:planted__r1", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:4259856:T1:planted__r2", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:clean__r0", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:4665887:T1:planted__r1", "status": "ok", "cost": 1.9278e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:4447668:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:4259856:T1:clean__r0", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:4447668:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:4665887:T1:clean__r1", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:4447668:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:clean__r1", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:4447668:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:clean__r2", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:4447668:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:planted__r0", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:4447668:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:planted__r1", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:28"}
+{"job": "cold:857109:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:28"}
+{"job": "cold:7862752:T1:planted__r2", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:857109:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:4447668:T1:clean__r0", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:857109:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:4447668:T1:clean__r1", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:857109:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:4447668:T1:clean__r2", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:857109:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:4447668:T1:planted__r1", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:857109:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:857109:T1:clean__r0", "status": "ok", "cost": 2.6712e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:4769520:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:857109:T1:clean__r1", "status": "ok", "cost": 2.6712e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:4769520:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:857109:T1:planted__r1", "status": "ok", "cost": 2.667e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:4769520:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:857109:T1:planted__r2", "status": "ok", "cost": 2.667e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:4769520:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:4447668:T1:planted__r0", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:4769520:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:4769520:T1:clean__r0", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:4769520:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:4769520:T1:clean__r1", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:29"}
+{"job": "cold:2967208:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:29"}
+{"job": "cold:4447668:T1:planted__r2", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:2967208:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:4769520:T1:clean__r2", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:2967208:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:4769520:T1:planted__r0", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:2967208:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:4769520:T1:planted__r1", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:2967208:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:2967208:T1:clean__r0", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:2967208:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:857109:T1:planted__r0", "status": "ok", "cost": 2.667e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:7356836:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:857109:T1:clean__r2", "status": "ok", "cost": 2.6712e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:7356836:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:4769520:T1:planted__r2", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:7356836:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:2967208:T1:clean__r1", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:7356836:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:2967208:T1:clean__r2", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:7356836:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:2967208:T1:planted__r0", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:7356836:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:2967208:T1:planted__r1", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:3034897:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:2967208:T1:planted__r2", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:3034897:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:7356836:T1:clean__r0", "status": "ok", "cost": 2.2302e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:3034897:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:7356836:T1:clean__r1", "status": "ok", "cost": 2.2302e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:30"}
+{"job": "cold:3034897:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:30"}
+{"job": "cold:7356836:T1:clean__r2", "status": "ok", "cost": 2.2302e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:3034897:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:7356836:T1:planted__r0", "status": "ok", "cost": 2.2344e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:3034897:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:7356836:T1:planted__r1", "status": "ok", "cost": 2.2344e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:3045548:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:7356836:T1:planted__r2", "status": "ok", "cost": 2.2344e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:3045548:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:3034897:T1:clean__r0", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:3045548:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:3034897:T1:clean__r2", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:3045548:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:3034897:T1:planted__r0", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:3045548:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:3034897:T1:planted__r2", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:3045548:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:3034897:T1:planted__r1", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:6472189:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:3045548:T1:clean__r0", "status": "ok", "cost": 1.9824e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:6472189:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:3045548:T1:clean__r2", "status": "ok", "cost": 1.9824e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:6472189:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:3045548:T1:planted__r0", "status": "ok", "cost": 1.9866e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:6472189:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:3045548:T1:planted__r1", "status": "ok", "cost": 1.9866e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:31"}
+{"job": "cold:6472189:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:31"}
+{"job": "cold:3045548:T1:planted__r2", "status": "ok", "cost": 1.9866e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:6472189:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:6472189:T1:clean__r0", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:3034897:T1:clean__r1", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:6472189:T1:clean__r1", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:6472189:T1:clean__r2", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:3045548:T1:clean__r1", "status": "ok", "cost": 1.9824e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:6472189:T1:planted__r0", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:6472189:T1:planted__r1", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:5065684:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:6472189:T1:planted__r2", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:5065684:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:clean__r0", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:5065684:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:clean__r2", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:5065684:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:clean__r1", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:5065684:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:planted__r0", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:5065684:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:planted__r1", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:2982689:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:5065684:T1:clean__r0", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:2982689:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:2967513:T1:planted__r2", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:32"}
+{"job": "cold:2982689:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:32"}
+{"job": "cold:5065684:T1:clean__r1", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:2982689:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:5065684:T1:clean__r2", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:2982689:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:5065684:T1:planted__r0", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:2982689:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:5065684:T1:planted__r1", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:2645917:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:2982689:T1:clean__r1", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:2645917:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:2982689:T1:clean__r0", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:2645917:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:2982689:T1:clean__r2", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:6624717:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:2982689:T1:planted__r0", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:6624717:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:2982689:T1:planted__r1", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:6624717:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:2982689:T1:planted__r2", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:6624717:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:2645917:T1:planted__r0", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:6624717:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:2645917:T1:planted__r1", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:6624717:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:2645917:T1:planted__r2", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:4514421:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:6624717:T1:clean__r0", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:4514421:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:5065684:T1:planted__r2", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:4514421:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:6624717:T1:clean__r1", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:33"}
+{"job": "cold:4514421:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:33"}
+{"job": "cold:6624717:T1:clean__r2", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:4514421:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:6624717:T1:planted__r0", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:4514421:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:6624717:T1:planted__r1", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2967302:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:6624717:T1:planted__r2", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2967302:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:4514421:T1:clean__r0", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2967302:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:4514421:T1:clean__r1", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2967302:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:4514421:T1:clean__r2", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2967302:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:4514421:T1:planted__r0", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2967302:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:4514421:T1:planted__r1", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2795047:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:4514421:T1:planted__r2", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2795047:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:2967302:T1:planted__r0", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2795047:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:2967302:T1:clean__r2", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2795047:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:2967302:T1:planted__r1", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2795047:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:2967302:T1:clean__r1", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:2795047:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:2967302:T1:planted__r2", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:34"}
+{"job": "cold:4784900:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:34"}
+{"job": "cold:2795047:T1:clean__r0", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:4784900:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:2795047:T1:clean__r1", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:4784900:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:2795047:T1:clean__r2", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:4784900:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:2795047:T1:planted__r0", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:4784900:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:2795047:T1:planted__r1", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:4784900:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:2795047:T1:planted__r2", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:3047246:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:4784900:T1:clean__r0", "status": "ok", "cost": 2.2134e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:3047246:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:4784900:T1:clean__r1", "status": "ok", "cost": 2.2134e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:3047246:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:2967302:T1:clean__r0", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:4784900:T1:clean__r2", "status": "ok", "cost": 2.2134e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:3047246:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:3047246:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:4784900:T1:planted__r1", "status": "ok", "cost": 2.2092e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:3047246:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:4784900:T1:planted__r0", "status": "ok", "cost": 2.2092e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:4592356:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:4784900:T1:planted__r2", "status": "ok", "cost": 2.2092e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:4592356:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:3047246:T1:clean__r0", "status": "ok", "cost": 2.5074e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:4592356:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:3047246:T1:clean__r1", "status": "ok", "cost": 2.5074e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:35"}
+{"job": "cold:4592356:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:35"}
+{"job": "cold:3047246:T1:clean__r2", "status": "ok", "cost": 2.5074e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:4592356:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:3047246:T1:planted__r2", "status": "ok", "cost": 2.5116e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:4592356:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:4592356:T1:clean__r0", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3026505:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:4592356:T1:clean__r2", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3026505:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:4592356:T1:planted__r0", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3026505:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:3047246:T1:planted__r1", "status": "ok", "cost": 2.5116e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3026505:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:3047246:T1:planted__r0", "status": "ok", "cost": 2.5116e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3026505:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:4592356:T1:planted__r1", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3026505:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:4592356:T1:planted__r2", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3041839:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:3026505:T1:clean__r0", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3041839:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:3026505:T1:clean__r1", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3041839:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:3026505:T1:clean__r2", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3041839:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:3026505:T1:planted__r1", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3041839:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:3026505:T1:planted__r0", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:36"}
+{"job": "cold:3041839:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:36"}
+{"job": "cold:4592356:T1:clean__r1", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:4402721:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:3026505:T1:planted__r2", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:4402721:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:3041839:T1:clean__r0", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:4402721:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:3041839:T1:clean__r1", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:4402721:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:3041839:T1:clean__r2", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:4402721:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:3041839:T1:planted__r0", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:4402721:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:3041839:T1:planted__r2", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:3047760:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:4402721:T1:clean__r0", "status": "ok", "cost": 2.2806e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:3047760:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:4402721:T1:clean__r2", "status": "ok", "cost": 2.2806e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:3047760:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:4402721:T1:planted__r0", "status": "ok", "cost": 2.2764e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:3047760:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:4402721:T1:planted__r1", "status": "ok", "cost": 2.2764e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:3047760:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:4402721:T1:planted__r2", "status": "ok", "cost": 2.2764e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:3047760:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:3047760:T1:clean__r0", "status": "ok", "cost": 2.247e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:3024583:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:3041839:T1:planted__r1", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:37"}
+{"job": "cold:3024583:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:37"}
+{"job": "cold:3047760:T1:clean__r1", "status": "ok", "cost": 2.247e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:3024583:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:3047760:T1:clean__r2", "status": "ok", "cost": 2.247e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:3024583:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:3047760:T1:planted__r0", "status": "ok", "cost": 2.2428e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:3024583:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:4402721:T1:clean__r1", "status": "ok", "cost": 2.2806e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:3024583:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:3047760:T1:planted__r1", "status": "ok", "cost": 2.2428e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:7293722:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:3047760:T1:planted__r2", "status": "ok", "cost": 2.2428e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:7293722:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:3024583:T1:clean__r0", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:7293722:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:3024583:T1:clean__r1", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:7293722:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:3024583:T1:planted__r1", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:7293722:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:3024583:T1:clean__r2", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:7293722:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:3024583:T1:planted__r2", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:6246809:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:7293722:T1:clean__r0", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:6246809:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:7293722:T1:clean__r2", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:6246809:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:7293722:T1:planted__r0", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:38"}
+{"job": "cold:6246809:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:38"}
+{"job": "cold:7293722:T1:planted__r1", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:6246809:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:7293722:T1:planted__r2", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:6246809:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:6246809:T1:clean__r0", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:6246809:T1:clean__r1", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:3024583:T1:planted__r0", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:7293722:T1:clean__r1", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:6246809:T1:clean__r2", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:6246809:T1:planted__r0", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:6246809:T1:planted__r1", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:4404428:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:6246809:T1:planted__r2", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:4404428:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:clean__r0", "status": "ok", "cost": 2.3226e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:4404428:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:clean__r1", "status": "ok", "cost": 2.3226e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:4404428:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:clean__r2", "status": "ok", "cost": 2.3226e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:4404428:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:planted__r1", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:4404428:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:planted__r0", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:7329456:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:9414339:T1:planted__r2", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:39"}
+{"job": "cold:7329456:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:39"}
+{"job": "cold:4404428:T1:clean__r0", "status": "ok", "cost": 2.0958e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:7329456:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:4404428:T1:clean__r1", "status": "ok", "cost": 2.0958e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:7329456:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:4404428:T1:clean__r2", "status": "ok", "cost": 2.0958e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:7329456:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:4404428:T1:planted__r0", "status": "ok", "cost": 2.1e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:7329456:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:4404428:T1:planted__r2", "status": "ok", "cost": 2.1e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:2785783:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:7329456:T1:clean__r0", "status": "ok", "cost": 2.0118e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:2785783:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:4404428:T1:planted__r1", "status": "ok", "cost": 2.1e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:2785783:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:7329456:T1:clean__r1", "status": "ok", "cost": 2.0118e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:2785783:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:7329456:T1:planted__r1", "status": "ok", "cost": 2.016e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:2785783:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:7329456:T1:clean__r2", "status": "ok", "cost": 2.0118e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:2785783:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:7329456:T1:planted__r2", "status": "ok", "cost": 2.016e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:3031159:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:7329456:T1:planted__r0", "status": "ok", "cost": 2.016e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:3031159:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:2785783:T1:clean__r0", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:3031159:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:2785783:T1:clean__r1", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:3031159:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:2785783:T1:clean__r2", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:3031159:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:2785783:T1:planted__r0", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:40"}
+{"job": "cold:3031159:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:40"}
+{"job": "cold:3031159:T1:clean__r0", "status": "ok", "cost": 2.4612e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:2785783:T1:planted__r2", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:3031159:T1:clean__r1", "status": "ok", "cost": 2.4612e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:3031159:T1:planted__r0", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:3031159:T1:clean__r2", "status": "ok", "cost": 2.4612e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:3031159:T1:planted__r1", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:3031159:T1:planted__r2", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4389266:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:clean__r1", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4389266:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:clean__r0", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4389266:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:clean__r2", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4389266:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:planted__r0", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4389266:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:planted__r1", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4389266:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:2785783:T1:planted__r1", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4433948:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:4742061:T1:planted__r2", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4433948:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:4389266:T1:clean__r0", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4433948:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:4389266:T1:clean__r1", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:41"}
+{"job": "cold:4433948:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:41"}
+{"job": "cold:4389266:T1:clean__r2", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:4433948:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4389266:T1:planted__r0", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:4433948:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4389266:T1:planted__r1", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4389266:T1:planted__r2", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4433948:T1:clean__r0", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4433948:T1:clean__r1", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4433948:T1:clean__r2", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4433948:T1:planted__r0", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4433948:T1:planted__r1", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:3200967:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4433948:T1:planted__r2", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:3200967:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:clean__r0", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:3200967:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:clean__r1", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:3200967:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:clean__r2", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:3200967:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:planted__r0", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:3200967:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:planted__r1", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:4521325:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:4787102:T1:planted__r2", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:4521325:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:3200967:T1:clean__r0", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:4521325:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:3200967:T1:clean__r1", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:220565:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:3200967:T1:clean__r2", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:42"}
+{"job": "cold:220565:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:42"}
+{"job": "cold:3200967:T1:planted__r0", "status": "ok", "cost": 2.4486e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:220565:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:3200967:T1:planted__r2", "status": "ok", "cost": 2.4486e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:220565:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:4521325:T1:clean__r0", "status": "ok", "cost": 2.2974e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:220565:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:4521325:T1:clean__r1", "status": "ok", "cost": 2.2974e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:220565:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:4521325:T1:clean__r2", "status": "ok", "cost": 2.2974e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:2798589:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:220565:T1:clean__r1", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:2798589:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:220565:T1:clean__r2", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:2798589:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:220565:T1:planted__r0", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:2798589:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:220565:T1:planted__r1", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:2798589:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:220565:T1:clean__r0", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:2798589:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:3200967:T1:planted__r1", "status": "ok", "cost": 2.4486e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:4551754:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:220565:T1:planted__r2", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:4551754:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:2798589:T1:clean__r0", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:4551754:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:2798589:T1:clean__r1", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:4551754:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:2798589:T1:clean__r2", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:43"}
+{"job": "cold:4551754:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:43"}
+{"job": "cold:2798589:T1:planted__r0", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:4551754:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:2798589:T1:planted__r1", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:2697160:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:2798589:T1:planted__r2", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:2697160:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:4551754:T1:clean__r0", "status": "ok", "cost": 2.4066e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:2697160:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:4551754:T1:clean__r1", "status": "ok", "cost": 2.4066e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:2697160:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:4551754:T1:planted__r0", "status": "ok", "cost": 2.4024e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:2697160:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:4551754:T1:planted__r1", "status": "ok", "cost": 2.4024e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:2697160:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:4551754:T1:planted__r2", "status": "ok", "cost": 2.4024e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:9414299:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:2697160:T1:clean__r1", "status": "ok", "cost": 2.0412e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:9414299:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:2697160:T1:clean__r0", "status": "ok", "cost": 2.0412e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:9414299:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:2697160:T1:clean__r2", "status": "ok", "cost": 2.0412e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:9414299:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:2697160:T1:planted__r0", "status": "ok", "cost": 2.037e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:9414299:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:2697160:T1:planted__r1", "status": "ok", "cost": 2.037e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:9414299:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:4551754:T1:clean__r2", "status": "ok", "cost": 2.4066e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:44"}
+{"job": "cold:3037007:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:44"}
+{"job": "cold:9414299:T1:clean__r0", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:3037007:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:9414299:T1:clean__r1", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:3037007:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:9414299:T1:clean__r2", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:9414299:T1:planted__r0", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:9414299:T1:planted__r1", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:9414299:T1:planted__r2", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:3037007:T1:clean__r0", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:2697160:T1:planted__r2", "status": "ok", "cost": 2.037e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:3037007:T1:clean__r1", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:6246056:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:3037007:T1:clean__r2", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:6246056:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:clean__r1", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:6246056:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:clean__r0", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:6246056:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:clean__r2", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:6246056:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:planted__r0", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:6246056:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:planted__r1", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:2977830:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:4480399:T1:planted__r2", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:45"}
+{"job": "cold:2977830:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:45"}
+{"job": "cold:6246056:T1:clean__r0", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:2977830:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:6246056:T1:clean__r1", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:2977830:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:6246056:T1:planted__r0", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:2977830:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:6246056:T1:clean__r2", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:2977830:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:6246056:T1:planted__r1", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:6246056:T1:planted__r2", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2977830:T1:clean__r0", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2977830:T1:clean__r1", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2977830:T1:clean__r2", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2977830:T1:planted__r2", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2977830:T1:planted__r1", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:3014694:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2977830:T1:planted__r0", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:3014694:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:clean__r0", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:3014694:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:clean__r1", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:3014694:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:clean__r2", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:3014694:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:planted__r0", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:3014694:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:planted__r1", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:46"}
+{"job": "cold:4496080:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:46"}
+{"job": "cold:2982813:T1:planted__r2", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:4496080:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:3014694:T1:clean__r0", "status": "ok", "cost": 2.1966e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:4496080:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:3014694:T1:clean__r2", "status": "ok", "cost": 2.1966e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:4496080:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:3014694:T1:clean__r1", "status": "ok", "cost": 2.1966e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:4496080:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:3014694:T1:planted__r0", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:4496080:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:3014694:T1:planted__r1", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:2994543:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:3014694:T1:planted__r2", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:2994543:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:4496080:T1:clean__r0", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:2994543:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:4496080:T1:clean__r1", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:2994543:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:4496080:T1:clean__r2", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:2994543:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:4496080:T1:planted__r0", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:2994543:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:4496080:T1:planted__r1", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:3037669:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:4496080:T1:planted__r2", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:3037669:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:2994543:T1:clean__r0", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:3037669:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:2994543:T1:clean__r1", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:3037669:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:2994543:T1:clean__r2", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:47"}
+{"job": "cold:3037669:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:47"}
+{"job": "cold:2994543:T1:planted__r0", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:3037669:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3037669:T1:clean__r1", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:2994543:T1:planted__r1", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3037669:T1:clean__r0", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3037669:T1:clean__r2", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3037669:T1:planted__r0", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3037669:T1:planted__r1", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3037669:T1:planted__r2", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:4844393:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:clean__r1", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:4844393:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:clean__r0", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:4844393:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:clean__r2", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:4844393:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:planted__r0", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:4844393:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:2994543:T1:planted__r2", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:4844393:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:planted__r1", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:4541037:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:3176782:T1:planted__r2", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:48"}
+{"job": "cold:4541037:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:48"}
+{"job": "cold:4844393:T1:clean__r0", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:4541037:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:4844393:T1:clean__r1", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:4541037:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:4844393:T1:clean__r2", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:4541037:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:4844393:T1:planted__r0", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:4541037:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:4844393:T1:planted__r1", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:3028446:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:4844393:T1:planted__r2", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:3028446:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:4541037:T1:clean__r0", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:3028446:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:4541037:T1:clean__r1", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:3028446:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:4541037:T1:planted__r0", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:3028446:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:3028446:T1:clean__r1", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:3028446:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:4541037:T1:clean__r2", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:4506068:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:4541037:T1:planted__r1", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:4506068:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:3028446:T1:clean__r2", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:4506068:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:3028446:T1:planted__r0", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:4506068:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:4541037:T1:planted__r2", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:4506068:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:3028446:T1:clean__r0", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:49"}
+{"job": "cold:4506068:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:49"}
+{"job": "cold:3028446:T1:planted__r1", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:3028446:T1:planted__r2", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:4506068:T1:clean__r0", "status": "ok", "cost": 2.205e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:4506068:T1:clean__r1", "status": "ok", "cost": 2.205e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:4506068:T1:planted__r0", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:4506068:T1:planted__r1", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:4506068:T1:planted__r2", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:9383286:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:clean__r0", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:9383286:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:clean__r1", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:9383286:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:clean__r2", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:9383286:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:planted__r2", "status": "ok", "cost": 2.3772e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:9383286:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:planted__r0", "status": "ok", "cost": 2.3772e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:9383286:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:3000026:T1:planted__r1", "status": "ok", "cost": 2.3772e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:4747996:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:9383286:T1:clean__r0", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:4747996:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:4506068:T1:clean__r2", "status": "ok", "cost": 2.205e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:50"}
+{"job": "cold:4747996:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:50"}
+{"job": "cold:9383286:T1:clean__r1", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:4747996:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:9383286:T1:clean__r2", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:4747996:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:9383286:T1:planted__r0", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:4747996:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:9383286:T1:planted__r2", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:2982584:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:4747996:T1:clean__r0", "status": "ok", "cost": 2.2218e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:2982584:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:9383286:T1:planted__r1", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:2982584:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:4747996:T1:clean__r1", "status": "ok", "cost": 2.2218e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:2982584:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:4747996:T1:planted__r0", "status": "ok", "cost": 2.2176e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:2982584:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:4747996:T1:clean__r2", "status": "ok", "cost": 2.2218e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:2982584:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:4747996:T1:planted__r1", "status": "ok", "cost": 2.2176e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:7299859:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:4747996:T1:planted__r2", "status": "ok", "cost": 2.2176e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:7299859:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:2982584:T1:clean__r1", "status": "ok", "cost": 2.2638e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:7299859:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:2982584:T1:clean__r0", "status": "ok", "cost": 2.2638e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:7299859:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:2982584:T1:clean__r2", "status": "ok", "cost": 2.2638e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:7299859:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:2982584:T1:planted__r0", "status": "ok", "cost": 2.268e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:51"}
+{"job": "cold:7299859:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:51"}
+{"job": "cold:7299859:T1:clean__r0", "status": "ok", "cost": 2.0748e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:52"}
+{"job": "cold:7299859:T1:clean__r1", "status": "ok", "cost": 2.0748e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:52"}
+{"job": "cold:7299859:T1:planted__r0", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:52"}
+{"job": "cold:7299859:T1:clean__r2", "status": "ok", "cost": 2.0748e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:52"}
+{"job": "cold:7299859:T1:planted__r2", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:clean__r0", "status": "ok", "cost": 2.415e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:35:52"}
+{"job": "cold:2982584:T1:planted__r2", "status": "ok", "cost": 2.268e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:2982584:T1:planted__r1", "status": "ok", "cost": 2.268e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:clean__r1", "status": "ok", "cost": 2.415e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:clean__r2", "status": "ok", "cost": 2.415e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:planted__r0", "status": "ok", "cost": 2.4192e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:7299859:T1:planted__r1", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:planted__r1", "status": "ok", "cost": 2.4192e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}
+{"job": "cold:4769163:T1:planted__r2", "status": "ok", "cost": 2.4192e-05, "model_reported": "typesafe/jev-1.14-20261014", "t": "2026-10-15T09:35:52"}

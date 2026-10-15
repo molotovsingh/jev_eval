@@ -1,0 +1,29 @@
+{
+ "job": "cold:3047760:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "6fc9595717141491464ee33706977c7f9ef70eac30d54d741eaa371e2e1fb1c5",
+ "state_chars": 299,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe habeas court treated Irving's motion to vacate the habeas judgment and stay the action, which Dormire opposed, as a Rule 60(b) motion and refused it without specifically addressing his denial-of-access claim; Irving did seek a certificate of appealability.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.04
+   }
+  },
+  "usage": {
+   "input_tokens": 397,
+   "output_tokens": 20,
+   "cost": 1.6674e-05
+  },
+  "id": "gen-dec-1792037156-Mbax1uvsDgQA5RVUP6jq",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.477,
+ "error": null,
+ "ended_at": "2026-10-15T09:35:57+0530"
+}

@@ -1,0 +1,29 @@
+{
+ "job": "cold:4389266:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "edb4a15024ad13975aa2de52159b07ddd5dcab504be032a2889c61684f5d7cf7",
+ "state_chars": 291,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nDeclining to address defendants' remaining arguments in detail, the district court noted that Lager's complaint lacked any specific instance of fraud and failed Rule 9(b), allowed Lager's request to amend, and allowed the defendants' motion to dismiss.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.0031726823947819073
+   }
+  },
+  "usage": {
+   "input_tokens": 173,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037418-2ktp495wN47ckgvUBWwK",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.4104,
+ "error": null,
+ "ended_at": "2026-10-15T09:40:18+0530"
+}

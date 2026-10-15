@@ -1,0 +1,29 @@
+{
+ "job": "cold:3024583:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1",
+ "state_sha256": "1fc2b44b952b0b2c70a4877fbea439ceea192cad0fb43d89d7119e28b2a786d6",
+ "state_chars": 310,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nOfficer Leo's testimony matters only insofar as it bears on a particularized, objective basis for suspicion, and since all parties agree the officers could not see shoulder harnesses pulled down across the plaintiffs' bodies, its alleged falsity is not of no consequence.",
+ "response": {
+  "model": "liquid/d1-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.407333428824591
+   }
+  },
+  "usage": {
+   "input_tokens": 156,
+   "output_tokens": 0,
+   "cost": 3.12e-06
+  },
+  "id": "gen-dec-1792038358-XECodOvti4kvLnluSTxX",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5528,
+ "error": null,
+ "ended_at": "2026-10-15T09:55:58+0530"
+}

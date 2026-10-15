@@ -1,0 +1,29 @@
+{
+ "job": "cold:4433948:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v1.5",
+ "state_sha256": "679fd266235ac583c2c565401e12d1db162579c656e791cf0aa3ae6ec28163ac",
+ "state_chars": 343,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAfter finding standing, the court dismissed the Equities Strategy claims as time-barred because the Plan was fully in equities over six years before suit, concluded no plausibly alleged significant change in circumstances, and denied dismissal of the FAF Funds conflict and prohibited-transaction claims.",
+ "response": {
+  "model": "nace-ai/drex-v1.5-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.0616
+   }
+  },
+  "usage": {
+   "input_tokens": 139,
+   "output_tokens": 22,
+   "cost": 5.56e-06
+  },
+  "id": "gen-dec-1792038149-v1YD2rurivUSfvWLuTMZ",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.5323,
+ "error": null,
+ "ended_at": "2026-10-15T09:52:29+0530"
+}

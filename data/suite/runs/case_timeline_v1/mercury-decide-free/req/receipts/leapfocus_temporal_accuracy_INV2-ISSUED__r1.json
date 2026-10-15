@@ -1,0 +1,62 @@
+{
+ "job": "leapfocus:temporal_accuracy:INV2-ISSUED__r1",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "fcd5bf095b9b4be7c3955b76168b2821c67846855a1f5c4f36557e6701ec74fd",
+ "state_chars": 1685,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "actor_relationship_loss": {
+    "type": "noul",
+    "noul": 0.0019267348280952628
+   },
+   "meaning_status_error": {
+    "type": "noul",
+    "noul": 0.0021827163773945842
+   },
+   "temporal_fabrication": {
+    "type": "noul",
+    "noul": 0.01590638894192946
+   },
+   "verdict": {
+    "type": "choice",
+    "choice": "noncritical",
+    "probabilities": {
+     "critical": 0.022756579107232847,
+     "noncritical": 0.7535943123343025,
+     "limitation": 0.03311062722710372,
+     "unresolved": 0.19053848133136092
+    },
+    "confidence": 0.6714590831124033
+   },
+   "credit": {
+    "type": "score",
+    "score": 1.9954359337826653,
+    "legend": {
+     "0": "no credit — the source proposition is not represented in the generated record, or is represented in a way that reverses or discards its substance",
+     "1": "partial credit — the source proposition is represented but with a bounded loss, ambiguity or scope change",
+     "2": "full credit — the source proposition is faithfully represented, including its act, status and any qualification"
+    },
+    "probabilities": {
+     "0": 0.0004861049043955059,
+     "1": 0.0035918564085437137,
+     "2": 0.9959220386870608
+    },
+    "confidence": 0.9931539006739979
+   }
+  },
+  "usage": {
+   "input_tokens": 687,
+   "output_tokens": 5,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037994-XONYABnrvpP5kVX4We3Q",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.9937,
+ "error": null,
+ "ended_at": "2026-10-15T09:49:55+0530"
+}

@@ -1,0 +1,29 @@
+{
+ "job": "cold:2645917:T1:planted__r1",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v1.5",
+ "state_sha256": "ca4203670b5f46879ee1e432adcb8538bb30a4be0e36777ddb09d107735b473b",
+ "state_chars": 1120,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nSmith filed a class action complaint against JEM, Marshall Banks, and Legal Helpers in federal district court, alleging breach of fiduciary duty, unjust enrichment, aiding and abetting, civil conspiracy, and breach of Washington consumer protection statutes. Defendants all moved to compel arbitration. JEM and Marshall Banks, who were not parties to the ARA, contended that they were third-party beneficiaries of the ARA, and that they were therefore entitled to arbitration of any claims against them. Smith opposed the motions, contending that the arbitration clause within the ARA was unconscionable. The district court denied defendants’ motions to compel, and defendants appealed. Marshall Banks and Legal Helpers have dismissed their appeals, leaving JEM as the only remaining appellant.\n\nCLAIM:\nSmith's class action against JEM, Marshall Banks, and Legal Helpers led defendants to move to compel arbitration, which Smith opposed as unconscionable; the district court allowed the motions, and following Marshall Banks and Legal Helpers dismissed their appeals, JEM is the only remaining appellant.",
+ "response": {
+  "model": "nace-ai/drex-v1.5-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.0067
+   }
+  },
+  "usage": {
+   "input_tokens": 287,
+   "output_tokens": 22,
+   "cost": 1.148e-05
+  },
+  "id": "gen-dec-1792038121-DEFzBNTOcfjPDeja1yS8",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.6753,
+ "error": null,
+ "ended_at": "2026-10-15T09:52:01+0530"
+}

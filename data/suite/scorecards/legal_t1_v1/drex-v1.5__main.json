@@ -1,0 +1,87 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.8939,
+   "auc_unsupported": 0.9908,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 33,
+   "pairs_scored": 33,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 26,
+   "unsupported_missed": 7
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.7812,
+    0.9375
+   ],
+   "all_item_accuracy": 0.8594,
+   "auc_ci95": [
+    0.9004,
+    0.9902
+   ],
+   "auc_unsupported": 0.9521,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 31,
+   "pairs_scored": 32,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 23,
+   "unsupported_missed": 9
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "4/5",
+   "deny": "12/12",
+   "grant": "12/13",
+   "modal": "0/7",
+   "neg_insert": "9/13",
+   "neg_remove": "10/13",
+   "reverse": "2/2"
+  }
+ },
+ "mode": "main",
+ "model_id": "drex-v1.5",
+ "ops": {
+  "builds": [
+   "nace-ai/drex-v1.5-20261009"
+  ],
+  "cost_per_call_usd": 1.069e-05,
+  "cost_usd": 0.0041693,
+  "failed": 0,
+  "input_tokens_per_call": 267.3,
+  "ok": 390,
+  "p50_latency_s": 0.5314,
+  "requests": 390
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "f6fa93045890a4496955174f9417d3a356d2b18a9772b7470a91296439cc0e0d",
+ "run_manifest": {
+  "created": "2026-10-15T09:51:47+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Nace.AI Drex v1.5 9B, open weights; served on OpenRouter by DeepInfra. $0.04/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "request_model": "nace-ai/drex-v1.5",
+   "required_build": "nace-ai/drex-v1.5-20261009"
+  },
+  "pinned_build": "nace-ai/drex-v1.5-20261009"
+ },
+ "scorecard_version": 1
+}

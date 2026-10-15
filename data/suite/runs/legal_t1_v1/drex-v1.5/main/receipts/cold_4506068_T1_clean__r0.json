@@ -1,0 +1,29 @@
+{
+ "job": "cold:4506068:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v1.5",
+ "state_sha256": "c741e0e5fda353e8b67113262713daa5246a5a8e3a192c17d5d47dbaf2420a38",
+ "state_chars": 1049,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nIf Campbell means to argue that she should have been paid during her two years of voluntary leave, she has completely failed to support the notion that the DOE had any policy or practice that would allow teachers to volunteer for extended periods of paid leave. The fact that other teachers might have been paid when they were forced by the DOE to take administrative leave is beside the point. The DOE never placed Campbell on leave, nor did it do anything to prevent her from continuing to work in her job if she so chose. Campbell voluntarily applied for two consecutive years of unpaid leave, and the school simply granted her requests. Granting a teacher’s own request to take two years off of work can hardly be said to be an adverse employment action.\n\nCLAIM:\nCampbell voluntarily applied for two consecutive years of unpaid leave and the school granted her requests, which is not an adverse employment action; she additionally failed to show any DOE policy or practice allowing teachers to take extended voluntary paid leave.",
+ "response": {
+  "model": "nace-ai/drex-v1.5-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9948
+   }
+  },
+  "usage": {
+   "input_tokens": 269,
+   "output_tokens": 22,
+   "cost": 1.076e-05
+  },
+  "id": "gen-dec-1792038140-SIt7lRrxsNqsX2doSc8r",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.5089,
+ "error": null,
+ "ended_at": "2026-10-15T09:52:20+0530"
+}

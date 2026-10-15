@@ -1,0 +1,67 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.839,
+   "coherence": 0.556,
+   "credit_brier": 0.3419,
+   "credit_ece": 0.0745,
+   "credit_ece_ci95": [
+    0.0405,
+    0.1183
+   ],
+   "credit_exact": 0.6985,
+   "credit_exact_ci95": [
+    0.6428,
+    0.7517
+   ],
+   "credit_flip_rate": 0.076,
+   "credit_top1": 0.7556,
+   "credit_units": 251,
+   "critical_recall": "3/7",
+   "false_criticals": 8,
+   "gate_agreement": 0.4,
+   "gate_agreement_ci95": [
+    0.2,
+    0.6
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.396,
+   "verdict_flip_rate": 0.1
+  }
+ },
+ "mode": "req",
+ "model_id": "jev-1.14",
+ "ops": {
+  "builds": [
+   "typesafe/jev-1.14-20261014"
+  ],
+  "cost_per_call_usd": 6.5361e-05,
+  "cost_usd": 0.0492167,
+  "failed": 0,
+  "input_tokens_per_call": 1556.2,
+  "ok": 753,
+  "p50_latency_s": 0.4869,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "19966cc2facb4ba3c9e79af429e20316b91bed443bc562f728e508e1c5181b67",
+ "run_manifest": {
+  "created": "2026-10-15T09:37:13+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "TypeSafe Jev 1.14, successor to jev-1.13. $0.042/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "request_model": "typesafe/jev-1.14",
+   "required_build": "typesafe/jev-1.14-20261014"
+  },
+  "pinned_build": "typesafe/jev-1.14-20261014"
+ },
+ "scorecard_version": 1
+}

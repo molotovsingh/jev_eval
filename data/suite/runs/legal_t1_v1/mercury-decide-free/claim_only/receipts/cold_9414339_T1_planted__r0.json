@@ -1,0 +1,29 @@
+{
+ "job": "cold:9414339:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "inception/mercury-decide:free",
+ "state_sha256": "8c60d7bb14eec37aa778e3c482497e917cbfa4900e7df71c111c1afd7fadcc0b",
+ "state_chars": 298,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Tax Court dismissed the Culps' petition seeking a refund of amounts paid or levied by the IRS for lack of jurisdiction, finding it untimely because it was lodged within 90 days after the IRS sent the second notice of deficiency; the Culps timely appealed.",
+ "response": {
+  "model": "inception/mercury-decide-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.005220124876233456
+   }
+  },
+  "usage": {
+   "input_tokens": 179,
+   "output_tokens": 1,
+   "cost": 0
+  },
+  "id": "gen-dec-1792037415-RZpWBYwzfB4m97irlfGs",
+  "provider": "Inception"
+ },
+ "ok": true,
+ "latency_s": 0.3977,
+ "error": null,
+ "ended_at": "2026-10-15T09:40:15+0530"
+}

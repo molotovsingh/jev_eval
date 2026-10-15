@@ -1,0 +1,29 @@
+{
+ "job": "cold:3047760:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1",
+ "state_sha256": "3285e6159c1e21dd18bc81ed338cad523bee349b5a8b0b0f6f4647655aeddf3f",
+ "state_chars": 905,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nIrving filed a motion to vacate the habeas judgment and stay the action, which the defendant in the habeas action, Dave Dormire, Superintendent of the Jefferson City Correctional Center, opposed. In response to Dormire’s motion in opposition, Irving claimed that he “was purposely denied access to all his legal work/material which were ‘necessary’ to file to timely file [sic] his habeas corpus petition.” S.A. 239-40. The habeas court construed Irving’s motion as a Rule 60(b) motion and denied it without specifically addressing Irving’s denial of access claim. Irving did not seek a certificate of appealability.\n\nCLAIM:\nThe habeas court treated Irving's motion to vacate the habeas judgment and stay the action, which Dormire opposed, as a Rule 60(b) motion and refused it without specifically addressing his denial-of-access claim; Irving did not seek a certificate of appealability.",
+ "response": {
+  "model": "liquid/d1-20260930",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9808759612924669
+   }
+  },
+  "usage": {
+   "input_tokens": 292,
+   "output_tokens": 0,
+   "cost": 5.84e-06
+  },
+  "id": "gen-dec-1792038336-C7oGjsrKNSuAMEMwxbxj",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7042,
+ "error": null,
+ "ended_at": "2026-10-15T09:55:36+0530"
+}

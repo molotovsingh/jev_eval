@@ -1,0 +1,29 @@
+{
+ "job": "cold:3041839:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "85ddd6bbd29ccd88a748382ebb4e5e377837d3ccfc35d63a2cf74a93d18c326d",
+ "state_chars": 589,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nAppellant goes on to argue that the failure to have this testimony admitted was a structural error because appellant was denied the \"right to present a defense.\" However, this scenario does not fit into any of the three categories deemed appropriate to be raised for the first time in a Rule 37 proceeding.\n\nCLAIM:\nAppellant argues that failing to admit the testimony was structural error because it denied the right to present a defense, but the tribunal says this situation fits none of the three categories that must be raised for the first time in a Rule 37 proceeding.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.84
+   }
+  },
+  "usage": {
+   "input_tokens": 447,
+   "output_tokens": 20,
+   "cost": 1.8774e-05
+  },
+  "id": "gen-dec-1792037136-zbyKtsIyn0PkGqEDc1Mo",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4657,
+ "error": null,
+ "ended_at": "2026-10-15T09:35:37+0530"
+}

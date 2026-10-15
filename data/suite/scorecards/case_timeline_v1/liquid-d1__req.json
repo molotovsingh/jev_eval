@@ -1,0 +1,67 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.442,
+   "coherence": 0.584,
+   "credit_brier": 0.236,
+   "credit_ece": 0.1201,
+   "credit_ece_ci95": [
+    0.0883,
+    0.155
+   ],
+   "credit_exact": 0.7995,
+   "credit_exact_ci95": [
+    0.7503,
+    0.8473
+   ],
+   "credit_flip_rate": 0.048,
+   "credit_top1": 0.8499,
+   "credit_units": 251,
+   "critical_recall": "0/7",
+   "false_criticals": 1,
+   "gate_agreement": 0.55,
+   "gate_agreement_ci95": [
+    0.35,
+    0.75
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.053,
+   "verdict_flip_rate": 0.076
+  }
+ },
+ "mode": "req",
+ "model_id": "liquid-d1",
+ "ops": {
+  "builds": [
+   "liquid/d1-20260930"
+  ],
+  "cost_per_call_usd": 7.0939e-05,
+  "cost_usd": 0.0534173,
+  "failed": 0,
+  "input_tokens_per_call": 3547.0,
+  "ok": 753,
+  "p50_latency_s": 0.6296,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "c6f2936b52977ad2cdbcdefb9459e71db5e32c4f727f1331a01d960a833c4031",
+ "run_manifest": {
+  "created": "2026-10-15T09:57:28+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Liquid AI d1. $0.02/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "request_model": "liquid/d1",
+   "required_build": "liquid/d1-20260930"
+  },
+  "pinned_build": "liquid/d1-20260930"
+ },
+ "scorecard_version": 1
+}

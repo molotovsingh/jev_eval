@@ -1,0 +1,87 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.9091,
+   "auc_unsupported": 0.9927,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 33,
+   "pairs_scored": 33,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 27,
+   "unsupported_missed": 6
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.8125,
+    0.9531
+   ],
+   "all_item_accuracy": 0.8906,
+   "auc_ci95": [
+    0.9609,
+    1.0
+   ],
+   "auc_unsupported": 0.9844,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 32,
+   "pairs_scored": 32,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 25,
+   "unsupported_missed": 7
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "4/5",
+   "deny": "11/12",
+   "grant": "13/13",
+   "modal": "0/7",
+   "neg_insert": "11/13",
+   "neg_remove": "11/13",
+   "reverse": "2/2"
+  }
+ },
+ "mode": "main",
+ "model_id": "liquid-d1",
+ "ops": {
+  "builds": [
+   "liquid/d1-20260930"
+  ],
+  "cost_per_call_usd": 5.654e-06,
+  "cost_usd": 0.0022049,
+  "failed": 0,
+  "input_tokens_per_call": 282.7,
+  "ok": 390,
+  "p50_latency_s": 0.5741,
+  "requests": 390
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "b999c3f4b6f64741a8b0e167c86f3fc8ba69c5813e29ce7077539a3662849320",
+ "run_manifest": {
+  "created": "2026-10-15T09:55:22+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Liquid AI d1. $0.02/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "request_model": "liquid/d1",
+   "required_build": "liquid/d1-20260930"
+  },
+  "pinned_build": "liquid/d1-20260930"
+ },
+ "scorecard_version": 1
+}
