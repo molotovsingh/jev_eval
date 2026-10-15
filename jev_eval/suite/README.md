@@ -9,6 +9,7 @@ python3 -m jev_eval.suite run --fixture legal_t1_v1 --model MODEL --mode main --
 python3 -m jev_eval.suite run --fixture legal_t1_v1 --model MODEL --mode main            # full, then scores
 python3 -m jev_eval.suite compare --fixture legal_t1_v1 --mode main
 python3 -m jev_eval.suite paired  --fixture legal_t1_v1 --mode main --a MODEL_A --b MODEL_B   # is A really better?
+python3 -m jev_eval.suite leaderboard   # rewrite data/suite/LEADERBOARD.md (score does this too)
 python3 -m jev_eval.suite verify                                 # fixtures, manifests, every scorecard byte-for-byte
 python3 -m unittest tests.test_suite                             # suite contracts (~1 min)
 ```

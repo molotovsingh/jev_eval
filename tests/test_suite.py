@@ -16,7 +16,7 @@ import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from jev_eval.suite import adapters, fixtures, local_server, runner, scoring
+from jev_eval.suite import adapters, fixtures, leaderboard, local_server, runner, scoring
 
 LEGAL_Q = {"supported": {"type": "noul", "instructions": "Is the claim supported?"}}
 
@@ -165,6 +165,18 @@ class EceRegression(unittest.TestCase):
         # 0.7999999999999999 is how sum/len represents a mean of exactly 0.8; it must share 0.8's bin. With two items
         # in one bin ECE is |0.8 - 0.5| = 0.3; split across two bins (the old bug) it would be 0.5.
         self.assertAlmostEqual(scoring._ece([0.7999999999999999, 0.8], [0.0, 1.0]), 0.3)
+
+
+class GateRule(unittest.TestCase):
+    def test_frozen_gate_rule_cases(self):
+        # The DECIDER-ARM-CONTRACT rule, case by case. A Drex-shaped row (3/7, agreement above Jev's) must qualify:
+        # a batch note once missed exactly that case.
+        rule = leaderboard.gate_rule
+        self.assertTrue(rule(0.80, [0.70, 0.90], 0, 0.50).startswith("candidate"))   # interval clears 0.65
+        self.assertEqual(rule(0.75, [0.55, 0.90], 2, 0.50), "no")                    # Decider: 2/7 only equals Jev
+        self.assertTrue(rule(0.60, [0.40, 0.80], 3, 0.50).startswith("candidate"))   # Drex: 3/7, no agreement loss
+        self.assertEqual(rule(0.40, [0.20, 0.60], 3, 0.50), "no")                    # Jev 1.14: 3/7, agreement loss
+        self.assertEqual(rule(0.65, [0.45, 0.85], 3, None), "no")                    # no reference run: cannot claim
 
 
 class PublishedNumbers(unittest.TestCase):

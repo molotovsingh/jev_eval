@@ -28,3 +28,21 @@ Observed only, mechanism untested: Mercury is near-best on single-question legal
 five-question gate; provider-reported token counts differ widely for identical states (Mercury 724/call, Drex 1,201,
 LiquidAI 3,547, Decider 3,848 on gate req), so truncation or counting differences cannot be ruled out from usage alone.
 Distinguishing evidence: a state-length ablation, or the providers' documented context handling.
+
+---
+
+## Correction 2026-10-15 (same day): Drex v1.5 meets the gate rule
+
+The line above, "none of the four qualifies", is **wrong**. It was written without applying the rule's second clause.
+Drex v1.5 with requirement text catches **3/7** criticals (above Jev's 2/7) at gate agreement **0.60**, no lower than
+Jev 1.13's 0.50 on the same mode: a gate **candidate** under the frozen rule, the first model to meet it. The other three
+remain no (Jev 1.14: 3/7 but agreement 0.40 < 0.50; Mercury and LiquidAI: 0/7). The rule is now applied in code by
+`jev_eval/suite/leaderboard.py::gate_rule` and shown in `data/suite/LEADERBOARD.md`.
+
+What the candidacy does and does not rest on:
+- Margin is one unit. All three catches are `relationship_qualifier_preservation` E01–E03; every model's catches so far
+  come from that one family.
+- Paired Drex − Jev 1.13 (req): gate agreement +0.10 [−0.20, 0.40], no demonstrated difference; credit exact
+  +0.068 [0.008, 0.129], Drex better. "No loss of agreement" holds as a point estimate, which is how the rule is written.
+- Drex is still below the always-noncritical baseline on agreement (0.60 vs 0.65) and below always-full on credit
+  (0.713 vs 0.920). Candidate is not qualified; more labelled criticals, from more than one family, would test it.

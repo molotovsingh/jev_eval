@@ -6,7 +6,7 @@ import argparse
 import json
 import sys
 
-from jev_eval.suite import adapters, fixtures, legacy, runner, scoring
+from jev_eval.suite import adapters, fixtures, leaderboard, legacy, runner, scoring
 
 
 def _runs():
@@ -44,6 +44,11 @@ def cmd_score(a):
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(scoring.dumps(card), encoding="utf-8")
             print(f"wrote {p.relative_to(runner.DATA.parent)}")
+    cmd_leaderboard(None)
+
+
+def cmd_leaderboard(_):
+    print(f"wrote {leaderboard.write().relative_to(runner.DATA.parent)}")
 
 
 def cmd_compare(a):
@@ -98,6 +103,9 @@ def cmd_verify(_):
         same = p.read_text(encoding="utf-8") == fresh
         problems += not same
         print(f"{'ok  ' if same else 'FAIL'} scorecard {fx}/{m}/{mode}")
+    current = leaderboard.is_current()
+    problems += not current
+    print(f"{'ok  ' if current else 'FAIL'} leaderboard {leaderboard.PATH.name}" + ("" if current else " is stale: run `leaderboard`"))
     print("verify:", "PASS" if problems == 0 else f"FAIL ({problems})")
     sys.exit(1 if problems else 0)
 
@@ -123,6 +131,7 @@ def main():
     pr = sub.add_parser("paired"); pr.set_defaults(fn=cmd_paired)
     pr.add_argument("--fixture", required=True); pr.add_argument("--mode", required=True)
     pr.add_argument("--a", required=True); pr.add_argument("--b", required=True)
+    sub.add_parser("leaderboard").set_defaults(fn=cmd_leaderboard)
     sub.add_parser("verify").set_defaults(fn=cmd_verify)
     i = sub.add_parser("import-legacy"); i.set_defaults(fn=cmd_import); i.add_argument("--overwrite", action="store_true")
     a = ap.parse_args()
