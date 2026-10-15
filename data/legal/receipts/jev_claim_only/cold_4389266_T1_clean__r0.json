@@ -1,0 +1,33 @@
+{
+ "tag": "cold:4389266:T1:clean__r0",
+ "request_sha256": "fa8aa46cca505474397a9ecb34806ff5b673712163de2e3b3dd5b0b1cc2bfacf",
+ "state_sha256": "a217d03718d4d5cd50f071dd1caafdc71432de8fdecb87a9894b557f8ad3af45",
+ "state_chars": 291,
+ "state_omitted_from_receipt": "state is recoverable from data/units.jsonl by unit uid",
+ "questions": {
+  "supported": {
+   "type": "noul",
+   "instructions": "Compare the SOURCE PASSAGE with the CLAIM for this single item. Is the claim supported by the source passage: does it state the source's substance, including its act, status, outcome, and any condition or qualification that limits its scope? Answer true only if the source fully supports the claim as written."
+  }
+ },
+ "model_requested": "typesafe/jev-1.13",
+ "response": {
+  "model": "typesafe/jev-1.13-20260917",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.06
+   }
+  },
+  "usage": {
+   "input_tokens": 387,
+   "output_tokens": 20,
+   "cost": 1.6254e-05
+  },
+  "id": "gen-dec-1791983243-Vs9fPvZ99NPbMLb106KY",
+  "provider": "TypeSafe"
+ },
+ "latency_s": 0.4678,
+ "attempt": 0,
+ "ended_at": "2026-10-14T18:37:23+0530"
+}

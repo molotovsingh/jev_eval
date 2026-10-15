@@ -1,0 +1,26 @@
+{
+ "job": "cold:4541037:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "03fbaf54f1dda4d8f0433e8b852b88f2b91d0666d070476d3ad5ac7cf3f4311f",
+ "state_chars": 863,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nPredictably, all of this led to trouble with the law. In 2010, Schonewolf was pulled over in Utah and admitted to having approximately twelve pounds of methamphetamine in the trunk of her car. Evidently, her father had given her $88,000 and requested she buy drugs in Nevada and bring them to him in Pennsylvania. Ultimately, Schonewolf pled guilty to one count of possessing methamphetamine with intent to distribute. The District Court granted a downward variance from the Sentencing Guidelines and sentenced Schonewolf to time served, followed by 60 months’ supervised release.\n\nCLAIM:\nFollowing Schonewolf pled guilty to one count of possessing methamphetamine with intent to distribute, the District Court allowed a downward variance from the Sentencing Guidelines and sentenced her to time served followed by 60 months of supervised release.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9519520137972453
+   }
+  },
+  "usage": {
+   "input_tokens": 247,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.9967,
+ "error": null,
+ "ended_at": "2026-10-15T06:34:57+0530"
+}

@@ -1,0 +1,215 @@
+{
+ "band": [
+  0.4,
+  0.6
+ ],
+ "checks": [
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "dev",
+   "scope": "T1 all",
+   "auc": 0.527,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "dev",
+   "scope": "T1 reversed_holding",
+   "auc": 0.565,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "dev",
+   "scope": "T1 misquote",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(e) T3 first-mentioned party",
+   "split": "dev",
+   "scope": "T3 (n=32)",
+   "accuracy": 0.688,
+   "verdict": "FAIL"
+  },
+  {
+   "check": "(f) negation cue",
+   "split": "dev",
+   "scope": "T1 reversed_holding",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(h) novel-word cue",
+   "split": "dev",
+   "scope": "T1 reversed_holding",
+   "auc": 0.376,
+   "verdict": "FAIL"
+  },
+  {
+   "check": "(f) negation cue",
+   "split": "dev",
+   "scope": "T1 misquote",
+   "auc": 0.325,
+   "verdict": "FAIL"
+  },
+  {
+   "check": "(h) novel-word cue",
+   "split": "dev",
+   "scope": "T1 misquote",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(f) negation cue",
+   "split": "dev",
+   "scope": "T3",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(h) novel-word cue",
+   "split": "dev",
+   "scope": "T3",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(g) length cue",
+   "split": "dev",
+   "scope": "T1",
+   "auc": 0.487,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(g) length cue",
+   "split": "dev",
+   "scope": "T3",
+   "auc": 0.502,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(i) T3 capital-role cue",
+   "split": "dev",
+   "scope": "T3",
+   "auc": 0.375,
+   "verdict": "FAIL"
+  },
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "test",
+   "scope": "T1 all",
+   "auc": 0.541,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "test",
+   "scope": "T1 reversed_holding",
+   "auc": 0.586,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "test",
+   "scope": "T1 misquote",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(e) T3 first-mentioned party",
+   "split": "test",
+   "scope": "T3 (n=30)",
+   "accuracy": 0.6,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(f) negation cue",
+   "split": "test",
+   "scope": "T1 reversed_holding",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(h) novel-word cue",
+   "split": "test",
+   "scope": "T1 reversed_holding",
+   "auc": 0.369,
+   "verdict": "FAIL"
+  },
+  {
+   "check": "(f) negation cue",
+   "split": "test",
+   "scope": "T1 misquote",
+   "auc": 0.475,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(h) novel-word cue",
+   "split": "test",
+   "scope": "T1 misquote",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(f) negation cue",
+   "split": "test",
+   "scope": "T3",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(h) novel-word cue",
+   "split": "test",
+   "scope": "T3",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(g) length cue",
+   "split": "test",
+   "scope": "T1",
+   "auc": 0.492,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(g) length cue",
+   "split": "test",
+   "scope": "T3",
+   "auc": 0.502,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(i) T3 capital-role cue",
+   "split": "test",
+   "scope": "T3",
+   "auc": 0.533,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(b) length ratio within \u00b110%",
+   "split": "all",
+   "scope": "111 pairs",
+   "share": 1.0,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(c) decoy present in both items of each decoyed pair",
+   "split": "all",
+   "scope": "pairs",
+   "share": 1.0,
+   "verdict": "PASS"
+  }
+ ],
+ "decoy_coverage_by_label": {
+  "true": 92,
+  "false": 92
+ },
+ "drops_by_reason": {
+  "no eligible plant target (or type quota full)": 6,
+  "trailing section heading 'I.' (G4 residual)": 1,
+  "writer: insufficient": 9,
+  "parties differ in grammatical number and the claim has a pronoun/'each'/agreeing verb": 9,
+  "actor/other strings absent, overlapping or not swappable": 1
+ }
+}

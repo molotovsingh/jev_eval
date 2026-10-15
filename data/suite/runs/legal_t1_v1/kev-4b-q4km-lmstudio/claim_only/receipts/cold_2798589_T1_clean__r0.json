@@ -1,0 +1,26 @@
+{
+ "job": "cold:2798589:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "b27656b9b4190d4b48ff7434f492bde4da2126f480f69cee7309c1667a48dbce",
+ "state_chars": 293,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe trial court allowed the government's motion to dismiss SunRise's petition for lack of standing, finding SunRise showed no secured interest in the seized funds and its bare claim to own Core failed given the earlier finding that Emor alone owned Core.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.6211653250440553
+   }
+  },
+  "usage": {
+   "input_tokens": 134,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.612,
+ "error": null,
+ "ended_at": "2026-10-15T06:35:55+0530"
+}

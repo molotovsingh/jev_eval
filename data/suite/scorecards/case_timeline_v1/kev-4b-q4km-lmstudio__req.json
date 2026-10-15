@@ -1,0 +1,70 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.06,
+   "coherence": 0.94,
+   "credit_brier": 0.3403,
+   "credit_ece": 0.1934,
+   "credit_ece_ci95": [
+    0.1506,
+    0.236
+   ],
+   "credit_exact": 0.4859,
+   "credit_exact_ci95": [
+    0.4257,
+    0.5462
+   ],
+   "credit_flip_rate": 0.0,
+   "credit_top1": 0.8153,
+   "credit_units": 249,
+   "critical_recall": "0/7",
+   "false_criticals": 0,
+   "gate_agreement": 0.15,
+   "gate_agreement_ci95": [
+    0.0,
+    0.3
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.0,
+   "verdict_flip_rate": 0.0
+  }
+ },
+ "mode": "req",
+ "model_id": "kev-4b-q4km-lmstudio",
+ "ops": {
+  "builds": [
+   "kev-4b"
+  ],
+  "cost_per_call_usd": 0.0,
+  "cost_usd": 0.0,
+  "failed": 6,
+  "input_tokens_per_call": 3289.2,
+  "ok": 747,
+  "p50_latency_s": 6.1739,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "c4ee5ded3f6c22e500198596ba5e25937b0b286fbc0b7020e51e435f4c45b0f1",
+ "run_manifest": {
+  "created": "2026-10-15T07:19:30+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "local_decisions_http",
+   "endpoint": "http://127.0.0.1:1234/v1/systemone",
+   "notes": "Kev-4B (jaredpalmer/kev-4b, Qwen3.5-4B-Base + LoRA + pointer head), GGUF Q4_K_M from ggml-org/Kev-4B-GGUF, served locally by LM Studio's /v1/systemone. Returned model string does not identify weights, so the GGUF file is hash-pinned. Results describe this quantisation, not the bf16 model.",
+   "request_model": "kev-4b",
+   "required_build": "kev-4b",
+   "weights_file": "~/.lmstudio/models/ggml-org/Kev-4B-GGUF/Kev-4B-Q4_K_M.gguf",
+   "weights_sha256": "33ae6b18926502b2209a1bf7d3b61a350d65938441515c686bb87d226a19eff9"
+  },
+  "pinned_build": "kev-4b"
+ },
+ "scorecard_version": 1
+}

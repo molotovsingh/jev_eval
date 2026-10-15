@@ -1,0 +1,75 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.807,
+   "coherence": 0.368,
+   "credit_brier": 0.3864,
+   "credit_ece": 0.0807,
+   "credit_ece_ci95": [
+    0.0491,
+    0.1299
+   ],
+   "credit_exact": 0.6454,
+   "credit_exact_ci95": [
+    0.587,
+    0.7025
+   ],
+   "credit_flip_rate": 0.06,
+   "credit_top1": 0.6627,
+   "credit_units": 251,
+   "critical_recall": "2/7",
+   "false_criticals": 5,
+   "gate_agreement": 0.5,
+   "gate_agreement_ci95": [
+    0.3,
+    0.7
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.175,
+   "verdict_flip_rate": 0.048
+  }
+ },
+ "mode": "req",
+ "model_id": "jev-1.13",
+ "ops": {
+  "builds": [
+   "typesafe/jev-1.13-20260917"
+  ],
+  "cost_per_call_usd": 6.5361e-05,
+  "cost_usd": 0.0492167,
+  "failed": 0,
+  "input_tokens_per_call": 1556.2,
+  "ok": 753,
+  "p50_latency_s": 0.3877,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "ab4362d4960236c07c1256827ff17e641e9d7c37ea07e0dab1f30f542b5caf6c",
+ "run_manifest": {
+  "created": "2026-10-15T06:01:59+0530",
+  "imported_from": {
+   "arm_filter": "B_req",
+   "builds_observed": [
+    "typesafe/jev-1.13-20260917"
+   ],
+   "path": "data/results.jsonl",
+   "rows": 753,
+   "sha256": "c2b701923ec85cf62b60e1fe73144198b4bcc86d5fc052f9cdf369352ab9173c"
+  },
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "TypeSafe System One decision model",
+   "request_model": "typesafe/jev-1.13",
+   "required_build": "typesafe/jev-1.13-20260917"
+  },
+  "pinned_build": "typesafe/jev-1.13-20260917"
+ },
+ "scorecard_version": 1
+}

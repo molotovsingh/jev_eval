@@ -1,0 +1,26 @@
+{
+ "job": "cold:4259856:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "289fd18613659e1e8af60a79ebc07828571a7059bea4cbfc560ead67e1293f6d",
+ "state_chars": 1028,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nOn August 14, 2015, the District Court held an ex parte telephone hearing with Didon’s counsel, after which it entered an order directing the U.S. Marshals Service to serve a copy of the order and petition on Dominguez, and to confiscate the passports and other travel documents of Dominguez, A.D., and J.D. The District Court also granted Didon’s request for a temporary restraining order and enjoined Dominguez from removing A.D. and J.D. from the Middle District of Pennsylvania pending a hearing on the merits of the petition. The District Court subsequently held hearings in the matter on September 2 and September 22, during which both parties presented testimony and other evidence.\n\nCLAIM:\nFollowing an ex parte phone hearing with Didon's counsel, the District Court ordered the Marshals to serve Dominguez and seize the travel documents of Dominguez, A.D., and J.D., and allowed Didon a TRO barring Dominguez from removing A.D. and J.D. from the Middle District of Pennsylvania pending a merits hearing.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.8932914218521322
+   }
+  },
+  "usage": {
+   "input_tokens": 296,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 1.183,
+ "error": null,
+ "ended_at": "2026-10-15T06:32:00+0530"
+}

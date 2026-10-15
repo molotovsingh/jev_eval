@@ -1,0 +1,90 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.7879,
+   "auc_unsupported": 0.9293,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 32,
+   "pairs_scored": 33,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 1,
+   "unsupported_caught": 20,
+   "unsupported_missed": 13
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.7656,
+    0.9219
+   ],
+   "all_item_accuracy": 0.8438,
+   "auc_ci95": [
+    0.8584,
+    0.9824
+   ],
+   "auc_unsupported": 0.9229,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 32,
+   "pairs_scored": 32,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 22,
+   "unsupported_missed": 10
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "4/5",
+   "deny": "9/12",
+   "grant": "11/13",
+   "modal": "0/7",
+   "neg_insert": "7/13",
+   "neg_remove": "10/13",
+   "reverse": "1/2"
+  }
+ },
+ "mode": "main",
+ "model_id": "kev-4b-q4km-lmstudio",
+ "ops": {
+  "builds": [
+   "kev-4b"
+  ],
+  "cost_per_call_usd": 0.0,
+  "cost_usd": 0.0,
+  "failed": 0,
+  "input_tokens_per_call": 267.3,
+  "ok": 390,
+  "p50_latency_s": 1.0661,
+  "requests": 390
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "d4e2ad8d99593df51028b491a24e0b6ca32bf71c2e3f678f0d039c4773ca02c1",
+ "run_manifest": {
+  "created": "2026-10-15T06:31:38+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "local_decisions_http",
+   "endpoint": "http://127.0.0.1:1234/v1/systemone",
+   "notes": "Kev-4B (jaredpalmer/kev-4b, Qwen3.5-4B-Base + LoRA + pointer head), GGUF Q4_K_M from ggml-org/Kev-4B-GGUF, served locally by LM Studio's /v1/systemone. Returned model string does not identify weights, so the GGUF file is hash-pinned. Results describe this quantisation, not the bf16 model.",
+   "request_model": "kev-4b",
+   "required_build": "kev-4b",
+   "weights_file": "~/.lmstudio/models/ggml-org/Kev-4B-GGUF/Kev-4B-Q4_K_M.gguf",
+   "weights_sha256": "33ae6b18926502b2209a1bf7d3b61a350d65938441515c686bb87d226a19eff9"
+  },
+  "pinned_build": "kev-4b"
+ },
+ "scorecard_version": 1
+}

@@ -1,0 +1,26 @@
+{
+ "job": "cold:2785783:T1:planted__r1",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "b07339f24901e0d90bae66b41a2c1ebaf86303c6536e365b2ed979ac3681fd08",
+ "state_chars": 934,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nOn August 21, 2006, Kyzar filed a pro se federal habeas petition arguing, as its third ground for relief, that the evidence admitted at trial was constitutionally insufficient to support his conviction. The district court, adopting a magistrate judge’s report and recommendation, denied Kyzar’s habeas petition in its entirety in February 2008. After issuing a certificate of appealability on Kyzar’s challenge to the trial court’s denial of his motion to sever and his sufficiency of the evidence claim, we vacated in part and remanded only on the latter issue. See Kyzar v. Ryan, 430 F. App’x 630 (9th Cir. 2011), cert. denied, 132 S. Ct. 431.\n\nCLAIM:\nThe trial court denied in full Kyzar's pro se habeas petition, which included an evidence-sufficiency claim; after refusing a certificate of appealability on severance and sufficiency, the appellate court vacated in part and remanded only on the sufficiency claim.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.2571833068756834
+   }
+  },
+  "usage": {
+   "input_tokens": 310,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.8607,
+ "error": null,
+ "ended_at": "2026-10-15T06:33:41+0530"
+}

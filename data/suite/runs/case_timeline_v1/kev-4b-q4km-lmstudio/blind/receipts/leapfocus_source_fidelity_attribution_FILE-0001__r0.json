@@ -1,0 +1,12 @@
+{
+ "job": "leapfocus:source_fidelity_attribution:FILE-0001__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "4ceb4c990a1b96798e670e3a1c2411507b0e041fe56e299571d945c914e28f7a",
+ "state_chars": 21957,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "ok": false,
+ "latency_s": 30.0835,
+ "error": "HTTP 504: {\n    \"error\": {\n        \"message\": \"kev-4b: Engine protocol systemOne request timed out after 30000ms.\",\n        \"type\": \"engine_error\",\n        \"param\": null,\n        \"code\": \"request_timeout\"\n    }\n}",
+ "ended_at": "2026-10-15T07:01:26+0530"
+}

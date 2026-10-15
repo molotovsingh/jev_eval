@@ -1,0 +1,105 @@
+{
+ "lexical_threshold_fit_on_dev": 0.2581,
+ "lexical_dev_accuracy": 0.5,
+ "majority_class_test": "supported",
+ "test": {
+  "n_items": 64,
+  "n_supported": 32,
+  "n_unsupported": 32,
+  "auc_unsupported_score": 0.99169921875,
+  "all_item_accuracy": 0.891,
+  "decided_item_accuracy": 0.891,
+  "no_decision": 0,
+  "confusion_unsupported_positive": {
+   "caught": 25,
+   "missed": 7,
+   "false_alarm": 0,
+   "correct_clear": 32
+  },
+  "flip_rate": 0.0,
+  "lexical_accuracy": 0.5,
+  "majority_accuracy": 0.5
+ },
+ "dev_for_information": {
+  "n_items": 66,
+  "n_supported": 33,
+  "n_unsupported": 33,
+  "auc_unsupported_score": 0.9935720844811754,
+  "all_item_accuracy": 0.924,
+  "decided_item_accuracy": 0.924,
+  "no_decision": 0,
+  "confusion_unsupported_positive": {
+   "caught": 28,
+   "missed": 5,
+   "false_alarm": 0,
+   "correct_clear": 33
+  },
+  "flip_rate": 0.0,
+  "lexical_accuracy": 0.5,
+  "majority_accuracy": 0.5
+ },
+ "test_by_plant_type": {
+  "misquote": {
+   "planted_caught": "10/16",
+   "clean_cleared": "16/16",
+   "auc": 0.994140625
+  },
+  "reversed_holding": {
+   "planted_caught": "15/16",
+   "clean_cleared": "16/16",
+   "auc": 1.0
+  }
+ },
+ "test_by_subtype": {
+  "affirm": "3/4 planted caught",
+  "deny": "3/3 planted caught",
+  "grant": "7/7 planted caught",
+  "modal": "0/3 planted caught",
+  "neg_insert": "5/7 planted caught",
+  "neg_remove": "5/6 planted caught",
+  "reverse": "2/2 planted caught"
+ },
+ "paired_test": [
+  {
+   "comparison": "accuracy: Jev minus majority",
+   "point": 0.3906,
+   "ci95": [
+    0.3125,
+    0.4531
+   ],
+   "one_class_redraws": 0,
+   "reading": "advantage demonstrated under this analysis"
+  },
+  {
+   "comparison": "accuracy: Jev minus lexical",
+   "point": 0.3906,
+   "ci95": [
+    0.3125,
+    0.4531
+   ],
+   "one_class_redraws": 0,
+   "reading": "advantage demonstrated under this analysis"
+  },
+  {
+   "comparison": "AUC: Jev minus lexical",
+   "point": 0.4941,
+   "ci95": [
+    0.4785,
+    0.5083
+   ],
+   "one_class_redraws": 0,
+   "reading": "advantage demonstrated under this analysis"
+  }
+ ],
+ "source_groups_test": 32,
+ "cost": {
+  "requests": 390,
+  "ok": 390,
+  "total_usd": 0.0086554,
+  "per_call_usd": 2.219e-05,
+  "p50_latency_s": 0.5045,
+  "builds": [
+   "typesafe/jev-1.13-20260917"
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "job": "cold:4496080:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "local/constant-0.5",
+ "state_sha256": "715bb381e6855d5e15002c143b82f598e26f87244bad9a35348d47e412e23682",
+ "state_chars": 956,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nIn July 2014, after her reinstatement and criminal proceedings had concluded, Miller filed a motion to reopen seeking to rescind her May 2004 removal order. She sought rescission of the order so that she could apply for asylum, which confers a broader set of rights than withholding of removal does. The immigration judge denied her motion on the ground that he lacked jurisdiction to consider it, citing § 1231(a)(5)’s command that when a prior removal order is reinstated, the order “is not subject to being reopened or reviewed.” The Board of Immigration Appeals (BIA) affirmed the immigration judge’s ruling, and Miller then filed a petition for review in our court.\n\nCLAIM:\nThe immigration judge denied Miller's 2014 motion to reopen her reinstated 2004 removal order, which she requested to rescind so she could apply for asylum, for lack of jurisdiction under § 1231(a)(5); the BIA upheld, and Miller petitioned the court for review.",
+ "response": {
+  "model": "local/constant-0.5",
+  "provider": "local",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.5
+   }
+  },
+  "usage": {
+   "input_tokens": null,
+   "cost": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.0004,
+ "error": null,
+ "ended_at": "2026-10-15T06:14:15+0530"
+}

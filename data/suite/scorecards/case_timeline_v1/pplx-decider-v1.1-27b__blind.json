@@ -1,0 +1,75 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.127,
+   "coherence": 0.873,
+   "credit_brier": 0.2234,
+   "credit_ece": 0.0342,
+   "credit_ece_ci95": [
+    0.015,
+    0.0747
+   ],
+   "credit_exact": 0.8008,
+   "credit_exact_ci95": [
+    0.749,
+    0.8486
+   ],
+   "credit_flip_rate": 0.0,
+   "credit_top1": 0.8287,
+   "credit_units": 251,
+   "critical_recall": "0/7",
+   "false_criticals": 0,
+   "gate_agreement": 0.6,
+   "gate_agreement_ci95": [
+    0.4,
+    0.8
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.0,
+   "verdict_flip_rate": 0.0
+  }
+ },
+ "mode": "blind",
+ "model_id": "pplx-decider-v1.1-27b",
+ "ops": {
+  "builds": [
+   "perplexity/pplx-decider-v1.1-27b-20261006"
+  ],
+  "cost_per_call_usd": 7.3719e-05,
+  "cost_usd": 0.0555101,
+  "failed": 0,
+  "input_tokens_per_call": 3685.9,
+  "ok": 753,
+  "p50_latency_s": 0.8708,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "fe281037eef065839abb836ef7258704a51dd48547c8b72ac66b44fc86a8f96a",
+ "run_manifest": {
+  "created": "2026-10-15T06:02:00+0530",
+  "imported_from": {
+   "arm_filter": "E_decider",
+   "builds_observed": [
+    "perplexity/pplx-decider-v1.1-27b-20261006"
+   ],
+   "path": "data/results.jsonl",
+   "rows": 753,
+   "sha256": "c2b701923ec85cf62b60e1fe73144198b4bcc86d5fc052f9cdf369352ab9173c"
+  },
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Perplexity Decider V1.1 27B (open weights on Hugging Face: perplexity-ai/pplx-decider-v1.1-27b)",
+   "request_model": "perplexity/pplx-decider-v1.1-27b",
+   "required_build": "perplexity/pplx-decider-v1.1-27b-20261006"
+  },
+  "pinned_build": "perplexity/pplx-decider-v1.1-27b-20261006"
+ },
+ "scorecard_version": 1
+}

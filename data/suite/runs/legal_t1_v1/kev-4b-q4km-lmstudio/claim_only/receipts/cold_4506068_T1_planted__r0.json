@@ -1,0 +1,26 @@
+{
+ "job": "cold:4506068:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "19f282c28f77bb2041771feb81fc567ed28aad11ab78100fb36c81126547029d",
+ "state_chars": 301,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCampbell voluntarily applied for two consecutive years of unpaid leave and the school granted her requests, which is an adverse employment action; she additionally failed to show any DOE policy or practice allowing teachers to take extended voluntary paid leave.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.48963200472984025
+   }
+  },
+  "usage": {
+   "input_tokens": 127,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.4976,
+ "error": null,
+ "ended_at": "2026-10-15T06:36:05+0530"
+}

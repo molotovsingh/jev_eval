@@ -272,11 +272,18 @@ def main():
             "verdict_flip_rate": round(flips / n, 3) if n else None,
             "credit_level_flip_rate": round(credit_flips / n, 3) if n else None,
         }
-    if {"A_blind", "B_req"} <= {r["arm"] for r in results}:
+    # Requirement effect, paired by unit: Jev (A->B) and ScaleDown (C->D). Unit-level via majority.
+    for base, req, key in (
+        ("A_blind", "B_req", "arm_sensitivity"),
+        ("C_classify1", "D_classify1_req", "arm_sensitivity_C_vs_D"),
+        ("E_decider", "F_decider_req", "arm_sensitivity_E_vs_F"),
+    ):
+        if not {base, req} <= {r["arm"] for r in results}:
+            continue
         same_v = same_c = tot = 0
         for uid in units:
-            a = by_unit_arm.get(("A_blind", uid))
-            b = by_unit_arm.get(("B_req", uid))
+            a = by_unit_arm.get((base, uid))
+            b = by_unit_arm.get((req, uid))
             if not a or not b:
                 continue
             tot += 1
@@ -285,7 +292,7 @@ def main():
                 majority(Counter(credit_level(r.get("credit_score")) for r in a))
                 == majority(Counter(credit_level(r.get("credit_score")) for r in b))
             )
-        h3["arm_sensitivity"] = {
+        h3[key] = {
             "n": tot,
             "verdict_unchanged_by_adding_requirement": round(same_v / tot, 3) if tot else None,
             "credit_unchanged_by_adding_requirement": round(same_c / tot, 3) if tot else None,

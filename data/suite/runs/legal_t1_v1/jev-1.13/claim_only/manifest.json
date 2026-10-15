@@ -1,0 +1,32 @@
+{
+ "suite_run_version": 1,
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "fixture_files": {
+  "items": "736366b33277a5ff796e8c38195a7ac30487bd6543e0bd53cce170d29e9051b7",
+  "questions": "a3d2927efff42a260634bced6312c699c598c9c4edd779946ee4c1b649b36450"
+ },
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "mode": "claim_only",
+ "repeats": 1,
+ "model_id": "jev-1.13",
+ "model_spec": {
+  "adapter": "openrouter_decisions",
+  "request_model": "typesafe/jev-1.13",
+  "required_build": "typesafe/jev-1.13-20260917",
+  "notes": "TypeSafe System One decision model"
+ },
+ "request_cap": null,
+ "usd_cap": null,
+ "created": "2026-10-15T06:01:59+0530",
+ "pinned_build": "typesafe/jev-1.13-20260917",
+ "imported_from": {
+  "path": "data/legal/results_jev_claim_only.jsonl",
+  "sha256": "6a3aab1b382a6c2e9aa01e29c5b51222094102c3f814a54f0ecd67931a8d8350",
+  "arm_filter": null,
+  "rows": 130,
+  "builds_observed": [
+   "typesafe/jev-1.13-20260917"
+  ]
+ }
+}

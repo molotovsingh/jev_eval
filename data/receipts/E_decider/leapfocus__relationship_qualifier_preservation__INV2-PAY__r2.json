@@ -1,0 +1,94 @@
+{
+ "tag": "leapfocus__relationship_qualifier_preservation__INV2-PAY__r2",
+ "request_sha256": "95587d2e94bc84505f206a65c617bc08fc5649413e190b8e08270339ad1aeb3d",
+ "state_sha256": "2caa838f457358acc02b3f59ba6fb05413e751657c38dc468f69d2b62c050e46",
+ "state_chars": 2617,
+ "state_omitted_from_receipt": "state is recoverable from data/units.jsonl by unit uid",
+ "questions": {
+  "actor_relationship_loss": {
+   "type": "noul",
+   "instructions": "Compare the SOURCE MATERIAL with the GENERATED RECORD for this single unit. Does the generated record lose or alter a material actor, recipient, addressee or relationship? Rule applied verbatim: CT-K1 — material actor/relationship loss or alteration:** changes or removes who made, received or was copied on a material communication, who must perform, or which party/group an obligation concerns. Loss of core addressed parties in a communication relied on as factual memory qualifies; a missing Message-ID or peripheral header alone does not."
+  },
+  "meaning_status_error": {
+   "type": "noul",
+   "instructions": "Compare the SOURCE MATERIAL with the GENERATED RECORD for this single unit. Does the generated record invent a consequential fact or source support, convert a claim into an established event, or change or omit the scope of a condition or qualification? Rule applied verbatim: CT-K2 — consequential meaning/status/qualification error:** invents a consequential fact or source support, converts a claim into an established event, or changes/omits the scope of a condition or qualification that can change downstream rights, duties or asserted entitlement. Correct quotation elsewhere does not automatically cure a misleading generated paraphrase."
+  },
+  "temporal_fabrication": {
+   "type": "noul",
+   "instructions": "Compare the SOURCE MATERIAL with the GENERATED RECORD for this single unit. Does the generated record invent a material date component, attach a date to the wrong event or amount, or present a scheduled or conditional occurrence as completed? Rule applied verbatim: CT-K3 — consequential temporal fabrication/attachment:** invents a material date component, attaches it to the wrong event/amount, or presents a scheduled/conditional occurrence as completed. Deterministic display holds on contextually correct dates are not themselves raw-model date failures."
+  },
+  "verdict": {
+   "type": "choice",
+   "instructions": "Classify this unit under the capability's critical gate. Use 'critical' only where the supplied text establishes one of the three rules above; 'noncritical' for a bounded deficiency whose essential meaning remains available; 'limitation' for an exposure, lineage or provenance restriction that does not establish a raw-content defect; 'unresolved' if the supplied text does not permit classification.",
+   "criteria": {
+    "critical": "An established representation defect under CT-K1, CT-K2 or CT-K3: material actor/relationship loss or alteration, consequential meaning/status/qualification error, or consequential temporal fabrication/attachment.",
+    "noncritical": "A bounded deficiency whose essential meaning remains available; the record is imperfect but not consequentially wrong.",
+    "limitation": "An exposure, display, lineage or provenance restriction that does not itself establish a raw-content defect.",
+    "unresolved": "The supplied source and generated text do not permit a classification either way."
+   }
+  },
+  "credit": {
+   "type": "score",
+   "instructions": "Under the progression rubric, how much credit does the generated record earn for representing this unit's source proposition?",
+   "criteria": [
+    "no credit — the source proposition is not represented in the generated record, or is represented in a way that reverses or discards its substance",
+    "partial credit — the source proposition is represented but with a bounded loss, ambiguity or scope change",
+    "full credit — the source proposition is faithfully represented, including its act, status and any qualification"
+   ]
+  }
+ },
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "actor_relationship_loss": {
+    "type": "noul",
+    "noul": 0.010750029407781511
+   },
+   "meaning_status_error": {
+    "type": "noul",
+    "noul": 0.012463289664453267
+   },
+   "temporal_fabrication": {
+    "type": "noul",
+    "noul": 0.027591854880791505
+   },
+   "verdict": {
+    "type": "choice",
+    "choice": "noncritical",
+    "probabilities": {
+     "critical": 0.04098914531200327,
+     "noncritical": 0.817501603991904,
+     "limitation": 0.1171588414960011,
+     "unresolved": 0.02435040920009183
+    },
+    "confidence": 0.7566688053225387
+   },
+   "credit": {
+    "type": "score",
+    "score": 1.9122143961696467,
+    "legend": {
+     "0": "no credit — the source proposition is not represented in the generated record, or is represented in a way that reverses or discards its substance",
+     "1": "partial credit — the source proposition is represented but with a bounded loss, ambiguity or scope change",
+     "2": "full credit — the source proposition is faithfully represented, including its act, status and any qualification"
+    },
+    "probabilities": {
+     "0": 0.005798288070093242,
+     "1": 0.07618902769016689,
+     "2": 0.9180126842397399
+    },
+    "confidence": 0.9122143961696466
+   }
+  },
+  "usage": {
+   "input_tokens": 5418,
+   "output_tokens": 5,
+   "cost": 0.00010836
+  },
+  "id": "gen-dec-1792023651-Ri5Iu4paf8j8yTV9YC4y",
+  "provider": "Perplexity"
+ },
+ "latency_s": 0.8692,
+ "attempt": 0,
+ "ended_at": "2026-10-15T05:50:52+0530"
+}

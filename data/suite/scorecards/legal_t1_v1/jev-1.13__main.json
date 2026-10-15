@@ -1,0 +1,95 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.9242,
+   "auc_unsupported": 0.9936,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 33,
+   "pairs_scored": 33,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 28,
+   "unsupported_missed": 5
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.8125,
+    0.9531
+   ],
+   "all_item_accuracy": 0.8906,
+   "auc_ci95": [
+    0.9751,
+    1.0
+   ],
+   "auc_unsupported": 0.9917,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 32,
+   "pairs_scored": 32,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 25,
+   "unsupported_missed": 7
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "4/5",
+   "deny": "11/12",
+   "grant": "13/13",
+   "modal": "0/7",
+   "neg_insert": "11/13",
+   "neg_remove": "12/13",
+   "reverse": "2/2"
+  }
+ },
+ "mode": "main",
+ "model_id": "jev-1.13",
+ "ops": {
+  "builds": [
+   "typesafe/jev-1.13-20260917"
+  ],
+  "cost_per_call_usd": 2.2193e-05,
+  "cost_usd": 0.0086554,
+  "failed": 0,
+  "input_tokens_per_call": 528.4,
+  "ok": 390,
+  "p50_latency_s": 0.5045,
+  "requests": 390
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "0ef92794b612a8ea1269cb86f9578e556f21b33b73e8da0fc7f05a15cbc61399",
+ "run_manifest": {
+  "created": "2026-10-15T06:01:59+0530",
+  "imported_from": {
+   "arm_filter": null,
+   "builds_observed": [
+    "typesafe/jev-1.13-20260917"
+   ],
+   "path": "data/legal/results.jsonl",
+   "rows": 390,
+   "sha256": "32d3e952332316bdaa5660dc157a9ae0408eae0eeadd9051a44326be0d85b898"
+  },
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "TypeSafe System One decision model",
+   "request_model": "typesafe/jev-1.13",
+   "required_build": "typesafe/jev-1.13-20260917"
+  },
+  "pinned_build": "typesafe/jev-1.13-20260917"
+ },
+ "scorecard_version": 1
+}

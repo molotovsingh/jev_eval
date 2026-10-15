@@ -1,0 +1,753 @@
+{
+ "method": {
+  "units_credit": 251,
+  "units_gate": 20,
+  "gate_critical_units": 7,
+  "bootstrap": {
+   "resamples": 10000,
+   "interval": "percentile",
+   "alpha": 0.05,
+   "seed": 20261014,
+   "unit_of_resampling": "case unit"
+  },
+  "credit_primary": "exact: round(credit_score) == recorded level, repeats averaged per unit",
+  "credit_secondary": "top1: argmax(credit_probabilities) == recorded level",
+  "gate_tie_rule": "modal verdict; tie -> critical iff mean P(critical) >= 0.5",
+  "not_recomputed": [
+   "AUC (no binary outcome per unit)"
+  ],
+  "caveat": "gate intervals rest on 20 units with 7 criticals; percentile bootstrap undercovers at this n"
+ },
+ "arms": {
+  "A_blind": {
+   "gate_agreement": {
+    "point": 0.45,
+    "ci": [
+     0.25,
+     0.65
+    ]
+   },
+   "gate_critical_recall": "1/7",
+   "gate_critical_precision": 0.2,
+   "credit_exact": {
+    "point": 0.637,
+    "ci": [
+     0.579,
+     0.6959
+    ]
+   },
+   "credit_top1": {
+    "point": 0.665,
+    "ci": [
+     0.6069,
+     0.7224
+    ]
+   },
+   "credit_brier_lower_better": {
+    "point": 0.4694,
+    "ci": [
+     0.4162,
+     0.5241
+    ]
+   },
+   "credit_ece_lower_better": {
+    "point": 0.0263,
+    "ci": [
+     0.0125,
+     0.0883
+    ]
+   },
+   "coherence": {
+    "point": 0.332,
+    "ci": [
+     0.2776,
+     0.3878
+    ]
+   },
+   "verdict_flip_rate": 0.088,
+   "credit_flip_rate": 0.048
+  },
+  "B_req": {
+   "gate_agreement": {
+    "point": 0.5,
+    "ci": [
+     0.3,
+     0.7
+    ]
+   },
+   "gate_critical_recall": "2/7",
+   "gate_critical_precision": 0.286,
+   "credit_exact": {
+    "point": 0.645,
+    "ci": [
+     0.587,
+     0.7025
+    ]
+   },
+   "credit_top1": {
+    "point": 0.663,
+    "ci": [
+     0.6056,
+     0.7185
+    ]
+   },
+   "credit_brier_lower_better": {
+    "point": 0.3864,
+    "ci": [
+     0.3344,
+     0.4411
+    ]
+   },
+   "credit_ece_lower_better": {
+    "point": 0.0776,
+    "ci": [
+     0.0478,
+     0.1269
+    ]
+   },
+   "coherence": {
+    "point": 0.368,
+    "ci": [
+     0.3121,
+     0.425
+    ]
+   },
+   "verdict_flip_rate": 0.048,
+   "credit_flip_rate": 0.06
+  },
+  "C_classify1": {
+   "gate_agreement": {
+    "point": 0.35,
+    "ci": [
+     0.15,
+     0.55
+    ]
+   },
+   "gate_critical_recall": "1/7",
+   "gate_critical_precision": 0.125,
+   "credit_exact": {
+    "point": 0.603,
+    "ci": [
+     0.5432,
+     0.664
+    ]
+   },
+   "credit_top1": {
+    "point": 0.79,
+    "ci": [
+     0.741,
+     0.838
+    ]
+   },
+   "credit_brier_lower_better": {
+    "point": 0.3287,
+    "ci": [
+     0.2844,
+     0.375
+    ]
+   },
+   "credit_ece_lower_better": {
+    "point": 0.1168,
+    "ci": [
+     0.0844,
+     0.1628
+    ]
+   },
+   "coherence": {
+    "point": 0.608,
+    "ci": [
+     0.5511,
+     0.6653
+    ]
+   },
+   "verdict_flip_rate": 0.028,
+   "credit_flip_rate": 0.008
+  },
+  "D_classify1_req": {
+   "gate_agreement": {
+    "point": 0.4,
+    "ci": [
+     0.2,
+     0.6
+    ]
+   },
+   "gate_critical_recall": "2/7",
+   "gate_critical_precision": 0.25,
+   "credit_exact": {
+    "point": 0.683,
+    "ci": [
+     0.6255,
+     0.7397
+    ]
+   },
+   "credit_top1": {
+    "point": 0.867,
+    "ci": [
+     0.8234,
+     0.9084
+    ]
+   },
+   "credit_brier_lower_better": {
+    "point": 0.2495,
+    "ci": [
+     0.2128,
+     0.288
+    ]
+   },
+   "credit_ece_lower_better": {
+    "point": 0.1898,
+    "ci": [
+     0.1538,
+     0.2256
+    ]
+   },
+   "coherence": {
+    "point": 0.466,
+    "ci": [
+     0.4064,
+     0.5272
+    ]
+   },
+   "verdict_flip_rate": 0.024,
+   "credit_flip_rate": 0.016
+  },
+  "E_decider": {
+   "gate_agreement": {
+    "point": 0.6,
+    "ci": [
+     0.4,
+     0.8
+    ]
+   },
+   "gate_critical_recall": "0/7",
+   "gate_critical_precision": null,
+   "credit_exact": {
+    "point": 0.801,
+    "ci": [
+     0.749,
+     0.8486
+    ]
+   },
+   "credit_top1": {
+    "point": 0.829,
+    "ci": [
+     0.7809,
+     0.8725
+    ]
+   },
+   "credit_brier_lower_better": {
+    "point": 0.2234,
+    "ci": [
+     0.1729,
+     0.2778
+    ]
+   },
+   "credit_ece_lower_better": {
+    "point": 0.0342,
+    "ci": [
+     0.015,
+     0.0747
+    ]
+   },
+   "coherence": {
+    "point": 0.873,
+    "ci": [
+     0.8287,
+     0.9124
+    ]
+   },
+   "verdict_flip_rate": 0.0,
+   "credit_flip_rate": 0.0
+  },
+  "F_decider_req": {
+   "gate_agreement": {
+    "point": 0.75,
+    "ci": [
+     0.55,
+     0.9
+    ]
+   },
+   "gate_critical_recall": "2/7",
+   "gate_critical_precision": 1.0,
+   "credit_exact": {
+    "point": 0.845,
+    "ci": [
+     0.7968,
+     0.8884
+    ]
+   },
+   "credit_top1": {
+    "point": 0.853,
+    "ci": [
+     0.8088,
+     0.8924
+    ]
+   },
+   "credit_brier_lower_better": {
+    "point": 0.2131,
+    "ci": [
+     0.1622,
+     0.2693
+    ]
+   },
+   "credit_ece_lower_better": {
+    "point": 0.0081,
+    "ci": [
+     0.0077,
+     0.0572
+    ]
+   },
+   "coherence": {
+    "point": 0.964,
+    "ci": [
+     0.9402,
+     0.9841
+    ]
+   },
+   "verdict_flip_rate": 0.0,
+   "credit_flip_rate": 0.0
+  }
+ },
+ "paired": [
+  {
+   "metric": "credit_exact",
+   "pair": "A_blind minus B_req",
+   "higher_better": true,
+   "mean_diff": -0.008,
+   "ci": [
+    -0.0637,
+    0.0505
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_top1",
+   "pair": "A_blind minus B_req",
+   "higher_better": true,
+   "mean_diff": 0.0027,
+   "ci": [
+    -0.0544,
+    0.0611
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_brier",
+   "pair": "A_blind minus B_req",
+   "lower_better": true,
+   "mean_diff": 0.0829,
+   "ci": [
+    0.0343,
+    0.1305
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "coherence",
+   "pair": "A_blind minus B_req",
+   "higher_better": true,
+   "mean_diff": -0.0359,
+   "ci": [
+    -0.0903,
+    0.0186
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "gate_agreement",
+   "pair": "A_blind minus B_req",
+   "higher_better": true,
+   "mean_diff": -0.05,
+   "ci": [
+    -0.25,
+    0.15
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_exact",
+   "pair": "A_blind minus C_classify1",
+   "higher_better": true,
+   "mean_diff": 0.0345,
+   "ci": [
+    -0.0305,
+    0.1009
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_top1",
+   "pair": "A_blind minus C_classify1",
+   "higher_better": true,
+   "mean_diff": -0.1248,
+   "ci": [
+    -0.1899,
+    -0.0598
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "credit_brier",
+   "pair": "A_blind minus C_classify1",
+   "lower_better": true,
+   "mean_diff": 0.1406,
+   "ci": [
+    0.0898,
+    0.1916
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "coherence",
+   "pair": "A_blind minus C_classify1",
+   "higher_better": true,
+   "mean_diff": -0.2762,
+   "ci": [
+    -0.3493,
+    -0.2032
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "gate_agreement",
+   "pair": "A_blind minus C_classify1",
+   "higher_better": true,
+   "mean_diff": 0.1,
+   "ci": [
+    -0.15,
+    0.35
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_exact",
+   "pair": "A_blind minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": -0.0452,
+   "ci": [
+    -0.1116,
+    0.0212
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_top1",
+   "pair": "A_blind minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": -0.2019,
+   "ci": [
+    -0.2643,
+    -0.1394
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "credit_brier",
+   "pair": "A_blind minus D_classify1_req",
+   "lower_better": true,
+   "mean_diff": 0.2199,
+   "ci": [
+    0.1703,
+    0.2706
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "coherence",
+   "pair": "A_blind minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": -0.1341,
+   "ci": [
+    -0.2112,
+    -0.0544
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "gate_agreement",
+   "pair": "A_blind minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": 0.05,
+   "ci": [
+    -0.15,
+    0.25
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_exact",
+   "pair": "C_classify1 minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": -0.0797,
+   "ci": [
+    -0.1381,
+    -0.0239
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "credit_top1",
+   "pair": "C_classify1 minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": -0.077,
+   "ci": [
+    -0.1262,
+    -0.0319
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "credit_brier",
+   "pair": "C_classify1 minus D_classify1_req",
+   "lower_better": true,
+   "mean_diff": 0.0792,
+   "ci": [
+    0.0484,
+    0.1118
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "coherence",
+   "pair": "C_classify1 minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": 0.1421,
+   "ci": [
+    0.0611,
+    0.2191
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "gate_agreement",
+   "pair": "C_classify1 minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": -0.05,
+   "ci": [
+    -0.3,
+    0.2
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_exact",
+   "pair": "B_req minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": -0.0372,
+   "ci": [
+    -0.0969,
+    0.0239
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_top1",
+   "pair": "B_req minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": -0.2045,
+   "ci": [
+    -0.2643,
+    -0.1474
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "credit_brier",
+   "pair": "B_req minus D_classify1_req",
+   "lower_better": true,
+   "mean_diff": 0.137,
+   "ci": [
+    0.0906,
+    0.1849
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "coherence",
+   "pair": "B_req minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": -0.0983,
+   "ci": [
+    -0.1806,
+    -0.0159
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "gate_agreement",
+   "pair": "B_req minus D_classify1_req",
+   "higher_better": true,
+   "mean_diff": 0.1,
+   "ci": [
+    -0.2,
+    0.4
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_exact",
+   "pair": "A_blind minus E_decider",
+   "higher_better": true,
+   "mean_diff": -0.1633,
+   "ci": [
+    -0.2351,
+    -0.0916
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "credit_top1",
+   "pair": "A_blind minus E_decider",
+   "higher_better": true,
+   "mean_diff": -0.1633,
+   "ci": [
+    -0.2324,
+    -0.0943
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "credit_brier",
+   "pair": "A_blind minus E_decider",
+   "lower_better": true,
+   "mean_diff": 0.246,
+   "ci": [
+    0.1838,
+    0.3084
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "coherence",
+   "pair": "A_blind minus E_decider",
+   "higher_better": true,
+   "mean_diff": -0.5405,
+   "ci": [
+    -0.6135,
+    -0.4688
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "gate_agreement",
+   "pair": "A_blind minus E_decider",
+   "higher_better": true,
+   "mean_diff": -0.15,
+   "ci": [
+    -0.4,
+    0.1
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_exact",
+   "pair": "B_req minus F_decider_req",
+   "higher_better": true,
+   "mean_diff": -0.1992,
+   "ci": [
+    -0.2563,
+    -0.1408
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "credit_top1",
+   "pair": "B_req minus F_decider_req",
+   "higher_better": true,
+   "mean_diff": -0.1899,
+   "ci": [
+    -0.247,
+    -0.1315
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "credit_brier",
+   "pair": "B_req minus F_decider_req",
+   "lower_better": true,
+   "mean_diff": 0.1733,
+   "ci": [
+    0.1188,
+    0.2252
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "coherence",
+   "pair": "B_req minus F_decider_req",
+   "higher_better": true,
+   "mean_diff": -0.5963,
+   "ci": [
+    -0.66,
+    -0.5312
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "gate_agreement",
+   "pair": "B_req minus F_decider_req",
+   "higher_better": true,
+   "mean_diff": -0.25,
+   "ci": [
+    -0.5,
+    0.0
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_exact",
+   "pair": "E_decider minus F_decider_req",
+   "higher_better": true,
+   "mean_diff": -0.0438,
+   "ci": [
+    -0.0996,
+    0.0159
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_top1",
+   "pair": "E_decider minus F_decider_req",
+   "higher_better": true,
+   "mean_diff": -0.0239,
+   "ci": [
+    -0.0757,
+    0.0319
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "credit_brier",
+   "pair": "E_decider minus F_decider_req",
+   "lower_better": true,
+   "mean_diff": 0.0103,
+   "ci": [
+    -0.0436,
+    0.0629
+   ],
+   "excludes_zero": false
+  },
+  {
+   "metric": "coherence",
+   "pair": "E_decider minus F_decider_req",
+   "higher_better": true,
+   "mean_diff": -0.0916,
+   "ci": [
+    -0.1315,
+    -0.0558
+   ],
+   "excludes_zero": true
+  },
+  {
+   "metric": "gate_agreement",
+   "pair": "E_decider minus F_decider_req",
+   "higher_better": true,
+   "mean_diff": -0.15,
+   "ci": [
+    -0.3,
+    0.0
+   ],
+   "excludes_zero": false
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "job": "cold:3024583:T1:clean__r2",
+ "attempt": 0,
+ "model_requested": "local/constant-0.5",
+ "state_sha256": "a8f0353098d63efbc4d05514826b870b8bcd1b35a65e519d899ee3774f99d2d1",
+ "state_chars": 1014,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nFirst of all, the truthfulness and accuracy of Officer Leo's testimony are relevant only to the extent that that testimony relates to the existence of a particularized and objective basis for suspecting criminal activity. See Ornelas, 517 U.S. at 696, and Conrod v. Davis, 120 F.3d 92, 97-98 (8th Cir. 1997), cert. denied, 523 U.S. 1081 (1998). Since in this case the relevant predicate fact is whether the officers were able to see shoulder harnesses pulled down and across the plaintiffs' bodies, and since all of the parties agree that in this case the officers could not see shoulder harnesses pulled down and across the plaintiffs' bodies, the alleged falsity of Officer Leo's testimony is of no consequence whatever.\n\nCLAIM:\nOfficer Leo's testimony matters only insofar as it bears on a particularized, objective basis for suspicion, and since all parties agree the officers could not see shoulder harnesses pulled down across the plaintiffs' bodies, its alleged falsity is of no consequence.",
+ "response": {
+  "model": "local/constant-0.5",
+  "provider": "local",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.5
+   }
+  },
+  "usage": {
+   "input_tokens": null,
+   "cost": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.0006,
+ "error": null,
+ "ended_at": "2026-10-15T06:14:14+0530"
+}

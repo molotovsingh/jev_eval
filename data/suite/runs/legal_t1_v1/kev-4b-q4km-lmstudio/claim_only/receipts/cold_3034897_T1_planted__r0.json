@@ -1,0 +1,26 @@
+{
+ "job": "cold:3034897:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "f78b9936620040b3bc4b9870e55f0849c8ac4b3c5c582b583bae5a96a27e8273",
+ "state_chars": 337,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe tribunal overturned because the plaintiff's race discrimination claim was separate from her retaliation claims; her EEOC complaint clearly alleged Water Works retaliated against her for her January 1987 EEOC charge, and merely mentioning the unexhausted discrimination claim did not exhaust it.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.5398150127224065
+   }
+  },
+  "usage": {
+   "input_tokens": 141,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.6075,
+ "error": null,
+ "ended_at": "2026-10-15T06:35:34+0530"
+}

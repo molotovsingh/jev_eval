@@ -1,0 +1,26 @@
+{
+ "job": "cold:4447668:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "5331ffcbd61c8221cce8cc3d90af44d1963c04a4d2eb0c1896254748e5881889",
+ "state_chars": 356,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe district court allowed the defendants summary judgment on Josephine's § 1983 claim based on qualified immunity, but allowed summary judgment on her Bane Act claim because that type of qualified immunity does not apply to Bane Act actions, effectively letting the Fourth Amendment claim go to trial under that Act.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.44731712301957105
+   }
+  },
+  "usage": {
+   "input_tokens": 145,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.6105,
+ "error": null,
+ "ended_at": "2026-10-15T06:35:31+0530"
+}

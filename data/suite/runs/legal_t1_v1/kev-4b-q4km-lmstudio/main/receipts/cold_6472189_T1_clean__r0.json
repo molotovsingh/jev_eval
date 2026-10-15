@@ -1,0 +1,26 @@
+{
+ "job": "cold:6472189:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "7944f5c16f7d0a124a56640169fe3fa3f5df8101d503990d993fe6bba1aa3d5d",
+ "state_chars": 884,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nWith the passage of the Speedy Trial Act, 18 U.S.C. §§ 3161–3174, Congress codified a defendant’s right either to be tried within seventy days of arraignment or indictment or to have all charges dismissed. But it also sought to ensure that the speedy trial was a fair one, so it excluded from the running of the so-called “speedy trial clock” certain periods of delay. Three are at issue in this appeal where Nakia Adams was not tried until nearly two years after his arraignment and now contends that his conviction must be vacated on Speedy Trial Act grounds.\n\nCLAIM:\nThe Speedy Trial Act requires trial within seventy days of arraignment or indictment or dismissal of all charges, but excludes certain delays; three exclusions are at issue in the appeal of Nakia Adams, who was tried nearly two years following arraignment and argues his conviction must be vacated.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.905765197781704
+   }
+  },
+  "usage": {
+   "input_tokens": 267,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 1.5119,
+ "error": null,
+ "ended_at": "2026-10-15T06:32:29+0530"
+}

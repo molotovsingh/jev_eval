@@ -1,0 +1,75 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.547,
+   "coherence": 0.608,
+   "credit_brier": 0.3287,
+   "credit_ece": 0.1168,
+   "credit_ece_ci95": [
+    0.0844,
+    0.1628
+   ],
+   "credit_exact": 0.6029,
+   "credit_exact_ci95": [
+    0.5432,
+    0.664
+   ],
+   "credit_flip_rate": 0.008,
+   "credit_top1": 0.7902,
+   "credit_units": 251,
+   "critical_recall": "1/7",
+   "false_criticals": 7,
+   "gate_agreement": 0.35,
+   "gate_agreement_ci95": [
+    0.15,
+    0.55
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.352,
+   "verdict_flip_rate": 0.028
+  }
+ },
+ "mode": "blind",
+ "model_id": "scaledown-classify-1",
+ "ops": {
+  "builds": [
+   "scaledown/classify-1-20260928"
+  ],
+  "cost_per_call_usd": 0.000188997,
+  "cost_usd": 0.1423148,
+  "failed": 0,
+  "input_tokens_per_call": 4724.9,
+  "ok": 753,
+  "p50_latency_s": 0.768,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "da2506cd3db980c7703d076fb4ffa950c908ad33e3219a283b1ec87ec7b8a404",
+ "run_manifest": {
+  "created": "2026-10-15T06:01:59+0530",
+  "imported_from": {
+   "arm_filter": "C_classify1",
+   "builds_observed": [
+    "scaledown/classify-1-20260928"
+   ],
+   "path": "data/results.jsonl",
+   "rows": 753,
+   "sha256": "c2b701923ec85cf62b60e1fe73144198b4bcc86d5fc052f9cdf369352ab9173c"
+  },
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "ScaleDown constrained-decoding model; request-compatible with Jev",
+   "request_model": "scaledown/classify-1",
+   "required_build": "scaledown/classify-1-20260928"
+  },
+  "pinned_build": "scaledown/classify-1-20260928"
+ },
+ "scorecard_version": 1
+}

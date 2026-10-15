@@ -1,0 +1,26 @@
+{
+ "job": "cold:4514421:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "a6b2e7268ee1284cc6af2c79fa29b0cc21f57ca2c4e51c2dad04bac3d0ebcaea",
+ "state_chars": 302,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe DOE's September 27, 2017 motion to intervene as a party-defendant was allowed on October 20; the DOE then sought to dismiss or for summary judgment on November 3, and on November 13 the Debtor objected, arguing undue delay without refuting the motion's facts.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.440466457200499
+   }
+  },
+  "usage": {
+   "input_tokens": 149,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.906,
+ "error": null,
+ "ended_at": "2026-10-15T06:35:39+0530"
+}

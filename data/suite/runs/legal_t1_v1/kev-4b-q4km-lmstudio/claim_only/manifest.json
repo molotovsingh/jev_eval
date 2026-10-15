@@ -1,0 +1,27 @@
+{
+ "suite_run_version": 1,
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "fixture_files": {
+  "items": "736366b33277a5ff796e8c38195a7ac30487bd6543e0bd53cce170d29e9051b7",
+  "questions": "a3d2927efff42a260634bced6312c699c598c9c4edd779946ee4c1b649b36450"
+ },
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "mode": "claim_only",
+ "repeats": 1,
+ "model_id": "kev-4b-q4km-lmstudio",
+ "model_spec": {
+  "adapter": "local_decisions_http",
+  "endpoint": "http://127.0.0.1:1234/v1/systemone",
+  "request_model": "kev-4b",
+  "required_build": "kev-4b",
+  "weights_file": "~/.lmstudio/models/ggml-org/Kev-4B-GGUF/Kev-4B-Q4_K_M.gguf",
+  "weights_sha256": "33ae6b18926502b2209a1bf7d3b61a350d65938441515c686bb87d226a19eff9",
+  "notes": "Kev-4B (jaredpalmer/kev-4b, Qwen3.5-4B-Base + LoRA + pointer head), GGUF Q4_K_M from ggml-org/Kev-4B-GGUF, served locally by LM Studio's /v1/systemone. Returned model string does not identify weights, so the GGUF file is hash-pinned. Results describe this quantisation, not the bf16 model."
+ },
+ "request_cap": 130,
+ "usd_cap": 1.0,
+ "created": "2026-10-15T06:35:28+0530",
+ "code_git_sha": "0580fd00939b754eea7474f73c13687fcf0d7188",
+ "pinned_build": "kev-4b"
+}

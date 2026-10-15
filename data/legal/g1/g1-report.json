@@ -1,0 +1,59 @@
+{
+ "reviewer": "openai/gpt-6.1-sol (blind: shuffled, no labels, no pairing)",
+ "items_reviewed": 146,
+ "label_agreement": "142/146 = 0.973",
+ "confusion_label_to_reviewer": {
+  "true->true": 69,
+  "false->false": 73,
+  "true->false": 4
+ },
+ "passage_not_ok_items": 8,
+ "pairs_dropped": 8,
+ "drop_reasons": {
+  "cold:3216929:T1": [
+   "clean: reviewer says false — \"Refused Davis drove\" is not a clear synonym for denying that Davis transported or accompanied Kirlin."
+  ],
+  "cold:3043156:T1": [
+   "clean: reviewer says false — \"Refused the allegations\" is not a clear synonym for denying their truth, which is what Carter did."
+  ],
+  "cold:854528:T1": [
+   "clean: reviewer says false — The petitioner's name is Grant, not Allow; names cannot be replaced by synonyms."
+  ],
+  "cold:1057413:T1": [
+   "clean: reviewer says false — \"Refused any dire financial need\" does not mean denied being motivated by financial distress."
+  ],
+  "cold:6477404:T1": [
+   "clean: passage not clean — The passage contains the embedded page number \"-5-\".",
+   "planted: passage not clean — Summary judgment was granted, not refused. The passage contains an embedded page number."
+  ],
+  "cold:4374089:T1": [
+   "clean: passage not clean — The passage contains stray numbered footnote markers.",
+   "planted: passage not clean — The ALJ denied, not allowed, the claim. The passage also contains stray footnote markers."
+  ],
+  "cold:2756331:T1": [
+   "clean: passage not clean — The passage includes a standalone guideline heading rather than only clean opinion prose.",
+   "planted: passage not clean — The rule concerns convictions ruled constitutionally invalid, not those not so ruled. The passage includes a standalone guideline heading."
+  ],
+  "cold:1037477:T1": [
+   "clean: passage not clean — The passage begins with the incomplete sentence fragment \"Shirley's termination.\"",
+   "planted: passage not clean — The added negation changes the jury finding. The passage begins with the fragment \"Shirley's termination.\""
+  ]
+ },
+ "final_pairs": 65,
+ "final_items": 130,
+ "final_by_type_split": {
+  "misquote/dev": 17,
+  "reversed_holding/dev": 16,
+  "reversed_holding/test": 16,
+  "misquote/test": 16
+ },
+ "final_by_subtype": {
+  "neg_insert": 13,
+  "grant": 13,
+  "reverse": 2,
+  "deny": 12,
+  "neg_remove": 13,
+  "modal": 7,
+  "affirm": 5
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "job": "cold:4787102:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "13533fc8980c9ebfd1be43f86347ac852168195e1b290930b781a596e9bbb1bd",
+ "state_chars": 842,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nAll Defendants moved for summary judgment and Nurse Mundine and the Franklin County Defendants asserted that Griffith’s claims against them were barred by the doctrine of qualified immunity. The district court granted summary judgment for all Defendants and dismissed the state law claims without prejudice. Griffith timely appealed the district court’s order, and the Defendants filed timely cross-appeals with respect to the district court’s adoption of a wholly objective standard for deliberate indifference.\n\nCLAIM:\nThe trial court allowed summary judgment to all Defendants, including Nurse Mundine and the Franklin County Defendants who asserted qualified immunity, and dismissed the state claims without prejudice; Griffith appealed, and Defendants cross-appealed the wholly objective deliberate indifference standard.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.931428264425459
+   }
+  },
+  "usage": {
+   "input_tokens": 211,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 1.1228,
+ "error": null,
+ "ended_at": "2026-10-15T06:33:58+0530"
+}

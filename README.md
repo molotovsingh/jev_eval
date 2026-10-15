@@ -15,6 +15,19 @@ Does TypeSafe's **Jev** (a System One / structured-decision model) reproduce pi-
 
 On 5 of the 7 recorded critical units, Jev's **rule-level** probability for the correct rule exceeded 0.5 while its **verdict** answer said `noncritical`. Its verdict agrees with its own rule answers on only 33% of calls. The verdict question is not a function of the rule questions — read the `noul`s and compose the verdict in your code.
 
+## Testing more models: the stable suite
+
+New models — OpenRouter Decisions models or local models — are run through `jev_eval/suite`: hash-locked fixtures,
+one model registry (`jev_eval/suite/models.json`), manifest-locked runs, and versioned scorecards that `verify`
+recomputes byte-for-byte. See [`jev_eval/suite/README.md`](jev_eval/suite/README.md).
+
+```sh
+python3 -m jev_eval.suite list
+python3 -m jev_eval.suite run --fixture legal_t1_v1 --model MODEL --mode main --pilot
+python3 -m jev_eval.suite compare --fixture legal_t1_v1 --mode main
+python3 -m jev_eval.suite verify && python3 -m unittest tests.test_suite
+```
+
 ## Layout
 
 ```

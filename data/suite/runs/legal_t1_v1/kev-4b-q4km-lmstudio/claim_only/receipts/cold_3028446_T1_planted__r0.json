@@ -1,0 +1,26 @@
+{
+ "job": "cold:3028446:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "42698d10b7be00a4cc97d72719052815460056736c4f63a03f4588eaa3e5fa42",
+ "state_chars": 337,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAmeritrade contends that SLUSA completely preempts Green's breach of contract claim, so the claim may stay in federal court. Whether a federal question arises from the complaint is reviewed de novo, and the party opposing remand bears the burden of establishing federal subject-matter jurisdiction.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.3160697053629605
+   }
+  },
+  "usage": {
+   "input_tokens": 140,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.6787,
+ "error": null,
+ "ended_at": "2026-10-15T06:36:05+0530"
+}

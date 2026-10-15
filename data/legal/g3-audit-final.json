@@ -1,0 +1,144 @@
+{
+ "band": [
+  0.4,
+  0.6
+ ],
+ "checks": [
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "dev",
+   "scope": "T1 all",
+   "auc": 0.499,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "dev",
+   "scope": "T1 reversed_holding",
+   "auc": 0.494,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "dev",
+   "scope": "T1 misquote",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(f) negation cue",
+   "split": "dev",
+   "scope": "T1 reversed_holding",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(h) novel-word cue",
+   "split": "dev",
+   "scope": "T1 reversed_holding",
+   "auc": 0.514,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(f) negation cue",
+   "split": "dev",
+   "scope": "T1 misquote",
+   "auc": 0.559,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(h) novel-word cue",
+   "split": "dev",
+   "scope": "T1 misquote",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(g) length cue",
+   "split": "dev",
+   "scope": "T1",
+   "auc": 0.507,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "test",
+   "scope": "T1 all",
+   "auc": 0.498,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "test",
+   "scope": "T1 reversed_holding",
+   "auc": 0.49,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(a) T1 lexical Jaccard",
+   "split": "test",
+   "scope": "T1 misquote",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(f) negation cue",
+   "split": "test",
+   "scope": "T1 reversed_holding",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(h) novel-word cue",
+   "split": "test",
+   "scope": "T1 reversed_holding",
+   "auc": 0.541,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(f) negation cue",
+   "split": "test",
+   "scope": "T1 misquote",
+   "auc": 0.531,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(h) novel-word cue",
+   "split": "test",
+   "scope": "T1 misquote",
+   "auc": 0.5,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(g) length cue",
+   "split": "test",
+   "scope": "T1",
+   "auc": 0.491,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(b) length ratio within \u00b110%",
+   "split": "all",
+   "scope": "65 pairs",
+   "share": 1.0,
+   "verdict": "PASS"
+  },
+  {
+   "check": "(c) decoy present in both items of each decoyed pair",
+   "split": "all",
+   "scope": "pairs",
+   "share": 1.0,
+   "verdict": "PASS"
+  }
+ ],
+ "decoy_coverage_by_label": {
+  "true": 57,
+  "false": 57
+ },
+ "drops_by_reason": {
+  "no eligible plant target that keeps the subtype balance": 14,
+  "trailing section heading 'I.' (G4 residual)": 1,
+  "writer: insufficient": 1,
+  "post-build: an edit hit a month name (e.g. 'May 29' -> 'Must 29')": 1
+ }
+}

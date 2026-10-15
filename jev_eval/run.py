@@ -3,6 +3,10 @@
 Arms
   A_blind   state = source + generated facts          (primary)
   B_req     state = source + generated facts + rubric requirement text
+  C_classify1      state = A_blind state, model scaledown/classify-1 (--model)
+  D_classify1_req  state = B_req state, model scaledown/classify-1 (--model)
+  E_decider        state = A_blind state, model perplexity/pplx-decider-v1.1-27b (--model)
+  F_decider_req    state = B_req state, model perplexity/pplx-decider-v1.1-27b (--model)
 
 Repeats: R independent calls per unit per arm, so run-to-run sampling noise can
 be measured instead of assumed (Jev samples in parallel and is not deterministic).
@@ -34,7 +38,7 @@ def load_units(limit: int | None = None, only_labeled: bool = False) -> list[dic
 
 
 def state_for(row: dict, arm: str) -> str:
-    if arm == "B_req":
+    if arm in ("B_req", "D_classify1_req", "F_decider_req"):
         return row["state_with_requirement"]
     return row["state"]
 

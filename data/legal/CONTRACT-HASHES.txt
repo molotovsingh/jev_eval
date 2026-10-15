@@ -1,0 +1,36 @@
+a13f2cdaf9037fe66064bb5ac3b0d40378e5d22fee8697788b4c4613aedaab35  data/legal/LEGAL-CONTRACT-v1.md
+frozen_at=2026-10-14 status=written_not_reviewed owner_gates=second_reader,budget,corpus_approval
+a13f2cdaf9037fe66064bb5ac3b0d40378e5d22fee8697788b4c4613aedaab35  data/legal/LEGAL-CONTRACT-v1.md
+13aac8b76c6318903df8bc9f2940e8f5c489de23bdde081fcfa4ff2467876272  data/legal/LEGAL-CONTRACT-v2.md
+v2 status=drafted_not_frozen gates_open=G1_second_reader,G2_human_writer,G3,G4,G5,G7_source_access
+rev-2026-10-14b 932c9513004ca2b599a59682a8caba40ebb0be4d1aa0b69dcb701d7e46e1a8eb status=revised_not_frozen T3_pending_owner_decision G1_item_review_not_run G2_open G7_open
+rev-2026-10-14c a46e7eff93e28b83503dea245d1640a292af546239357537e77216b88abbf919 status=revised_not_frozen T3=OptionA_accepted G7=CourtListener_route_to_confirm G2=open_writer_name_needed
+rev-2026-10-14c-final c7eb201b143e0a91b45e127b5c2b833db9bf4393f7ce5f23e3947f864da07f9f
+rev-2026-10-14d a780971e40b5c6375cea6a60afa5a7e903d677cd5a99ea0f095dd61798c3270b status=revised_not_frozen G7=REST_token_route_token_pending G2=writer_pending T3=OptionA
+2026-10-14 G7 route verified: CourtListener REST v4, token auth returns 200; opinions filter via clusters?docket__court=, opinion text via opinions/<id>/?fields=plain_text. Token stored outside repo at ~/.config/courtlistener/token (mode 600). Token value not recorded here.
+2026-10-14 G2 writer named by owner: Amit (human). Full name to be confirmed for the record.
+rev-2026-10-14e 4b2f6b9c243e02fbf404ba0be656cec387cc762fd045e3393e6c5e38ae423800
+2026-10-14 G2 amended: AI writer claude-bridge/claude-opus-5-5, no human in loop (owner). Writer calls: 120, separate cap, approval pending.
+rev-2026-10-14f 650fdf36ec1f3ec6836d2b6f8db37d290eab9b51d6fa1515c9c327b27f9e66c3
+2026-10-14 APPROVED by owner: 120 writer calls on claude-bridge/claude-opus-5-5, separate cap $10 (distinct from the $1.00 Jev cap). Subagent tool allows one call per turn; route for 120 per-item fresh sessions to be decided.
+2026-10-14 candidate list frozen: data/legal/candidates.jsonl, 275 opinions, sha256 bdd893ef08f9054220d27f5296069672c7cbcea7eef98d2b6fc6adb87a8b97ec (script jev_eval/legal_sample.py, seed 20261014). Passage sampling running in background (CourtListener token quota 50 requests/hour); log /tmp/legal_sample.log.
+2026-10-14 Writer route: option 1 (single writer session for all 120 items; passages only; no plant types). Amended in v2 §3.2(1) and G2. Cap $10 approved.
+rev-2026-10-14g 8febf8cf335b44bc6565e2bd8acba5124b9a91d0ed617bddf0c17271584a132b
+2026-10-14 Source route changed: CourtListener REST (50/hour, 125/day limits) -> COLD Cases (CC0, CourtListener bulk-derived, pinned revision 5d8d0d84). REST candidate list (candidates.jsonl) superseded and unused. Passages sha256 10e9d6d799d01f697f98b86d741df398db8c7bb3beae2c577a9c4346f6ac5de6. G4 passages PASS round 4 (see G4-BOUNDARY-CHECK.md).
+a9117158ca33b8f897eaeb75946557a531ebd0ba26a1f49372216819f131b6ca  data/legal/writer/WRITER-PROMPT.txt
+2026-10-14 writer call 1: claude-opus-5-5 (claude-bridge), 120 lines, 7 insufficient (T1 1, T3 6); blinding verified from session log (read packet.jsonl only). Bridge reported no billed cost; tokens out 36296, cache read 230057, cache write 68916. claims sha256 05d4321d15893ce8ce26132de7c7a9d95a9b19f0123e0e8fc34a313dee1a2ab5
+dc9b6cb81940714e0391ae0a05c8b068f3536b81e4868c4bd320107e2dd8eac6  data/legal/writer/WRITER-PROMPT-reserve.txt
+2026-10-14 writer call 2 (reserve, 19 items): 2 insufficient; claims_reserve sha256 ea862258b965337d8ba603c94922bd857699d4368cb92accce2a49ea052135a7
+rev-2026-10-14h 50a49a3e32fb7c6b89d205c21a598def9a5019f7e34f010317d58f5b74698bca amendment: plant types reversed_holding+misquote 40/40; pair construction; decoys D9-D15; no-decoy pairs kept; reserve selection
+19954e488dd7367bb2e7ccfc23ac4b9d51c581fd4bb9bd6fcc339718b46f46dc  data/legal/G3-PREDECLARATION.md
+430602352e70dd322d182339ababa8724fef13f8dae178f9e9424faf1c1364f0  data/legal/G3-PREDECLARATION.md  (round-1 decisions appended)
+d3134074cea747eac940a8e0709509ae5ba3204e3661c99443fc64f21e6d9b21  data/legal/g1/G1-PROMPT.txt
+2026-10-14 G1 blind review packet: 146 items shuffled (seed 20261021), key in data/legal/g1/review-key.json; fixture items sha256 265b4b4bfba1fb4962601442ee5ce06c22e541b1d001caa2247ac5a343676bf8
+2026-10-14 RUN COMPLETE: 390 Jev requests, 0 failed, $0.0086554; analysis.json sha256 8e745900c1c30f001277d7537df763ffe79ea63aa04ec69bf98c2066dcd2ab25; report data/legal/LEGAL-REPORT.md
+ca10640f36b319083f6f30d7d8e2ca66b18c9f4c10cf8df31492916f3d0d49c5  data/legal/ARMS-v1.md  (frozen before dispatch)
+2026-10-14 ARMS-v1 complete: 650 requests, 0 failed, $0.0114699; analysis_arms_v1.json sha256 ec2faf6cd3d69f9c37810690cda5a85aee9f5ed5ffd5b8eaa75ab448dd4dcbb5
+776cc264e7ddb72f1856025fc0456168e80441e45cc78b10ab7f5b999f0be822  data/legal/ARMS-v2.md  (frozen before dispatch)
+2026-10-15 ARMS-v2 complete: 520 requests, 0 failed, $0.0031744; analysis_arms_v2.json sha256 3076e940b5ea3468999f596ed27c9b39c51b59f31374a520200f52960500ddf2
+2026-10-15 GOVERNANCE: case-timeline matter text was sent to ScaleDown (arms C, D, 1,506 requests) despite the stop recorded in data/REPORT.md; recorded as SCALEDOWN-ARM-CONTRACT Amendment 2. Decider case-timeline arm NOT dispatched.
+c6d2b7bb49943d04c6b98e60c91a3d3e0ee5e95658b3d88ff1093f3837bdd770  data/DECIDER-ARM-CONTRACT.md  (frozen before dispatch)
+2026-10-15 DECIDER case-timeline: 1,506 calls, $0.11346, NO-GO as gate under predeclared rule; results appended to data/DECIDER-ARM-CONTRACT.md

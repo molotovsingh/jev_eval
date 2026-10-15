@@ -1,0 +1,26 @@
+{
+ "job": "cold:6472189:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "fc049b84e9b1adf3b2efacebad23f6efbc267467e3ab005cc58a0649cf047dad",
+ "state_chars": 337,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Speedy Trial Act requires trial within seventy days of arraignment or indictment or dismissal of all charges, but excludes certain delays; three exclusions are at issue in the appeal of Nakia Adams, who was tried nearly two years following arraignment and argues his conviction must be vacated.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.48059583556639024
+   }
+  },
+  "usage": {
+   "input_tokens": 141,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.6135,
+ "error": null,
+ "ended_at": "2026-10-15T06:35:35+0530"
+}

@@ -1,0 +1,33 @@
+{
+ "tag": "cold:3028446:T1:clean__r0",
+ "request_sha256": "515b7579265534a5233b48eb5b05d8b62286277d977b8e2bc1c0eb6a6cf325d7",
+ "state_sha256": "685c8cb1d909c002533af5f7fca772594b9f687da0391dd863783ee2fcafbaf8",
+ "state_chars": 338,
+ "state_omitted_from_receipt": "state is recoverable from data/units.jsonl by unit uid",
+ "questions": {
+  "supported": {
+   "type": "noul",
+   "instructions": "Compare the SOURCE PASSAGE with the CLAIM for this single item. Is the claim supported by the source passage: does it state the source's substance, including its act, status, outcome, and any condition or qualification that limits its scope? Answer true only if the source fully supports the claim as written."
+  }
+ },
+ "model_requested": "scaledown/classify-1",
+ "response": {
+  "model": "scaledown/classify-1-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.3395576496796992
+   }
+  },
+  "usage": {
+   "input_tokens": 352,
+   "output_tokens": 1,
+   "cost": 1.408e-05
+  },
+  "id": "gen-dec-1791983321-zD0ACroFYkfPQl40pGJk",
+  "provider": "ScaleDown"
+ },
+ "latency_s": 1.343,
+ "attempt": 0,
+ "ended_at": "2026-10-14T18:38:42+0530"
+}

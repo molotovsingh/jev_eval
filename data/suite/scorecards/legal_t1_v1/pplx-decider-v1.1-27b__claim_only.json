@@ -1,0 +1,95 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.5,
+   "auc_unsupported": 0.4656,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 15,
+   "pairs_scored": 33,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 33,
+   "unsupported_caught": 33,
+   "unsupported_missed": 0
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.5,
+    0.5
+   ],
+   "all_item_accuracy": 0.5,
+   "auc_ci95": [
+    0.3311,
+    0.4688
+   ],
+   "auc_unsupported": 0.4004,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 10,
+   "pairs_scored": 32,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 32,
+   "unsupported_caught": 32,
+   "unsupported_missed": 0
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "5/5",
+   "deny": "12/12",
+   "grant": "13/13",
+   "modal": "7/7",
+   "neg_insert": "13/13",
+   "neg_remove": "13/13",
+   "reverse": "2/2"
+  }
+ },
+ "mode": "claim_only",
+ "model_id": "pplx-decider-v1.1-27b",
+ "ops": {
+  "builds": [
+   "perplexity/pplx-decider-v1.1-27b-20261006"
+  ],
+  "cost_per_call_usd": 4.183e-06,
+  "cost_usd": 0.0005438,
+  "failed": 0,
+  "input_tokens_per_call": 209.1,
+  "ok": 130,
+  "p50_latency_s": 0.5568,
+  "requests": 130
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "7f24f870c83fc3ea95c42b8436b46a82f4a7d9a9928f0f7bccca05d4f4cb6ab7",
+ "run_manifest": {
+  "created": "2026-10-15T06:01:59+0530",
+  "imported_from": {
+   "arm_filter": null,
+   "builds_observed": [
+    "perplexity/pplx-decider-v1.1-27b-20261006"
+   ],
+   "path": "data/legal/results_decider_claim_only.jsonl",
+   "rows": 130,
+   "sha256": "4252b101ac8f275af312149c6af5509149729e5018b054d2ece3bb8a6586df1b"
+  },
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Perplexity Decider V1.1 27B (open weights on Hugging Face: perplexity-ai/pplx-decider-v1.1-27b)",
+   "request_model": "perplexity/pplx-decider-v1.1-27b",
+   "required_build": "perplexity/pplx-decider-v1.1-27b-20261006"
+  },
+  "pinned_build": "perplexity/pplx-decider-v1.1-27b-20261006"
+ },
+ "scorecard_version": 1
+}

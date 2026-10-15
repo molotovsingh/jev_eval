@@ -1,0 +1,95 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.8939,
+   "auc_unsupported": 0.9752,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 33,
+   "pairs_scored": 33,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 26,
+   "unsupported_missed": 7
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.75,
+    0.9062
+   ],
+   "all_item_accuracy": 0.8281,
+   "auc_ci95": [
+    0.9053,
+    0.9961
+   ],
+   "auc_unsupported": 0.9536,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 1,
+   "pairs_clean_above_planted": 32,
+   "pairs_scored": 32,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 21,
+   "unsupported_missed": 11
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "4/5",
+   "deny": "11/12",
+   "grant": "11/13",
+   "modal": "0/7",
+   "neg_insert": "9/13",
+   "neg_remove": "12/13",
+   "reverse": "0/2"
+  }
+ },
+ "mode": "main",
+ "model_id": "scaledown-classify-1",
+ "ops": {
+  "builds": [
+   "scaledown/classify-1-20260928"
+  ],
+  "cost_per_call_usd": 1.917e-05,
+  "cost_usd": 0.0074765,
+  "failed": 0,
+  "input_tokens_per_call": 479.3,
+  "ok": 390,
+  "p50_latency_s": 0.5655,
+  "requests": 390
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "0bf8896635d9d2bd0d8d8cd57b0bb9b9ead027e5eebaf35734b5840605877e52",
+ "run_manifest": {
+  "created": "2026-10-15T06:01:59+0530",
+  "imported_from": {
+   "arm_filter": null,
+   "builds_observed": [
+    "scaledown/classify-1-20260928"
+   ],
+   "path": "data/legal/results_scaledown_main.jsonl",
+   "rows": 390,
+   "sha256": "000ed7b4235b6859c02d9518f5f5c28da94c01576e6170229650964ca7534962"
+  },
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "ScaleDown constrained-decoding model; request-compatible with Jev",
+   "request_model": "scaledown/classify-1",
+   "required_build": "scaledown/classify-1-20260928"
+  },
+  "pinned_build": "scaledown/classify-1-20260928"
+ },
+ "scorecard_version": 1
+}

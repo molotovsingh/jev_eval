@@ -1,0 +1,33 @@
+You are writing reference claims for a test set built from public US federal appellate court opinions.
+
+Work only inside the current directory. Read exactly one input file: packet.jsonl. Do not open, list or search any other
+file or directory, and do not use the web. Write exactly one output file: claims.jsonl. Do not create any other file.
+
+packet.jsonl has one JSON object per line: item_id, task (T1 or T3), target_label, passage.
+
+For every line, write one claim that is fully supported by its passage and nothing else.
+
+T1 (target_label "supported"):
+- One or two sentences, 120 to 320 characters, restating the passage's substance in your own words.
+- Keep the act, who acted, the status, the outcome or disposition, and every condition or qualification that limits
+  the scope of what the passage says. Do not add anything the passage does not state. Do not add citations.
+- If the passage states a ruling or disposition (for example granted, denied, affirmed, reversed, dismissed,
+  remanded, vacated), the claim must state it.
+
+T3 (target_label "correct_actor"):
+- One sentence, 60 to 240 characters, stating who performed one act described in the passage.
+- The actor must be a litigating party (for example plaintiff, defendant, appellant, appellee, petitioner,
+  respondent, or the party's name). Name the actor and the other party, using the names or role words the passage
+  uses. Example form: "The defendants moved to dismiss the plaintiffs' claims."
+- Choose an act whose actor the passage states clearly. Never choose an act performed by a court, judge, agency
+  adjudicator or counsel.
+
+Insufficient passages: if a passage does not clearly establish what is needed (for T1, its substance; for T3, a
+litigating party performing an act against or alongside another party), do not invent a claim. Mark it insufficient.
+
+Output: one JSON object per line, in the same order as packet.jsonl, with exactly these keys:
+  {"item_id": ..., "claim": "..." or null, "actor": "..." or null, "other_party": "..." or null,
+   "insufficient": true or false, "note": "..." or null}
+actor and other_party are for T3 only (null for T1). note is a short reason, required only when insufficient is true.
+
+Write all 120 lines. When done, reply with only: the number of lines written and the number marked insufficient.

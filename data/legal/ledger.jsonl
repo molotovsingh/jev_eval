@@ -1,0 +1,780 @@
+{"tag": "cold:3037669:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:46"}
+{"tag": "cold:3037669:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:46"}
+{"tag": "cold:3037669:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:46"}
+{"tag": "cold:3037669:T1:clean__r1", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:47"}
+{"tag": "cold:3031159:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:47"}
+{"tag": "cold:3037669:T1:clean__r2", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:47"}
+{"tag": "cold:3031159:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:47"}
+{"tag": "cold:3037669:T1:clean__r0", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:47"}
+{"tag": "cold:3031159:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:47"}
+{"tag": "cold:3031159:T1:clean__r0", "status": "ok", "cost": 2.4612e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:48"}
+{"tag": "cold:857109:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:48"}
+{"tag": "cold:3031159:T1:clean__r1", "status": "ok", "cost": 2.4612e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:48"}
+{"tag": "cold:857109:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:48"}
+{"tag": "cold:3031159:T1:clean__r2", "status": "ok", "cost": 2.4612e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:48"}
+{"tag": "cold:857109:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:48"}
+{"tag": "cold:857109:T1:planted__r1", "status": "ok", "cost": 2.667e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:48"}
+{"tag": "cold:857109:T1:planted__r0", "status": "ok", "cost": 2.667e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:48"}
+{"tag": "cold:857109:T1:planted__r2", "status": "ok", "cost": 2.667e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:48"}
+{"tag": "cold:4665887:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:57"}
+{"tag": "cold:4665887:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:57"}
+{"tag": "cold:4665887:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:57"}
+{"tag": "cold:4665887:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:57"}
+{"tag": "cold:4665887:T1:clean__r2", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4665887:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4665887:T1:clean__r1", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4665887:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4665887:T1:clean__r0", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4259856:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4665887:T1:planted__r0", "status": "ok", "cost": 1.9278e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4259856:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4665887:T1:planted__r1", "status": "ok", "cost": 1.9278e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4259856:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4259856:T1:clean__r0", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4259856:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4665887:T1:planted__r2", "status": "ok", "cost": 1.9278e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4259856:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4259856:T1:clean__r1", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4259856:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:58"}
+{"tag": "cold:4259856:T1:clean__r2", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:59"}
+{"tag": "cold:7862752:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:59"}
+{"tag": "cold:4259856:T1:planted__r1", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:59"}
+{"tag": "cold:7862752:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:59"}
+{"tag": "cold:4259856:T1:planted__r0", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:59"}
+{"tag": "cold:7862752:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:59"}
+{"tag": "cold:4259856:T1:planted__r2", "status": "ok", "cost": 2.3688e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:59"}
+{"tag": "cold:7862752:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:59"}
+{"tag": "cold:7862752:T1:clean__r0", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:59"}
+{"tag": "cold:7862752:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:59"}
+{"tag": "cold:7862752:T1:clean__r1", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:59"}
+{"tag": "cold:7862752:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:59"}
+{"tag": "cold:7862752:T1:planted__r0", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:29:59"}
+{"tag": "cold:4447668:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:29:59"}
+{"tag": "cold:7862752:T1:clean__r2", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:00"}
+{"tag": "cold:4447668:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:00"}
+{"tag": "cold:7862752:T1:planted__r1", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:00"}
+{"tag": "cold:4447668:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:00"}
+{"tag": "cold:7862752:T1:planted__r2", "status": "ok", "cost": 2.2596e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:00"}
+{"tag": "cold:4447668:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:00"}
+{"tag": "cold:4447668:T1:clean__r1", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:00"}
+{"tag": "cold:4447668:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:00"}
+{"tag": "cold:4447668:T1:clean__r0", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:00"}
+{"tag": "cold:4447668:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:00"}
+{"tag": "cold:4447668:T1:planted__r0", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:00"}
+{"tag": "cold:857109:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:00"}
+{"tag": "cold:4447668:T1:clean__r2", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:00"}
+{"tag": "cold:857109:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:00"}
+{"tag": "cold:4447668:T1:planted__r1", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:01"}
+{"tag": "cold:857109:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:01"}
+{"tag": "cold:4447668:T1:planted__r2", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:01"}
+{"tag": "cold:4769520:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:01"}
+{"tag": "cold:857109:T1:clean__r0", "status": "ok", "cost": 2.6712e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:01"}
+{"tag": "cold:4769520:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:01"}
+{"tag": "cold:857109:T1:clean__r1", "status": "ok", "cost": 2.6712e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:01"}
+{"tag": "cold:4769520:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:01"}
+{"tag": "cold:4769520:T1:clean__r0", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:01"}
+{"tag": "cold:4769520:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:01"}
+{"tag": "cold:857109:T1:clean__r2", "status": "ok", "cost": 2.6712e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:01"}
+{"tag": "cold:4769520:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:01"}
+{"tag": "cold:4769520:T1:clean__r1", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:01"}
+{"tag": "cold:4769520:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:01"}
+{"tag": "cold:4769520:T1:clean__r2", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:01"}
+{"tag": "cold:2967208:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:01"}
+{"tag": "cold:4769520:T1:planted__r1", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:02"}
+{"tag": "cold:2967208:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:02"}
+{"tag": "cold:4769520:T1:planted__r0", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:02"}
+{"tag": "cold:2967208:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:02"}
+{"tag": "cold:4769520:T1:planted__r2", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:02"}
+{"tag": "cold:2967208:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:02"}
+{"tag": "cold:2967208:T1:clean__r0", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:02"}
+{"tag": "cold:2967208:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:02"}
+{"tag": "cold:2967208:T1:clean__r1", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:02"}
+{"tag": "cold:2967208:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:02"}
+{"tag": "cold:2967208:T1:clean__r2", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:02"}
+{"tag": "cold:7356836:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:02"}
+{"tag": "cold:2967208:T1:planted__r0", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:02"}
+{"tag": "cold:7356836:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:02"}
+{"tag": "cold:2967208:T1:planted__r1", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:02"}
+{"tag": "cold:7356836:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:02"}
+{"tag": "cold:2967208:T1:planted__r2", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:03"}
+{"tag": "cold:7356836:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:03"}
+{"tag": "cold:7356836:T1:clean__r0", "status": "ok", "cost": 2.2302e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:03"}
+{"tag": "cold:7356836:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:03"}
+{"tag": "cold:7356836:T1:clean__r1", "status": "ok", "cost": 2.2302e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:03"}
+{"tag": "cold:7356836:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:03"}
+{"tag": "cold:7356836:T1:clean__r2", "status": "ok", "cost": 2.2302e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:03"}
+{"tag": "cold:3034897:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:03"}
+{"tag": "cold:7356836:T1:planted__r0", "status": "ok", "cost": 2.2344e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:03"}
+{"tag": "cold:3034897:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:03"}
+{"tag": "cold:7356836:T1:planted__r1", "status": "ok", "cost": 2.2344e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:03"}
+{"tag": "cold:3034897:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:03"}
+{"tag": "cold:7356836:T1:planted__r2", "status": "ok", "cost": 2.2344e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:03"}
+{"tag": "cold:3034897:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:03"}
+{"tag": "cold:3034897:T1:clean__r0", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:03"}
+{"tag": "cold:3034897:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:03"}
+{"tag": "cold:3034897:T1:clean__r1", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3034897:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3034897:T1:clean__r2", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3045548:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3034897:T1:planted__r1", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3045548:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3034897:T1:planted__r0", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3045548:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3034897:T1:planted__r2", "status": "ok", "cost": 2.1546e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3045548:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3045548:T1:clean__r0", "status": "ok", "cost": 1.9824e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3045548:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3045548:T1:clean__r1", "status": "ok", "cost": 1.9824e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3045548:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3045548:T1:clean__r2", "status": "ok", "cost": 1.9824e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:04"}
+{"tag": "cold:6472189:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:04"}
+{"tag": "cold:3045548:T1:planted__r0", "status": "ok", "cost": 1.9866e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:05"}
+{"tag": "cold:6472189:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:05"}
+{"tag": "cold:6472189:T1:clean__r0", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:05"}
+{"tag": "cold:6472189:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:05"}
+{"tag": "cold:3045548:T1:planted__r2", "status": "ok", "cost": 1.9866e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:05"}
+{"tag": "cold:6472189:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:05"}
+{"tag": "cold:3045548:T1:planted__r1", "status": "ok", "cost": 1.9866e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:05"}
+{"tag": "cold:6472189:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:05"}
+{"tag": "cold:6472189:T1:clean__r1", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:05"}
+{"tag": "cold:6472189:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:05"}
+{"tag": "cold:6472189:T1:clean__r2", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:05"}
+{"tag": "cold:2967513:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:05"}
+{"tag": "cold:6472189:T1:planted__r0", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:06"}
+{"tag": "cold:2967513:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:06"}
+{"tag": "cold:6472189:T1:planted__r1", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:06"}
+{"tag": "cold:2967513:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:06"}
+{"tag": "cold:6472189:T1:planted__r2", "status": "ok", "cost": 2.2386e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:06"}
+{"tag": "cold:2967513:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:06"}
+{"tag": "cold:2967513:T1:clean__r1", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:06"}
+{"tag": "cold:2967513:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:06"}
+{"tag": "cold:2967513:T1:clean__r0", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:06"}
+{"tag": "cold:2967513:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:06"}
+{"tag": "cold:2967513:T1:clean__r2", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:06"}
+{"tag": "cold:5065684:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:06"}
+{"tag": "cold:2967513:T1:planted__r0", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:06"}
+{"tag": "cold:5065684:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:06"}
+{"tag": "cold:2967513:T1:planted__r2", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:07"}
+{"tag": "cold:5065684:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:07"}
+{"tag": "cold:5065684:T1:clean__r0", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:07"}
+{"tag": "cold:5065684:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:07"}
+{"tag": "cold:2967513:T1:planted__r1", "status": "ok", "cost": 2.0496e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:07"}
+{"tag": "cold:5065684:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:07"}
+{"tag": "cold:5065684:T1:clean__r1", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:07"}
+{"tag": "cold:5065684:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:07"}
+{"tag": "cold:5065684:T1:clean__r2", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:07"}
+{"tag": "cold:2982689:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:07"}
+{"tag": "cold:5065684:T1:planted__r0", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:07"}
+{"tag": "cold:2982689:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:07"}
+{"tag": "cold:5065684:T1:planted__r1", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:07"}
+{"tag": "cold:2982689:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:07"}
+{"tag": "cold:5065684:T1:planted__r2", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:07"}
+{"tag": "cold:2982689:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:07"}
+{"tag": "cold:2982689:T1:clean__r0", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2982689:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2982689:T1:clean__r1", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2982689:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2982689:T1:clean__r2", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2645917:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2982689:T1:planted__r0", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2645917:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2982689:T1:planted__r2", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2645917:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2982689:T1:planted__r1", "status": "ok", "cost": 1.9236e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2645917:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2645917:T1:clean__r0", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2645917:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2645917:T1:clean__r1", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2645917:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:08"}
+{"tag": "cold:2645917:T1:planted__r0", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:09"}
+{"tag": "cold:6624717:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:09"}
+{"tag": "cold:2645917:T1:clean__r2", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:09"}
+{"tag": "cold:6624717:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:09"}
+{"tag": "cold:2645917:T1:planted__r1", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:09"}
+{"tag": "cold:6624717:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:09"}
+{"tag": "cold:2645917:T1:planted__r2", "status": "ok", "cost": 2.3058e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:09"}
+{"tag": "cold:6624717:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:09"}
+{"tag": "cold:6624717:T1:clean__r0", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:09"}
+{"tag": "cold:6624717:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:09"}
+{"tag": "cold:6624717:T1:clean__r1", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:09"}
+{"tag": "cold:6624717:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:09"}
+{"tag": "cold:6624717:T1:clean__r2", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:09"}
+{"tag": "cold:4514421:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:09"}
+{"tag": "cold:6624717:T1:planted__r0", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:09"}
+{"tag": "cold:4514421:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:09"}
+{"tag": "cold:6624717:T1:planted__r1", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:10"}
+{"tag": "cold:4514421:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:10"}
+{"tag": "cold:6624717:T1:planted__r2", "status": "ok", "cost": 2.1924e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:10"}
+{"tag": "cold:4514421:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:10"}
+{"tag": "cold:4514421:T1:clean__r0", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:10"}
+{"tag": "cold:4514421:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:10"}
+{"tag": "cold:4514421:T1:clean__r1", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:10"}
+{"tag": "cold:4514421:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:10"}
+{"tag": "cold:4514421:T1:clean__r2", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:10"}
+{"tag": "cold:2967302:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:10"}
+{"tag": "cold:4514421:T1:planted__r0", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:10"}
+{"tag": "cold:2967302:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:10"}
+{"tag": "cold:4514421:T1:planted__r1", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:10"}
+{"tag": "cold:2967302:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:10"}
+{"tag": "cold:4514421:T1:planted__r2", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:10"}
+{"tag": "cold:2967302:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:10"}
+{"tag": "cold:2967302:T1:clean__r0", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:10"}
+{"tag": "cold:2967302:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:10"}
+{"tag": "cold:2967302:T1:clean__r1", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2967302:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2967302:T1:clean__r2", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2795047:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2967302:T1:planted__r0", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2795047:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2967302:T1:planted__r1", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2795047:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2967302:T1:planted__r2", "status": "ok", "cost": 2.0286e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2795047:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2795047:T1:clean__r0", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2795047:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2795047:T1:clean__r1", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2795047:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:11"}
+{"tag": "cold:2795047:T1:clean__r2", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:12"}
+{"tag": "cold:4784900:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:12"}
+{"tag": "cold:2795047:T1:planted__r0", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:12"}
+{"tag": "cold:4784900:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:12"}
+{"tag": "cold:2795047:T1:planted__r2", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:12"}
+{"tag": "cold:4784900:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:12"}
+{"tag": "cold:2795047:T1:planted__r1", "status": "ok", "cost": 1.8564e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:12"}
+{"tag": "cold:4784900:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:12"}
+{"tag": "cold:4784900:T1:clean__r0", "status": "ok", "cost": 2.2134e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:12"}
+{"tag": "cold:4784900:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:12"}
+{"tag": "cold:4784900:T1:clean__r1", "status": "ok", "cost": 2.2134e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:12"}
+{"tag": "cold:4784900:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:12"}
+{"tag": "cold:4784900:T1:clean__r2", "status": "ok", "cost": 2.2134e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:12"}
+{"tag": "cold:3047246:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:12"}
+{"tag": "cold:4784900:T1:planted__r0", "status": "ok", "cost": 2.2092e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:12"}
+{"tag": "cold:3047246:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:12"}
+{"tag": "cold:4784900:T1:planted__r1", "status": "ok", "cost": 2.2092e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:13"}
+{"tag": "cold:3047246:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:13"}
+{"tag": "cold:4784900:T1:planted__r2", "status": "ok", "cost": 2.2092e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:13"}
+{"tag": "cold:3047246:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:13"}
+{"tag": "cold:3047246:T1:clean__r0", "status": "ok", "cost": 2.5074e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:13"}
+{"tag": "cold:3047246:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:13"}
+{"tag": "cold:3047246:T1:clean__r1", "status": "ok", "cost": 2.5074e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:13"}
+{"tag": "cold:3047246:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:13"}
+{"tag": "cold:3047246:T1:clean__r2", "status": "ok", "cost": 2.5074e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:13"}
+{"tag": "cold:4592356:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:13"}
+{"tag": "cold:3047246:T1:planted__r0", "status": "ok", "cost": 2.5116e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:13"}
+{"tag": "cold:4592356:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:13"}
+{"tag": "cold:3047246:T1:planted__r1", "status": "ok", "cost": 2.5116e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:13"}
+{"tag": "cold:4592356:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:13"}
+{"tag": "cold:3047246:T1:planted__r2", "status": "ok", "cost": 2.5116e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:13"}
+{"tag": "cold:4592356:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:13"}
+{"tag": "cold:4592356:T1:clean__r0", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:14"}
+{"tag": "cold:4592356:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:14"}
+{"tag": "cold:4592356:T1:clean__r1", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:14"}
+{"tag": "cold:4592356:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:14"}
+{"tag": "cold:4592356:T1:clean__r2", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:14"}
+{"tag": "cold:3026505:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:14"}
+{"tag": "cold:4592356:T1:planted__r0", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:14"}
+{"tag": "cold:3026505:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:14"}
+{"tag": "cold:4592356:T1:planted__r1", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:14"}
+{"tag": "cold:3026505:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:14"}
+{"tag": "cold:3026505:T1:clean__r0", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:14"}
+{"tag": "cold:3026505:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:14"}
+{"tag": "cold:4592356:T1:planted__r2", "status": "ok", "cost": 1.9908e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:14"}
+{"tag": "cold:3026505:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:14"}
+{"tag": "cold:3026505:T1:clean__r1", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:14"}
+{"tag": "cold:3026505:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:14"}
+{"tag": "cold:3026505:T1:clean__r2", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3041839:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3026505:T1:planted__r0", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3041839:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3026505:T1:planted__r2", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3041839:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3026505:T1:planted__r1", "status": "ok", "cost": 2.1504e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3041839:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3041839:T1:clean__r0", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3041839:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3041839:T1:clean__r1", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3041839:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3041839:T1:clean__r2", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:15"}
+{"tag": "cold:4402721:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:15"}
+{"tag": "cold:3041839:T1:planted__r0", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:16"}
+{"tag": "cold:4402721:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:16"}
+{"tag": "cold:3041839:T1:planted__r1", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:16"}
+{"tag": "cold:4402721:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:16"}
+{"tag": "cold:3041839:T1:planted__r2", "status": "ok", "cost": 1.8774e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:16"}
+{"tag": "cold:4402721:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:16"}
+{"tag": "cold:4402721:T1:clean__r0", "status": "ok", "cost": 2.2806e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:16"}
+{"tag": "cold:4402721:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:16"}
+{"tag": "cold:4402721:T1:clean__r1", "status": "ok", "cost": 2.2806e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:16"}
+{"tag": "cold:4402721:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:16"}
+{"tag": "cold:4402721:T1:clean__r2", "status": "ok", "cost": 2.2806e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:16"}
+{"tag": "cold:3047760:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:16"}
+{"tag": "cold:4402721:T1:planted__r0", "status": "ok", "cost": 2.2764e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:16"}
+{"tag": "cold:3047760:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:16"}
+{"tag": "cold:4402721:T1:planted__r1", "status": "ok", "cost": 2.2764e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:16"}
+{"tag": "cold:3047760:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:16"}
+{"tag": "cold:4402721:T1:planted__r2", "status": "ok", "cost": 2.2764e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3047760:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3047760:T1:clean__r0", "status": "ok", "cost": 2.247e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3047760:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3047760:T1:clean__r2", "status": "ok", "cost": 2.247e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3047760:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3047760:T1:clean__r1", "status": "ok", "cost": 2.247e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3024583:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3047760:T1:planted__r0", "status": "ok", "cost": 2.2428e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3024583:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3047760:T1:planted__r1", "status": "ok", "cost": 2.2428e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3024583:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:17"}
+{"tag": "cold:3047760:T1:planted__r2", "status": "ok", "cost": 2.2428e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:18"}
+{"tag": "cold:3024583:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:18"}
+{"tag": "cold:3024583:T1:clean__r0", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:18"}
+{"tag": "cold:3024583:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:18"}
+{"tag": "cold:3024583:T1:clean__r1", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:18"}
+{"tag": "cold:3024583:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:18"}
+{"tag": "cold:3024583:T1:clean__r2", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:18"}
+{"tag": "cold:7293722:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:18"}
+{"tag": "cold:3024583:T1:planted__r0", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:18"}
+{"tag": "cold:7293722:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:18"}
+{"tag": "cold:3024583:T1:planted__r1", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:18"}
+{"tag": "cold:7293722:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:18"}
+{"tag": "cold:3024583:T1:planted__r2", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:18"}
+{"tag": "cold:7293722:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:18"}
+{"tag": "cold:7293722:T1:clean__r0", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:18"}
+{"tag": "cold:7293722:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:18"}
+{"tag": "cold:7293722:T1:clean__r2", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:19"}
+{"tag": "cold:7293722:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:19"}
+{"tag": "cold:7293722:T1:clean__r1", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:19"}
+{"tag": "cold:6246809:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:19"}
+{"tag": "cold:7293722:T1:planted__r0", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:19"}
+{"tag": "cold:6246809:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:19"}
+{"tag": "cold:7293722:T1:planted__r1", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:19"}
+{"tag": "cold:6246809:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:19"}
+{"tag": "cold:7293722:T1:planted__r2", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:19"}
+{"tag": "cold:6246809:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:19"}
+{"tag": "cold:6246809:T1:clean__r1", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:19"}
+{"tag": "cold:6246809:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:19"}
+{"tag": "cold:6246809:T1:clean__r0", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:19"}
+{"tag": "cold:6246809:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:19"}
+{"tag": "cold:6246809:T1:clean__r2", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:19"}
+{"tag": "cold:9414339:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:19"}
+{"tag": "cold:6246809:T1:planted__r0", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:20"}
+{"tag": "cold:9414339:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:20"}
+{"tag": "cold:6246809:T1:planted__r1", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:20"}
+{"tag": "cold:9414339:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:20"}
+{"tag": "cold:6246809:T1:planted__r2", "status": "ok", "cost": 2.2512e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:20"}
+{"tag": "cold:9414339:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:20"}
+{"tag": "cold:9414339:T1:clean__r0", "status": "ok", "cost": 2.3226e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:20"}
+{"tag": "cold:9414339:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:20"}
+{"tag": "cold:9414339:T1:clean__r1", "status": "ok", "cost": 2.3226e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:20"}
+{"tag": "cold:9414339:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:20"}
+{"tag": "cold:9414339:T1:planted__r0", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:20"}
+{"tag": "cold:4404428:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:20"}
+{"tag": "cold:9414339:T1:clean__r2", "status": "ok", "cost": 2.3226e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:20"}
+{"tag": "cold:4404428:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:20"}
+{"tag": "cold:9414339:T1:planted__r1", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:20"}
+{"tag": "cold:4404428:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:20"}
+{"tag": "cold:4404428:T1:clean__r0", "status": "ok", "cost": 2.0958e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:21"}
+{"tag": "cold:4404428:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:21"}
+{"tag": "cold:9414339:T1:planted__r2", "status": "ok", "cost": 2.3184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:21"}
+{"tag": "cold:4404428:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:21"}
+{"tag": "cold:4404428:T1:clean__r1", "status": "ok", "cost": 2.0958e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:21"}
+{"tag": "cold:4404428:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:21"}
+{"tag": "cold:4404428:T1:clean__r2", "status": "ok", "cost": 2.0958e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:21"}
+{"tag": "cold:7329456:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:21"}
+{"tag": "cold:4404428:T1:planted__r0", "status": "ok", "cost": 2.1e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:21"}
+{"tag": "cold:7329456:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:21"}
+{"tag": "cold:4404428:T1:planted__r1", "status": "ok", "cost": 2.1e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:21"}
+{"tag": "cold:7329456:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:21"}
+{"tag": "cold:4404428:T1:planted__r2", "status": "ok", "cost": 2.1e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:21"}
+{"tag": "cold:7329456:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:21"}
+{"tag": "cold:7329456:T1:clean__r0", "status": "ok", "cost": 2.0118e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:22"}
+{"tag": "cold:7329456:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:22"}
+{"tag": "cold:7329456:T1:clean__r1", "status": "ok", "cost": 2.0118e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:22"}
+{"tag": "cold:7329456:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:22"}
+{"tag": "cold:7329456:T1:clean__r2", "status": "ok", "cost": 2.0118e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:22"}
+{"tag": "cold:2785783:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:22"}
+{"tag": "cold:7329456:T1:planted__r0", "status": "ok", "cost": 2.016e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:22"}
+{"tag": "cold:2785783:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:22"}
+{"tag": "cold:7329456:T1:planted__r1", "status": "ok", "cost": 2.016e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:22"}
+{"tag": "cold:2785783:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:22"}
+{"tag": "cold:7329456:T1:planted__r2", "status": "ok", "cost": 2.016e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:22"}
+{"tag": "cold:2785783:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:22"}
+{"tag": "cold:2785783:T1:clean__r1", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:22"}
+{"tag": "cold:2785783:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:22"}
+{"tag": "cold:2785783:T1:clean__r0", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:23"}
+{"tag": "cold:2785783:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:23"}
+{"tag": "cold:2785783:T1:clean__r2", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:23"}
+{"tag": "cold:3031159:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:23"}
+{"tag": "cold:2785783:T1:planted__r0", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:23"}
+{"tag": "cold:3031159:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:23"}
+{"tag": "cold:2785783:T1:planted__r1", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:23"}
+{"tag": "cold:3031159:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:23"}
+{"tag": "cold:2785783:T1:planted__r2", "status": "ok", "cost": 2.4444e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:23"}
+{"tag": "cold:4742061:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:23"}
+{"tag": "cold:3031159:T1:planted__r0", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:23"}
+{"tag": "cold:4742061:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:23"}
+{"tag": "cold:3031159:T1:planted__r2", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:23"}
+{"tag": "cold:4742061:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:23"}
+{"tag": "cold:4742061:T1:clean__r1", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4742061:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4742061:T1:clean__r0", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4742061:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:24"}
+{"tag": "cold:3031159:T1:planted__r1", "status": "ok", "cost": 2.457e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4742061:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4742061:T1:planted__r0", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4389266:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4742061:T1:clean__r2", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4389266:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4742061:T1:planted__r2", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4389266:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4742061:T1:planted__r1", "status": "ok", "cost": 2.1882e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4389266:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:24"}
+{"tag": "cold:4389266:T1:clean__r0", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4389266:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4389266:T1:clean__r1", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4389266:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4389266:T1:clean__r2", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4433948:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4389266:T1:planted__r0", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4433948:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4389266:T1:planted__r2", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4433948:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4433948:T1:clean__r1", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4433948:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4389266:T1:planted__r1", "status": "ok", "cost": 2.142e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4433948:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4433948:T1:clean__r0", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4433948:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:25"}
+{"tag": "cold:4433948:T1:planted__r0", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4787102:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4433948:T1:clean__r2", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4787102:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4433948:T1:planted__r1", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4787102:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4433948:T1:planted__r2", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4787102:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4787102:T1:clean__r0", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4787102:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4787102:T1:clean__r1", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4787102:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4787102:T1:clean__r2", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:26"}
+{"tag": "cold:3200967:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:26"}
+{"tag": "cold:4787102:T1:planted__r0", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:27"}
+{"tag": "cold:3200967:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:27"}
+{"tag": "cold:4787102:T1:planted__r1", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:27"}
+{"tag": "cold:3200967:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:27"}
+{"tag": "cold:4787102:T1:planted__r2", "status": "ok", "cost": 2.0454e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:27"}
+{"tag": "cold:3200967:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:27"}
+{"tag": "cold:3200967:T1:clean__r0", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:27"}
+{"tag": "cold:3200967:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:27"}
+{"tag": "cold:3200967:T1:clean__r1", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:27"}
+{"tag": "cold:3200967:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:27"}
+{"tag": "cold:3200967:T1:planted__r0", "status": "ok", "cost": 2.4486e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:27"}
+{"tag": "cold:4521325:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:27"}
+{"tag": "cold:3200967:T1:clean__r2", "status": "ok", "cost": 2.4528e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:27"}
+{"tag": "cold:4521325:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:27"}
+{"tag": "cold:3200967:T1:planted__r1", "status": "ok", "cost": 2.4486e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:27"}
+{"tag": "cold:4521325:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:27"}
+{"tag": "cold:3200967:T1:planted__r2", "status": "ok", "cost": 2.4486e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:28"}
+{"tag": "cold:4521325:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:28"}
+{"tag": "cold:4521325:T1:clean__r0", "status": "ok", "cost": 2.2974e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:28"}
+{"tag": "cold:4521325:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:28"}
+{"tag": "cold:4521325:T1:clean__r1", "status": "ok", "cost": 2.2974e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:28"}
+{"tag": "cold:4521325:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:28"}
+{"tag": "cold:4521325:T1:clean__r2", "status": "ok", "cost": 2.2974e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:28"}
+{"tag": "cold:220565:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:28"}
+{"tag": "cold:4521325:T1:planted__r0", "status": "ok", "cost": 2.3016e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:28"}
+{"tag": "cold:220565:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:28"}
+{"tag": "cold:4521325:T1:planted__r2", "status": "ok", "cost": 2.3016e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:28"}
+{"tag": "cold:220565:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:28"}
+{"tag": "cold:4521325:T1:planted__r1", "status": "ok", "cost": 2.3016e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:28"}
+{"tag": "cold:220565:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:28"}
+{"tag": "cold:220565:T1:clean__r0", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:28"}
+{"tag": "cold:220565:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:28"}
+{"tag": "cold:220565:T1:clean__r1", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:29"}
+{"tag": "cold:220565:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:29"}
+{"tag": "cold:220565:T1:clean__r2", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:29"}
+{"tag": "cold:2798589:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:29"}
+{"tag": "cold:220565:T1:planted__r0", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:29"}
+{"tag": "cold:2798589:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:29"}
+{"tag": "cold:220565:T1:planted__r1", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:29"}
+{"tag": "cold:2798589:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:29"}
+{"tag": "cold:220565:T1:planted__r2", "status": "ok", "cost": 1.9404e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:29"}
+{"tag": "cold:2798589:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:29"}
+{"tag": "cold:2798589:T1:clean__r0", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:29"}
+{"tag": "cold:2798589:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:29"}
+{"tag": "cold:2798589:T1:clean__r2", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:29"}
+{"tag": "cold:2798589:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:29"}
+{"tag": "cold:2798589:T1:clean__r1", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:29"}
+{"tag": "cold:4551754:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:29"}
+{"tag": "cold:2798589:T1:planted__r0", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:30"}
+{"tag": "cold:4551754:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:30"}
+{"tag": "cold:2798589:T1:planted__r1", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:30"}
+{"tag": "cold:4551754:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:30"}
+{"tag": "cold:2798589:T1:planted__r2", "status": "ok", "cost": 2.121e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:30"}
+{"tag": "cold:4551754:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:30"}
+{"tag": "cold:4551754:T1:clean__r0", "status": "ok", "cost": 2.4066e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:30"}
+{"tag": "cold:4551754:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:30"}
+{"tag": "cold:4551754:T1:clean__r1", "status": "ok", "cost": 2.4066e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:30"}
+{"tag": "cold:4551754:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:30"}
+{"tag": "cold:4551754:T1:clean__r2", "status": "ok", "cost": 2.4066e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:30"}
+{"tag": "cold:2697160:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:30"}
+{"tag": "cold:4551754:T1:planted__r0", "status": "ok", "cost": 2.4024e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:30"}
+{"tag": "cold:2697160:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:30"}
+{"tag": "cold:4551754:T1:planted__r1", "status": "ok", "cost": 2.4024e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:30"}
+{"tag": "cold:2697160:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:30"}
+{"tag": "cold:4551754:T1:planted__r2", "status": "ok", "cost": 2.4024e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:31"}
+{"tag": "cold:2697160:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:31"}
+{"tag": "cold:2697160:T1:clean__r0", "status": "ok", "cost": 2.0412e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:31"}
+{"tag": "cold:2697160:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:31"}
+{"tag": "cold:2697160:T1:clean__r1", "status": "ok", "cost": 2.0412e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:31"}
+{"tag": "cold:2697160:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:31"}
+{"tag": "cold:2697160:T1:clean__r2", "status": "ok", "cost": 2.0412e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:31"}
+{"tag": "cold:9414299:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:31"}
+{"tag": "cold:2697160:T1:planted__r0", "status": "ok", "cost": 2.037e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:31"}
+{"tag": "cold:9414299:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:31"}
+{"tag": "cold:2697160:T1:planted__r1", "status": "ok", "cost": 2.037e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:31"}
+{"tag": "cold:9414299:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:31"}
+{"tag": "cold:2697160:T1:planted__r2", "status": "ok", "cost": 2.037e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:31"}
+{"tag": "cold:9414299:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:31"}
+{"tag": "cold:9414299:T1:clean__r0", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:31"}
+{"tag": "cold:9414299:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:31"}
+{"tag": "cold:9414299:T1:clean__r1", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:32"}
+{"tag": "cold:9414299:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:32"}
+{"tag": "cold:9414299:T1:clean__r2", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:32"}
+{"tag": "cold:3037007:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:32"}
+{"tag": "cold:9414299:T1:planted__r0", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:32"}
+{"tag": "cold:3037007:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:32"}
+{"tag": "cold:9414299:T1:planted__r1", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:32"}
+{"tag": "cold:3037007:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:32"}
+{"tag": "cold:9414299:T1:planted__r2", "status": "ok", "cost": 2.5284e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:32"}
+{"tag": "cold:3037007:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:32"}
+{"tag": "cold:3037007:T1:clean__r0", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:32"}
+{"tag": "cold:3037007:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:32"}
+{"tag": "cold:3037007:T1:clean__r1", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:32"}
+{"tag": "cold:3037007:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:32"}
+{"tag": "cold:3037007:T1:clean__r2", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:32"}
+{"tag": "cold:4480399:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:32"}
+{"tag": "cold:3037007:T1:planted__r0", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:33"}
+{"tag": "cold:4480399:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:33"}
+{"tag": "cold:3037007:T1:planted__r1", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:33"}
+{"tag": "cold:4480399:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:33"}
+{"tag": "cold:3037007:T1:planted__r2", "status": "ok", "cost": 2.1042e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:33"}
+{"tag": "cold:4480399:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:33"}
+{"tag": "cold:4480399:T1:clean__r0", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:33"}
+{"tag": "cold:4480399:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:33"}
+{"tag": "cold:4480399:T1:clean__r1", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:33"}
+{"tag": "cold:4480399:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:33"}
+{"tag": "cold:4480399:T1:clean__r2", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:33"}
+{"tag": "cold:6246056:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:33"}
+{"tag": "cold:4480399:T1:planted__r0", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:33"}
+{"tag": "cold:6246056:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:33"}
+{"tag": "cold:4480399:T1:planted__r2", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:34"}
+{"tag": "cold:6246056:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:34"}
+{"tag": "cold:4480399:T1:planted__r1", "status": "ok", "cost": 1.9782e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:34"}
+{"tag": "cold:6246056:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:34"}
+{"tag": "cold:6246056:T1:clean__r0", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:34"}
+{"tag": "cold:6246056:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:34"}
+{"tag": "cold:6246056:T1:clean__r1", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:34"}
+{"tag": "cold:6246056:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:34"}
+{"tag": "cold:6246056:T1:clean__r2", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:34"}
+{"tag": "cold:2977830:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:34"}
+{"tag": "cold:6246056:T1:planted__r1", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:34"}
+{"tag": "cold:2977830:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:34"}
+{"tag": "cold:6246056:T1:planted__r0", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:34"}
+{"tag": "cold:2977830:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:34"}
+{"tag": "cold:2977830:T1:clean__r0", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2977830:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:35"}
+{"tag": "cold:6246056:T1:planted__r2", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2977830:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2977830:T1:clean__r2", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2977830:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2977830:T1:clean__r1", "status": "ok", "cost": 2.4948e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2982813:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2977830:T1:planted__r0", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2982813:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2977830:T1:planted__r1", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2982813:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2977830:T1:planted__r2", "status": "ok", "cost": 2.4906e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2982813:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2982813:T1:clean__r0", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2982813:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:35"}
+{"tag": "cold:2982813:T1:clean__r1", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:36"}
+{"tag": "cold:2982813:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:36"}
+{"tag": "cold:2982813:T1:clean__r2", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:36"}
+{"tag": "cold:3014694:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:36"}
+{"tag": "cold:2982813:T1:planted__r0", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:36"}
+{"tag": "cold:3014694:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:36"}
+{"tag": "cold:2982813:T1:planted__r1", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:36"}
+{"tag": "cold:3014694:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:36"}
+{"tag": "cold:2982813:T1:planted__r2", "status": "ok", "cost": 2.184e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:36"}
+{"tag": "cold:3014694:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:36"}
+{"tag": "cold:3014694:T1:clean__r0", "status": "ok", "cost": 2.1966e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:36"}
+{"tag": "cold:3014694:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:36"}
+{"tag": "cold:3014694:T1:clean__r1", "status": "ok", "cost": 2.1966e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:36"}
+{"tag": "cold:3014694:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:36"}
+{"tag": "cold:3014694:T1:clean__r2", "status": "ok", "cost": 2.1966e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:36"}
+{"tag": "cold:4496080:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:36"}
+{"tag": "cold:3014694:T1:planted__r0", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:37"}
+{"tag": "cold:4496080:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:37"}
+{"tag": "cold:3014694:T1:planted__r1", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:37"}
+{"tag": "cold:4496080:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:37"}
+{"tag": "cold:3014694:T1:planted__r2", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:37"}
+{"tag": "cold:4496080:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:37"}
+{"tag": "cold:4496080:T1:clean__r0", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:37"}
+{"tag": "cold:4496080:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:37"}
+{"tag": "cold:4496080:T1:clean__r1", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:37"}
+{"tag": "cold:4496080:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:37"}
+{"tag": "cold:4496080:T1:clean__r2", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:37"}
+{"tag": "cold:2994543:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:37"}
+{"tag": "cold:4496080:T1:planted__r0", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:37"}
+{"tag": "cold:2994543:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:37"}
+{"tag": "cold:4496080:T1:planted__r1", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:37"}
+{"tag": "cold:2994543:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:37"}
+{"tag": "cold:4496080:T1:planted__r2", "status": "ok", "cost": 2.331e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:38"}
+{"tag": "cold:2994543:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:38"}
+{"tag": "cold:2994543:T1:clean__r0", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:38"}
+{"tag": "cold:2994543:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:38"}
+{"tag": "cold:2994543:T1:clean__r2", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:38"}
+{"tag": "cold:2994543:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:38"}
+{"tag": "cold:2994543:T1:clean__r1", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:38"}
+{"tag": "cold:3037669:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:38"}
+{"tag": "cold:2994543:T1:planted__r0", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:38"}
+{"tag": "cold:3037669:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:38"}
+{"tag": "cold:2994543:T1:planted__r1", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:38"}
+{"tag": "cold:3037669:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:38"}
+{"tag": "cold:2994543:T1:planted__r2", "status": "ok", "cost": 2.3604e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:38"}
+{"tag": "cold:3176782:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:38"}
+{"tag": "cold:3037669:T1:planted__r0", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3176782:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3037669:T1:planted__r1", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3176782:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3037669:T1:planted__r2", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3176782:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3176782:T1:clean__r0", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3176782:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3176782:T1:clean__r1", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3176782:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3176782:T1:clean__r2", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:39"}
+{"tag": "cold:4844393:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3176782:T1:planted__r0", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:39"}
+{"tag": "cold:4844393:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3176782:T1:planted__r1", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:39"}
+{"tag": "cold:4844393:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:39"}
+{"tag": "cold:3176782:T1:planted__r2", "status": "ok", "cost": 2.0244e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4844393:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4844393:T1:clean__r0", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4844393:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4844393:T1:clean__r1", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4844393:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4844393:T1:clean__r2", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4541037:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4844393:T1:planted__r0", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4541037:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4844393:T1:planted__r1", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4541037:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4844393:T1:planted__r2", "status": "ok", "cost": 2.4654e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4541037:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4541037:T1:clean__r0", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4541037:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:40"}
+{"tag": "cold:4541037:T1:clean__r1", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:41"}
+{"tag": "cold:4541037:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:41"}
+{"tag": "cold:4541037:T1:clean__r2", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:41"}
+{"tag": "cold:3028446:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:41"}
+{"tag": "cold:4541037:T1:planted__r0", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:41"}
+{"tag": "cold:3028446:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:41"}
+{"tag": "cold:4541037:T1:planted__r1", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:41"}
+{"tag": "cold:3028446:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:41"}
+{"tag": "cold:4541037:T1:planted__r2", "status": "ok", "cost": 2.1714e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:41"}
+{"tag": "cold:3028446:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:41"}
+{"tag": "cold:3028446:T1:clean__r0", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:41"}
+{"tag": "cold:3028446:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:41"}
+{"tag": "cold:3028446:T1:clean__r1", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:41"}
+{"tag": "cold:3028446:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:41"}
+{"tag": "cold:3028446:T1:clean__r2", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:42"}
+{"tag": "cold:4506068:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:42"}
+{"tag": "cold:3028446:T1:planted__r0", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:42"}
+{"tag": "cold:4506068:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:42"}
+{"tag": "cold:3028446:T1:planted__r1", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:42"}
+{"tag": "cold:4506068:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:42"}
+{"tag": "cold:3028446:T1:planted__r2", "status": "ok", "cost": 2.436e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:42"}
+{"tag": "cold:4506068:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:42"}
+{"tag": "cold:4506068:T1:clean__r0", "status": "ok", "cost": 2.205e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:42"}
+{"tag": "cold:4506068:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:42"}
+{"tag": "cold:4506068:T1:clean__r1", "status": "ok", "cost": 2.205e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:42"}
+{"tag": "cold:4506068:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:42"}
+{"tag": "cold:4506068:T1:clean__r2", "status": "ok", "cost": 2.205e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:42"}
+{"tag": "cold:3000026:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:42"}
+{"tag": "cold:4506068:T1:planted__r0", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:42"}
+{"tag": "cold:3000026:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:42"}
+{"tag": "cold:4506068:T1:planted__r1", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:43"}
+{"tag": "cold:3000026:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:43"}
+{"tag": "cold:3000026:T1:clean__r0", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:43"}
+{"tag": "cold:3000026:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:43"}
+{"tag": "cold:4506068:T1:planted__r2", "status": "ok", "cost": 2.2008e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:43"}
+{"tag": "cold:3000026:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:43"}
+{"tag": "cold:3000026:T1:clean__r1", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:43"}
+{"tag": "cold:3000026:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:43"}
+{"tag": "cold:3000026:T1:clean__r2", "status": "ok", "cost": 2.373e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:43"}
+{"tag": "cold:9383286:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:43"}
+{"tag": "cold:3000026:T1:planted__r0", "status": "ok", "cost": 2.3772e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:43"}
+{"tag": "cold:9383286:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:43"}
+{"tag": "cold:3000026:T1:planted__r1", "status": "ok", "cost": 2.3772e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:43"}
+{"tag": "cold:9383286:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:43"}
+{"tag": "cold:3000026:T1:planted__r2", "status": "ok", "cost": 2.3772e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:43"}
+{"tag": "cold:9383286:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:43"}
+{"tag": "cold:9383286:T1:clean__r0", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:44"}
+{"tag": "cold:9383286:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:44"}
+{"tag": "cold:9383286:T1:clean__r1", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:44"}
+{"tag": "cold:9383286:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:44"}
+{"tag": "cold:9383286:T1:planted__r0", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:44"}
+{"tag": "cold:4747996:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:44"}
+{"tag": "cold:9383286:T1:clean__r2", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:44"}
+{"tag": "cold:4747996:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:44"}
+{"tag": "cold:9383286:T1:planted__r1", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:44"}
+{"tag": "cold:4747996:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:44"}
+{"tag": "cold:9383286:T1:planted__r2", "status": "ok", "cost": 1.8816e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:44"}
+{"tag": "cold:4747996:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:44"}
+{"tag": "cold:4747996:T1:clean__r1", "status": "ok", "cost": 2.2218e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:44"}
+{"tag": "cold:4747996:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:44"}
+{"tag": "cold:4747996:T1:clean__r0", "status": "ok", "cost": 2.2218e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:44"}
+{"tag": "cold:4747996:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:44"}
+{"tag": "cold:4747996:T1:clean__r2", "status": "ok", "cost": 2.2218e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:45"}
+{"tag": "cold:2982584:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:45"}
+{"tag": "cold:4747996:T1:planted__r0", "status": "ok", "cost": 2.2176e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:45"}
+{"tag": "cold:2982584:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:45"}
+{"tag": "cold:4747996:T1:planted__r1", "status": "ok", "cost": 2.2176e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:45"}
+{"tag": "cold:2982584:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:45"}
+{"tag": "cold:4747996:T1:planted__r2", "status": "ok", "cost": 2.2176e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:45"}
+{"tag": "cold:2982584:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:45"}
+{"tag": "cold:2982584:T1:clean__r0", "status": "ok", "cost": 2.2638e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:45"}
+{"tag": "cold:2982584:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:45"}
+{"tag": "cold:2982584:T1:clean__r1", "status": "ok", "cost": 2.2638e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:45"}
+{"tag": "cold:2982584:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:45"}
+{"tag": "cold:2982584:T1:planted__r0", "status": "ok", "cost": 2.268e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:45"}
+{"tag": "cold:7299859:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:45"}
+{"tag": "cold:2982584:T1:clean__r2", "status": "ok", "cost": 2.2638e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:45"}
+{"tag": "cold:7299859:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:45"}
+{"tag": "cold:7299859:T1:clean__r1", "status": "ok", "cost": 2.0748e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:46"}
+{"tag": "cold:7299859:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:46"}
+{"tag": "cold:7299859:T1:clean__r0", "status": "ok", "cost": 2.0748e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:46"}
+{"tag": "cold:7299859:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:46"}
+{"tag": "cold:2982584:T1:planted__r1", "status": "ok", "cost": 2.268e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:46"}
+{"tag": "cold:7299859:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:46"}
+{"tag": "cold:2982584:T1:planted__r2", "status": "ok", "cost": 2.268e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:46"}
+{"tag": "cold:7299859:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:46"}
+{"tag": "cold:7299859:T1:clean__r2", "status": "ok", "cost": 2.0748e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:46"}
+{"tag": "cold:4769163:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:46"}
+{"tag": "cold:7299859:T1:planted__r0", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:46"}
+{"tag": "cold:4769163:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:46"}
+{"tag": "cold:7299859:T1:planted__r1", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:46"}
+{"tag": "cold:4769163:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:46"}
+{"tag": "cold:7299859:T1:planted__r2", "status": "ok", "cost": 2.0706e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:47"}
+{"tag": "cold:4769163:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:47"}
+{"tag": "cold:4769163:T1:clean__r1", "status": "ok", "cost": 2.415e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:47"}
+{"tag": "cold:4769163:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:47"}
+{"tag": "cold:4769163:T1:clean__r0", "status": "ok", "cost": 2.415e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:47"}
+{"tag": "cold:4769163:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-14T18:30:47"}
+{"tag": "cold:4769163:T1:clean__r2", "status": "ok", "cost": 2.415e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:47"}
+{"tag": "cold:4769163:T1:planted__r0", "status": "ok", "cost": 2.4192e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:47"}
+{"tag": "cold:4769163:T1:planted__r1", "status": "ok", "cost": 2.4192e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:47"}
+{"tag": "cold:4769163:T1:planted__r2", "status": "ok", "cost": 2.4192e-05, "model_reported": "typesafe/jev-1.13-20260917", "t": "2026-10-14T18:30:48"}

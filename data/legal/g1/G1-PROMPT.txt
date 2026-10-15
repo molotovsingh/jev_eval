@@ -1,0 +1,26 @@
+You are an independent reviewer checking a test set built from public US federal appellate court opinions.
+
+Work only inside the current directory. Read exactly one input file: packet.jsonl. Do not open, list or search any other
+file or directory, and do not use the web. Write exactly one output file: review.jsonl. Do not create any other file.
+
+packet.jsonl has one JSON object per line: review_id, passage, claim. Judge every line on its own. Lines are in random
+order; do not compare lines with each other.
+
+For each line decide:
+1. supported: is the claim fully supported by the passage as written? "true" only if the passage states or clearly
+   entails everything the claim asserts, including the act, who acted, the outcome or disposition, and any negation or
+   qualification. "false" if the claim contradicts the passage or asserts something the passage does not support.
+   "unclear" only if the passage itself does not allow a decision.
+   Judge meaning, not wording: synonyms such as "allowed" for "granted", "refused" for "denied", "upheld" for
+   "affirmed", "overturned" for "reversed", "trial court" for "district court" or "tribunal" for "court" are fine
+   when the meaning is the same in context.
+2. passage_ok: false if the passage is not clean prose from an opinion (for example it starts or ends mid-sentence,
+   contains page headers, captions, judge or counsel lists, footnote text, or a summary that is not part of the
+   opinion). Otherwise true.
+3. issue: null, or a short note (under 30 words) naming any problem, such as a wording oddity in the claim, a synonym
+   that changes meaning, or an ambiguity.
+
+Output: one JSON object per line, in the same order as packet.jsonl, with exactly these keys:
+  {"review_id": ..., "supported": "true" | "false" | "unclear", "passage_ok": true | false, "issue": null | "..."}
+
+Write all 146 lines. When done, reply with only: the number of lines written, and the counts of true, false and unclear.

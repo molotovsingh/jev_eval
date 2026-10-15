@@ -1,0 +1,21 @@
+{
+ "version": "v1b post-hoc sensitivity (NOT predeclared): excludes 2 test pairs whose planted claim contains the construction defect 'could not not'",
+ "excluded_pairs": [
+  "cold:3045548:T1",
+  "cold:4521325:T1"
+ ],
+ "predeclared_v1_test": {
+  "items": 64,
+  "all_item_accuracy": 0.891,
+  "planted_caught": "25/32",
+  "clean_cleared": "32/32",
+  "auc": 0.9917
+ },
+ "v1b_test": {
+  "items": 60,
+  "all_item_accuracy": 0.917,
+  "planted_caught": "25/30",
+  "clean_cleared": "30/30",
+  "auc": 0.9944
+ }
+}

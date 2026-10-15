@@ -1,0 +1,136 @@
+{
+ "pairs": {
+  "T1": 73,
+  "T3": 0
+ },
+ "items": 146,
+ "quota": {
+  "T1": 80,
+  "T3": 0
+ },
+ "unmet": {
+  "T1": 7,
+  "T3": 0
+ },
+ "t1_plant_types": {
+  "misquote": 37,
+  "reversed_holding": 37
+ },
+ "t1_type_target": {
+  "reversed_holding": 40,
+  "misquote": 40
+ },
+ "t1_subtypes": {
+  "neg_insert": 15,
+  "deny": 15,
+  "grant": 15,
+  "reverse": 2,
+  "neg_remove": 14,
+  "modal": 8,
+  "affirm": 5
+ },
+ "decoy_usage": {
+  "D1": 2,
+  "D2": 8,
+  "D3": 8,
+  "D4": 11,
+  "D7": 1,
+  "D7b": 2,
+  "D8": 3,
+  "D10": 3,
+  "D12": 10,
+  "D13": 7,
+  "D14": 7,
+  "D15": 1
+ },
+ "pairs_without_decoy": {
+  "T1": 11,
+  "T3": 0
+ },
+ "from_reserve": {
+  "T1": 9,
+  "T3": 0
+ },
+ "split": {
+  "T1/dev": 37,
+  "T1/test": 36,
+  "T3/dev": 0,
+  "T3/test": 0
+ },
+ "split_by_type": {
+  "T1/misquote/dev": 18,
+  "T1/reversed_holding/test": 18,
+  "T1/reversed_holding/dev": 19,
+  "T1/misquote/test": 18
+ },
+ "drops": [
+  {
+   "pair_id": "cold:2994249:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:9391923:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:4419944:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:3048246:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:3046749:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:3036245:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:2829691:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:808160:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:804795:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:4835093:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:3024258:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:2994338:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:3047209:T1",
+   "reason": "trailing section heading 'I.' (G4 residual)"
+  },
+  {
+   "pair_id": "cold:9385609:T1",
+   "reason": "writer: insufficient — Passage begins mid-sentence; the qualifier about Roots as a comparator that limits the statement's scope is cut off."
+  },
+  {
+   "pair_id": "cold:6458106:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:8445429:T1",
+   "reason": "no eligible plant target that keeps the subtype balance"
+  },
+  {
+   "pair_id": "cold:185047:T1",
+   "reason": "post-build: an edit hit a month name (e.g. 'May 29' -> 'Must 29')"
+  }
+ ]
+}

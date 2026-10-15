@@ -1,0 +1,26 @@
+{
+ "job": "cold:7862752:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "c32dacb8fdb5b926a8bec82c5ab74f9ae9764a9cec59a658170259647b4a6631",
+ "state_chars": 335,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nA state court granted Wills summary judgment on his $500,000 under-insured motorist claim against Encompass, finding Encompass failed to refute his lost earning capacity; after removal, a federal trial court held it could not vacate that judgment, and the appellate court overturned and remanded.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.49773152500754725
+   }
+  },
+  "usage": {
+   "input_tokens": 147,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.6133,
+ "error": null,
+ "ended_at": "2026-10-15T06:35:30+0530"
+}

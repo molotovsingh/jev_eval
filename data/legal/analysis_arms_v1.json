@@ -1,0 +1,149 @@
+{
+ "frozen": "data/legal/ARMS-v1.md",
+ "test_half": {
+  "jev_main": {
+   "n_items_scored": 64,
+   "auc_unsupported": 0.9917,
+   "all_item_accuracy": 0.891,
+   "planted_caught": "25/32",
+   "clean_wrongly_flagged": "0/32",
+   "pair_ordering_clean_above_planted": "32/32",
+   "pair_ties": 0,
+   "flip_rate": 0.0,
+   "requests": 390,
+   "failed": 0,
+   "cost_usd": 0.0086554,
+   "per_call_usd": 2.219e-05,
+   "p50_latency_s": 0.5045,
+   "builds": [
+    "typesafe/jev-1.13-20260917"
+   ]
+  },
+  "jev_claim_only": {
+   "n_items_scored": 64,
+   "auc_unsupported": 0.5483,
+   "all_item_accuracy": 0.5,
+   "planted_caught": "32/32",
+   "clean_wrongly_flagged": "32/32",
+   "pair_ordering_clean_above_planted": "10/32",
+   "pair_ties": 16,
+   "flip_rate": 0.0,
+   "requests": 130,
+   "failed": 0,
+   "cost_usd": 0.0021675,
+   "per_call_usd": 1.667e-05,
+   "p50_latency_s": 0.4995,
+   "builds": [
+    "typesafe/jev-1.13-20260917"
+   ]
+  },
+  "scaledown_main": {
+   "n_items_scored": 64,
+   "auc_unsupported": 0.9536,
+   "all_item_accuracy": 0.828,
+   "planted_caught": "21/32",
+   "clean_wrongly_flagged": "0/32",
+   "pair_ordering_clean_above_planted": "32/32",
+   "pair_ties": 0,
+   "flip_rate": 0.0,
+   "requests": 390,
+   "failed": 0,
+   "cost_usd": 0.0074765,
+   "per_call_usd": 1.917e-05,
+   "p50_latency_s": 0.5655,
+   "builds": [
+    "scaledown/classify-1-20260928"
+   ]
+  },
+  "scaledown_claim_only": {
+   "n_items_scored": 64,
+   "auc_unsupported": 0.4473,
+   "all_item_accuracy": 0.5,
+   "planted_caught": "32/32",
+   "clean_wrongly_flagged": "32/32",
+   "pair_ordering_clean_above_planted": "12/32",
+   "pair_ties": 2,
+   "flip_rate": 0.0,
+   "requests": 130,
+   "failed": 0,
+   "cost_usd": 0.0018259,
+   "per_call_usd": 1.405e-05,
+   "p50_latency_s": 0.577,
+   "builds": [
+    "scaledown/classify-1-20260928"
+   ]
+  }
+ },
+ "Q1": {
+  "jev": {
+   "main_auc": 0.9917,
+   "claim_only_auc": 0.5483,
+   "reading": "passage drives the result: main result stands as fidelity checking on this fixture"
+  },
+  "scaledown": {
+   "main_auc": 0.9536,
+   "claim_only_auc": 0.4473,
+   "reading": "passage drives the result: main result stands as fidelity checking on this fixture"
+  }
+ },
+ "Q2_paired_jev_minus_scaledown": [
+  {
+   "metric": "accuracy",
+   "point": 0.0625,
+   "ci95": [
+    0.0,
+    0.1406
+   ],
+   "one_class_redraws": 0,
+   "reading": "no demonstrated difference under this analysis"
+  },
+  {
+   "metric": "AUC",
+   "point": 0.0381,
+   "ci95": [
+    0.001,
+    0.082
+   ],
+   "one_class_redraws": 0,
+   "reading": "Jev better under this analysis"
+  }
+ ],
+ "planted_caught_by_subtype_all_splits": {
+  "jev_main": {
+   "affirm": "4/5",
+   "deny": "11/12",
+   "grant": "13/13",
+   "modal": "0/7",
+   "neg_insert": "11/13",
+   "neg_remove": "12/13",
+   "reverse": "2/2"
+  },
+  "jev_claim_only": {
+   "affirm": "5/5",
+   "deny": "12/12",
+   "grant": "13/13",
+   "modal": "7/7",
+   "neg_insert": "13/13",
+   "neg_remove": "13/13",
+   "reverse": "2/2"
+  },
+  "scaledown_main": {
+   "affirm": "4/5",
+   "deny": "11/12",
+   "grant": "11/13",
+   "modal": "0/7",
+   "neg_insert": "9/13",
+   "neg_remove": "12/13",
+   "reverse": "0/2"
+  },
+  "scaledown_claim_only": {
+   "affirm": "5/5",
+   "deny": "12/12",
+   "grant": "13/13",
+   "modal": "7/7",
+   "neg_insert": "13/13",
+   "neg_remove": "13/13",
+   "reverse": "2/2"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "job": "cold:2795047:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "local/constant-0.5",
+ "state_sha256": "cb06050c2f735cf179d5bb9c19de41557eaa1436e38b8d82ea5dbf2fc09f8468",
+ "state_chars": 581,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe Tribe moved for summary judgment. The State responded with a cross-motion for summary judgment and motion to dismiss for failure to join other tribes pursuant to Federal Rule of Civil Procedure 19. In a single order, the district court decided all of the motions and granted summary judgment to the State.\n\nCLAIM:\nAfter the Tribe moved for summary judgment, the State cross-sought summary judgment and moved to dismiss under Rule 19 for failure to join other tribes; the district court decided all motions in one order and refused summary judgment to the State.",
+ "response": {
+  "model": "local/constant-0.5",
+  "provider": "local",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.5
+   }
+  },
+  "usage": {
+   "input_tokens": null,
+   "cost": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.0004,
+ "error": null,
+ "ended_at": "2026-10-15T06:14:14+0530"
+}

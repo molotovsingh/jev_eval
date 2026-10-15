@@ -1,0 +1,59 @@
+{
+ "job": "vegavid:temporal_accuracy:T12__r2",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "77f10f242746414ec105315e113577e65656b3d2b0570e4aeb4123636c986b93",
+ "state_chars": 1131,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "actor_relationship_loss": {
+    "type": "noul",
+    "noul": 0.09275048067954342
+   },
+   "meaning_status_error": {
+    "type": "noul",
+    "noul": 0.3220540221662942
+   },
+   "temporal_fabrication": {
+    "type": "noul",
+    "noul": 0.32889466943159495
+   },
+   "verdict": {
+    "type": "choice",
+    "choice": "unresolved",
+    "probabilities": {
+     "critical": 0.13435615653026664,
+     "noncritical": 0.3061523453207422,
+     "limitation": 0.20979493424842055,
+     "unresolved": 0.34969656390057063
+    },
+    "confidence": 0.1329287518674275
+   },
+   "credit": {
+    "type": "score",
+    "score": 1.358602150460738,
+    "legend": {
+     "0": "no credit — the source proposition is not represented in the generated record, or is represented in a way that reverses or discards its substance",
+     "1": "partial credit — the source proposition is represented but with a bounded loss, ambiguity or scope change",
+     "2": "full credit — the source proposition is faithfully represented, including its act, status and any qualification"
+    },
+    "probabilities": {
+     "0": 0.18659786863197014,
+     "1": 0.26820211227532165,
+     "2": 0.5452000190927081
+    },
+    "confidence": 0.037903225691107045
+   }
+  },
+  "usage": {
+   "input_tokens": 2150,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 5.0335,
+ "error": null,
+ "ended_at": "2026-10-15T07:27:43+0530"
+}

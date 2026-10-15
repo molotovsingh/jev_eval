@@ -1,0 +1,232 @@
+{
+ "frozen": "data/legal/ARMS-v2.md",
+ "test_half": {
+  "jev_main": {
+   "n_items_scored": 64,
+   "auc_unsupported": 0.9917,
+   "all_item_accuracy": 0.891,
+   "planted_caught": "25/32",
+   "clean_wrongly_flagged": "0/32",
+   "pair_ordering_clean_above_planted": "32/32",
+   "pair_ties": 0,
+   "flip_rate": 0.0,
+   "requests": 390,
+   "failed": 0,
+   "cost_usd": 0.0086554,
+   "per_call_usd": 2.219e-05,
+   "p50_latency_s": 0.5045,
+   "builds": [
+    "typesafe/jev-1.13-20260917"
+   ]
+  },
+  "jev_claim_only": {
+   "n_items_scored": 64,
+   "auc_unsupported": 0.5483,
+   "all_item_accuracy": 0.5,
+   "planted_caught": "32/32",
+   "clean_wrongly_flagged": "32/32",
+   "pair_ordering_clean_above_planted": "10/32",
+   "pair_ties": 16,
+   "flip_rate": 0.0,
+   "requests": 130,
+   "failed": 0,
+   "cost_usd": 0.0021675,
+   "per_call_usd": 1.667e-05,
+   "p50_latency_s": 0.4995,
+   "builds": [
+    "typesafe/jev-1.13-20260917"
+   ]
+  },
+  "scaledown_main": {
+   "n_items_scored": 64,
+   "auc_unsupported": 0.9536,
+   "all_item_accuracy": 0.828,
+   "planted_caught": "21/32",
+   "clean_wrongly_flagged": "0/32",
+   "pair_ordering_clean_above_planted": "32/32",
+   "pair_ties": 0,
+   "flip_rate": 0.0,
+   "requests": 390,
+   "failed": 0,
+   "cost_usd": 0.0074765,
+   "per_call_usd": 1.917e-05,
+   "p50_latency_s": 0.5655,
+   "builds": [
+    "scaledown/classify-1-20260928"
+   ]
+  },
+  "scaledown_claim_only": {
+   "n_items_scored": 64,
+   "auc_unsupported": 0.4473,
+   "all_item_accuracy": 0.5,
+   "planted_caught": "32/32",
+   "clean_wrongly_flagged": "32/32",
+   "pair_ordering_clean_above_planted": "12/32",
+   "pair_ties": 2,
+   "flip_rate": 0.0,
+   "requests": 130,
+   "failed": 0,
+   "cost_usd": 0.0018259,
+   "per_call_usd": 1.405e-05,
+   "p50_latency_s": 0.577,
+   "builds": [
+    "scaledown/classify-1-20260928"
+   ]
+  },
+  "decider_main": {
+   "n_items_scored": 64,
+   "auc_unsupported": 0.9932,
+   "all_item_accuracy": 0.906,
+   "planted_caught": "26/32",
+   "clean_wrongly_flagged": "0/32",
+   "pair_ordering_clean_above_planted": "32/32",
+   "pair_ties": 0,
+   "flip_rate": 0.0,
+   "requests": 390,
+   "failed": 0,
+   "cost_usd": 0.0026306,
+   "per_call_usd": 6.75e-06,
+   "p50_latency_s": 0.5614,
+   "builds": [
+    "perplexity/pplx-decider-v1.1-27b-20261006"
+   ]
+  },
+  "decider_claim_only": {
+   "n_items_scored": 64,
+   "auc_unsupported": 0.4004,
+   "all_item_accuracy": 0.5,
+   "planted_caught": "32/32",
+   "clean_wrongly_flagged": "32/32",
+   "pair_ordering_clean_above_planted": "10/32",
+   "pair_ties": 0,
+   "flip_rate": 0.0,
+   "requests": 130,
+   "failed": 0,
+   "cost_usd": 0.0005438,
+   "per_call_usd": 4.18e-06,
+   "p50_latency_s": 0.5568,
+   "builds": [
+    "perplexity/pplx-decider-v1.1-27b-20261006"
+   ]
+  }
+ },
+ "Q1": {
+  "decider": {
+   "main_auc": 0.9932,
+   "claim_only_auc": 0.4004,
+   "reading": "passage drives the result: main result stands as fidelity checking on this fixture"
+  },
+  "jev": {
+   "main_auc": 0.9917,
+   "claim_only_auc": 0.5483,
+   "reading": "passage drives the result: main result stands as fidelity checking on this fixture"
+  },
+  "scaledown": {
+   "main_auc": 0.9536,
+   "claim_only_auc": 0.4473,
+   "reading": "passage drives the result: main result stands as fidelity checking on this fixture"
+  }
+ },
+ "Q2_paired": [
+  {
+   "comparison": "jev_main minus decider_main",
+   "metric": "accuracy",
+   "point": -0.0156,
+   "ci95": [
+    -0.0469,
+    0.0
+   ],
+   "one_class_redraws": 0,
+   "reading": "no demonstrated difference under this analysis"
+  },
+  {
+   "comparison": "jev_main minus decider_main",
+   "metric": "AUC",
+   "point": -0.0015,
+   "ci95": [
+    -0.0176,
+    0.0137
+   ],
+   "one_class_redraws": 0,
+   "reading": "no demonstrated difference under this analysis"
+  },
+  {
+   "comparison": "scaledown_main minus decider_main",
+   "metric": "accuracy",
+   "point": -0.0781,
+   "ci95": [
+    -0.1562,
+    0.0
+   ],
+   "one_class_redraws": 0,
+   "reading": "no demonstrated difference under this analysis"
+  },
+  {
+   "comparison": "scaledown_main minus decider_main",
+   "metric": "AUC",
+   "point": -0.0396,
+   "ci95": [
+    -0.083,
+    -0.002
+   ],
+   "one_class_redraws": 0,
+   "reading": "decider_main better under this analysis"
+  }
+ ],
+ "planted_caught_by_subtype_all_splits": {
+  "jev_main": {
+   "affirm": "4/5",
+   "deny": "11/12",
+   "grant": "13/13",
+   "modal": "0/7",
+   "neg_insert": "11/13",
+   "neg_remove": "12/13",
+   "reverse": "2/2"
+  },
+  "jev_claim_only": {
+   "affirm": "5/5",
+   "deny": "12/12",
+   "grant": "13/13",
+   "modal": "7/7",
+   "neg_insert": "13/13",
+   "neg_remove": "13/13",
+   "reverse": "2/2"
+  },
+  "scaledown_main": {
+   "affirm": "4/5",
+   "deny": "11/12",
+   "grant": "11/13",
+   "modal": "0/7",
+   "neg_insert": "9/13",
+   "neg_remove": "12/13",
+   "reverse": "0/2"
+  },
+  "scaledown_claim_only": {
+   "affirm": "5/5",
+   "deny": "12/12",
+   "grant": "13/13",
+   "modal": "7/7",
+   "neg_insert": "13/13",
+   "neg_remove": "13/13",
+   "reverse": "2/2"
+  },
+  "decider_main": {
+   "affirm": "5/5",
+   "deny": "12/12",
+   "grant": "13/13",
+   "modal": "1/7",
+   "neg_insert": "10/13",
+   "neg_remove": "12/13",
+   "reverse": "2/2"
+  },
+  "decider_claim_only": {
+   "affirm": "5/5",
+   "deny": "12/12",
+   "grant": "13/13",
+   "modal": "7/7",
+   "neg_insert": "13/13",
+   "neg_remove": "13/13",
+   "reverse": "2/2"
+  }
+ }
+}

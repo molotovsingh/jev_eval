@@ -1,0 +1,26 @@
+{
+ "job": "cold:4665887:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "2906edfa02c4fbb7e524b1734b0a649be35e63f0c35d30040d279fd30a63f41d",
+ "state_chars": 312,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe defendant was not told that federal plea agreements are treated as contracts, binding the defendant like any other contract, and that defendants who sign such agreements and then appeal rarely, if ever, succeed, with their appeals usually dismissed in one or two pages.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.41430434022136964
+   }
+  },
+  "usage": {
+   "input_tokens": 133,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.7152,
+ "error": null,
+ "ended_at": "2026-10-15T06:35:29+0530"
+}

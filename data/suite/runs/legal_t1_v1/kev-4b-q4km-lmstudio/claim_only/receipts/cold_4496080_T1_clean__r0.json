@@ -1,0 +1,26 @@
+{
+ "job": "cold:4496080:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "kev-4b",
+ "state_sha256": "6d577e9f8fb7d51e616d9184cdab6212757c26e1cc27de46f02c2cb170debe32",
+ "state_chars": 300,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe immigration judge denied Miller's 2014 motion to reopen her reinstated 2004 removal order, which she requested to rescind so she could apply for asylum, for lack of jurisdiction under § 1231(a)(5); the BIA upheld, and Miller petitioned the court for review.",
+ "response": {
+  "model": "kev-4b",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.5611460359027405
+   }
+  },
+  "usage": {
+   "input_tokens": 150,
+   "output_tokens": 0
+  }
+ },
+ "ok": true,
+ "latency_s": 0.6296,
+ "error": null,
+ "ended_at": "2026-10-15T06:36:01+0530"
+}

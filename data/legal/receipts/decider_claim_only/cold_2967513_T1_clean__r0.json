@@ -1,0 +1,33 @@
+{
+ "tag": "cold:2967513:T1:clean__r0",
+ "request_sha256": "020bf1856242199db6925d45fd090c627526486a60dd050bbbf5293a7e799795",
+ "state_sha256": "3a38c275c51a11010ff830e40e2a1419fd9e60cedce5c063a2ca019a444a76b3",
+ "state_chars": 343,
+ "state_omitted_from_receipt": "state is recoverable from data/units.jsonl by unit uid",
+ "questions": {
+  "supported": {
+   "type": "noul",
+   "instructions": "Compare the SOURCE PASSAGE with the CLAIM for this single item. Is the claim supported by the source passage: does it state the source's substance, including its act, status, outcome, and any condition or qualification that limits its scope? Answer true only if the source fully supports the claim as written."
+  }
+ },
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.033173869701494774
+   }
+  },
+  "usage": {
+   "input_tokens": 207,
+   "output_tokens": 1,
+   "cost": 4.14e-06
+  },
+  "id": "gen-dec-1792023169-7jFOx1o1reQJnFT6Gju3",
+  "provider": "Perplexity"
+ },
+ "latency_s": 1.1354,
+ "attempt": 0,
+ "ended_at": "2026-10-15T05:42:49+0530"
+}

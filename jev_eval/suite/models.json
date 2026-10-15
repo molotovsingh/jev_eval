@@ -1,0 +1,50 @@
+{
+ "_doc": "Model registry. adapter: openrouter_decisions | local_decisions_http. request_model: the slug sent. required_build: the build the provider must return (null = pin to the first build observed in the run, then stop on any change). Add a model by adding one entry.",
+ "jev-1.13": {
+  "adapter": "openrouter_decisions",
+  "request_model": "typesafe/jev-1.13",
+  "required_build": "typesafe/jev-1.13-20260917",
+  "notes": "TypeSafe System One decision model"
+ },
+ "scaledown-classify-1": {
+  "adapter": "openrouter_decisions",
+  "request_model": "scaledown/classify-1",
+  "required_build": "scaledown/classify-1-20260928",
+  "notes": "ScaleDown constrained-decoding model; request-compatible with Jev"
+ },
+ "pplx-decider-v1.1-27b": {
+  "adapter": "openrouter_decisions",
+  "request_model": "perplexity/pplx-decider-v1.1-27b",
+  "required_build": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "notes": "Perplexity Decider V1.1 27B (open weights on Hugging Face: perplexity-ai/pplx-decider-v1.1-27b)"
+ },
+ "local-example": {
+  "adapter": "local_decisions_http",
+  "endpoint": "http://127.0.0.1:8765/v1/decisions",
+  "request_model": "local/your-model",
+  "required_build": null,
+  "notes": "Template: serve any local model behind jev_eval/suite/local_server.py (or anything speaking the same contract), then copy this entry under a real id."
+ },
+ "baseline-constant": {
+  "adapter": "local_decisions_http",
+  "endpoint": "http://127.0.0.1:8765/v1/decisions",
+  "request_model": "local/constant-0.5",
+  "required_build": "local/constant-0.5",
+  "notes": "Reference local backend (jev_eval/suite/local_server.py --backend constant): answers 0.5 / uniform. A trivial-model floor, not a model."
+ },
+ "kev-4b-q4km-lmstudio": {
+  "adapter": "local_decisions_http",
+  "endpoint": "http://127.0.0.1:1234/v1/systemone",
+  "request_model": "kev-4b",
+  "required_build": "kev-4b",
+  "weights_file": "~/.lmstudio/models/ggml-org/Kev-4B-GGUF/Kev-4B-Q4_K_M.gguf",
+  "weights_sha256": "33ae6b18926502b2209a1bf7d3b61a350d65938441515c686bb87d226a19eff9",
+  "notes": "Kev-4B (jaredpalmer/kev-4b, Qwen3.5-4B-Base + LoRA + pointer head), GGUF Q4_K_M from ggml-org/Kev-4B-GGUF, served locally by LM Studio's /v1/systemone. Returned model string does not identify weights, so the GGUF file is hash-pinned. Results describe this quantisation, not the bf16 model."
+ },
+ "pplx-decider-latest": {
+  "adapter": "openrouter_decisions",
+  "request_model": "~perplexity/pplx-decider-latest",
+  "required_build": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "notes": "OpenRouter alias. On 2026-10-15 it resolved to the build already scored as pplx-decider-v1.1-27b, so it was not re-run. Pinned: a run stops on the first response from a newer build, which is the signal to score the new version under its own id."
+ }
+}

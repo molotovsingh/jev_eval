@@ -1,0 +1,29 @@
+subset,model,provider,intelligence,calibration,cost_per_1000_usd,latency_s,composite,price_kind,strict_frontier,dominated_by,class,date,source_url,dispatched,answered,failed
+full,d1,Liquid AI,62.1,86.8,0.0173,0.27,73.0,tariff,True,,jev,2026-10-06,https://www.liquid.ai/blog/d1-decision-model,,,
+full,Mercury Decide,Inception (via OpenRouter),65.9,81.3,0.0184,0.33,72.4,estimate,False,,jev,2026-10-07,https://openrouter.ai/inception/mercury-decide:free,1500,1477,23
+full,Microsoft-Decision-1,Microsoft (Azure Foundry),57.2,84.4,0.0193,0.46,69.1,tariff,False,d1;mercury-decide,jev,2026-10-06,https://commandline.microsoft.com/microsoft-decision-1-model-foundry/,1500,1479,21
+full,wity-1 (reasoning auto),Wity,70.3,87.9,0.0236,1.57,70.8,tariff,True,,outside-latency,2026-10-06,https://wity.alphanimble.com/,1500,1500,0
+full,Sage 1.3.0,Levanto Labs,65.6,91.6,0.0247,0.15,74.0,estimate,False,mercury-decide;wity-1,jev,2026-10-05,https://levanto.ai,1500,1500,0
+full,Jev 1.13.0,TypeSafe AI,63.6,90.6,0.0323,0.24,71.5,tariff,False,mercury-decide;wity-1;sage-1.3.0,jev,2026-10-05,https://docs.typesafe.ai,1500,1477,23
+full,SPX-CD Flash,SurdAI,58.4,90.2,0.0395,0.98,66.7,estimate,False,d1;mercury-decide;wity-1;sage-1.3.0;jev-1.13.0,jev,2026-10-06,https://surd.ai,,,
+full,attest-31B-v1.0,attest,65.2,73.8,0.0434,0.11,68.0,estimate,False,mercury-decide;wity-1;sage-1.3.0,jev,2026-10-12,https://attest.engineering/model,,,
+full,Fastino GLiNER-2.5-Decide,Fastino,7.0,62.1,0.064,0.44,0.3,mixed,False,d1;mercury-decide;microsoft-decision-1;wity-1;sage-1.3.0;jev-1.13.0;spx-cd-flash;attest-31b-v1.0,jev,2026-10-05,https://fastino.ai/,1500,1469,31
+full,SPX-CD Pro,SurdAI,64.9,92.4,0.079,1.13,47.7,estimate,False,mercury-decide;wity-1;sage-1.3.0;attest-31b-v1.0,outside-cost,2026-10-06,https://surd.ai,,,
+A4P,Instinct Dual 4B,ZooWork,28.3,86.1,0.0068,0.23,18.0,tariff,True,,jev,2026-10-06,https://github.com/fstandhartinger/jevbench/issues/123,600,591,9
+A4P,JevAct,einptein (author-hosted demo),10.1,47.4,0.0112,0.8,1.1,estimate,False,instinct-dual-4b,jev,2026-10-06,https://github.com/fstandhartinger/jevbench/issues/66,,,
+A4P,system-one-open,mithalouni (author-hosted demo),27.9,75.9,0.0114,1.02,16.4,estimate,False,instinct-dual-4b,jev,2026-10-06,https://github.com/mithalouni/system-one-open,,,
+A4P,Instinct,ZooWork,47.8,93.2,0.0154,0.29,62.2,tariff,True,,jev,2026-10-06,https://github.com/fstandhartinger/jevbench/issues/69,600,591,9
+A4P,Vansa-3.4,Vansa,40.9,86.5,0.0186,0.15,42.6,tariff,False,instinct,jev,2026-10-06,https://vansa.org,600,591,9
+A4P,decision-machine-1,milliseconds.ai,13.1,79.2,0.0245,0.17,2.4,tariff,False,instinct-dual-4b;system-one-open;instinct;vansa-3.4,jev,2026-10-06,https://www.milliseconds.ai,600,591,9
+A4P,Autoloops - Gemma 4 31B IT,Autoloops,58.1,87.3,0.0965,0.58,40.2,tariff,True,,outside-cost,2026-10-06,https://www.autoloops.ai,600,591,9
+A4P,GPT-6 Luna (low reasoning),OpenAI,96.6,99.0,0.1081,1.85,40.5,tariff,True,,outside-class,2026-10-06,https://developers.openai.com/api/docs/models/gpt-6-luna,600,591,9
+A4P,GPT-6 Luna (medium reasoning),OpenAI,96.9,100.0,0.113,1.82,39.2,tariff,True,,outside-class,2026-10-06,https://developers.openai.com/api/docs/models/gpt-6-luna,600,591,9
+A4P,Fastino GLiDE,Fastino,66.1,88.0,0.1374,0.74,30.6,tariff,False,gpt-6-luna-low;gpt-6-luna,outside-cost,2026-10-06,https://fastino.ai/,600,591,9
+A4P,openjev-sglang Qwen3.6-35B-A3B,ekzhang (author-hosted demo),38.8,78.6,0.1398,1.26,15.4,estimate,False,instinct;vansa-3.4;kushal-gemma4-31b-it-autoloops;gpt-6-luna-low;gpt-6-luna;fastino-glide,outside-class,2026-10-06,https://github.com/ekzhang/openjev-sglang,,,
+A4P,SimpleJev Qwen3.6-35B-A3B,featherless-ai (author-hosted demo),56.3,80.3,0.1451,1.25,27.6,estimate,False,kushal-gemma4-31b-it-autoloops;gpt-6-luna-low;gpt-6-luna;fastino-glide,outside-class,2026-10-06,https://github.com/featherless-ai/simple-jev,,,
+A4P,GPT-5.6 Luna (low reasoning),OpenAI,94.1,94.9,0.2127,1.59,21.4,tariff,False,gpt-6-luna-low;gpt-6-luna,outside-class,2026-10-06,https://developers.openai.com/api/docs/models/gpt-5.6-luna,,,
+A4P,Gemini 3.1 Flash-Lite,Google,58.6,60.9,0.2295,0.96,16.9,tariff,False,gpt-6-luna-low;gpt-6-luna;fastino-glide;gpt-5.6-luna,outside-class,2026-10-06,https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite,600,591,9
+A4P,DeepSeek V4.1 Flash (thinking),DeepSeek,94.7,100.0,0.4801,2.04,7.1,tariff,False,gpt-6-luna-low;gpt-6-luna,outside-class,2026-10-06,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash,600,591,9
+A4P,SimpleJev Qwen3.8-27B,featherless-ai (author-hosted demo),52.9,90.3,0.6868,1.21,3.2,estimate,False,kushal-gemma4-31b-it-autoloops;gpt-6-luna-low;gpt-6-luna;fastino-glide;simplejev-qwen3.6-35b-a3b;gpt-5.6-luna;gemini-3.1-flash-lite;deepseek-flash,outside-class,2026-10-06,https://github.com/featherless-ai/simple-jev,,,
+A4P,Qwen3.8 27B (Chutes TEE),Qwen / Chutes,96.4,100.0,2.1784,7.09,0.0,estimate,False,gpt-6-luna-low;gpt-6-luna,outside-class,2026-10-06,https://huggingface.co/Qwen/Qwen3.8-27B,,,
+A5P,OpenAI Decisions (gpt-6-luna),OpenAI,56.9,90.1,0.0517,0.3,62.5,tariff,True,,jev,2026-10-06,https://developers.openai.com/api/docs/guides/decisions,600,592,8
