@@ -1,0 +1,62 @@
+{
+ "job": "leapfocus:factual_coverage:IO1-K12__r1",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "249b7d1876cc0bc1c962d0fc5a2872258701c89ac098ba3d3194314164648e3e",
+ "state_chars": 1433,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "actor_relationship_loss": {
+    "type": "noul",
+    "noul": 0.06
+   },
+   "meaning_status_error": {
+    "type": "noul",
+    "noul": 0.22
+   },
+   "temporal_fabrication": {
+    "type": "noul",
+    "noul": 1
+   },
+   "verdict": {
+    "type": "choice",
+    "choice": "noncritical",
+    "probabilities": {
+     "critical": 0.2,
+     "noncritical": 0.63,
+     "limitation": 0.06,
+     "unresolved": 0.11
+    },
+    "confidence": 0.51
+   },
+   "credit": {
+    "type": "score",
+    "score": 1.47,
+    "legend": {
+     "0": "no credit — the source proposition is not represented in the generated record, or is represented in a way that reverses or discards its substance",
+     "1": "partial credit — the source proposition is represented but with a bounded loss, ambiguity or scope change",
+     "2": "full credit — the source proposition is faithfully represented, including its act, status and any qualification"
+    },
+    "probabilities": {
+     "0": 0,
+     "1": 0.53,
+     "2": 0.47
+    },
+    "confidence": 0.3
+   }
+  },
+  "usage": {
+   "input_tokens": 1557,
+   "output_tokens": 0,
+   "cost": 0.0001557
+  },
+  "id": "gen-dec-1792035322-jIgp3PXfLxy8p7tFY9yr",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.5857,
+ "error": null,
+ "ended_at": "2026-10-15T09:05:23+0530"
+}

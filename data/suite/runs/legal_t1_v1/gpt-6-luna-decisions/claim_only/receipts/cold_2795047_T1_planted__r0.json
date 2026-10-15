@@ -1,0 +1,29 @@
+{
+ "job": "cold:2795047:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "3573adea6551032d2184edd8e92d18dd064f01b0eacb45405fb3e32fbb6ca934",
+ "state_chars": 286,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAfter the Tribe moved for summary judgment, the State cross-sought summary judgment and moved to dismiss under Rule 19 for failure to join other tribes; the district court decided all motions in one order and refused summary judgment to the State.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 267,
+   "output_tokens": 0,
+   "cost": 2.67e-05
+  },
+  "id": "gen-dec-1792035227-DffdWSPj8waG0FGZwbAn",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.2858,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:47+0530"
+}

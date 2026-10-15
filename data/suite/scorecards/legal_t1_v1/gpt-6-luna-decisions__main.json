@@ -1,0 +1,87 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.8939,
+   "auc_unsupported": 0.978,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 32,
+   "pairs_scored": 33,
+   "pairs_tied": 1,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 26,
+   "unsupported_missed": 7
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.7812,
+    0.9375
+   ],
+   "all_item_accuracy": 0.8594,
+   "auc_ci95": [
+    0.9321,
+    0.9932
+   ],
+   "auc_unsupported": 0.9688,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 31,
+   "pairs_scored": 32,
+   "pairs_tied": 1,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 23,
+   "unsupported_missed": 9
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "4/5",
+   "deny": "9/12",
+   "grant": "13/13",
+   "modal": "0/7",
+   "neg_insert": "11/13",
+   "neg_remove": "11/13",
+   "reverse": "1/2"
+  }
+ },
+ "mode": "main",
+ "model_id": "gpt-6-luna-decisions",
+ "ops": {
+  "builds": [
+   "openai/gpt-6-luna-decisions-20261006"
+  ],
+  "cost_per_call_usd": 3.9675e-05,
+  "cost_usd": 0.0154734,
+  "failed": 0,
+  "input_tokens_per_call": 396.8,
+  "ok": 390,
+  "p50_latency_s": 0.4872,
+  "requests": 390
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "c6c7a3cb942605e9feec9f79d90657a197f95881f7bd88b7ab70dbc3b9264105",
+ "run_manifest": {
+  "created": "2026-10-15T09:03:16+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "OpenAI GPT-6 Luna served through OpenAI's Decisions API, via OpenRouter. $0.10/M input listed. Case-timeline matter text sent to OpenAI under the owner's 2026-10-15 ruling 'i have zero privacy concern for research'.",
+   "request_model": "openai/gpt-6-luna-decisions",
+   "required_build": "openai/gpt-6-luna-decisions-20261006"
+  },
+  "pinned_build": "openai/gpt-6-luna-decisions-20261006"
+ },
+ "scorecard_version": 1
+}

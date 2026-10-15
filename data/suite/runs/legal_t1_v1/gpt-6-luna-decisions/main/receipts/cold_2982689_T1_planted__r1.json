@@ -1,0 +1,29 @@
+{
+ "job": "cold:2982689:T1:planted__r1",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "b21ea919df2203dc355a75833d77271b19a2163199bad8480db8a91e8837271e",
+ "state_chars": 721,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nGiven the Mine Act’s comprehensive process for protecting constitutional interests, which expressly incorporates judicial review, we decline to create a judicial remedy in this case. Left Fork is precluded from obtaining relief under Bivens and the district court properly dismissed its complaint for failure to state a claim upon which relief can be granted. For the foregoing reasons, we AFFIRM the district court’s decision.\n\nCLAIM:\nBecause the Mine Act provides a comprehensive process protecting constitutional interests that includes judicial review, the court declined to create a Bivens remedy for Left Fork and overturned the trial court's dismissal of its complaint for failure to state a claim.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 338,
+   "output_tokens": 0,
+   "cost": 3.38e-05
+  },
+  "id": "gen-dec-1792035207-1VkBBBYIG6CW9KMdj0FM",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.4584,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:28+0530"
+}

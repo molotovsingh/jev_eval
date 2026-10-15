@@ -1,0 +1,29 @@
+{
+ "job": "cold:3031159:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "ff52360abee9b2e21dabc6e1876df50aa2c2db21eeb3551341dac40c355e6b86",
+ "state_chars": 335,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe trial court did not abuse its discretion in admitting prior civil adjudications, which were significantly probative of Mr. Fletcher's intent, knowledge, and motive and not substantially outweighed by unfair prejudice, especially as the jury was told not to use them to prove the charged acts.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 276,
+   "output_tokens": 0,
+   "cost": 2.76e-05
+  },
+  "id": "gen-dec-1792035228-T5eg8Gk5G98rxiXACmfv",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.2802,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:48+0530"
+}

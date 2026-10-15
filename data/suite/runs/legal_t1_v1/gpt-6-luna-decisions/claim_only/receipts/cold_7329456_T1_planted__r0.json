@@ -1,0 +1,29 @@
+{
+ "job": "cold:7329456:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "8f30952854245e66cbf18d06c79f6ada06aa2c580e891c880ddd56705377894e",
+ "state_chars": 309,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nDefendants relied on the district court's Elias decision but never told the tribunal that the Second Circuit had not reversed it, a ruling issued after the original summary judgment briefing closed but before Bristol-Myers briefing was ordered; they should have done so.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 270,
+   "output_tokens": 0,
+   "cost": 2.7e-05
+  },
+  "id": "gen-dec-1792035228-G66mnx3PVy0dvH020veB",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.5218,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:49+0530"
+}

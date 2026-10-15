@@ -1,0 +1,29 @@
+{
+ "job": "cold:3045548:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "55e2975d56159501c50c667471bf95578f3adfb01a4583532a49abb5e1966f28",
+ "state_chars": 342,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nFinch mainly challenges the ALJ's physical residual functional capacity finding by arguing the ALJ dismissed treating physician Dr. Kurt Andersen's opinion that Finch could not sit or stand over fifteen minutes at a time without more pain; the ALJ instead concluded Finch could do so for thirty minutes.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 277,
+   "output_tokens": 0,
+   "cost": 2.77e-05
+  },
+  "id": "gen-dec-1792035226-YEQ1xE4pWmSSPVYZRTY3",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.305,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:46+0530"
+}

@@ -1,0 +1,780 @@
+{"job": "cold:2645917:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:16"}
+{"job": "cold:2645917:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:16"}
+{"job": "cold:2645917:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:16"}
+{"job": "cold:4521325:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:16"}
+{"job": "cold:2645917:T1:clean__r2", "status": "ok", "cost": 4.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:17"}
+{"job": "cold:4521325:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:17"}
+{"job": "cold:4521325:T1:planted__r0", "status": "ok", "cost": 4.22e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:17"}
+{"job": "cold:4521325:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:17"}
+{"job": "cold:2645917:T1:clean__r1", "status": "ok", "cost": 4.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:17"}
+{"job": "cold:3037007:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:17"}
+{"job": "cold:2645917:T1:clean__r0", "status": "ok", "cost": 4.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:17"}
+{"job": "cold:3037007:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:17"}
+{"job": "cold:4521325:T1:planted__r1", "status": "ok", "cost": 4.22e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:17"}
+{"job": "cold:3037007:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:17"}
+{"job": "cold:4521325:T1:planted__r2", "status": "ok", "cost": 4.22e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:17"}
+{"job": "cold:3037007:T1:planted__r0", "status": "ok", "cost": 3.62e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:17"}
+{"job": "cold:3037007:T1:planted__r2", "status": "ok", "cost": 3.62e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:18"}
+{"job": "cold:3037007:T1:planted__r1", "status": "ok", "cost": 3.62e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:18"}
+{"job": "cold:4665887:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4665887:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4665887:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4665887:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4665887:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4665887:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4259856:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4259856:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4665887:T1:planted__r2", "status": "ok", "cost": 3.4e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:23"}
+{"job": "cold:4259856:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4665887:T1:clean__r0", "status": "ok", "cost": 3.39e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:23"}
+{"job": "cold:4259856:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4665887:T1:clean__r2", "status": "ok", "cost": 3.39e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:23"}
+{"job": "cold:4259856:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4665887:T1:planted__r1", "status": "ok", "cost": 3.4e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:23"}
+{"job": "cold:4259856:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4259856:T1:clean__r0", "status": "ok", "cost": 4.35e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:23"}
+{"job": "cold:7862752:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4259856:T1:clean__r1", "status": "ok", "cost": 4.35e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:23"}
+{"job": "cold:7862752:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4665887:T1:clean__r1", "status": "ok", "cost": 3.39e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:23"}
+{"job": "cold:7862752:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:23"}
+{"job": "cold:4665887:T1:planted__r0", "status": "ok", "cost": 3.4e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:7862752:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:4259856:T1:planted__r0", "status": "ok", "cost": 4.35e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:7862752:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:4259856:T1:clean__r2", "status": "ok", "cost": 4.35e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:7862752:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:7862752:T1:clean__r2", "status": "ok", "cost": 4.05e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:4447668:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:4259856:T1:planted__r2", "status": "ok", "cost": 4.35e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:4447668:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:7862752:T1:clean__r0", "status": "ok", "cost": 4.05e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:4447668:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:4259856:T1:planted__r1", "status": "ok", "cost": 4.35e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:4447668:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:7862752:T1:clean__r1", "status": "ok", "cost": 4.05e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:4447668:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:7862752:T1:planted__r0", "status": "ok", "cost": 4.05e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:4447668:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:7862752:T1:planted__r2", "status": "ok", "cost": 4.05e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:857109:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:4447668:T1:clean__r0", "status": "ok", "cost": 4.17e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:857109:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:7862752:T1:planted__r1", "status": "ok", "cost": 4.05e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:857109:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:857109:T1:clean__r1", "status": "ok", "cost": 4.96e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:857109:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:4447668:T1:planted__r1", "status": "ok", "cost": 4.17e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:857109:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:4447668:T1:clean__r2", "status": "ok", "cost": 4.17e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:857109:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:4447668:T1:clean__r1", "status": "ok", "cost": 4.17e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:24"}
+{"job": "cold:4769520:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:24"}
+{"job": "cold:4447668:T1:planted__r0", "status": "ok", "cost": 4.17e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:4769520:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:4447668:T1:planted__r2", "status": "ok", "cost": 4.17e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:4769520:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:857109:T1:clean__r0", "status": "ok", "cost": 4.96e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:4769520:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:857109:T1:planted__r1", "status": "ok", "cost": 4.95e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:4769520:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:857109:T1:planted__r2", "status": "ok", "cost": 4.95e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:4769520:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:857109:T1:clean__r2", "status": "ok", "cost": 4.96e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:4769520:T1:clean__r0", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:857109:T1:planted__r0", "status": "ok", "cost": 4.95e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:4769520:T1:clean__r2", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:4769520:T1:planted__r0", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:4769520:T1:clean__r1", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:clean__r0", "status": "ok", "cost": 4.2e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:7356836:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:clean__r1", "status": "ok", "cost": 4.2e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:7356836:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:clean__r2", "status": "ok", "cost": 4.2e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:7356836:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:planted__r0", "status": "ok", "cost": 4.2e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:7356836:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:4769520:T1:planted__r1", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:7356836:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:4769520:T1:planted__r2", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:7356836:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:7356836:T1:clean__r0", "status": "ok", "cost": 4.02e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:3034897:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:7356836:T1:clean__r1", "status": "ok", "cost": 4.02e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:3034897:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:planted__r1", "status": "ok", "cost": 4.2e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:25"}
+{"job": "cold:3034897:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:25"}
+{"job": "cold:2967208:T1:planted__r2", "status": "ok", "cost": 4.2e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:3034897:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:7356836:T1:clean__r2", "status": "ok", "cost": 4.02e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:3034897:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:7356836:T1:planted__r0", "status": "ok", "cost": 4.03e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:3034897:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:7356836:T1:planted__r1", "status": "ok", "cost": 4.03e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3034897:T1:planted__r0", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:7356836:T1:planted__r2", "status": "ok", "cost": 4.03e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3034897:T1:clean__r0", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3034897:T1:clean__r1", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3034897:T1:clean__r2", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3034897:T1:planted__r1", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:6472189:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:clean__r0", "status": "ok", "cost": 3.53e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:6472189:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:clean__r1", "status": "ok", "cost": 3.53e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:6472189:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:planted__r0", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:6472189:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3034897:T1:planted__r2", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:6472189:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:planted__r2", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:6472189:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:clean__r2", "status": "ok", "cost": 3.53e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:26"}
+{"job": "cold:2967513:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:26"}
+{"job": "cold:3045548:T1:planted__r1", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2967513:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:6472189:T1:planted__r0", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2967513:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:6472189:T1:planted__r1", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2967513:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:6472189:T1:clean__r1", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2967513:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:6472189:T1:planted__r2", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2967513:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:6472189:T1:clean__r2", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:6472189:T1:clean__r0", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:2967513:T1:clean__r0", "status": "ok", "cost": 3.65e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:2967513:T1:planted__r0", "status": "ok", "cost": 3.65e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:2967513:T1:planted__r1", "status": "ok", "cost": 3.65e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:clean__r0", "status": "ok", "cost": 4.44e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:2967513:T1:clean__r1", "status": "ok", "cost": 3.65e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2982689:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:2967513:T1:planted__r2", "status": "ok", "cost": 3.65e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2982689:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:2967513:T1:clean__r2", "status": "ok", "cost": 3.65e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2982689:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:clean__r1", "status": "ok", "cost": 4.44e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2982689:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:planted__r1", "status": "ok", "cost": 4.44e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2982689:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:planted__r2", "status": "ok", "cost": 4.44e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2982689:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:2982689:T1:clean__r0", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2645917:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:clean__r2", "status": "ok", "cost": 4.44e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:27"}
+{"job": "cold:2645917:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:27"}
+{"job": "cold:5065684:T1:planted__r0", "status": "ok", "cost": 4.44e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:2645917:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:2982689:T1:planted__r0", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:2982689:T1:clean__r2", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:2982689:T1:planted__r2", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:2982689:T1:clean__r1", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:2982689:T1:planted__r1", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:2645917:T1:planted__r0", "status": "ok", "cost": 4.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:2645917:T1:planted__r1", "status": "ok", "cost": 4.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:4514421:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:2645917:T1:planted__r2", "status": "ok", "cost": 4.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:4514421:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:clean__r1", "status": "ok", "cost": 3.98e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:4514421:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:clean__r0", "status": "ok", "cost": 3.98e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:4514421:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:clean__r2", "status": "ok", "cost": 3.98e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:4514421:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:planted__r1", "status": "ok", "cost": 3.98e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:4514421:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:planted__r0", "status": "ok", "cost": 3.98e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:2967302:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:4514421:T1:clean__r0", "status": "ok", "cost": 3.82e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:2967302:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:6624717:T1:planted__r2", "status": "ok", "cost": 3.98e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:28"}
+{"job": "cold:2967302:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:28"}
+{"job": "cold:4514421:T1:planted__r0", "status": "ok", "cost": 3.82e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:2967302:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:4514421:T1:planted__r1", "status": "ok", "cost": 3.82e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:2967302:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:4514421:T1:clean__r2", "status": "ok", "cost": 3.82e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:2967302:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:4514421:T1:clean__r1", "status": "ok", "cost": 3.82e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2967302:T1:clean__r1", "status": "ok", "cost": 3.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:4514421:T1:planted__r2", "status": "ok", "cost": 3.82e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2967302:T1:clean__r0", "status": "ok", "cost": 3.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2967302:T1:planted__r0", "status": "ok", "cost": 3.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2967302:T1:planted__r2", "status": "ok", "cost": 3.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:clean__r1", "status": "ok", "cost": 3.21e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:4784900:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2967302:T1:clean__r2", "status": "ok", "cost": 3.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:4784900:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2967302:T1:planted__r1", "status": "ok", "cost": 3.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:4784900:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:planted__r0", "status": "ok", "cost": 3.21e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:4784900:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:clean__r0", "status": "ok", "cost": 3.21e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:4784900:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:planted__r1", "status": "ok", "cost": 3.21e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:4784900:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:planted__r2", "status": "ok", "cost": 3.21e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:3047246:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:2795047:T1:clean__r2", "status": "ok", "cost": 3.21e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:3047246:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:4784900:T1:clean__r0", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:3047246:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:4784900:T1:clean__r1", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:29"}
+{"job": "cold:3047246:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:29"}
+{"job": "cold:3047246:T1:clean__r1", "status": "ok", "cost": 4.67e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3047246:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:4784900:T1:planted__r0", "status": "ok", "cost": 3.98e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3047246:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:3047246:T1:clean__r2", "status": "ok", "cost": 4.67e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:4784900:T1:clean__r2", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:4784900:T1:planted__r1", "status": "ok", "cost": 3.98e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:4784900:T1:planted__r2", "status": "ok", "cost": 3.98e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:3047246:T1:clean__r0", "status": "ok", "cost": 4.67e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:3047246:T1:planted__r1", "status": "ok", "cost": 4.68e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:3047246:T1:planted__r0", "status": "ok", "cost": 4.68e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3026505:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:clean__r0", "status": "ok", "cost": 3.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3026505:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:clean__r2", "status": "ok", "cost": 3.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3026505:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:3047246:T1:planted__r2", "status": "ok", "cost": 4.68e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3026505:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:planted__r1", "status": "ok", "cost": 3.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3026505:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:clean__r1", "status": "ok", "cost": 3.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3026505:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:3026505:T1:clean__r0", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3041839:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:planted__r0", "status": "ok", "cost": 3.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3041839:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:4592356:T1:planted__r2", "status": "ok", "cost": 3.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3041839:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:3026505:T1:clean__r2", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3041839:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:3026505:T1:planted__r1", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3041839:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:3026505:T1:planted__r2", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:30"}
+{"job": "cold:3041839:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:30"}
+{"job": "cold:3026505:T1:clean__r1", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3026505:T1:planted__r0", "status": "ok", "cost": 3.84e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3041839:T1:clean__r1", "status": "ok", "cost": 3.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3041839:T1:clean__r2", "status": "ok", "cost": 3.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3041839:T1:clean__r0", "status": "ok", "cost": 3.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3041839:T1:planted__r0", "status": "ok", "cost": 3.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:clean__r1", "status": "ok", "cost": 4.13e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3047760:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:clean__r2", "status": "ok", "cost": 4.13e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3047760:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:clean__r0", "status": "ok", "cost": 4.13e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3047760:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3041839:T1:planted__r2", "status": "ok", "cost": 3.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3047760:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:planted__r1", "status": "ok", "cost": 4.12e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3047760:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3041839:T1:planted__r1", "status": "ok", "cost": 3.24e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3047760:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3047760:T1:clean__r2", "status": "ok", "cost": 4.03e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3024583:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3047760:T1:clean__r0", "status": "ok", "cost": 4.03e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3024583:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3047760:T1:planted__r0", "status": "ok", "cost": 4.02e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3024583:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3047760:T1:planted__r2", "status": "ok", "cost": 4.02e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3024583:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:planted__r2", "status": "ok", "cost": 4.12e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3024583:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:4402721:T1:planted__r0", "status": "ok", "cost": 4.12e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:3024583:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3047760:T1:planted__r1", "status": "ok", "cost": 4.02e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:31"}
+{"job": "cold:7293722:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:31"}
+{"job": "cold:3024583:T1:clean__r0", "status": "ok", "cost": 4.37e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:7293722:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:3047760:T1:clean__r1", "status": "ok", "cost": 4.03e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:7293722:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:3024583:T1:clean__r1", "status": "ok", "cost": 4.37e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:7293722:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:3024583:T1:clean__r2", "status": "ok", "cost": 4.37e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:7293722:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:3024583:T1:planted__r1", "status": "ok", "cost": 4.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:7293722:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:3024583:T1:planted__r2", "status": "ok", "cost": 4.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:3024583:T1:planted__r0", "status": "ok", "cost": 4.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:7293722:T1:planted__r0", "status": "ok", "cost": 4.36e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:7293722:T1:clean__r2", "status": "ok", "cost": 4.36e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:clean__r0", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:7293722:T1:clean__r1", "status": "ok", "cost": 4.36e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:7293722:T1:planted__r1", "status": "ok", "cost": 4.36e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:9414339:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:7293722:T1:clean__r0", "status": "ok", "cost": 4.36e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:9414339:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:7293722:T1:planted__r2", "status": "ok", "cost": 4.36e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:9414339:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:clean__r1", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:9414339:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:planted__r1", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:9414339:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:planted__r2", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:9414339:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:clean__r2", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:32"}
+{"job": "cold:4404428:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:32"}
+{"job": "cold:6246809:T1:planted__r0", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:4404428:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:9414339:T1:clean__r1", "status": "ok", "cost": 4.2e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:4404428:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:9414339:T1:planted__r1", "status": "ok", "cost": 4.19e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:4404428:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:9414339:T1:clean__r0", "status": "ok", "cost": 4.2e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:4404428:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:9414339:T1:clean__r2", "status": "ok", "cost": 4.2e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:4404428:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:9414339:T1:planted__r0", "status": "ok", "cost": 4.19e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:7329456:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:9414339:T1:planted__r2", "status": "ok", "cost": 4.19e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:7329456:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:4404428:T1:clean__r0", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:7329456:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:4404428:T1:clean__r2", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:7329456:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:4404428:T1:clean__r1", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:7329456:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:7329456:T1:clean__r0", "status": "ok", "cost": 3.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:7329456:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:4404428:T1:planted__r0", "status": "ok", "cost": 3.58e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:2785783:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:7329456:T1:clean__r2", "status": "ok", "cost": 3.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:2785783:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:4404428:T1:planted__r1", "status": "ok", "cost": 3.58e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:2785783:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:7329456:T1:clean__r1", "status": "ok", "cost": 3.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:2785783:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:4404428:T1:planted__r2", "status": "ok", "cost": 3.58e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:2785783:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:7329456:T1:planted__r1", "status": "ok", "cost": 3.56e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:33"}
+{"job": "cold:2785783:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:33"}
+{"job": "cold:7329456:T1:planted__r0", "status": "ok", "cost": 3.56e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:2785783:T1:planted__r0", "status": "ok", "cost": 4.33e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:2785783:T1:clean__r0", "status": "ok", "cost": 4.33e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:2785783:T1:clean__r1", "status": "ok", "cost": 4.33e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:7329456:T1:planted__r2", "status": "ok", "cost": 3.56e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:2785783:T1:clean__r2", "status": "ok", "cost": 4.33e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:2785783:T1:planted__r1", "status": "ok", "cost": 4.33e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:clean__r1", "status": "ok", "cost": 4.47e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:2785783:T1:planted__r2", "status": "ok", "cost": 4.33e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:planted__r0", "status": "ok", "cost": 4.46e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:planted__r2", "status": "ok", "cost": 4.46e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:clean__r0", "status": "ok", "cost": 4.47e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:clean__r2", "status": "ok", "cost": 4.47e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4389266:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:clean__r1", "status": "ok", "cost": 3.89e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4389266:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:clean__r2", "status": "ok", "cost": 3.89e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4389266:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:3031159:T1:planted__r1", "status": "ok", "cost": 4.46e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4389266:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:planted__r1", "status": "ok", "cost": 3.89e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4389266:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:planted__r2", "status": "ok", "cost": 3.89e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4389266:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:clean__r0", "status": "ok", "cost": 3.89e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:34"}
+{"job": "cold:4433948:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:34"}
+{"job": "cold:4742061:T1:planted__r0", "status": "ok", "cost": 3.89e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:4433948:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4389266:T1:clean__r0", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:4433948:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4389266:T1:planted__r2", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:4433948:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4433948:T1:clean__r1", "status": "ok", "cost": 4.51e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:4433948:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4389266:T1:clean__r1", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:4433948:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4389266:T1:clean__r2", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:4787102:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4389266:T1:planted__r0", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:4787102:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4389266:T1:planted__r1", "status": "ok", "cost": 3.81e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:4787102:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4433948:T1:clean__r2", "status": "ok", "cost": 4.51e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:4787102:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4433948:T1:clean__r0", "status": "ok", "cost": 4.51e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:4787102:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4433948:T1:planted__r0", "status": "ok", "cost": 4.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:4787102:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4787102:T1:clean__r0", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:3200967:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4433948:T1:planted__r2", "status": "ok", "cost": 4.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:3200967:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4787102:T1:planted__r0", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:3200967:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4787102:T1:clean__r1", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:3200967:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4433948:T1:planted__r1", "status": "ok", "cost": 4.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:3200967:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4787102:T1:clean__r2", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:35"}
+{"job": "cold:3200967:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:35"}
+{"job": "cold:4787102:T1:planted__r1", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:4521325:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:4787102:T1:planted__r2", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:4521325:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:3200967:T1:clean__r1", "status": "ok", "cost": 4.44e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:4521325:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:3200967:T1:planted__r0", "status": "ok", "cost": 4.43e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:3200967:T1:clean__r0", "status": "ok", "cost": 4.44e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:4521325:T1:clean__r0", "status": "ok", "cost": 4.21e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:3200967:T1:planted__r1", "status": "ok", "cost": 4.43e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:3200967:T1:planted__r2", "status": "ok", "cost": 4.43e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:4521325:T1:clean__r1", "status": "ok", "cost": 4.21e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:4521325:T1:clean__r2", "status": "ok", "cost": 4.21e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:2798589:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:3200967:T1:clean__r2", "status": "ok", "cost": 4.44e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:2798589:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:planted__r0", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:2798589:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:clean__r1", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:2798589:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:clean__r0", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:2798589:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:clean__r2", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:2798589:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:planted__r2", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:4551754:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:220565:T1:planted__r1", "status": "ok", "cost": 3.38e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:36"}
+{"job": "cold:4551754:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:36"}
+{"job": "cold:2798589:T1:clean__r2", "status": "ok", "cost": 3.7e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:4551754:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:2798589:T1:clean__r0", "status": "ok", "cost": 3.7e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:4551754:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:2798589:T1:planted__r1", "status": "ok", "cost": 3.7e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:4551754:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:2798589:T1:clean__r1", "status": "ok", "cost": 3.7e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:4551754:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:4551754:T1:clean__r0", "status": "ok", "cost": 4.43e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:2798589:T1:planted__r2", "status": "ok", "cost": 3.7e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:2798589:T1:planted__r0", "status": "ok", "cost": 3.7e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:4551754:T1:planted__r0", "status": "ok", "cost": 4.42e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:4551754:T1:clean__r1", "status": "ok", "cost": 4.43e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:4551754:T1:planted__r1", "status": "ok", "cost": 4.42e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:4551754:T1:clean__r2", "status": "ok", "cost": 4.43e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:9414299:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:4551754:T1:planted__r2", "status": "ok", "cost": 4.42e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:9414299:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:planted__r1", "status": "ok", "cost": 3.56e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:9414299:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:planted__r2", "status": "ok", "cost": 3.56e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:9414299:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:planted__r0", "status": "ok", "cost": 3.56e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:9414299:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:clean__r0", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:9414299:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:clean__r1", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:3037007:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:2697160:T1:clean__r2", "status": "ok", "cost": 3.57e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:37"}
+{"job": "cold:3037007:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:37"}
+{"job": "cold:9414299:T1:clean__r2", "status": "ok", "cost": 4.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:3037007:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:9414299:T1:clean__r0", "status": "ok", "cost": 4.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:9414299:T1:clean__r1", "status": "ok", "cost": 4.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:9414299:T1:planted__r0", "status": "ok", "cost": 4.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:9414299:T1:planted__r2", "status": "ok", "cost": 4.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:9414299:T1:planted__r1", "status": "ok", "cost": 4.55e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:3037007:T1:clean__r0", "status": "ok", "cost": 3.62e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:3037007:T1:clean__r1", "status": "ok", "cost": 3.62e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:6246056:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:3037007:T1:clean__r2", "status": "ok", "cost": 3.62e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:6246056:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:planted__r1", "status": "ok", "cost": 3.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:6246056:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:clean__r1", "status": "ok", "cost": 3.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:6246056:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:clean__r0", "status": "ok", "cost": 3.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:6246056:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:planted__r0", "status": "ok", "cost": 3.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:6246056:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:clean__r2", "status": "ok", "cost": 3.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:2977830:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:4480399:T1:planted__r2", "status": "ok", "cost": 3.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:2977830:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:6246056:T1:clean__r0", "status": "ok", "cost": 3.69e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:2977830:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:6246056:T1:clean__r1", "status": "ok", "cost": 3.69e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:6246056:T1:clean__r2", "status": "ok", "cost": 3.69e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:38"}
+{"job": "cold:2977830:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:2977830:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:38"}
+{"job": "cold:6246056:T1:planted__r1", "status": "ok", "cost": 3.69e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:2977830:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:6246056:T1:planted__r0", "status": "ok", "cost": 3.69e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2977830:T1:clean__r0", "status": "ok", "cost": 4.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:6246056:T1:planted__r2", "status": "ok", "cost": 3.69e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2977830:T1:planted__r1", "status": "ok", "cost": 4.51e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:clean__r0", "status": "ok", "cost": 3.93e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2977830:T1:clean__r2", "status": "ok", "cost": 4.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2977830:T1:clean__r1", "status": "ok", "cost": 4.52e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:3014694:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:clean__r2", "status": "ok", "cost": 3.93e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:3014694:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2977830:T1:planted__r0", "status": "ok", "cost": 4.51e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:3014694:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2977830:T1:planted__r2", "status": "ok", "cost": 4.51e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:3014694:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:planted__r0", "status": "ok", "cost": 3.93e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:3014694:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:planted__r1", "status": "ok", "cost": 3.93e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:3014694:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:clean__r1", "status": "ok", "cost": 3.93e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:4496080:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:3014694:T1:clean__r2", "status": "ok", "cost": 3.91e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:4496080:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:3014694:T1:clean__r1", "status": "ok", "cost": 3.91e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:4496080:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:3014694:T1:planted__r0", "status": "ok", "cost": 3.92e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:4496080:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:2982813:T1:planted__r2", "status": "ok", "cost": 3.93e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:4496080:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:3014694:T1:clean__r0", "status": "ok", "cost": 3.91e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:39"}
+{"job": "cold:4496080:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:39"}
+{"job": "cold:3014694:T1:planted__r2", "status": "ok", "cost": 3.92e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:3014694:T1:planted__r1", "status": "ok", "cost": 3.92e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:4496080:T1:planted__r0", "status": "ok", "cost": 4.18e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:4496080:T1:planted__r2", "status": "ok", "cost": 4.18e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:4496080:T1:clean__r0", "status": "ok", "cost": 4.18e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:4496080:T1:clean__r2", "status": "ok", "cost": 4.18e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:4496080:T1:clean__r1", "status": "ok", "cost": 4.18e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:3037669:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:4496080:T1:planted__r1", "status": "ok", "cost": 4.18e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:3037669:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:clean__r0", "status": "ok", "cost": 4.37e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:3037669:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:planted__r1", "status": "ok", "cost": 4.37e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:3037669:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:clean__r1", "status": "ok", "cost": 4.37e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:3037669:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:3037669:T1:clean__r0", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:3037669:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:clean__r2", "status": "ok", "cost": 4.37e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:3176782:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:planted__r2", "status": "ok", "cost": 4.37e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:3176782:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:2994543:T1:planted__r0", "status": "ok", "cost": 4.37e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:3176782:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:3037669:T1:planted__r0", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:3176782:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:3037669:T1:clean__r1", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:40"}
+{"job": "cold:3176782:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:40"}
+{"job": "cold:3037669:T1:clean__r2", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:3176782:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:3037669:T1:planted__r1", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4844393:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:3037669:T1:planted__r2", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4844393:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:3176782:T1:clean__r0", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4844393:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:3176782:T1:clean__r2", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4844393:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:3176782:T1:clean__r1", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4844393:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:3176782:T1:planted__r2", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4844393:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:3176782:T1:planted__r1", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4541037:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:4844393:T1:clean__r0", "status": "ok", "cost": 4.39e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4541037:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:3176782:T1:planted__r0", "status": "ok", "cost": 3.54e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4541037:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:4844393:T1:clean__r2", "status": "ok", "cost": 4.39e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4541037:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:4844393:T1:planted__r2", "status": "ok", "cost": 4.39e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4541037:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:4844393:T1:clean__r1", "status": "ok", "cost": 4.39e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:4541037:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:4844393:T1:planted__r1", "status": "ok", "cost": 4.39e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:3028446:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:4541037:T1:clean__r1", "status": "ok", "cost": 3.8e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:3028446:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:4541037:T1:clean__r2", "status": "ok", "cost": 3.8e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:3028446:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:4541037:T1:clean__r0", "status": "ok", "cost": 3.8e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:41"}
+{"job": "cold:3028446:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:41"}
+{"job": "cold:3028446:T1:clean__r1", "status": "ok", "cost": 4.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:3028446:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:3028446:T1:clean__r2", "status": "ok", "cost": 4.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:3028446:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:4541037:T1:planted__r0", "status": "ok", "cost": 3.8e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:3028446:T1:clean__r0", "status": "ok", "cost": 4.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:4541037:T1:planted__r2", "status": "ok", "cost": 3.8e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:4541037:T1:planted__r1", "status": "ok", "cost": 3.8e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:3028446:T1:planted__r1", "status": "ok", "cost": 4.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:3028446:T1:planted__r2", "status": "ok", "cost": 4.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:clean__r1", "status": "ok", "cost": 4.06e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:3000026:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:3028446:T1:planted__r0", "status": "ok", "cost": 4.41e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:3000026:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:4844393:T1:planted__r0", "status": "ok", "cost": 4.39e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:3000026:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:planted__r1", "status": "ok", "cost": 4.05e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:3000026:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:clean__r0", "status": "ok", "cost": 4.06e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:3000026:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:3000026:T1:clean__r0", "status": "ok", "cost": 4.3e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:3000026:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:planted__r2", "status": "ok", "cost": 4.05e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:9383286:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:planted__r0", "status": "ok", "cost": 4.05e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:9383286:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:4506068:T1:clean__r2", "status": "ok", "cost": 4.06e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:9383286:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:3000026:T1:clean__r1", "status": "ok", "cost": 4.3e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:9383286:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:3000026:T1:planted__r1", "status": "ok", "cost": 4.31e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:9383286:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:9383286:T1:clean__r0", "status": "ok", "cost": 3.23e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:42"}
+{"job": "cold:9383286:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:42"}
+{"job": "cold:3000026:T1:clean__r2", "status": "ok", "cost": 4.3e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:3000026:T1:planted__r0", "status": "ok", "cost": 4.31e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:9383286:T1:clean__r1", "status": "ok", "cost": 3.23e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:3000026:T1:planted__r2", "status": "ok", "cost": 4.31e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:9383286:T1:planted__r1", "status": "ok", "cost": 3.23e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:9383286:T1:clean__r2", "status": "ok", "cost": 3.23e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:clean__r0", "status": "ok", "cost": 4e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:2982584:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:9383286:T1:planted__r0", "status": "ok", "cost": 3.23e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:2982584:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:9383286:T1:planted__r2", "status": "ok", "cost": 3.23e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:2982584:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:planted__r1", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:2982584:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:clean__r1", "status": "ok", "cost": 4e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:2982584:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:planted__r2", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:2982584:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:clean__r2", "status": "ok", "cost": 4e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:7299859:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:2982584:T1:clean__r2", "status": "ok", "cost": 4.09e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:7299859:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:4747996:T1:planted__r0", "status": "ok", "cost": 3.99e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:7299859:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:2982584:T1:clean__r0", "status": "ok", "cost": 4.09e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:7299859:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:2982584:T1:clean__r1", "status": "ok", "cost": 4.09e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:7299859:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:7299859:T1:clean__r0", "status": "ok", "cost": 3.68e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:7299859:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:2982584:T1:planted__r0", "status": "ok", "cost": 4.1e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:43"}
+{"job": "cold:4769163:T1:clean__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:43"}
+{"job": "cold:7299859:T1:clean__r1", "status": "ok", "cost": 3.68e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:4769163:T1:clean__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:44"}
+{"job": "cold:2982584:T1:planted__r1", "status": "ok", "cost": 4.1e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:4769163:T1:clean__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:44"}
+{"job": "cold:2982584:T1:planted__r2", "status": "ok", "cost": 4.1e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:4769163:T1:planted__r0", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:44"}
+{"job": "cold:7299859:T1:planted__r1", "status": "ok", "cost": 3.67e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:4769163:T1:planted__r1", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:44"}
+{"job": "cold:7299859:T1:clean__r2", "status": "ok", "cost": 3.68e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:4769163:T1:planted__r2", "status": "dispatched", "cost": 0, "t": "2026-10-15T09:03:44"}
+{"job": "cold:4769163:T1:clean__r0", "status": "ok", "cost": 4.32e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:7299859:T1:planted__r0", "status": "ok", "cost": 3.67e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:4769163:T1:clean__r1", "status": "ok", "cost": 4.32e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:7299859:T1:planted__r2", "status": "ok", "cost": 3.67e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:4769163:T1:clean__r2", "status": "ok", "cost": 4.32e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:4769163:T1:planted__r0", "status": "ok", "cost": 4.33e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:4769163:T1:planted__r1", "status": "ok", "cost": 4.33e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}
+{"job": "cold:4769163:T1:planted__r2", "status": "ok", "cost": 4.33e-05, "model_reported": "openai/gpt-6-luna-decisions-20261006", "t": "2026-10-15T09:03:44"}

@@ -1,0 +1,29 @@
+{
+ "job": "cold:3024583:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "e8082252b5c6a6c8a81bd16bd15e070a90307256b93cb4983895723fcc759f85",
+ "state_chars": 306,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nOfficer Leo's testimony matters only insofar as it bears on a particularized, objective basis for suspicion, and since all parties agree the officers could not see shoulder harnesses pulled down across the plaintiffs' bodies, its alleged falsity is of no consequence.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 271,
+   "output_tokens": 0,
+   "cost": 2.71e-05
+  },
+  "id": "gen-dec-1792035227-GbzzLNQlVg1k5AER5jWS",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.4992,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:48+0530"
+}

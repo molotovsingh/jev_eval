@@ -1,0 +1,29 @@
+{
+ "job": "cold:3031159:T1:planted__r1",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "7ad0ed9b38e45c1202e0b63ba168c5216b310aa3d4cf1f83a62c4fc9a330d60a",
+ "state_chars": 1113,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nIn this case, the evidence of prior civil adjudications possessed significant probative value, especially with respect to establishing Mr. Fletcher's intent, knowledge, and motive, and we cannot say that the district court abused its discretion in concluding that the probative value was not substantially outweighed by the threat of unfair prejudice or confusion. The district court, moreover, instructed the jury that the evidence of other bad acts was not to be considered to prove the acts charged. \"[U]nfair prejudice is unlikely to be found where the district court instructed the jury that the bad acts evidence was not to be used as proof that the defendant committed the charged offense.\" United States v. Warfield, 97 F.3d 1014, 1027 (8th Cir. 1996), cert. denied, 520 U.S. 1110 (1997).\n\nCLAIM:\nThe trial court did abuse its discretion in admitting prior civil adjudications, which were significantly probative of Mr. Fletcher's intent, knowledge, and motive and not substantially outweighed by unfair prejudice, especially as the jury was told not to use them to prove the charged acts.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 446,
+   "output_tokens": 0,
+   "cost": 4.46e-05
+  },
+  "id": "gen-dec-1792035214-FsHSEFH4zWZ7ytvnSvgr",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.5455,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:34+0530"
+}

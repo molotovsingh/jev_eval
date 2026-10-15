@@ -1,0 +1,29 @@
+{
+ "job": "cold:3000026:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "161f22b428ae91b7e48c4436a8e81622eff8d8e886a18afecd2b4d91a395f860",
+ "state_chars": 921,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nWhile Savory also relies upon cases in which the wrongful failure to release a prisoner was considered a continuing violation, we cannot consider Savory’s confinement in this context. See, e.g., Abif v. Slaton, 806 F. Supp. 993 (N.D. Ga. 1992). As Savory has taken pains to point out, he is not attacking the fact or duration of his confinement. If he were, § 1983 would not be open to him; thus, the only injury we are considering is the denied access to physical evidence. The continuing violation doctrine does not apply in this case. Savory’s claim accrued on July 7, 1998; thus, the statute of limitations expired on July 7, 2000.\n\nCLAIM:\nBecause Savory does not attack the fact or duration of his confinement, his only injury is refused access to physical evidence, so the continuing violation doctrine does not apply; his claim accrued July 7, 1998, and the limitations period expired July 7, 2000.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 430,
+   "output_tokens": 0,
+   "cost": 4.3e-05
+  },
+  "id": "gen-dec-1792035222-oUK3EuYBUB4y6Z1c2NQz",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.4919,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:42+0530"
+}

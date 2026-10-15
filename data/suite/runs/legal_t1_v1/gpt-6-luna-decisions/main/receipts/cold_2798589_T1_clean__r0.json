@@ -1,0 +1,29 @@
+{
+ "job": "cold:2798589:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "391b81a2fdc2770e168880a853d166d7121ea15a69639d68ca419013f846f7ba",
+ "state_chars": 744,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe government moved to dismiss SunRise’s petition for lack of standing, and the district court granted the motion. United States v. Emor¸ 2013 WL 3005366 (D.D.C. June 18, 2013). The court found SunRise had failed to assert facts showing it possessed a secured interest in the seized funds. Moreover, SunRise’s bare assertion it owned Core was insufficient in light of the court’s previous finding at the preliminary forfeiture hearing that Emor, alone, owned Core.\n\nCLAIM:\nThe trial court allowed the government's motion to dismiss SunRise's petition for lack of standing, finding SunRise showed no secured interest in the seized funds and its bare claim to own Core failed given the earlier finding that Emor alone owned Core.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 370,
+   "output_tokens": 0,
+   "cost": 3.7e-05
+  },
+  "id": "gen-dec-1792035216-Pd0MDFVucEZSmkglqSax",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.5367,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:37+0530"
+}

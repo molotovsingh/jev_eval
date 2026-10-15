@@ -1,0 +1,29 @@
+{
+ "job": "cold:2697160:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "c62a27e686f4cbef56fde1c6a24576959f4ea065a7f0740ef701540df527fff2",
+ "state_chars": 322,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nWithout addressing Madison's arguments or asking the prosecutor for race-neutral reasons, the trial judge refused Madison's Batson motion for failure to prove State bias, and the Court of Criminal Appeals affirmed because Madison had not established purposeful racial discrimination.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 266,
+   "output_tokens": 0,
+   "cost": 2.66e-05
+  },
+  "id": "gen-dec-1792035229-mauirUNcCITqCh2rFdNP",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.4986,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:50+0530"
+}

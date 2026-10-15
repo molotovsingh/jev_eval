@@ -73,3 +73,11 @@ Observed vs explanation, kept separate:
   With 7, two hits cannot separate them; the repo has recorded this limit since the original study.
 - *Cost:* half Jev's token price, but 2.4× the billed input tokens on this multi-question request, so 16% dearer per
   call. On the short single-question legal fixture it was 3.3× cheaper. Cost depends on request shape.
+
+---
+
+## Note 2026-10-15: the same ruling applied to OpenAI
+
+The owner's ruling above ("i have zero privacy concern for research") was stated generally. It is applied to sending
+case-timeline matter text to **OpenAI** (model `gpt-6-luna-decisions`, via OpenRouter), at the owner's request to test
+that model. Recorded here so every recipient of the matter text is on file: TypeSafe, ScaleDown, Perplexity, OpenAI.

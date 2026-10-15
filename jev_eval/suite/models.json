@@ -46,5 +46,11 @@
   "request_model": "~perplexity/pplx-decider-latest",
   "required_build": "perplexity/pplx-decider-v1.1-27b-20261006",
   "notes": "OpenRouter alias. On 2026-10-15 it resolved to the build already scored as pplx-decider-v1.1-27b, so it was not re-run. Pinned: a run stops on the first response from a newer build, which is the signal to score the new version under its own id."
+ },
+ "gpt-6-luna-decisions": {
+  "adapter": "openrouter_decisions",
+  "request_model": "openai/gpt-6-luna-decisions",
+  "required_build": "openai/gpt-6-luna-decisions-20261006",
+  "notes": "OpenAI GPT-6 Luna served through OpenAI's Decisions API, via OpenRouter. $0.10/M input listed. Case-timeline matter text sent to OpenAI under the owner's 2026-10-15 ruling 'i have zero privacy concern for research'."
  }
 }

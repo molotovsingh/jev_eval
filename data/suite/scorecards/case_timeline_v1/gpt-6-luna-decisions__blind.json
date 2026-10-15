@@ -1,0 +1,67 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.864,
+   "coherence": 0.652,
+   "credit_brier": 1.0455,
+   "credit_ece": 0.4537,
+   "credit_ece_ci95": [
+    0.396,
+    0.5124
+   ],
+   "credit_exact": 0.212,
+   "credit_exact_ci95": [
+    0.164,
+    0.264
+   ],
+   "credit_flip_rate": 0.0,
+   "credit_top1": 0.252,
+   "credit_units": 250,
+   "critical_recall": "4/7",
+   "false_criticals": 7,
+   "gate_agreement": 0.3,
+   "gate_agreement_ci95": [
+    0.1,
+    0.5
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.612,
+   "verdict_flip_rate": 0.0
+  }
+ },
+ "mode": "blind",
+ "model_id": "gpt-6-luna-decisions",
+ "ops": {
+  "builds": [
+   "openai/gpt-6-luna-decisions-20261006"
+  ],
+  "cost_per_call_usd": 0.000170144,
+  "cost_usd": 0.1281183,
+  "failed": 3,
+  "input_tokens_per_call": 1708.2,
+  "ok": 750,
+  "p50_latency_s": 0.5251,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "a6d0f41ceee6e43d099e58d83774d5b3d00b59ad3aa50c6c12f2c4d0780af322",
+ "run_manifest": {
+  "created": "2026-10-15T09:03:54+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "OpenAI GPT-6 Luna served through OpenAI's Decisions API, via OpenRouter. $0.10/M input listed. Case-timeline matter text sent to OpenAI under the owner's 2026-10-15 ruling 'i have zero privacy concern for research'.",
+   "request_model": "openai/gpt-6-luna-decisions",
+   "required_build": "openai/gpt-6-luna-decisions-20261006"
+  },
+  "pinned_build": "openai/gpt-6-luna-decisions-20261006"
+ },
+ "scorecard_version": 1
+}

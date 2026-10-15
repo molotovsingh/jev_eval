@@ -1,0 +1,29 @@
+{
+ "job": "cold:3028446:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "7118890a91a2d6026aa68b0237d9e7887f16930df17d7c7744a84bb957eaedb5",
+ "state_chars": 998,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nAmeritrade argues that SLUSA completely preempts Green's breach of contract claim, and therefore his claim must remain in federal court. Where a party seeks to have remanded to state court a case that has been removed, as in this instance, a district court has no discretion to remand a claim that states a federal question. We review de novo the issue of whether a federal question arises from the allegations of the complaint. Gaming Corp. of Am. v. Dorsey & Whitney, 88 F.3d 536, 542 (8th Cir. 1996). The party opposing remand has the burden of establishing federal subject-matter jurisdiction. See In re Bus. Men's Assurance Co. of Am., 992 F.2d 181, 183 (8th Cir. 1993).\n\nCLAIM:\nAmeritrade contends that SLUSA completely preempts Green's breach of contract claim, so the claim may stay in federal court. Whether a federal question arises from the complaint is reviewed de novo, and the party opposing remand bears the burden of establishing federal subject-matter jurisdiction.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.95
+   }
+  },
+  "usage": {
+   "input_tokens": 441,
+   "output_tokens": 0,
+   "cost": 4.41e-05
+  },
+  "id": "gen-dec-1792035221-aXoD26P7K3IEsdojbKcr",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.498,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:42+0530"
+}

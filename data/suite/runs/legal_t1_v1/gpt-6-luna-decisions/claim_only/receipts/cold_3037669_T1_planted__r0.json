@@ -1,0 +1,29 @@
+{
+ "job": "cold:3037669:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "7f79048abd4e49b0fdc09e91dd0e0e9b1315df0efaa7804dc8f2dfde7174d80c",
+ "state_chars": 295,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nIn Pioneer, a creditor missed the bankruptcy deadline for pre-petition claims because his experienced bankruptcy lawyer overlooked the date in the tribunal's notice; the bankruptcy court refused to find excusable neglect, and the district court overturned.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.01
+   }
+  },
+  "usage": {
+   "input_tokens": 265,
+   "output_tokens": 0,
+   "cost": 2.65e-05
+  },
+  "id": "gen-dec-1792035231-wKAoZLMx3YNkHQ2qYTKA",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.4845,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:52+0530"
+}

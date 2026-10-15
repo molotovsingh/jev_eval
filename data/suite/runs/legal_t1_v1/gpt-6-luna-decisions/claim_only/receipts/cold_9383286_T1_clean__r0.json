@@ -1,0 +1,29 @@
+{
+ "job": "cold:9383286:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "21eeb41b04b899a8beaac79433631465cf6a0ef8a63c72d72657f22f1db51ce6",
+ "state_chars": 304,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nWalker-Swinton sued for discrimination and retaliation under Title VII and the Arkansas Civil Rights Act; the trial court allowed the college summary judgment on those claims and declined supplemental jurisdiction over her breach-of-contract claim, and she appeals.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.02
+   }
+  },
+  "usage": {
+   "input_tokens": 265,
+   "output_tokens": 0,
+   "cost": 2.65e-05
+  },
+  "id": "gen-dec-1792035232-LGw6OqDcfx5qDTZQuaWP",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.6033,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:53+0530"
+}

@@ -1,0 +1,29 @@
+{
+ "job": "cold:4747996:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "c7aa78245332d5bd6b34ed5b44efa7e2347da15c8095f6d4f0caccf12f507a81",
+ "state_chars": 1036,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nWhile the district court found that Defendants were in fact the proper parties to sue, it dismissed Plaintiffs’ complaint on the merits. First, it found that Plaintiffs had not alleged a proper comparator for their equal protection claim, nor had they highlighted any state policy or action that was not supported by a rational basis. Second, it found that Plaintiffs had not sufficiently pleaded their compulsory attendance theory, and so the court only viewed their due process claim as seeking an affirmative fundamental right. Third, the court held that a basic minimum education is not a fundamental right, and so Plaintiffs’ due process claim was dismissed. Plaintiffs then appealed.\n\nCLAIM:\nAlthough it concluded Defendants were proper parties, the district court dismissed the complaint on the merits, finding no proper comparator or irrational state action for equal protection and an inadequately pleaded attendance theory. It held a basic minimum education is not a fundamental right, and Plaintiffs appealed.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.97
+   }
+  },
+  "usage": {
+   "input_tokens": 400,
+   "output_tokens": 0,
+   "cost": 4e-05
+  },
+  "id": "gen-dec-1792035223-2Ki6zoKvImugMMMmKWAv",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.514,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:43+0530"
+}

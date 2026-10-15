@@ -1,0 +1,29 @@
+{
+ "job": "cold:3047760:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "50ac0268403d631e3f7d5644e470a1e8924706c40a70629110caf5251080c2f4",
+ "state_chars": 303,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe habeas court treated Irving's motion to vacate the habeas judgment and stay the action, which Dormire opposed, as a Rule 60(b) motion and refused it without specifically addressing his denial-of-access claim; Irving did not seek a certificate of appealability.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 275,
+   "output_tokens": 0,
+   "cost": 2.75e-05
+  },
+  "id": "gen-dec-1792035227-Hkqmp9Z6kVIDRLjIo4rz",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.5032,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:48+0530"
+}

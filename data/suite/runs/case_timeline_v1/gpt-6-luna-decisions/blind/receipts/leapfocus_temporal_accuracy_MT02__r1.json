@@ -1,0 +1,12 @@
+{
+ "job": "leapfocus:temporal_accuracy:MT02__r1",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "b9864f0f8c97d5f61191488c85a867cdd489f6f4467d7d127673059aff42d82e",
+ "state_chars": 1340,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "ok": false,
+ "latency_s": 2.6922,
+ "error": "HTTP 502: {\"error\":{\"message\":\"OpenAI refused to answer question \\\"actor_relationship_loss\\\"\",\"code\":502}}",
+ "ended_at": "2026-10-15T09:04:30+0530"
+}

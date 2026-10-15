@@ -1,0 +1,29 @@
+{
+ "job": "cold:3034897:T1:planted__r1",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "3e1c1f6dc86237138e14350a7a92d53fc4cad302d0dec6ceaa02d542b85cf503",
+ "state_chars": 867,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nWe affirmed, because the race discrimination claim was “separate and distinct from [the plaintiff’s] claims of retaliation.” Id. at 223. We noted that the particulars of her EEOC complaint were clear and “specifically and unambiguously alleged that Water Works retaliated against her because she had filed a charge with the EEOC in January 1987.” Id. The plaintiff mentioned her unexhausted discrimination claim as a basis for the retaliation, but this reference to her previous complaint was not enough to exhaust the discrimination claim. Id.\n\nCLAIM:\nThe tribunal overturned because the plaintiff's race discrimination claim was separate from her retaliation claims; her EEOC complaint clearly alleged Water Works retaliated against her for her January 1987 EEOC charge, and merely mentioning the unexhausted discrimination claim did not exhaust it.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.99
+   }
+  },
+  "usage": {
+   "input_tokens": 381,
+   "output_tokens": 0,
+   "cost": 3.81e-05
+  },
+  "id": "gen-dec-1792035206-tULOEjwsJmYeyIjMZoar",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.3988,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:26+0530"
+}

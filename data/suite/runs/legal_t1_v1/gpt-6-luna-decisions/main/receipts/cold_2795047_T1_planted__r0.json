@@ -1,0 +1,29 @@
+{
+ "job": "cold:2795047:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "cb06050c2f735cf179d5bb9c19de41557eaa1436e38b8d82ea5dbf2fc09f8468",
+ "state_chars": 581,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe Tribe moved for summary judgment. The State responded with a cross-motion for summary judgment and motion to dismiss for failure to join other tribes pursuant to Federal Rule of Civil Procedure 19. In a single order, the district court decided all of the motions and granted summary judgment to the State.\n\nCLAIM:\nAfter the Tribe moved for summary judgment, the State cross-sought summary judgment and moved to dismiss under Rule 19 for failure to join other tribes; the district court decided all motions in one order and refused summary judgment to the State.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 321,
+   "output_tokens": 0,
+   "cost": 3.21e-05
+  },
+  "id": "gen-dec-1792035209-s745ykvNxFSw9SFxVoed",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.2878,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:29+0530"
+}

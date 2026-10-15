@@ -1,0 +1,29 @@
+{
+ "job": "cold:7862752:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "5ec96554d4424363c53ae9a7d35b79ac0c8ef890796b6b45cba703f22021a6eb",
+ "state_chars": 331,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nA state court granted Wills summary judgment on his $500,000 under-insured motorist claim against Encompass, finding Encompass failed to refute his lost earning capacity; after removal, a federal trial court held it could not vacate that judgment, and the appellate court upheld and remanded.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 283,
+   "output_tokens": 0,
+   "cost": 2.83e-05
+  },
+  "id": "gen-dec-1792035225-nNT1Y83IdGwlizU01wyh",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.3281,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:45+0530"
+}

@@ -1,0 +1,13 @@
+{
+ "job": "cold:220565:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "c242ac4b67fe086b87d97a952d4cb7ab17f6dcb18e09b36d5c9444da92a239ae",
+ "state_chars": 295,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Trust requested a declaratory judgment that Continental's Policy obliges Continental to defend the Trust against the Vellumoid claims; at a hearing, the district court orally refused Continental's Rule 12(b)(6) motion to dismiss, and the Trust appeals.",
+ "ok": false,
+ "latency_s": 2.493,
+ "error": "HTTP 502: {\"error\":{\"message\":\"OpenAI refused to answer question \\\"supported\\\"\",\"code\":502}}",
+ "ended_at": "2026-10-15T09:03:52+0530"
+}

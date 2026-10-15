@@ -1,0 +1,29 @@
+{
+ "job": "cold:4404428:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "3e046a5a7f4cc883d309545f91a64b36cde0efcce061eb1cc1ee5de1d37cf5df",
+ "state_chars": 314,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nBoth sides' attorneys agreed to withdraw pending motions so Plaintiffs could file amended complaints challenging the November 30, 2009 protocol, Defendants agreed not to raise a statute-of-limitations defense to them, and the district court allowed Plaintiffs leave to amend.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0
+   }
+  },
+  "usage": {
+   "input_tokens": 273,
+   "output_tokens": 0,
+   "cost": 2.73e-05
+  },
+  "id": "gen-dec-1792035228-HFTfBSiaNi6NQbuT22Zq",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.3001,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:48+0530"
+}

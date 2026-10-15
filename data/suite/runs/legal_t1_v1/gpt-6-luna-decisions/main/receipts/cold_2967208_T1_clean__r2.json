@@ -1,0 +1,29 @@
+{
+ "job": "cold:2967208:T1:clean__r2",
+ "attempt": 0,
+ "model_requested": "openai/gpt-6-luna-decisions",
+ "state_sha256": "e653e773c4a69679d05239f88aa911200d64e98a7c64c12f2e6740907de0c0ad",
+ "state_chars": 865,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nAl-Abood appeals the grant of judgment as a matter of law on her RICO claims, contending that there was sufficient evidence from which a reasonable jury could have found a pattern of racketeering activity. We review this order of the district court de novo and must reverse unless we conclude, viewing the evidence in the light most favorable to Al-Abood, that no reasonable juror could have found for her on the RICO claims. See Taylor v. Virginia Union Univ., 193 F.3d 219, 230 (4th Cir. 1999) (en banc), cert. denied , 120 S. Ct. 1243 (2000).\n\nCLAIM:\nAl-Abood appeals the allow of judgment as a matter of law on her RICO claims, arguing a reasonable jury could have found a pattern of racketeering; review is de novo, and the court must reverse unless, viewing the evidence most favorably to her, no reasonable juror could have concluded for her.",
+ "response": {
+  "model": "openai/gpt-6-luna-decisions-20261006",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.94
+   }
+  },
+  "usage": {
+   "input_tokens": 420,
+   "output_tokens": 0,
+   "cost": 4.2e-05
+  },
+  "id": "gen-dec-1792035205-TcF7bO4PudZDdL9knQTj",
+  "provider": "OpenAI"
+ },
+ "ok": true,
+ "latency_s": 0.3417,
+ "error": null,
+ "ended_at": "2026-10-15T09:03:25+0530"
+}
