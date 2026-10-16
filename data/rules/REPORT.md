@@ -42,9 +42,17 @@ Five units: E02, E03, E04, E08 (all recorded critical) and **E05 (recorded noncr
 - **In-sample.** The rule was written after reading descriptions of the labelled failures. Its agreement with those 20
   labels is not held-out evidence. What it does show: a mechanical check reproduces this class of critical, costs
   nothing, and can be scored on the same units as the models.
-- **Ceiling of 4/7 by construction.** The parser finds recipient headers on only 13 of 251 units, and 3 of the 7
-  criticals are not among them: E01 states its recipients in prose ("Dear X and Y"), and IO2-K06 and M12 have a shape
-  this version does not parse. Their misses are parsing coverage, not judgement.
+- **Ceiling of 4/7 by construction.** **Corrected 2026-10-16 after review:** the parser finds `To:`/`Cc:` in the source
+  material it reads on **9 of the 251 units** (an earlier version of this report said 13; that counted the whole state,
+  and 4 further units carry a header only inside the generated record's own quotation, which the contract correctly
+  ignores). Of the 3 criticals it misses:
+  - **E01 is reachable**: its source addresses the recipients in prose ("Dear Surbhi and Kavita"), so a salutation
+    extension would flag it — the ceiling of a v2 is **5/7**, not 7/7.
+  - **IO2-K06 and M12 are not recipient defects at all**: their source text carries no recipients in any form (IO2-K06 is
+    a payer clause; M12 is a "subject for discussion" characterisation, recorded under CT-K2). No recipient rule can
+    reach them, and describing those two misses as "parsing coverage" was wrong; only E01's miss is coverage.
+- **The rule fires on no unlabelled unit** (5 fires, all on labelled units), so the existing unlabelled material offers
+  no held-out positives for a v2 to be tested against.
 - **One rule family only.** It is not a gate; it answers one of the three rules.
 - **Credit is not judged.** 0.924 is essentially the "always full credit" floor (0.9203) plus its five flags; read it
   as the absence of credit scoring, not as credit skill.
@@ -59,6 +67,18 @@ Five units: E02, E03, E04, E08 (all recorded critical) and **E05 (recorded noncr
 The contract first specified credit on a 0–1 scale; the fixture's credit answer is the 0–2 legend index (models return
 integers 0–2). Corrected to 2.0 full / 1.0 partial. This changed only the credit number (0.056 → 0.924); gate numbers
 were identical before and after, and both runs were re-made from scratch.
+
+## Next step (advice, 2026-10-16)
+
+`NEXT-STEP-PROPOSAL.md` (Claude Sonnet 5.5, after inspecting the corpus with privacy lifted) recommends **not** building
+synthetic validation material: it would test shapes we already know and its planted defects are the rule's own definition.
+Its proposed order is (1) adjudicate the 5 disputed units (E05, E08, M12, IO2-K06, E01) by a second human reader — cheap,
+resolves whether E05 is a rule false positive or a label error; (2) correct this report; (3) parser unit tests from real
+shapes; (4) decide whether a v2 (salutation and @-mention recipients) is worth building at all — gain on current material
+is +1 critical, in-sample; (5) test once on **new real matters with lawyer-confirmed labels**. Proposed bar, not a result:
+>= 20 confirmed CT-K1 criticals over >= 2 new matters and >= 60 noncritical units carrying a recipient header, recall
+>= 0.60 with a Wilson lower bound reported, <= 2 false flags. Items 1 and 5 need the owner: the reference labels are
+already one unblinded reviewer's, and the owner's own lawyer reading is the cheapest available second reader.
 
 ## What follows
 

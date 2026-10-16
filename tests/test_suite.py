@@ -256,6 +256,28 @@ GENERATED RECORD (what the timeline-generation model produced):
         self.assertEqual(out["verdict"]["choice"], "noncritical")
         self.assertEqual(out["credit"]["score"], 2.0)
 
+    def test_lookalikes_are_not_recipients(self):
+        # real shapes from the corpus that must not be parsed as recipients: a billing line, a generic salutation, a
+        # bare greeting, and quoted instruction text. None of these alone may flag a unit.
+        cases = ["[S] FILE-0001 p1.b1: \"Bill To: Some Customer, 12 Market Road\"",
+                 "[S] FILE-0001 p1.b1: \"Dear Client,\"",
+                 "[S] FILE-0001 p1.b1: \"Hi,\"",
+                 "[S] FILE-0001 p1.b1: \"Please send the documents to the registry.\""]
+        for line in cases:
+            state = (line + "\n\nGENERATED RECORD (what the timeline-generation model produced):\n"
+                     "[G1] statement: Mohit stated that he had attached the rent agreement.\n")
+            out = rule_recipients.decide(state, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]}})
+            self.assertEqual(out["verdict"]["choice"], "noncritical", line)
+
+    def test_salutation_and_mention_shapes_are_out_of_scope_in_v1(self):
+        # E01-shaped ("Dear A and B") and E07-shaped ("Hello @A and @B") source lines carry real recipients that this
+        # frozen version does not parse. Pinned as the known coverage limit; extending it is a new version.
+        for line in ("[S] FILE-0001 p1.b1: \"Dear Surbhi and Kavita,\"",
+                     "[S] FILE-0001 p1.b1: \"Hello @Sumit Suresh Joshi and @KAVITHA K\""):
+            state = (line + "\n\nGENERATED RECORD (what the timeline-generation model produced):\n"
+                     "[G1] statement: Mohit stated that he had attached the rent agreement.\n")
+            self.assertEqual(rule_recipients.recipient_identifiers(state), [], line)
+
     def test_a_dropped_name_alone_fires(self):
         # the email address is echoed but the Cc'd person is not named anywhere -> still critical. Without this case
         # the name-matching branch of the rule would be untestable (an email miss alone already fires).
