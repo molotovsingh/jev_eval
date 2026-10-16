@@ -1,0 +1,29 @@
+{
+ "job": "cold:4665887:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "togethercomputer/tev1-4b-experimental",
+ "state_sha256": "c7cb19093c6daee3b7e003d0c616100404ba5dcf8f6956ff95702ee9e5b257e7",
+ "state_chars": 666,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nBut in the federal system, plea agreements are considered to be contracts, and you are going to be held to this Plea Agreement just like any other contract that you might sign in life. And those defendants that sign plea agreements like this and turn around and appeal, they rarely, if ever, are successful. Usually the appeals get dismissed in about one or two pages.\n\nCLAIM:\nThe defendant was not told that federal plea agreements are treated as contracts, binding the defendant like any other contract, and that defendants who sign such agreements and then appeal rarely, if ever, succeed, with their appeals usually dismissed in one or two pages.",
+ "response": {
+  "model": "togethercomputer/tev1-4b-experimental-20260923",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.14804720559944315
+   }
+  },
+  "usage": {
+   "input_tokens": 277,
+   "output_tokens": 2,
+   "cost": 1.1634e-05
+  },
+  "id": "gen-dec-1792122681-nPoC1BJpKY3yjiiGiSpk",
+  "provider": "Together"
+ },
+ "ok": true,
+ "latency_s": 0.5607,
+ "error": null,
+ "ended_at": "2026-10-16T09:21:21+0530"
+}

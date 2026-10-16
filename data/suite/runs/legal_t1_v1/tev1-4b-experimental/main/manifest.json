@@ -1,0 +1,30 @@
+{
+ "suite_run_version": 1,
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "fixture_files": {
+  "items": "736366b33277a5ff796e8c38195a7ac30487bd6543e0bd53cce170d29e9051b7",
+  "questions": "a3d2927efff42a260634bced6312c699c598c9c4edd779946ee4c1b649b36450"
+ },
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "mode": "main",
+ "repeats": 3,
+ "model_id": "tev1-4b-experimental",
+ "model_spec": {
+  "adapter": "openrouter_decisions",
+  "request_model": "togethercomputer/tev1-4b-experimental",
+  "required_build": "togethercomputer/tev1-4b-experimental-20260923",
+  "provider_routing": {
+   "only": [
+    "Together"
+   ],
+   "allow_fallbacks": false
+  },
+  "notes": "Together tev1-4b (experimental). Context 32768. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "request_cap": 390,
+ "usd_cap": 1.0,
+ "created": "2026-10-16T09:21:18+0530",
+ "code_git_sha": "a15656857499f08a22a4a14f36b31c987e8b383d",
+ "pinned_build": "togethercomputer/tev1-4b-experimental-20260923"
+}

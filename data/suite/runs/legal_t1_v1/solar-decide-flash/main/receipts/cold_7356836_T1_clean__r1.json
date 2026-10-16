@@ -1,0 +1,29 @@
+{
+ "job": "cold:7356836:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "b45672ef8d17d144f0bd26ff8b11043cfadcf3d9ac132cc4eeab0e358ae0940b",
+ "state_chars": 904,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe Court in Sineneng-Smith was unanimously concerned with the party presentation-principle, the fact that the parties in that case had not even briefed facial overbreadth, and the fact that the Ninth Circuit had requested amicus briefing on the issue of overbreadth. Even the Government’s Petition for Rehearing recognizes that the Supreme Court in Sineneng-Smith did not make a decision on the merits. See Pet. for Reh’g at 1 (“[T]he Supreme Court ultimately reversed on alternative grounds in [Sineneng- Smith], without resolving the merits of the overbreadth issue”).\n\nCLAIM:\nIn Sineneng-Smith the Supreme Court was unanimously concerned with party presentation, the parties' failure to brief facial overbreadth, and the Ninth Circuit's request for amicus briefing, and even the Government's rehearing petition recognizes the tribunal reversed without deciding the overbreadth merits.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.947326
+   }
+  },
+  "usage": {
+   "input_tokens": 621,
+   "output_tokens": 1,
+   "cost": 3.105e-05
+  },
+  "id": "gen-dec-1792122120-S4ByugcpylBQpYgYLNFs",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.7109,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:00+0530"
+}

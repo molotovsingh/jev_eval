@@ -1,0 +1,29 @@
+{
+ "job": "cold:2994543:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "7c9d15f7e33f3e4bd17a39351957e9e1b761966305d206acef9370f2ebdce5a8",
+ "state_chars": 297,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nIn consolidated proceedings, the Northern District ordered the USOC to ask the IOC to substitute Lindland for Sieracki, which happened, and allowed Sieracki's petition to confirm the Campbell Award; the appellate court affirmed both decisions on September 1.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.0007181215
+   }
+  },
+  "usage": {
+   "input_tokens": 220,
+   "output_tokens": 0,
+   "cost": 2.2e-06
+  },
+  "id": "gen-dec-1792122205-qiOCI0MUJO7Fh4XrjGn6",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.4711,
+ "error": null,
+ "ended_at": "2026-10-16T09:13:26+0530"
+}

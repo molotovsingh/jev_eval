@@ -1,0 +1,29 @@
+{
+ "job": "cold:6246809:T1:planted__r1",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "0892773998c35f64c0d13501ef6b0c67cf4f5bd8f2aa149ca78118c789cad39e",
+ "state_chars": 820,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nAt the close of evidence, Bad Boy moved for judgment as a matter of law on both claims. The district court denied the motion. The jury found in favor of S&H and awarded $642,000 in damages for the breach-of-contract claim and $5,237,000 for the statutory claim. Bad Boy then filed a renewed motion for judgment as a matter of law and, in the alternative, a motion for a new trial. The district court denied both motions. The district court also granted in part S&H’s motion for attorney’s fees, expenses, and bill of costs.\n\nCLAIM:\nThe district court allowed Bad Boy's motions for judgment as a matter of law and for a new trial after the jury awarded S&H $642,000 for breach of contract and $5,237,000 on the statutory claim, and it allowed in part S&H's motion for attorney's fees, expenses, and costs.",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.032778
+   }
+  },
+  "usage": {
+   "input_tokens": 639,
+   "output_tokens": 1,
+   "cost": 3.195e-05
+  },
+  "id": "gen-dec-1792120013-U0VNqS63uhhNcneG8ZV1",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.6764,
+ "error": null,
+ "ended_at": "2026-10-16T08:36:53+0530"
+}

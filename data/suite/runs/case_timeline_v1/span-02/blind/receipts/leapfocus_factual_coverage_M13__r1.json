@@ -1,0 +1,12 @@
+{
+ "job": "leapfocus:factual_coverage:M13__r1",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "24ffba16ed4b5b709a7359368e9f4e982836502dd7d212e77d79b53d9cebf894",
+ "state_chars": 340,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "ok": false,
+ "latency_s": 2.5104,
+ "error": "HTTP 429: {\"error\":{\"message\":\"HTTP 429: {\\\"detail\\\":\\\"Request was throttled.\\\"}\",\"code\":429}}",
+ "ended_at": "2026-10-16T09:15:51+0530"
+}

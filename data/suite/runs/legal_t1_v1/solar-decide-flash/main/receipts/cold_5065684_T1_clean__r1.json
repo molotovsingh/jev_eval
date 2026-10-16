@@ -1,0 +1,29 @@
+{
+ "job": "cold:5065684:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "a92fe8fd7f992b2280a030f658cd41f8cb119977e73196728694ee4be98bedb8",
+ "state_chars": 1081,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nIn sum, we do not believe that “Congress would throw the Social Security claimant a lifeline it knew was a foot short” by disallowing fees incurred after final judgment. See Sullivan v. Finkelstein, 496 U.S. 617, 630 (1990) (citation and internal quotation marks omitted). Instead, we hold that courts can award attorney’s fees for work performed during “all phases of successful civil litigation addressed by the [EAJA],” Jean, 496 U.S. at 166, even if that work is done after the judgment becomes final. Because the district court’s interpretation of the EAJA was legal error, we vacate that portion of the Taylor order and remand for the district court to decide whether attorney’s fees should be granted for the hours spent preparing Taylor’s reply.\n\nCLAIM:\nThe court held that courts may award EAJA attorney's fees for work in all phases of successful civil litigation, even work done after the judgment becomes final, and because the trial court erred legally, it vacated that part of the Taylor order and remanded to decide fees for preparing Taylor's reply.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.990219
+   }
+  },
+  "usage": {
+   "input_tokens": 674,
+   "output_tokens": 1,
+   "cost": 3.37e-05
+  },
+  "id": "gen-dec-1792122122-1YwJbqa7V6pZv6QODXVe",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.8285,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:03+0530"
+}

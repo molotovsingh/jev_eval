@@ -1,0 +1,29 @@
+{
+ "job": "cold:4541037:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "be2bb9858fb72e09ff284bcafd780427c646d6f5de4f7813dfcc9c9ea78eb7f5",
+ "state_chars": 297,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nFollowing Schonewolf pled guilty to one count of possessing methamphetamine with intent to distribute, the District Court allowed a downward variance from the Sentencing Guidelines and sentenced her to time served followed by 60 months of supervised release.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.103999
+   }
+  },
+  "usage": {
+   "input_tokens": 491,
+   "output_tokens": 1,
+   "cost": 2.455e-05
+  },
+  "id": "gen-dec-1792122160-I9exYwB8DTMAyRNACVAA",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.5624,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:40+0530"
+}

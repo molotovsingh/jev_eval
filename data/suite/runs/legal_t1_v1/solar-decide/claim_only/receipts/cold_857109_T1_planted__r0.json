@@ -1,0 +1,29 @@
+{
+ "job": "cold:857109:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "08873c8548bd1626e571cb9bc3b6d037026d20b4c21928fd60c427a2a7b02292",
+ "state_chars": 355,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe tribunal affirmed the Rule 12(b)(6) dismissal of ERF's suit without leave to amend: utility-pole stormwater discharges are neither point source discharges nor associated with industrial activity under the CWA, escaping wood preservative is RCRA solid waste, and denying leave to amend was no abuse of discretion.",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.081141
+   }
+  },
+  "usage": {
+   "input_tokens": 506,
+   "output_tokens": 1,
+   "cost": 2.53e-05
+  },
+  "id": "gen-dec-1792120055-uKRIg30G5gTh3Dgu670J",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.5382,
+ "error": null,
+ "ended_at": "2026-10-16T08:37:36+0530"
+}

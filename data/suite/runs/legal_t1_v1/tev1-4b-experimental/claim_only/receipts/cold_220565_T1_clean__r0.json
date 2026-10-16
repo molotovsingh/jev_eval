@@ -1,0 +1,29 @@
+{
+ "job": "cold:220565:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "togethercomputer/tev1-4b-experimental",
+ "state_sha256": "37efe87805a46a21f230c3090fb51d3eaac869f6e2ed3ead66a91cf61e517eeb",
+ "state_chars": 295,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Trust requested a declaratory judgment that Continental's Policy obliges Continental to defend the Trust against the Vellumoid claims; at a hearing, the district court orally allowed Continental's Rule 12(b)(6) motion to dismiss, and the Trust appeals.",
+ "response": {
+  "model": "togethercomputer/tev1-4b-experimental-20260923",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.20181321098445387
+   }
+  },
+  "usage": {
+   "input_tokens": 211,
+   "output_tokens": 2,
+   "cost": 8.862e-06
+  },
+  "id": "gen-dec-1792122743-WLAYlrbwh0okQ6WqbTLi",
+  "provider": "Together"
+ },
+ "ok": true,
+ "latency_s": 0.516,
+ "error": null,
+ "ended_at": "2026-10-16T09:22:24+0530"
+}

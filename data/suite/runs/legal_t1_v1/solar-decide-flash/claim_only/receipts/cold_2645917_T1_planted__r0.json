@@ -1,0 +1,29 @@
+{
+ "job": "cold:2645917:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "ced38278382323707a006ff04c9e7f9837aab7c615f7e9a34a8541c83274e38f",
+ "state_chars": 340,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nSmith's class action against JEM, Marshall Banks, and Legal Helpers led defendants to move to compel arbitration, which Smith opposed as unconscionable; the district court allowed the motions, and following Marshall Banks and Legal Helpers dismissed their appeals, JEM is the only remaining appellant.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.055168
+   }
+  },
+  "usage": {
+   "input_tokens": 502,
+   "output_tokens": 1,
+   "cost": 2.51e-05
+  },
+  "id": "gen-dec-1792122153-YYsBFz1UjKIT9kKugSzR",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.4784,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:33+0530"
+}

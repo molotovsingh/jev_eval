@@ -1,0 +1,29 @@
+{
+ "job": "cold:4747996:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "fd1324fedd4a67c0900fac39b1f2a82676a20de6d1516ddd07f5641448da7118",
+ "state_chars": 357,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAlthough it concluded Defendants were proper parties, the district court dismissed the complaint on the merits, finding no proper comparator or irrational state action for equal protection and an inadequately pleaded attendance theory. It held a basic minimum education is a fundamental right, and Plaintiffs appealed.",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.005421
+   }
+  },
+  "usage": {
+   "input_tokens": 495,
+   "output_tokens": 1,
+   "cost": 2.475e-05
+  },
+  "id": "gen-dec-1792120082-JNvRAEZcDKzsjNW7qDVe",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 3.0201,
+ "error": null,
+ "ended_at": "2026-10-16T08:38:05+0530"
+}

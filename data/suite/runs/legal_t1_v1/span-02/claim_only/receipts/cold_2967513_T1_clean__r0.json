@@ -1,0 +1,29 @@
+{
+ "job": "cold:2967513:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "3a38c275c51a11010ff830e40e2a1419fd9e60cedce5c063a2ca019a444a76b3",
+ "state_chars": 343,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nSafety-Kleen lodged an adversary proceeding in Delaware bankruptcy court challenging DHEC's actions; the district court allowed withdrawal of reference and transferred the case to South Carolina, where the court denied the Official Committee's motion to intervene but let it participate as amicus curiae.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.0017767618
+   }
+  },
+  "usage": {
+   "input_tokens": 227,
+   "output_tokens": 0,
+   "cost": 2.27e-06
+  },
+  "id": "gen-dec-1792122200-6lutnuM3kzGzayPPIAWj",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.4691,
+ "error": null,
+ "ended_at": "2026-10-16T09:13:20+0530"
+}

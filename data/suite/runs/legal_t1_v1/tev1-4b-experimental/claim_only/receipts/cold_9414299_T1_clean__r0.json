@@ -1,0 +1,29 @@
+{
+ "job": "cold:9414299:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "togethercomputer/tev1-4b-experimental",
+ "state_sha256": "805f1f4e129d240628942b82ccd280c572c1e93404170ce05b2ae971678ff624",
+ "state_chars": 365,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThough a plaintiff may be unable to create a final judgment by splitting claims against one defendant, a plaintiff is permitted to create a final decision on claims against one defendant by unconditionally dismissing claims against a second defendant, since claim-splitting policy does not require joining multiple defendants.",
+ "response": {
+  "model": "togethercomputer/tev1-4b-experimental-20260923",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.22270014921159625
+   }
+  },
+  "usage": {
+   "input_tokens": 212,
+   "output_tokens": 2,
+   "cost": 8.904e-06
+  },
+  "id": "gen-dec-1792122744-gAhZIGsyZF5P7MXP82tU",
+  "provider": "Together"
+ },
+ "ok": true,
+ "latency_s": 0.5626,
+ "error": null,
+ "ended_at": "2026-10-16T09:22:25+0530"
+}

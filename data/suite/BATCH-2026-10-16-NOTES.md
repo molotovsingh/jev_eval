@@ -32,3 +32,28 @@ model id would test that.
 agreement −0.05 [−0.15, 0.00], credit +0.012 [−0.004, 0.032]. This answers the open question in KEV-4B-LOCAL-NOTES.md
 at fp8: neither Q4 quantisation nor LM Studio serving explains the gate collapse. bf16 remains untested, but the
 evidence now points to the 4B model itself.
+
+---
+
+## Batch 3, 2026-10-16: Solar family not worth pursuing
+
+Solar Decide and Solar Decide Flash (Upstage) were chosen from OpenRouter listing metadata only (new family, 512K
+context, low listed price), with no research. Results: legal AUC 0.888 and 0.884, last two places of 15; Solar Decide
+blind gate 0.35, 0/7 criticals, $0.000258 per case (the most expensive of any model) and 15.7 s per call. The owner
+stopped Solar Decide's gate run with requirement text (marked INCOMPLETE, not scored); Flash ran legal only.
+Owner conclusion: the Solar family is not worth pursuing. Selection is now governed by the rule in
+`jev_eval/suite/README.md` ("Choosing a model to add").
+
+## Batch 3 results, 2026-10-16: span-02 and tev1-4b
+
+| Model (build, host) | Legal AUC [95%] / acc | Claim-only AUC | Gate req: agreement / caught / false crit | Credit exact | Cost per legal check | Failed |
+|---|---|---|---|---|---|---|
+| span-02 (`respan/span-02-20261015`, Respan) | 0.977 [0.941, 0.999] / 0.938 | 0.422 (passage-driven) | 0.50 / 0/7 / 1 | **0.875** | **$0.0000035** (cheapest of any model) | 98 (all HTTP 429 throttling: 7 claim-only, 91 gate blind) |
+| tev1-4b-experimental (`togethercomputer/tev1-4b-experimental-20260923`, Together) | 0.944 [0.883, 0.989] / 0.828 | 0.502 | not run (staged rule) | — | $0.0000144 | 0 |
+
+- **span-02** passed the staged legal bar (0.977 ≥ 0.970). Paired vs Decider on legal: AUC −0.017 [−0.045, 0.000],
+  accuracy +0.031 [−0.031, 0.094], no demonstrated difference. On the gate it catches no criticals (not a candidate),
+  but its credit exact 0.875 is the highest of any model, paired vs Jev 1.13 +0.230 [0.174, 0.287]; still below the
+  always-full constant (0.920). Gate calls are slow (p50 2.3 s). Blind gate numbers carry 91 throttled calls.
+- **tev1-4b** stopped at the legal stage under the staged rule (0.944 < 0.970). A gate run leaked before the controller
+  stopped it (21 requests sent, 17 completed); it is marked INCOMPLETE and not scored.

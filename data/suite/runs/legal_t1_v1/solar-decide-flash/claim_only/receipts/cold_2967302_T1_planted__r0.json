@@ -1,0 +1,29 @@
+{
+ "job": "cold:2967302:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "82c82c15d59a927954e9bef2f5ed90b21c146f31bbfde28d31aea9eabaaf76f1",
+ "state_chars": 320,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nA magistrate judge found Lofton guilty and fined him $100; on appeal, the trial court agreed notice of the weapons ban was required but overturned the conviction, finding the park manager's testimony that C.F.R. regulations were posted on a bulletin board barely sufficient notice.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.091763
+   }
+  },
+  "usage": {
+   "input_tokens": 499,
+   "output_tokens": 1,
+   "cost": 2.495e-05
+  },
+  "id": "gen-dec-1792122154-KWrzuC0Ce2LZmmCmqQM2",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.664,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:34+0530"
+}

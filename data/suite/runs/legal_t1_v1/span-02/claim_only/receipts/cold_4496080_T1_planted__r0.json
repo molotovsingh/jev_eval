@@ -1,0 +1,13 @@
+{
+ "job": "cold:4496080:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "5dee87760bfcf8fffe74dfec09dea01b86e7b1f351e7786dd63b253a899154f6",
+ "state_chars": 304,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe immigration judge denied Miller's 2014 motion to reopen her reinstated 2004 removal order, which she requested to rescind so she could apply for asylum, for lack of jurisdiction under § 1231(a)(5); the BIA overturned, and Miller petitioned the court for review.",
+ "ok": false,
+ "latency_s": 2.4877,
+ "error": "HTTP 429: {\"error\":{\"message\":\"HTTP 429: {\\\"detail\\\":\\\"Request was throttled.\\\"}\",\"code\":429}}",
+ "ended_at": "2026-10-16T09:13:28+0530"
+}

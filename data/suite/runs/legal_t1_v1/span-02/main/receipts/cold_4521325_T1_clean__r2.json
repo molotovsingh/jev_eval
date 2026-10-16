@@ -1,0 +1,29 @@
+{
+ "job": "cold:4521325:T1:clean__r2",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "387357c7b43c6b2b54ccac633326f23dde526c3a2ec8c5b1b4f6051750c9b3c7",
+ "state_chars": 988,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nIn a separate bench trial, the district court denied forfeiture of the 93 weapons. However, because Dr. Mann could not lawfully possess the weapons as a convicted felon, the court ordered the weapons sold at auction. The court found Dr. Mann was not entitled to the proceeds of the sale due to Dr. Pierce’s Arkansas civil judgment against him. The court found Mrs. Mann lacked the requisite ownership interest to establish standing to claim 50 percent of the proceeds of the sale. Thus, the district court ordered 100 percent of the proceeds from the sale of the weapons to be paid to Dr. Pierce in partial satisfaction of his civil judgment against Dr. Mann. Dr. and Mrs. Mann both appeal.\n\nCLAIM:\nAfter a bench trial, the district court refused forfeiture of 93 weapons but ordered them sold because Dr. Mann, a felon, could not possess them, and awarded all proceeds to Dr. Pierce toward his judgment, finding Mrs. Mann lacked standing to claim half; both Manns appeal.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9663931
+   }
+  },
+  "usage": {
+   "input_tokens": 372,
+   "output_tokens": 0,
+   "cost": 3.72e-06
+  },
+  "id": "gen-dec-1792122187-6TSKWOhSghOrWdDYSbKn",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5076,
+ "error": null,
+ "ended_at": "2026-10-16T09:13:08+0530"
+}

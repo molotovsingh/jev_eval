@@ -1,0 +1,29 @@
+{
+ "job": "cold:3037007:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "togethercomputer/tev1-4b-experimental",
+ "state_sha256": "0fdbe8ae0ade6fcaa67d22d8d1164824385fb839b269dd7e4a18083dc6b62011",
+ "state_chars": 677,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nMooney was found guilty by a jury on all counts and required to forfeit $70,000. The district court denied his motions for judgment of acquittal or new trial and sentenced him to 42 months in prison and a $150,000 fine. Mooney appeals from the judgment, alleging insufficient evidence, abuse of discretion in an evidentiary ruling, and sentencing error.\n\nCLAIM:\nA jury concluded Mooney guilty on all counts and he was required to forfeit $70,000; the district court refused acquittal or a new trial and imposed 42 months in prison and a $150,000 fine, and Mooney appeals, alleging insufficient evidence, an evidentiary abuse of discretion, and sentencing error.",
+ "response": {
+  "model": "togethercomputer/tev1-4b-experimental-20260923",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9890130578475209
+   }
+  },
+  "usage": {
+   "input_tokens": 314,
+   "output_tokens": 2,
+   "cost": 1.3188e-05
+  },
+  "id": "gen-dec-1792122716-H2fajb11GOPDJF7xnJjR",
+  "provider": "Together"
+ },
+ "ok": true,
+ "latency_s": 0.511,
+ "error": null,
+ "ended_at": "2026-10-16T09:21:56+0530"
+}

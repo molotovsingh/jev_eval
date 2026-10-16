@@ -1,0 +1,29 @@
+{
+ "job": "cold:2967513:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "da086b5c2a621f4df5e99daa7f9f6471ca33dd85deed92c9f605139580a13355",
+ "state_chars": 801,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nOn July 7, 2000, Safety-Kleen filed this adversary proceeding in bankruptcy court in the District of Delaware, challenging DHEC’s actions and seeking injunctive relief. The district court granted Safety-Kleen’s motion for withdrawal of reference and transferred the case to the District of South Carolina, where the Official Committee moved to intervene. The district court in South Carolina denied the Committee’s motion, but permitted it to participate as amicus curiae.\n\nCLAIM:\nSafety-Kleen lodged an adversary proceeding in Delaware bankruptcy court challenging DHEC's actions; the district court allowed withdrawal of reference and transferred the case to South Carolina, where the court denied the Official Committee's motion to intervene but let it participate as amicus curiae.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.980295
+   }
+  },
+  "usage": {
+   "input_tokens": 585,
+   "output_tokens": 1,
+   "cost": 2.925e-05
+  },
+  "id": "gen-dec-1792122122-PxOXmEmYtuzcVeOiOrk9",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.743,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:02+0530"
+}

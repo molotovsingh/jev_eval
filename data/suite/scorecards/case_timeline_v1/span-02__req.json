@@ -1,0 +1,73 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.109,
+   "coherence": 0.871,
+   "credit_brier": 0.1706,
+   "credit_ece": 0.0587,
+   "credit_ece_ci95": [
+    0.0291,
+    0.0903
+   ],
+   "credit_exact": 0.8752,
+   "credit_exact_ci95": [
+    0.834,
+    0.9137
+   ],
+   "credit_flip_rate": 0.036,
+   "credit_top1": 0.8898,
+   "credit_units": 251,
+   "critical_recall": "0/7",
+   "false_criticals": 1,
+   "gate_agreement": 0.5,
+   "gate_agreement_ci95": [
+    0.3,
+    0.7
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.054,
+   "verdict_flip_rate": 0.267
+  }
+ },
+ "mode": "req",
+ "model_id": "span-02",
+ "ops": {
+  "builds": [
+   "respan/span-02-20261015"
+  ],
+  "cost_per_call_usd": 4.1509e-05,
+  "cost_usd": 0.0312565,
+  "failed": 0,
+  "input_tokens_per_call": 4150.9,
+  "ok": 753,
+  "p50_latency_s": 2.3577,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "2050cc843098a0844391c1319dce6b560d0cda0c549736632425ec2de00297e5",
+ "run_manifest": {
+  "created": "2026-10-16T09:17:31+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Respan span-02, released 2026-10-15. Context 131072. $0.01/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "provider_routing": {
+    "allow_fallbacks": false,
+    "only": [
+     "Respan"
+    ]
+   },
+   "request_model": "respan/span-02",
+   "required_build": "respan/span-02-20261015"
+  },
+  "pinned_build": "respan/span-02-20261015"
+ },
+ "scorecard_version": 1
+}

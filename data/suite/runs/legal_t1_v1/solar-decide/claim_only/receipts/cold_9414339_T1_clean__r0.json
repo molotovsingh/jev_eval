@@ -1,0 +1,29 @@
+{
+ "job": "cold:9414339:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "2103201ebda97718023d464a30c1e8e46e97ddfdd08ce97e6b196efb6e746c7c",
+ "state_chars": 302,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Tax Court dismissed the Culps' petition seeking a refund of amounts paid or levied by the IRS for lack of jurisdiction, finding it untimely because it was not lodged within 90 days after the IRS sent the second notice of deficiency; the Culps timely appealed.",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.070618
+   }
+  },
+  "usage": {
+   "input_tokens": 499,
+   "output_tokens": 1,
+   "cost": 2.495e-05
+  },
+  "id": "gen-dec-1792120065-pluUlzS494kqthfCfljV",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.6985,
+ "error": null,
+ "ended_at": "2026-10-16T08:37:46+0530"
+}

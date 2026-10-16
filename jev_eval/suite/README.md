@@ -14,6 +14,27 @@ python3 -m jev_eval.suite verify                                 # fixtures, man
 python3 -m unittest tests.test_suite                             # suite contracts (~1 min)
 ```
 
+
+## Choosing a model to add (owner rule, 2026-10-16)
+
+Adopted after Solar Decide was run on listing metadata alone and finished last on legal while taking ~15 s per gate
+call. Before a model is registered:
+
+1. **Research it and write down why.** Read its model card (size, base model, purpose, limits such as input
+   truncation); search for independent evidence (benchmarks, leaderboards, user reports) on both Exa and TinyFish, and
+   say so when there is none; check its rank in OpenRouter's weekly usage. Record a one-line reason in the batch notes
+   before the run.
+2. **Test in stages, cheapest first.**
+   - Pilot (`--pilot`, 9 calls): check schema, build, cost and latency. A gate-sized input over ~5 s per call is a
+     warning to stop.
+   - Legal: `legal_t1_v1` main + claim_only (~2 minutes).
+   - Gate: `case_timeline_v1` blind + req **only if** the legal test-half AUC is within 0.03 of the current leader's.
+3. Watch for throttling. The pilot uses 3 workers and does not reveal rate limits; if a provider returns HTTP 429
+   in a full run (span-02: 91 of 753 at 8 workers), run its remaining modes with fewer workers. Failures are never
+   retried, so throttling becomes missing data.
+4. A model that stops at a stage keeps its finished runs; a stopped partial run gets an `INCOMPLETE.md` note and is
+   not scored.
+
 ## Fixtures (`fixtures.py`)
 
 | Fixture | Task | Modes | Size | Labels |

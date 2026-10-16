@@ -1,0 +1,29 @@
+{
+ "job": "cold:3200967:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "togethercomputer/tev1-4b-experimental",
+ "state_sha256": "1a0694ba340dd0cb372dc2d027a494edbf89446270404fb7c862ac84f5291dca",
+ "state_chars": 322,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe district court allowed the motion to remand to state court, noting no presumption against removal applies in CAFA cases and the general CAFA criteria were met, and that Boeing did not dispute facts including that over two-thirds of Plaintiffs and Landau were Washington citizens.",
+ "response": {
+  "model": "togethercomputer/tev1-4b-experimental-20260923",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.2227001336321653
+   }
+  },
+  "usage": {
+   "input_tokens": 211,
+   "output_tokens": 2,
+   "cost": 8.862e-06
+  },
+  "id": "gen-dec-1792122743-v6sP4xXkVBIEMj1Kt7O3",
+  "provider": "Together"
+ },
+ "ok": true,
+ "latency_s": 0.5122,
+ "error": null,
+ "ended_at": "2026-10-16T09:22:23+0530"
+}

@@ -1,0 +1,73 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.991,
+   "coherence": 0.145,
+   "credit_brier": 0.5863,
+   "credit_ece": 0.2418,
+   "credit_ece_ci95": [
+    0.1934,
+    0.2921
+   ],
+   "credit_exact": 0.6242,
+   "credit_exact_ci95": [
+    0.5724,
+    0.6746
+   ],
+   "credit_flip_rate": 0.331,
+   "credit_top1": 0.6335,
+   "credit_units": 251,
+   "critical_recall": "0/7",
+   "false_criticals": 0,
+   "gate_agreement": 0.35,
+   "gate_agreement_ci95": [
+    0.15,
+    0.55
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.135,
+   "verdict_flip_rate": 0.494
+  }
+ },
+ "mode": "blind",
+ "model_id": "solar-decide",
+ "ops": {
+  "builds": [
+   "upstage/solar-decide-20260928"
+  ],
+  "cost_per_call_usd": 0.000257612,
+  "cost_usd": 0.1939819,
+  "failed": 0,
+  "input_tokens_per_call": 5152.2,
+  "ok": 753,
+  "p50_latency_s": 15.6484,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "820b0933e809414ee9c5fd514606bd1190110c48c62bba4bcb288bbd1ec516e9",
+ "run_manifest": {
+  "created": "2026-10-16T08:38:15+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Upstage Solar Decide. Context 524288. $0.05/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "provider_routing": {
+    "allow_fallbacks": false,
+    "only": [
+     "Upstage"
+    ]
+   },
+   "request_model": "upstage/solar-decide",
+   "required_build": "upstage/solar-decide-20260928"
+  },
+  "pinned_build": "upstage/solar-decide-20260928"
+ },
+ "scorecard_version": 1
+}

@@ -1,0 +1,29 @@
+{
+ "job": "cold:4259856:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "e98658e53f797e405e1aea623381605668d8d987184e1ab11948188973f93ff6",
+ "state_chars": 353,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nFollowing an ex parte phone hearing with Didon's counsel, the District Court ordered the Marshals to serve Dominguez and seize the travel documents of Dominguez, A.D., and J.D., and allowed Didon a TRO barring Dominguez from removing A.D. and J.D. from the Middle District of Pennsylvania pending a merits hearing.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.1004
+   }
+  },
+  "usage": {
+   "input_tokens": 513,
+   "output_tokens": 1,
+   "cost": 2.565e-05
+  },
+  "id": "gen-dec-1792122151-SCWK6XE1CyhR4MakPbbr",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.759,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:32+0530"
+}

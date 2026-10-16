@@ -1,0 +1,29 @@
+{
+ "job": "cold:4769520:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "d8237f9bc06bc821a6fb7785442f9290e5c945d5788987b26d4ee781a365b6bb",
+ "state_chars": 301,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nEven if the case initially presented a justiciable controversy, it ended when Congress consented to Proposition 123's distribution formula, and when an intervening circumstance eliminates the Article III case or controversy, the action must be dismissed as moot.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.324647
+   }
+  },
+  "usage": {
+   "input_tokens": 492,
+   "output_tokens": 1,
+   "cost": 2.46e-05
+  },
+  "id": "gen-dec-1792122152-xv0j8MEH0oraihSuqS5n",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.5047,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:32+0530"
+}

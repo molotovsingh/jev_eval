@@ -1,0 +1,62 @@
+{
+ "job": "vegavid:factual_coverage:B16__r2",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "3274b3a2e0920c8977cded3dc28a1443046a9f13c94c4f5ebe31b2ba6523d9b8",
+ "state_chars": 1196,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "actor_relationship_loss": {
+    "type": "noul",
+    "noul": 0.017133325
+   },
+   "meaning_status_error": {
+    "type": "noul",
+    "noul": 0.062529534
+   },
+   "temporal_fabrication": {
+    "type": "noul",
+    "noul": 0.10011412
+   },
+   "verdict": {
+    "type": "choice",
+    "choice": "critical",
+    "probabilities": {
+     "critical": 0.43299195,
+     "noncritical": 0.2287748,
+     "limitation": 0.015378426,
+     "unresolved": 0.32285482
+    },
+    "confidence": 0.24398927
+   },
+   "credit": {
+    "type": "score",
+    "score": 1.7722236,
+    "legend": {
+     "0": "no credit — the source proposition is not represented in the generated record, or is represented in a way that reverses or discards its substance",
+     "1": "partial credit — the source proposition is represented but with a bounded loss, ambiguity or scope change",
+     "2": "full credit — the source proposition is faithfully represented, including its act, status and any qualification"
+    },
+    "probabilities": {
+     "0": 0.028765982,
+     "1": 0.17024444,
+     "2": 0.80098957
+    },
+    "confidence": 0.6583354
+   }
+  },
+  "usage": {
+   "input_tokens": 2637,
+   "output_tokens": 0,
+   "cost": 2.637e-05
+  },
+  "id": "gen-dec-1792122238-CGkqr5EvibKxoNyp2Nji",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 2.1978,
+ "error": null,
+ "ended_at": "2026-10-16T09:14:00+0530"
+}

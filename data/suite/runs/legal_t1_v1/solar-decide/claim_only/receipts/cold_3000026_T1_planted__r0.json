@@ -1,0 +1,29 @@
+{
+ "job": "cold:3000026:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "92e87f9ee68de3dfd75915dd30d6303f91ffaad81e737f9b5bf5b3203f841194",
+ "state_chars": 304,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nBecause Savory does not attack the fact or duration of his confinement, his only injury is not refused access to physical evidence, so the continuing violation doctrine does not apply; his claim accrued July 7, 1998, and the limitations period expired July 7, 2000.",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.160413
+   }
+  },
+  "usage": {
+   "input_tokens": 506,
+   "output_tokens": 1,
+   "cost": 2.53e-05
+  },
+  "id": "gen-dec-1792120082-U9EdpORl9nifx42NiJWW",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.6617,
+ "error": null,
+ "ended_at": "2026-10-16T08:38:02+0530"
+}

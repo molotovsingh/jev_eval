@@ -1,0 +1,29 @@
+{
+ "job": "cold:4742061:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "a6e8e36aaa484863af19cfa8ffab706db5c764ef560946691199255b40f7a849",
+ "state_chars": 318,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nKassim concedes removability but requested a waiver of inadmissibility to become a lawful permanent resident and deferral of removal under the Convention Against Torture; he won both before an immigration judge, but the Board overturned, holding neither form of relief available.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.323683
+   }
+  },
+  "usage": {
+   "input_tokens": 495,
+   "output_tokens": 1,
+   "cost": 2.475e-05
+  },
+  "id": "gen-dec-1792122156-oUqzdAmC8MsoijXkJWYg",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.7336,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:37+0530"
+}

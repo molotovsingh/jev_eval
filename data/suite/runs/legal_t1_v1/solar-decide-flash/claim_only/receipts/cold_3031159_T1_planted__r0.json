@@ -1,0 +1,29 @@
+{
+ "job": "cold:3031159:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "ee6fafd99540790411a8c1eaef438f52c00f40c96251cdb24c361384d297a4eb",
+ "state_chars": 331,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe trial court did abuse its discretion in admitting prior civil adjudications, which were significantly probative of Mr. Fletcher's intent, knowledge, and motive and not substantially outweighed by unfair prejudice, especially as the jury was told not to use them to prove the charged acts.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.190879
+   }
+  },
+  "usage": {
+   "input_tokens": 501,
+   "output_tokens": 1,
+   "cost": 2.505e-05
+  },
+  "id": "gen-dec-1792122156-P5HfI44MMAAz7Mzh8HVj",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.7593,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:37+0530"
+}

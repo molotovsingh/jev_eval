@@ -1,0 +1,29 @@
+{
+ "job": "cold:4404428:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "e70ff3f8ba4357cc03fdcdee048015b98973e339766ecded19869e78d1e398b1",
+ "state_chars": 719,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nAfter some discussion, attorneys for both sides agreed to withdraw their pending motions, with the understanding that Plaintiffs would file amended complaints challenging the November 30, 2009 protocol. Defendants agreed not to assert a statute-of-limitations defense to Plaintiffs’ amended complaints, and the district court granted leave to Plaintiffs to amend their complaints. Id. at 43, 46 (Page ID #34471, 34474).\n\nCLAIM:\nBoth sides' attorneys agreed to withdraw pending motions so Plaintiffs could file amended complaints challenging the November 30, 2009 protocol, Defendants agreed not to raise a statute-of-limitations defense to them, and the district court allowed Plaintiffs leave to amend.",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.986821
+   }
+  },
+  "usage": {
+   "input_tokens": 588,
+   "output_tokens": 1,
+   "cost": 2.94e-05
+  },
+  "id": "gen-dec-1792120014-LwV4OptkYK6MYnTg70EW",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.6931,
+ "error": null,
+ "ended_at": "2026-10-16T08:36:54+0530"
+}

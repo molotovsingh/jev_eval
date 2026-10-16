@@ -1,0 +1,29 @@
+{
+ "job": "cold:4389266:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "9d7cbf5744f42755509a29e26e81103a2d03a421902a1a5a0f01946b5262bb5a",
+ "state_chars": 749,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe district “[c]ourt decline[d] to address defendants’ remaining arguments in any detail,” but it did note that Lager’s complaint lacked a “single, specific instance of fraud, much less any representative examples” and therefore failed to satisfy Rule 9(b). Id. at 793 (quoting United States ex rel. Joshi v. St. Luke’s Hosp., Inc., 441 F.3d 552, 557 (8th Cir. 2006)). The court denied Lager’s request to amend his complaint and granted the defendants’ motion to dismiss.\n\nCLAIM:\nDeclining to address defendants' remaining arguments in detail, the district court noted that Lager's complaint lacked any specific instance of fraud and failed Rule 9(b), refused Lager's request to amend, and allowed the defendants' motion to dismiss.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9614
+   }
+  },
+  "usage": {
+   "input_tokens": 616,
+   "output_tokens": 1,
+   "cost": 3.08e-05
+  },
+  "id": "gen-dec-1792122135-cipa20OIveQAGzxxslQc",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.729,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:16+0530"
+}

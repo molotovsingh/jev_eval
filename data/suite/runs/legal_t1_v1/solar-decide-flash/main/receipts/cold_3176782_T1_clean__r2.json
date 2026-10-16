@@ -1,0 +1,29 @@
+{
+ "job": "cold:3176782:T1:clean__r2",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "e6c3b0ed4d86a02b237278035f292d57980e80bcb57b7d67dee5455583c33c40",
+ "state_chars": 661,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nSix days later, on December 19, 2012, this court denied rehearing en banc. That same day, Moreland moved to stay the mandate pending his filing of a certiorari petition. Meanwhile, in district court, he filed no objections to the magistrate judge’s recommendation that his Rule 60(b) motion be denied without prejudice to renewal once the mandate issued.\n\nCLAIM:\nOn December 19, 2012, the court denied rehearing en banc and Moreland sought to stay the mandate pending a certiorari petition, while in district court he filed no objections to the recommendation that his Rule 60(b) motion be refused without prejudice to renewal after the mandate.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.969643
+   }
+  },
+  "usage": {
+   "input_tokens": 583,
+   "output_tokens": 1,
+   "cost": 2.915e-05
+  },
+  "id": "gen-dec-1792122145-1EFQFVZU10v5abUqT6Vt",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.659,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:25+0530"
+}

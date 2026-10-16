@@ -1,0 +1,29 @@
+{
+ "job": "cold:7329456:T1:clean__r2",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "729df237fe8c3899aa6e8f86975bf8446d89224b4803d064bca6e521230a464b",
+ "state_chars": 721,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nDefendants cited and relied upon the district court decision in Elias. See Defs.' Mot. at 35-36. The Second Circuit decided Elias after the close of the original round of summary judgment briefing, but before the court ordered briefing on the impact of Bristol-Myers . Defendants did not, however, at any time notify the court that the Second Circuit had reversed the district court's decision in Elias . They should have done so.\n\nCLAIM:\nDefendants relied on the district court's Elias decision but never told the tribunal that the Second Circuit had reversed it, a ruling issued after the original summary judgment briefing closed but before Bristol-Myers briefing was ordered; they should have done so.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9694668
+   }
+  },
+  "usage": {
+   "input_tokens": 304,
+   "output_tokens": 0,
+   "cost": 3.04e-06
+  },
+  "id": "gen-dec-1792122183-AW0HyUsaiCSATEMiefz5",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5113,
+ "error": null,
+ "ended_at": "2026-10-16T09:13:04+0530"
+}

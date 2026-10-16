@@ -39,6 +39,8 @@ def cmd_run(a):
 def cmd_score(a):
     for fx, m, mode in _runs():
         if fx == a.fixture and (a.model in (None, m)) and (a.mode in (None, mode)):
+            if (runner.RUNS / fx / m / mode / "INCOMPLETE.md").exists():
+                print(f"skip {fx}/{m}/{mode}: marked INCOMPLETE"); continue
             card = scoring.scorecard(fx, m, mode)
             p = scoring.scorecard_path(fx, m, mode)
             p.parent.mkdir(parents=True, exist_ok=True)
@@ -93,6 +95,8 @@ def cmd_verify(_):
         except fixtures.FixtureIntegrityError as e:
             problems += 1; print(f"FAIL fixture {e}")
     for fx, m, mode in _runs():
+        if (runner.RUNS / fx / m / mode / "INCOMPLETE.md").exists():
+            print(f"skip run {fx}/{m}/{mode}: marked INCOMPLETE (not scored)"); continue
         p = scoring.scorecard_path(fx, m, mode)
         try:
             fresh = scoring.dumps(scoring.scorecard(fx, m, mode))

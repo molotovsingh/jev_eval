@@ -1,0 +1,29 @@
+{
+ "job": "cold:6624717:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "togethercomputer/tev1-4b-experimental",
+ "state_sha256": "b52703d25aa9108f0feb9b427dbb3a3c0eceef190b63b68b012862f3dfd1b35f",
+ "state_chars": 319,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nA jury concluded for Ojeda on his FELA negligence claim against the MTA and awarded damages; the district court refused the MTA's motion for judgment as a matter of law, rejecting its governmental function immunity and expert-testimony arguments, and the appellate court affirmed.",
+ "response": {
+  "model": "togethercomputer/tev1-4b-experimental-20260923",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.13296423904498172
+   }
+  },
+  "usage": {
+   "input_tokens": 213,
+   "output_tokens": 2,
+   "cost": 8.946e-06
+  },
+  "id": "gen-dec-1792122736-k83nNjaIYpss9zT9jCsI",
+  "provider": "Together"
+ },
+ "ok": true,
+ "latency_s": 0.5112,
+ "error": null,
+ "ended_at": "2026-10-16T09:22:17+0530"
+}

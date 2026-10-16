@@ -1,0 +1,29 @@
+{
+ "job": "cold:4514421:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "f82b3ab8df186607806699869e95e266ae2805d294d4706087bc61c3b00bfe62",
+ "state_chars": 302,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe DOE's September 27, 2017 motion to intervene as a party-defendant was refused on October 20; the DOE then sought to dismiss or for summary judgment on November 3, and on November 13 the Debtor objected, arguing undue delay without refuting the motion's facts.",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.190421
+   }
+  },
+  "usage": {
+   "input_tokens": 509,
+   "output_tokens": 1,
+   "cost": 2.545e-05
+  },
+  "id": "gen-dec-1792120059-8iqbdN84E5JCzZG32LqB",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.4807,
+ "error": null,
+ "ended_at": "2026-10-16T08:37:39+0530"
+}

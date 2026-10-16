@@ -1,0 +1,29 @@
+{
+ "job": "cold:2967208:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "30df54c041a739ac32c57c89f4b3eded76f0aa31fe01b3eaa00e4884d575bc08",
+ "state_chars": 335,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAl-Abood appeals the refuse of judgment as a matter of law on her RICO claims, arguing a reasonable jury could have found a pattern of racketeering; review is de novo, and the court must reverse unless, viewing the evidence most favorably to her, no reasonable juror could have concluded for her.",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.086639
+   }
+  },
+  "usage": {
+   "input_tokens": 508,
+   "output_tokens": 1,
+   "cost": 2.54e-05
+  },
+  "id": "gen-dec-1792120056-F5DZoO3FLZilVw0lMoBn",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.49,
+ "error": null,
+ "ended_at": "2026-10-16T08:37:36+0530"
+}

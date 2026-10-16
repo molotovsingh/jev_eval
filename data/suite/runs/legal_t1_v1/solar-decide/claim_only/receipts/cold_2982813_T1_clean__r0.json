@@ -1,0 +1,29 @@
+{
+ "job": "cold:2982813:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "b2b1bc16eafdafde334127dd3cf58fde9e333c243ec99683765a0e8e56980a2b",
+ "state_chars": 307,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe writer notes that the same district judge who ruled for the employer here refused an employer summary judgment in a similar cable-installer case, showing under Brandel that each case turns on its own facts and fair minds is permitted to differ in applying the law.",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.133041
+   }
+  },
+  "usage": {
+   "input_tokens": 495,
+   "output_tokens": 1,
+   "cost": 2.475e-05
+  },
+  "id": "gen-dec-1792120077-brwXRCHg3BvDjJHDBpd0",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.7051,
+ "error": null,
+ "ended_at": "2026-10-16T08:37:58+0530"
+}

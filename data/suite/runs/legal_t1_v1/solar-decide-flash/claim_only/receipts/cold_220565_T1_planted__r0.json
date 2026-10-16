@@ -1,0 +1,29 @@
+{
+ "job": "cold:220565:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "c242ac4b67fe086b87d97a952d4cb7ab17f6dcb18e09b36d5c9444da92a239ae",
+ "state_chars": 295,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Trust requested a declaratory judgment that Continental's Policy obliges Continental to defend the Trust against the Vellumoid claims; at a hearing, the district court orally refused Continental's Rule 12(b)(6) motion to dismiss, and the Trust appeals.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.158549
+   }
+  },
+  "usage": {
+   "input_tokens": 496,
+   "output_tokens": 1,
+   "cost": 2.48e-05
+  },
+  "id": "gen-dec-1792122158-twPrPNWIcKJQ6W2rlQoL",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.6792,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:38+0530"
+}

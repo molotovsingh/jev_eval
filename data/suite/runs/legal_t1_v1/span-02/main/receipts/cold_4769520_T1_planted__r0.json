@@ -1,0 +1,29 @@
+{
+ "job": "cold:4769520:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "711743b466bfa8d69cd09e11b6f0d945b08e27cb5740dbd790715676942adae4",
+ "state_chars": 774,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nEven if this case had initially presented a justiciable controversy, that controversy ended when Congress consented to the distribution formula in Proposition 123. When “an intervening circumstance . . . at any point during litigation” eliminates the case or controversy required by Article III, “the action can no longer proceed and must be dismissed as moot.” Campbell-Ewald Co. v. Gomez, 136 S. Ct. 663, 669 (2016) (quoting Genesis Healthcare Corp. v. Symczyk, 569 U.S. 66, 72 (2013)).\n\nCLAIM:\nEven if the case initially presented a justiciable controversy, it ended when Congress consented to Proposition 123's distribution formula, and when an intervening circumstance eliminates the Article III case or controversy, the action may be dismissed as moot.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.8870747
+   }
+  },
+  "usage": {
+   "input_tokens": 345,
+   "output_tokens": 0,
+   "cost": 3.45e-06
+  },
+  "id": "gen-dec-1792122171-lr1wV9KwiwpZEu2E4AW1",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5188,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:51+0530"
+}

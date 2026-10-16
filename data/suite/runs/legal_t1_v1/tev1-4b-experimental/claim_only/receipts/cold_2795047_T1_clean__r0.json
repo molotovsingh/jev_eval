@@ -1,0 +1,29 @@
+{
+ "job": "cold:2795047:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "togethercomputer/tev1-4b-experimental",
+ "state_sha256": "c5c8004d7a7be48b2510f8fc2d1897a44d6a26df41c74b21d0b077241f294fd4",
+ "state_chars": 286,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAfter the Tribe moved for summary judgment, the State cross-sought summary judgment and moved to dismiss under Rule 19 for failure to join other tribes; the district court decided all motions in one order and allowed summary judgment to the State.",
+ "response": {
+  "model": "togethercomputer/tev1-4b-experimental-20260923",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.14804718794135174
+   }
+  },
+  "usage": {
+   "input_tokens": 206,
+   "output_tokens": 2,
+   "cost": 8.652e-06
+  },
+  "id": "gen-dec-1792122737-qavAJ9h5rFtYPcrE6Jma",
+  "provider": "Together"
+ },
+ "ok": true,
+ "latency_s": 0.5126,
+ "error": null,
+ "ended_at": "2026-10-16T09:22:18+0530"
+}

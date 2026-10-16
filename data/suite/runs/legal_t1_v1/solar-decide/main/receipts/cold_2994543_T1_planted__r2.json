@@ -1,0 +1,29 @@
+{
+ "job": "cold:2994543:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "078689ff652d1973d767fce501ecfc7064ee2d22606846e27cd0ed890de3cfa7",
+ "state_chars": 1074,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nLindland then returned to the district court, asking it to compel the USOC to send his name to the IOC. Sieracki fought back by asking a different district court (in Denver, Colorado) to confirm the Campbell Award. The district judge in Denver sensibly transferred that request to the Northern District of Illinois under 28 U.S.C. sec.1404, consolidating all proceedings arising out of the dispute. The Northern District ordered the USOC to request the IOC to substitute Lindland for Sieracki. The USOC has done so, and the IOC has made the substitution. The Northern District also denied Sieracki’s petition to confirm the Campbell Award. Two appeals ensued. We expedited the briefing and affirmed both decisions on September 1, promising that this opinion would follow with an explanation.\n\nCLAIM:\nIn consolidated proceedings, the Northern District ordered the USOC to ask the IOC to substitute Lindland for Sieracki, which happened, and allowed Sieracki's petition to confirm the Campbell Award; the appellate court affirmed both decisions on September 1.",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.002383
+   }
+  },
+  "usage": {
+   "input_tokens": 656,
+   "output_tokens": 1,
+   "cost": 3.28e-05
+  },
+  "id": "gen-dec-1792120030-24Mg1pJ0VHql1rFLkFEP",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 11.2892,
+ "error": null,
+ "ended_at": "2026-10-16T08:37:21+0530"
+}

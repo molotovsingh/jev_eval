@@ -1,0 +1,93 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.5152,
+   "auc_unsupported": 0.5739,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 21,
+   "pairs_scored": 33,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 31,
+   "unsupported_caught": 32,
+   "unsupported_missed": 1
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.5,
+    0.5469
+   ],
+   "all_item_accuracy": 0.5156,
+   "auc_ci95": [
+    0.3584,
+    0.5059
+   ],
+   "auc_unsupported": 0.4375,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 11,
+   "pairs_scored": 32,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 31,
+   "unsupported_caught": 32,
+   "unsupported_missed": 0
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "5/5",
+   "deny": "12/12",
+   "grant": "13/13",
+   "modal": "6/7",
+   "neg_insert": "13/13",
+   "neg_remove": "13/13",
+   "reverse": "2/2"
+  }
+ },
+ "mode": "claim_only",
+ "model_id": "solar-decide-flash",
+ "ops": {
+  "builds": [
+   "upstage/solar-decide-flash-20261008"
+  ],
+  "cost_per_call_usd": 2.4932e-05,
+  "cost_usd": 0.0032411,
+  "failed": 0,
+  "input_tokens_per_call": 498.6,
+  "ok": 130,
+  "p50_latency_s": 0.6747,
+  "requests": 130
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "76d1686b60bf42cffb552e786e7c96801d24b3041f552467d178cc3b9bfd2c6b",
+ "run_manifest": {
+  "created": "2026-10-16T09:12:31+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Upstage Solar Decide Flash. Context 524288. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "provider_routing": {
+    "allow_fallbacks": false,
+    "only": [
+     "Upstage"
+    ]
+   },
+   "request_model": "upstage/solar-decide-flash",
+   "required_build": "upstage/solar-decide-flash-20261008"
+  },
+  "pinned_build": "upstage/solar-decide-flash-20261008"
+ },
+ "scorecard_version": 1
+}

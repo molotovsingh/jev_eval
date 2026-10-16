@@ -1,0 +1,29 @@
+{
+ "job": "cold:4787102:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "togethercomputer/tev1-4b-experimental",
+ "state_sha256": "508e038efe8685034c48856f224d47c02daa87530f573536d76f9b8e3119bab2",
+ "state_chars": 344,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe trial court allowed summary judgment to all Defendants, including Nurse Mundine and the Franklin County Defendants who asserted qualified immunity, and dismissed the state claims without prejudice; Griffith appealed, and Defendants cross-appealed the wholly objective deliberate indifference standard.",
+ "response": {
+  "model": "togethercomputer/tev1-4b-experimental-20260923",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.18242552828074993
+   }
+  },
+  "usage": {
+   "input_tokens": 205,
+   "output_tokens": 2,
+   "cost": 8.61e-06
+  },
+  "id": "gen-dec-1792122742-EEgfFoMgzQsFGzSocSf2",
+  "provider": "Together"
+ },
+ "ok": true,
+ "latency_s": 0.5202,
+ "error": null,
+ "ended_at": "2026-10-16T09:22:23+0530"
+}

@@ -1,0 +1,29 @@
+{
+ "job": "cold:4521325:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "70bc2100e7c9586d6b42b906f046abaaef1ec5bb05e984074b0ad99ea7fffd3c",
+ "state_chars": 316,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAfter a bench trial, the district court refused forfeiture of 93 weapons but ordered them sold because Dr. Mann, a felon, could not not possess them, and awarded all proceeds to Dr. Pierce toward his judgment, finding Mrs. Mann lacked standing to claim half; both Manns appeal.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.492313
+   }
+  },
+  "usage": {
+   "input_tokens": 505,
+   "output_tokens": 1,
+   "cost": 2.525e-05
+  },
+  "id": "gen-dec-1792122157-OwFY9HZbTdYa8gqVDOCX",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.6715,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:38+0530"
+}

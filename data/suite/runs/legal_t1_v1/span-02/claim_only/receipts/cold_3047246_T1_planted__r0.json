@@ -1,0 +1,29 @@
+{
+ "job": "cold:3047246:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "fbf7c4758607f3cfc627ad791160d28798b8c6b1ed2c161c2d59cb16cc2f43ca",
+ "state_chars": 285,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Supreme Court held that violating the Bail Reform Act's prompt-hearing time limits does not require releasing a person who is not a flight risk or a danger, because the Act is silent on a remedy and requiring release would defeat its purpose.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.0017052946
+   }
+  },
+  "usage": {
+   "input_tokens": 218,
+   "output_tokens": 0,
+   "cost": 2.18e-06
+  },
+  "id": "gen-dec-1792122201-yoIDncAIgOo8pnNF2rpg",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.4702,
+ "error": null,
+ "ended_at": "2026-10-16T09:13:22+0530"
+}

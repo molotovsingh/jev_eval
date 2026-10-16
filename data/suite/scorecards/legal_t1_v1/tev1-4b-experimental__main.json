@@ -1,0 +1,93 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.8636,
+   "auc_unsupported": 0.944,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 33,
+   "pairs_scored": 33,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 24,
+   "unsupported_missed": 9
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.75,
+    0.9062
+   ],
+   "all_item_accuracy": 0.8281,
+   "auc_ci95": [
+    0.8828,
+    0.9893
+   ],
+   "auc_unsupported": 0.9443,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 31,
+   "pairs_scored": 32,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 21,
+   "unsupported_missed": 11
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "4/5",
+   "deny": "11/12",
+   "grant": "13/13",
+   "modal": "0/7",
+   "neg_insert": "6/13",
+   "neg_remove": "10/13",
+   "reverse": "1/2"
+  }
+ },
+ "mode": "main",
+ "model_id": "tev1-4b-experimental",
+ "ops": {
+  "builds": [
+   "togethercomputer/tev1-4b-experimental-20260923"
+  ],
+  "cost_per_call_usd": 1.4355e-05,
+  "cost_usd": 0.0055984,
+  "failed": 0,
+  "input_tokens_per_call": 341.8,
+  "ok": 390,
+  "p50_latency_s": 0.5379,
+  "requests": 390
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "35d1a17136a31521ac71d8781f1d46a0d499f0e29cef5c8128d638b6ee51a176",
+ "run_manifest": {
+  "created": "2026-10-16T09:21:18+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Together tev1-4b (experimental). Context 32768. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "provider_routing": {
+    "allow_fallbacks": false,
+    "only": [
+     "Together"
+    ]
+   },
+   "request_model": "togethercomputer/tev1-4b-experimental",
+   "required_build": "togethercomputer/tev1-4b-experimental-20260923"
+  },
+  "pinned_build": "togethercomputer/tev1-4b-experimental-20260923"
+ },
+ "scorecard_version": 1
+}

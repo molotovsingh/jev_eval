@@ -1,0 +1,29 @@
+{
+ "job": "cold:3045548:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "8e77a8b3146f3229de5a991c518045ebb02540ea7665adcbe30778811f9c27e6",
+ "state_chars": 346,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nFinch mainly challenges the ALJ's physical residual functional capacity finding by arguing the ALJ dismissed treating physician Dr. Kurt Andersen's opinion that Finch could not not sit or stand over fifteen minutes at a time without more pain; the ALJ instead concluded Finch could do so for thirty minutes.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.274672
+   }
+  },
+  "usage": {
+   "input_tokens": 502,
+   "output_tokens": 1,
+   "cost": 2.51e-05
+  },
+  "id": "gen-dec-1792122152-6AksrosYPz4acuY0kDVq",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.667,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:33+0530"
+}

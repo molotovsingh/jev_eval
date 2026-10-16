@@ -1,0 +1,29 @@
+{
+ "job": "cold:9414339:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "8d8703dbcd6d23b2b4aac016c3dba4a9b867d3b7c2199050b07cd6fbe91bdfa7",
+ "state_chars": 900,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nUpset at the IRS for levying on their property, the Culps filed a petition in the Tax Court seeking, among other things, a “refund of all payments made under protest, or levied on, or executed on by the IRS.” A20. The Tax Court dismissed their petition for lack of jurisdiction, reasoning its “jurisdiction depends upon the issuance of a valid notice of deficiency and the timely filing of a petition.” A157 (citing 26 U.S.C. §§ 6212, 6213, 6214). It found the petition was untimely because the Culps did not file it within 90 days of the date the IRS sent them the second notice of deficiency. They timely appealed.\n\nCLAIM:\nThe Tax Court dismissed the Culps' petition seeking a refund of amounts paid or levied by the IRS for lack of jurisdiction, finding it untimely because it was lodged within 90 days after the IRS sent the second notice of deficiency; the Culps timely appealed.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.024666443
+   }
+  },
+  "usage": {
+   "input_tokens": 375,
+   "output_tokens": 0,
+   "cost": 3.75e-06
+  },
+  "id": "gen-dec-1792122183-eos8Kj5xgwNzdml4srSI",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5161,
+ "error": null,
+ "ended_at": "2026-10-16T09:13:03+0530"
+}

@@ -1,0 +1,12 @@
+{
+ "job": "vegavid:factual_coverage:B09__r2",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "a651391c17e8e6ffaa77f836dfced12fedb05ec36d1332ab88d48f14a3201f5d",
+ "state_chars": 1308,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "ok": false,
+ "latency_s": 2.4434,
+ "error": "HTTP 429: {\"error\":{\"message\":\"HTTP 429: {\\\"detail\\\":\\\"Request was throttled.\\\"}\",\"code\":429}}",
+ "ended_at": "2026-10-16T09:13:55+0530"
+}

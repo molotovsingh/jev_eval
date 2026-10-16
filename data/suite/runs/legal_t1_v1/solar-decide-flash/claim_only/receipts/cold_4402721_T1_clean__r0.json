@@ -1,0 +1,29 @@
+{
+ "job": "cold:4402721:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "b494615d4603d042b4b1e6d5a48bcc3a2519f5ff4e8b2e7bedd5cfb7728ed697",
+ "state_chars": 312,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe district court allowed Appellees summary judgment, agreeing that California Code of Civil Procedure § 98 requires an affiant only to be available for service within 150 miles of trial, not physically present, so PRA's declaration complied and did not violate the FDCPA.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.055965
+   }
+  },
+  "usage": {
+   "input_tokens": 501,
+   "output_tokens": 1,
+   "cost": 2.505e-05
+  },
+  "id": "gen-dec-1792122155-Wn6mKRDHWfBU3f0onGVA",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.6714,
+ "error": null,
+ "ended_at": "2026-10-16T09:12:35+0530"
+}

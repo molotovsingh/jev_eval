@@ -1,0 +1,29 @@
+{
+ "job": "cold:4447668:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide-flash",
+ "state_sha256": "f6da6fd7efd595d94730b3c602b84f7acd82398be457cb4467e44bd7bdef923f",
+ "state_chars": 986,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe district court granted the defendants’ motion for summary judgment on Josephine’s § 1983 claim on the ground of qualified immunity, reasoning that it was not clearly established that Randolph created an exception to the probation-search rule. However, the court denied the motion for summary judgment on the Bane Act claim because qualified immunity of the kind applied to § 1983 claims does not apply to actions brought under the Bane Act. See Cousins v. Lockyer, 568 F.3d 1063, 1072 (9th Cir. 2009). Thus, the court essentially allowed the federal Fourth Amendment claim to proceed to trial through the vehicle of the California Bane Act.\n\nCLAIM:\nThe district court allowed the defendants summary judgment on Josephine's § 1983 claim based on qualified immunity, but refused summary judgment on her Bane Act claim because that type of qualified immunity does not apply to Bane Act actions, effectively letting the Fourth Amendment claim go to trial under that Act.",
+ "response": {
+  "model": "upstage/solar-decide-flash-20261008",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.980387
+   }
+  },
+  "usage": {
+   "input_tokens": 655,
+   "output_tokens": 1,
+   "cost": 3.275e-05
+  },
+  "id": "gen-dec-1792122118-wlG6JUz16lzJWQ8BexS8",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 0.6992,
+ "error": null,
+ "ended_at": "2026-10-16T09:11:58+0530"
+}

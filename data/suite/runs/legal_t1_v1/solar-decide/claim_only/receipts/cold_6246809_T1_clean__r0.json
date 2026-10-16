@@ -1,0 +1,29 @@
+{
+ "job": "cold:6246809:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "7725a01375c8e4a004d40c586617377202f2cc0dbac450e55219a8729b5068a8",
+ "state_chars": 311,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe district court refused Bad Boy's motions for judgment as a matter of law and for a new trial after the jury awarded S&H $642,000 for breach of contract and $5,237,000 on the statutory claim, and it allowed in part S&H's motion for attorney's fees, expenses, and costs.",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.002697
+   }
+  },
+  "usage": {
+   "input_tokens": 517,
+   "output_tokens": 1,
+   "cost": 2.585e-05
+  },
+  "id": "gen-dec-1792120065-9nQb26cMvNcPgWTcAOOO",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 4.1269,
+ "error": null,
+ "ended_at": "2026-10-16T08:37:49+0530"
+}

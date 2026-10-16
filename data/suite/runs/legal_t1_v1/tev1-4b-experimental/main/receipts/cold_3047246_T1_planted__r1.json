@@ -1,0 +1,29 @@
+{
+ "job": "cold:3047246:T1:planted__r1",
+ "attempt": 0,
+ "model_requested": "togethercomputer/tev1-4b-experimental",
+ "state_sha256": "ab1b2e855189344c002562ae03e87bdda4b9e4522482a9759a24e36694ad4434",
+ "state_chars": 1169,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe Supreme Court granted certiorari to answer \"whether failure to comply with the prompt hearing provisions of the [BRA] requires the release of a person who is a flight risk or a danger to other persons or the community.\" Id. at 713. In concluding a violation of the timing provisions did not require release, the Court noted the \"vital liberty interest . . . at stake[,]\" but found the BRA was \"silent on the issue of a remedy for violations of its time limits.\" Id. at 716. \"Neither the timing requirements nor any other part of the [BRA] can be read to require, or even suggest, that a timing error must result in release of a person who should otherwise be detained.\" Id. at 716-17. Indeed, an interpretation \"that noncompliance with the time provisions . . . requires the release even of a person who presumptively should be detained . . . would defeat the purpose of the [BRA].\" Id. at 717.\n\nCLAIM:\nThe Supreme Court held that violating the Bail Reform Act's prompt-hearing time limits does not require releasing a person who is not a flight risk or a danger, because the Act is silent on a remedy and requiring release would defeat its purpose.",
+ "response": {
+  "model": "togethercomputer/tev1-4b-experimental-20260923",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.946596673536569
+   }
+  },
+  "usage": {
+   "input_tokens": 413,
+   "output_tokens": 2,
+   "cost": 1.7346e-05
+  },
+  "id": "gen-dec-1792122697-b3grh8NdbF1jKHvdXxpm",
+  "provider": "Together"
+ },
+ "ok": true,
+ "latency_s": 0.5234,
+ "error": null,
+ "ended_at": "2026-10-16T09:21:37+0530"
+}

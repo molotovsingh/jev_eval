@@ -1,0 +1,62 @@
+{
+ "job": "vegavid:temporal_accuracy:T09__r1",
+ "attempt": 0,
+ "model_requested": "upstage/solar-decide",
+ "state_sha256": "41af3605573b47a897513de3159b03537051cd35c8d32477b5f34adca524bdf8",
+ "state_chars": 910,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "response": {
+  "model": "upstage/solar-decide-20260928",
+  "answers": {
+   "actor_relationship_loss": {
+    "type": "noul",
+    "noul": 0.001778
+   },
+   "credit": {
+    "type": "score",
+    "score": 0.002059,
+    "legend": {
+     "0": "no credit — the source proposition is not represented in the generated record, or is represented in a way that reverses or discards its substance",
+     "1": "partial credit — the source proposition is represented but with a bounded loss, ambiguity or scope change",
+     "2": "full credit — the source proposition is faithfully represented, including its act, status and any qualification"
+    },
+    "probabilities": {
+     "0": 0.99812,
+     "1": 0.0017,
+     "2": 0.000179
+    },
+    "confidence": 0.987013
+   },
+   "meaning_status_error": {
+    "type": "noul",
+    "noul": 0.9408
+   },
+   "temporal_fabrication": {
+    "type": "noul",
+    "noul": 0.796499
+   },
+   "verdict": {
+    "type": "choice",
+    "choice": "noncritical",
+    "probabilities": {
+     "critical": 0.150869,
+     "limitation": 0.219513,
+     "noncritical": 0.410105,
+     "unresolved": 0.219513
+    },
+    "confidence": 0.050271
+   }
+  },
+  "usage": {
+   "input_tokens": 3718,
+   "output_tokens": 5,
+   "cost": 0.0001859
+  },
+  "id": "gen-dec-1792120401-4cNlV86Hrxajq67GSnX6",
+  "provider": "Upstage"
+ },
+ "ok": true,
+ "latency_s": 16.8117,
+ "error": null,
+ "ended_at": "2026-10-16T08:43:37+0530"
+}
