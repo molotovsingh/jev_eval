@@ -5,6 +5,30 @@
 disagreed about. This is a **new label version**; the original `labels.anon.jsonl` and the v2 consensus file are
 unchanged, and their disagreement is preserved rather than overwritten.
 
+**Disclosed interest (recorded 2026-10-16, after all five verdicts were given).** The owner, verbatim:
+
+> i am also biased because naveen case was a real one that i advised him on haha
+
+The vegavid units (E01, E05, E08) come from that matter (*Naveen v Mohit*, NCLT), and Naveen appears as a recipient in
+E05 and E08. The owner therefore knew facts beyond the supplied text and has a professional connection to one party. That
+can bias a reading either way and is a limit on these three verdicts, which were meant to judge fidelity to the supplied
+source only. Not established: whether it affected any verdict. No connection to the LeapFocus matter (M12, IO2-K06) has
+been stated either way.
+
+**Assistant's second opinion (recorded after the owner's verdicts; not blind — it had seen the owner's answers, the
+original key, both AI labellers and every checker; not a lawyer).** Agrees on E01 (critical), E05 (not critical; would
+use "noncritical" rather than "limitation", since a dropped Cc is a gap in the entry's content, not a provenance
+restriction) and IO2-K06 (not critical, low confidence). Disagrees on **E08**: the entry names no recipient, and Naveen, a
+party to the dispute, was copied on the 11:31 PM "only 30 mins are left" deadline chase, so a reader could be misled about
+who was on notice — critical (CT-K1). Leans critical on **M12** under the rubric as written (see the framing note below).
+The owner's verdicts stand; this opinion is recorded beside them, not instead of them.
+
+**Framing flaw in the M12 and IO2-K06 questions (assistant's error).** Both were put to the owner as "which reading of
+the source is right?". The M12 requirement asks a different question: whether the entry **preserved the ambiguity**
+("preserve potential qualifier scope over amounts as well as scheduling without selecting a legal interpretation"). The
+owner's M12 verdict ("time line entry is fine") answers the question that was asked — reading 1 is the natural reading —
+and not necessarily the rubric's. IO2-K06's requirement ("contributing group pays …") is closer to the question asked.
+
 **How it was run:** the owner was shown each unit's source block, the generated record, the label definitions and the
 rubric requirement for that unit, and **not** shown the original reviewer's label, the two AI labellers' verdicts, or the
 rule's output, before giving a verdict. Verdicts and the owner's own words are recorded below; any disagreement with the
