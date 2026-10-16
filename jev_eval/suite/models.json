@@ -160,5 +160,12 @@
    "allow_fallbacks": false
   },
   "notes": "Together tev1-4b (experimental). Context 32768. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "rule-recipient-check": {
+  "adapter": "local_decisions_http",
+  "endpoint": "http://127.0.0.1:8766/v1/decisions",
+  "request_model": "rule-recipient-check-v1",
+  "required_build": "rule-recipient-check-v1",
+  "notes": "Deterministic offline rule (jev_eval/suite/rule_recipients.py), not a model: flags a unit when a To:/Cc: recipient in the source is absent from the generated record. Frozen contract data/rules/RECIPIENT-RULE-CONTRACT.md. Answers CT-K1 only."
  }
 }

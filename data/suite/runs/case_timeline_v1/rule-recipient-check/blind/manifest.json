@@ -1,0 +1,26 @@
+{
+ "suite_run_version": 1,
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "fixture_files": {
+  "items": "d9ee17006556cf866944c0a99318450eb48c8a4b27e587a836bb5be0669259a5",
+  "labels": "d9526da4b0759ce408c32d551aa23ed366e8ea7a3871487bd013c8780ff8b9dc",
+  "questions": "1a8a4d80f574987876738518f690373e43e41f11614f98bdaa2d7209ed733ee7"
+ },
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "mode": "blind",
+ "repeats": 3,
+ "model_id": "rule-recipient-check",
+ "model_spec": {
+  "adapter": "local_decisions_http",
+  "endpoint": "http://127.0.0.1:8766/v1/decisions",
+  "request_model": "rule-recipient-check-v1",
+  "required_build": "rule-recipient-check-v1",
+  "notes": "Deterministic offline rule (jev_eval/suite/rule_recipients.py), not a model: flags a unit when a To:/Cc: recipient in the source is absent from the generated record. Frozen contract data/rules/RECIPIENT-RULE-CONTRACT.md. Answers CT-K1 only."
+ },
+ "request_cap": 753,
+ "usd_cap": 1.0,
+ "created": "2026-10-16T15:38:11+0530",
+ "code_git_sha": "9e92b80a46b9d5029b0ec2c2a88466baaf417cb8",
+ "pinned_build": "rule-recipient-check-v1"
+}

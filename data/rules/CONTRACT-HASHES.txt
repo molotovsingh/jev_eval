@@ -1,0 +1,4 @@
+frozen 2026-10-16T10:06:25Z before implementation and before any measurement
+4fad56c5c3938389aded73c483aff7e3da313147afb782bf2da65200d94ade35  RECIPIENT-RULE-CONTRACT.md
+
+amendment 1 2026-10-16T10:08:08Z: implementation bug, not tuning. The contract said credit_score 0.5/1.0, but the fixture's credit answer is on the 3-level legend scale 0/1/2 (the models return integers 0-2; 'always full credit' = 2). Corrected: full credit (2.0) when the rule finds no defect, partial (1.0) when it flags one. Credit was never judged by this rule, so this changes no gate number. Re-running both modes after the fix; the pre-fix scorecard is replaced and both runs are reported.

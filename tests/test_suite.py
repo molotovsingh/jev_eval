@@ -16,7 +16,7 @@ import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from jev_eval.suite import adapters, fixtures, leaderboard, local_server, runner, scoring
+from jev_eval.suite import adapters, fixtures, leaderboard, local_server, rule_recipients, runner, scoring
 
 LEGAL_Q = {"supported": {"type": "noul", "instructions": "Is the claim supported?"}}
 
@@ -215,6 +215,94 @@ class PublishedNumbers(unittest.TestCase):
             with self.subTest(model=model, mode=mode):
                 self.assertEqual((h["gate_agreement"], h["critical_recall"], h["credit_exact"], h["credit_ece"]),
                                  (gate, recall, credit, ece))
+
+
+class RecipientRule(unittest.TestCase):
+    """rule-recipient-check v1 against its frozen contract: recipient parse and the mention test. Offline, no model."""
+
+    STATE = """CASE RECORD UNDER REVIEW — x / relationship_qualifier_preservation / unit A01
+
+SOURCE MATERIAL (what the original documents say for this unit):
+[S] FILE-0001 p1.b1: "From: Mohit Sirohi
+To: surbhinavale@indiafilings.com
+Cc: KAVITHA K; Naveen; Mohit"
+
+GENERATED RECORD (what the timeline-generation model produced):
+[G1] statement: Mohit stated that he had attached the rent agreement.
+     attribution: Mohit Sirohi
+"""
+
+    def test_flags_a_dropped_recipient(self):
+        # To/Cc list three recipients; the generated statement mentions none of them -> critical, CT-K1 only.
+        out = rule_recipients.decide(self.STATE, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]},
+                                                  "actor_relationship_loss": {"type": "noul"},
+                                                  "meaning_status_error": {"type": "noul"},
+                                                  "temporal_fabrication": {"type": "noul"},
+                                                  "credit": {"type": "score", "criteria": ["a", "b", "c"]}})
+        self.assertEqual(out["verdict"]["choice"], "critical")
+        self.assertEqual(out["actor_relationship_loss"]["noul"], 1.0)
+        self.assertEqual(out["meaning_status_error"]["noul"], 0.0)      # the rule asserts no CT-K2 defect
+        self.assertEqual(out["temporal_fabrication"]["noul"], 0.0)
+        self.assertEqual(out["credit"]["score"], 1.0)                   # partial credit on the fixture's 0-2 scale
+
+    def test_mentions_in_the_generated_record_clear_it(self):
+        # same source, but the generated record names the Cc recipients (and echoes the To address) -> not critical,
+        # full credit (2.0 on the fixture's scale)
+        state = self.STATE.replace("Mohit stated that he had attached the rent agreement.",
+                                   "Mohit emailed surbhinavale@indiafilings.com with Kavitha and Naveen copied "
+                                   "about the rent agreement.")
+        out = rule_recipients.decide(state, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]},
+                                             "credit": {"type": "score", "criteria": ["a", "b", "c"]}})
+        self.assertEqual(out["verdict"]["choice"], "noncritical")
+        self.assertEqual(out["credit"]["score"], 2.0)
+
+    def test_a_dropped_name_alone_fires(self):
+        # the email address is echoed but the Cc'd person is not named anywhere -> still critical. Without this case
+        # the name-matching branch of the rule would be untestable (an email miss alone already fires).
+        state = """SOURCE MATERIAL (what the original documents say for this unit):
+[S] FILE-0001 p1.b1: "From: Mohit Sirohi
+To: surbhinavale@indiafilings.com
+Cc: KAVITHA K"
+
+GENERATED RECORD (what the timeline-generation model produced):
+[G1] statement: Mohit emailed surbhinavale@indiafilings.com about the rent agreement.
+"""
+        out = rule_recipients.decide(state, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]}})
+        self.assertEqual(out["verdict"]["choice"], "critical")
+
+    def test_an_email_identifier_requires_the_address_itself(self):
+        # contract step 4: for an identifier that is an email address, the address must appear. A display name that
+        # the header does not contain does not clear it. Pinned so this is not silently loosened later.
+        for generated in ("[G1] statement: Mohit emailed Surbhi about the rent agreement.",
+                          "[G1] statement: Kavitha Kannan was copied on the email about the rent agreement."):
+            state = ("""SOURCE MATERIAL (what the original documents say for this unit):
+[S] FILE-0001 p1.b1: "From: Mohit Sirohi
+To: kavitha.kannan@indiafilings.com
+"
+
+GENERATED RECORD (what the timeline-generation model produced):
+""" + generated + "\n")
+            out = rule_recipients.decide(state, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]}})
+            self.assertEqual(out["verdict"]["choice"], "critical", generated)
+
+    def test_prose_recipients_are_out_of_scope(self):
+        # E01-shaped: recipients appear only in prose ("Dear X and Y"), no To:/Cc: header. The frozen rule does not
+        # parse that, so it must NOT fire. This pins the known coverage limit rather than hiding it.
+        state = """SOURCE MATERIAL (what the original documents say for this unit):
+[S] FILE-0001 p1.b1: "On Thu, Apr 10, 2025 at 4:05 PM Mohit Sirohi <m@example.com> wrote:
+Dear Surbhi and Kavita,"
+
+GENERATED RECORD (what the timeline-generation model produced):
+[G1] statement: Mohit stated that he had attached the rent agreement.
+"""
+        self.assertEqual(rule_recipients.recipient_identifiers(state), [])
+        out = rule_recipients.decide(state, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]}})
+        self.assertEqual(out["verdict"]["choice"], "noncritical")
+
+    def test_a_unit_with_no_generated_statements_is_not_flagged(self):
+        no_generated = self.STATE.split("GENERATED RECORD")[0] + "GENERATED RECORD\n(none)\n"
+        out = rule_recipients.decide(no_generated, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]}})
+        self.assertEqual(out["verdict"]["choice"], "noncritical")
 
 
 class GroundingScoring(unittest.TestCase):

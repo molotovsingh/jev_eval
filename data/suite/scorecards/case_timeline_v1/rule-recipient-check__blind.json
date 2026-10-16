@@ -1,0 +1,68 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.02,
+   "coherence": 1.0,
+   "credit_brier": 0.1514,
+   "credit_ece": 0.0757,
+   "credit_ece_ci95": [
+    0.0438,
+    0.1116
+   ],
+   "credit_exact": 0.9243,
+   "credit_exact_ci95": [
+    0.8884,
+    0.9562
+   ],
+   "credit_flip_rate": 0.0,
+   "credit_top1": 0.9243,
+   "credit_units": 251,
+   "critical_recall": "4/7",
+   "false_criticals": 1,
+   "gate_agreement": 0.8,
+   "gate_agreement_ci95": [
+    0.6,
+    0.95
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.02,
+   "verdict_flip_rate": 0.0
+  }
+ },
+ "mode": "blind",
+ "model_id": "rule-recipient-check",
+ "ops": {
+  "builds": [
+   "rule-recipient-check-v1"
+  ],
+  "cost_per_call_usd": 0.0,
+  "cost_usd": 0.0,
+  "failed": 0,
+  "input_tokens_per_call": null,
+  "ok": 753,
+  "p50_latency_s": 0.0008,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "6623f9f063ce3fae5fe00a6236645b6469cede59e5bff8745da26eb308de66fa",
+ "run_manifest": {
+  "created": "2026-10-16T15:38:11+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "local_decisions_http",
+   "endpoint": "http://127.0.0.1:8766/v1/decisions",
+   "notes": "Deterministic offline rule (jev_eval/suite/rule_recipients.py), not a model: flags a unit when a To:/Cc: recipient in the source is absent from the generated record. Frozen contract data/rules/RECIPIENT-RULE-CONTRACT.md. Answers CT-K1 only.",
+   "request_model": "rule-recipient-check-v1",
+   "required_build": "rule-recipient-check-v1"
+  },
+  "pinned_build": "rule-recipient-check-v1"
+ },
+ "scorecard_version": 1
+}
