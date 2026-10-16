@@ -86,3 +86,8 @@ that model. Recorded here so every recipient of the matter text is on file: Type
 
 At the owner's instruction to test the next four decision models, case-timeline matter text is also sent to:
 TypeSafe (Jev 1.14), **Inception** (Mercury Decide, free tier), **DeepInfra** (hosting Nace.AI Drex v1.5) and **Liquid AI** (d1).
+
+## Note 2026-10-16: further recipients under the same ruling
+
+At the owner's instruction ("yes" to running Drex v2.0, hosted Kev-4B and d1-ultra), case-timeline matter text is also sent
+to **SiliconFlow** (hosting Kev-4B, pinned by provider routing) and again to DeepInfra (Drex v2.0) and Liquid AI (d1-ultra).

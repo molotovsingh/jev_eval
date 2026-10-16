@@ -1,0 +1,29 @@
+{
+ "job": "cold:4402721:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "jaredpalmer/kev-4b",
+ "state_sha256": "536fe8513f8cf82963bae44f545eb6644d52f2561f03be47c9a1e654de2784fe",
+ "state_chars": 1009,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nOn April 27, 2015, Appellees filed a motion for summary judgment and argued that California Code of Civil Procedure § 98 simply requires the affiant to be “available for service of process” within 150 miles of the place of trial, not personally available for service at the address provided. The district court agreed, finding that the plain language of § 98 did not require the affiant’s physical presence, and that the legislative history and purpose of the statute supported that interpretation. The district court therefore held that PRA’s declaration complied with § 98 and contained no false or misleading statements in violation of the FDCPA. It granted Appellees’ motion and entered judgment in their favor.\n\nCLAIM:\nThe district court allowed Appellees summary judgment, agreeing that California Code of Civil Procedure § 98 requires an affiant only to be available for service within 150 miles of trial, not physically present, so PRA's declaration complied and did violate the FDCPA.",
+ "response": {
+  "model": "jaredpalmer/kev-4b-20260924",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9469
+   }
+  },
+  "usage": {
+   "input_tokens": 290,
+   "output_tokens": 22,
+   "cost": 1.218e-05
+  },
+  "id": "gen-dec-1792117987-i4hILXDsO4DgY3qduNE5",
+  "provider": "SiliconFlow"
+ },
+ "ok": true,
+ "latency_s": 0.8981,
+ "error": null,
+ "ended_at": "2026-10-16T08:03:07+0530"
+}

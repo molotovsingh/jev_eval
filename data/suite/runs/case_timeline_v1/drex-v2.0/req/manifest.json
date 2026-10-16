@@ -1,0 +1,31 @@
+{
+ "suite_run_version": 1,
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "fixture_files": {
+  "items": "d9ee17006556cf866944c0a99318450eb48c8a4b27e587a836bb5be0669259a5",
+  "labels": "d9526da4b0759ce408c32d551aa23ed366e8ea7a3871487bd013c8780ff8b9dc",
+  "questions": "1a8a4d80f574987876738518f690373e43e41f11614f98bdaa2d7209ed733ee7"
+ },
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "mode": "req",
+ "repeats": 3,
+ "model_id": "drex-v2.0",
+ "model_spec": {
+  "adapter": "openrouter_decisions",
+  "request_model": "nace-ai/drex-v2.0",
+  "required_build": "nace-ai/drex-v2.0-20261009",
+  "provider_routing": {
+   "only": [
+    "DeepInfra"
+   ],
+   "allow_fallbacks": false
+  },
+  "notes": "Nace.AI Drex v2.0, 35B MoE (3B active), successor to drex-v1.5. Only OpenRouter host: DeepInfra (quantisation not declared). $0.06/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "request_cap": 753,
+ "usd_cap": 1.0,
+ "created": "2026-10-16T08:00:44+0530",
+ "code_git_sha": "5b60aa46ea847e13726ce3e6b58be5b097b2f79d",
+ "pinned_build": "nace-ai/drex-v2.0-20261009"
+}

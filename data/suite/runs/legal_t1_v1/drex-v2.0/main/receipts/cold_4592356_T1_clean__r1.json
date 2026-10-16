@@ -1,0 +1,29 @@
+{
+ "job": "cold:4592356:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v2.0",
+ "state_sha256": "7dfdf4e769b80ebccba4383afed65ee048b9621528e0aff522e7f0f860a7559a",
+ "state_chars": 706,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nChunn sued Amtrak, Amtrak officers, the DEA, and DEA agents alleging a violation of due process and conversion. Chunn agreed to dismiss his claims against the DEA and its agents. The district court granted summary judgment in favor of the Amtrak defendants and denied Chunn’s motion to amend his complaint to add as a defendant the Amtrak officer responsible for turning over Chunn’s property to the DEA.\n\nCLAIM:\nChunn sued Amtrak, its officers, the DEA, and DEA agents for due process violations and conversion and agreed to dismiss the DEA claims; the district court allowed the Amtrak defendants summary judgment and refused leave to add the officer who gave Chunn's property to the DEA.",
+ "response": {
+  "model": "nace-ai/drex-v2.0-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.851
+   }
+  },
+  "usage": {
+   "input_tokens": 218,
+   "output_tokens": 21,
+   "cost": 1.308e-05
+  },
+  "id": "gen-dec-1792117708-QtgFFAjg6bIrEHmAPVEl",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.527,
+ "error": null,
+ "ended_at": "2026-10-16T07:58:28+0530"
+}

@@ -12,16 +12,19 @@ Baselines: majority accuracy 0.5, lexical AUC 0.4976. Ranked by AUC, then accura
 
 | # | Model | Build | AUC [95%] | Accuracy | Caught /32 | False alarms | Modal caught | Claim-only AUC | $/call | p50 s |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | jev-1.14 | `typesafe/jev-1.14-20261014` | 0.9951 [0.98, 1.00] | 0.9219 | 27 | 0 | 2/7 | 0.549 (passage-driven) | $0.0000222 | 0.48 |
-| 2 | pplx-decider-v1.1-27b | `perplexity/pplx-decider-v1.1-27b-20261006` | 0.9932 [0.98, 1.00] | 0.9062 | 26 | 0 | 1/7 | 0.400 (passage-driven) | $0.0000067 | 0.56 |
-| 3 | jev-1.13 | `typesafe/jev-1.13-20260917` | 0.9917 [0.98, 1.00] | 0.8906 | 25 | 0 | 0/7 | 0.548 (passage-driven) | $0.0000222 | 0.50 |
-| 4 | liquid-d1 | `liquid/d1-20260930` | 0.9844 [0.96, 1.00] | 0.8906 | 25 | 0 | 0/7 | 0.686 (mixed) | $0.0000057 | 0.57 |
-| 5 | mercury-decide-free | `inception/mercury-decide-20260930` | 0.9727 [0.93, 1.00] | 0.9375 | 28 | 0 | 1/7 | 0.477 (passage-driven) | $0 | 0.44 |
-| 6 | gpt-6-luna-decisions | `openai/gpt-6-luna-decisions-20261006` | 0.9688 [0.93, 0.99] | 0.8594 | 23 | 0 | 0/7 | 0.527 (passage-driven) | $0.0000397 | 0.49 |
-| 7 | scaledown-classify-1 | `scaledown/classify-1-20260928` | 0.9536 [0.91, 1.00] | 0.8281 | 21 | 0 | 0/7 | 0.447 (passage-driven) | $0.0000192 | 0.57 |
-| 8 | drex-v1.5 | `nace-ai/drex-v1.5-20261009` | 0.9521 [0.90, 0.99] | 0.8594 | 23 | 0 | 0/7 | 0.548 (passage-driven) | $0.0000107 | 0.53 |
-| 9 | kev-4b-q4km-lmstudio | `kev-4b` | 0.9229 [0.86, 0.98] | 0.8438 | 22 | 0 | 0/7 | 0.646 (passage-driven) | $0 | 1.07 |
-| 10 | baseline-constant | `local/constant-0.5` | 0.5000 [0.50, 0.50] | 0.0000 | 0 | 0 | 0/7 | — | $0 | 0.00 |
+| 1 | liquid-d1-ultra | `liquid/d1-ultra-20261015` | 1.0000 [1.00, 1.00] | 0.9844 | 31 | 0 | 4/7 | 0.513 (passage-driven) | $0.0000119 | 0.59 |
+| 2 | jev-1.14 | `typesafe/jev-1.14-20261014` | 0.9951 [0.98, 1.00] | 0.9219 | 27 | 0 | 2/7 | 0.549 (passage-driven) | $0.0000222 | 0.48 |
+| 3 | pplx-decider-v1.1-27b | `perplexity/pplx-decider-v1.1-27b-20261006` | 0.9932 [0.98, 1.00] | 0.9062 | 26 | 0 | 1/7 | 0.400 (passage-driven) | $0.0000067 | 0.56 |
+| 4 | jev-1.13 | `typesafe/jev-1.13-20260917` | 0.9917 [0.98, 1.00] | 0.8906 | 25 | 0 | 0/7 | 0.548 (passage-driven) | $0.0000222 | 0.50 |
+| 5 | liquid-d1 | `liquid/d1-20260930` | 0.9844 [0.96, 1.00] | 0.8906 | 25 | 0 | 0/7 | 0.686 (mixed) | $0.0000057 | 0.57 |
+| 6 | drex-v2.0 | `nace-ai/drex-v2.0-20261009` | 0.9781 [0.95, 1.00] | 0.8594 | 24 | 0 | 0/7 | 0.520 (passage-driven) | $0.0000155 | 0.61 · **13 failed** |
+| 7 | mercury-decide-free | `inception/mercury-decide-20260930` | 0.9727 [0.93, 1.00] | 0.9375 | 28 | 0 | 1/7 | 0.477 (passage-driven) | $0 | 0.44 |
+| 8 | gpt-6-luna-decisions | `openai/gpt-6-luna-decisions-20261006` | 0.9688 [0.93, 0.99] | 0.8594 | 23 | 0 | 0/7 | 0.527 (passage-driven) | $0.0000397 | 0.49 |
+| 9 | scaledown-classify-1 | `scaledown/classify-1-20260928` | 0.9536 [0.91, 1.00] | 0.8281 | 21 | 0 | 0/7 | 0.447 (passage-driven) | $0.0000192 | 0.57 |
+| 10 | drex-v1.5 | `nace-ai/drex-v1.5-20261009` | 0.9521 [0.90, 0.99] | 0.8594 | 23 | 0 | 0/7 | 0.548 (passage-driven) | $0.0000107 | 0.53 |
+| 11 | kev-4b-siliconflow-fp8 | `jaredpalmer/kev-4b-20260924` | 0.9277 [0.86, 0.99] | 0.8438 | 22 | 0 | 0/7 | 0.646 (passage-driven) | $0.0000112 | 1.03 |
+| 12 | kev-4b-q4km-lmstudio | `kev-4b` | 0.9229 [0.86, 0.98] | 0.8438 | 22 | 0 | 0/7 | 0.646 (passage-driven) | $0 | 1.07 |
+| 13 | baseline-constant | `local/constant-0.5` | 0.5000 [0.50, 0.50] | 0.0000 | 0 | 0 | 0/7 | — | $0 | 0.00 |
 
 ## Case-timeline gate — `case_timeline_v1` / with requirement text
 
@@ -30,14 +33,17 @@ Baselines: majority accuracy 0.5, lexical AUC 0.4976. Ranked by AUC, then accura
 | # | Model | Gate agreement [95%] | Criticals caught | False criticals | Says critical | Credit exact | ECE | Gate rule | $/call | p50 s |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | pplx-decider-v1.1-27b | 0.75 [0.55, 0.90] | 2/7 | 0 | 0.8% | 0.845 | 0.008 | no | $0.0000770 | 0.87 |
-| 2 | drex-v1.5 | 0.60 [0.40, 0.80] | 3/7 | 0 | 16.2% | 0.713 | 0.115 | **candidate (recall > 2/7, no agreement loss)** | $0.0000480 | 0.59 |
-| 3 | liquid-d1 | 0.55 [0.35, 0.75] | 0/7 | 1 | 5.3% | 0.799 | 0.120 | no | $0.0000709 | 0.63 |
-| 4 | jev-1.13 | 0.50 [0.30, 0.70] | 2/7 | 5 | 17.5% | 0.645 | 0.081 | no | $0.0000654 | 0.39 |
-| 5 | jev-1.14 | 0.40 [0.20, 0.60] | 3/7 | 8 | 39.6% | 0.699 | 0.074 | no | $0.0000654 | 0.49 |
-| 6 | scaledown-classify-1 | 0.40 [0.20, 0.60] | 2/7 | 6 | 31.9% | 0.683 | 0.190 | no | $0.0001955 | 0.71 |
-| 7 | gpt-6-luna-decisions | 0.35 [0.15, 0.55] | 5/7 | 10 | 48.6% | 0.414 | 0.307 | no | $0.0001737 | 0.53 |
-| 8 | kev-4b-q4km-lmstudio | 0.15 [0.00, 0.30] | 0/7 | 0 | 0.0% | 0.486 | 0.193 | no | $0 | 6.17 · **6 failed** |
-| 9 | mercury-decide-free | 0.05 [0.00, 0.15] | 0/7 | 1 | 8.2% | 0.730 | 0.158 | no | $0 | 0.67 |
+| 2 | liquid-d1-ultra | 0.60 [0.40, 0.80] | 4/7 | 3 | 29.2% | 0.850 | 0.140 | **candidate (recall > 2/7, no agreement loss)** | $0.0001490 | 0.62 |
+| 3 | drex-v1.5 | 0.60 [0.40, 0.80] | 3/7 | 0 | 16.2% | 0.713 | 0.115 | **candidate (recall > 2/7, no agreement loss)** | $0.0000480 | 0.59 |
+| 4 | liquid-d1 | 0.55 [0.35, 0.75] | 0/7 | 1 | 5.3% | 0.799 | 0.120 | no | $0.0000709 | 0.63 |
+| 5 | jev-1.13 | 0.50 [0.30, 0.70] | 2/7 | 5 | 17.5% | 0.645 | 0.081 | no | $0.0000654 | 0.39 |
+| 6 | drex-v2.0 | 0.45 [0.25, 0.65] | 0/7 | 1 | 12.7% | 0.551 | 0.267 | no | $0.0000676 | 0.63 · **44 failed** |
+| 7 | jev-1.14 | 0.40 [0.20, 0.60] | 3/7 | 8 | 39.6% | 0.699 | 0.074 | no | $0.0000654 | 0.49 |
+| 8 | scaledown-classify-1 | 0.40 [0.20, 0.60] | 2/7 | 6 | 31.9% | 0.683 | 0.190 | no | $0.0001955 | 0.71 |
+| 9 | gpt-6-luna-decisions | 0.35 [0.15, 0.55] | 5/7 | 10 | 48.6% | 0.414 | 0.307 | no | $0.0001737 | 0.53 |
+| 10 | kev-4b-q4km-lmstudio | 0.15 [0.00, 0.30] | 0/7 | 0 | 0.0% | 0.486 | 0.193 | no | $0 | 6.17 · **6 failed** |
+| 11 | kev-4b-siliconflow-fp8 | 0.10 [0.00, 0.25] | 0/7 | 0 | 0.4% | 0.494 | 0.207 | no | $0.0000504 | 1.34 |
+| 12 | mercury-decide-free | 0.05 [0.00, 0.15] | 0/7 | 1 | 8.2% | 0.730 | 0.158 | no | $0 | 0.67 |
 
 ## Case-timeline gate — `case_timeline_v1` / blind (no requirement text)
 
@@ -52,5 +58,8 @@ Baselines: majority accuracy 0.5, lexical AUC 0.4976. Ranked by AUC, then accura
 | 5 | scaledown-classify-1 | 0.35 [0.15, 0.55] | 1/7 | 7 | 35.2% | 0.603 | 0.117 | no | $0.0001890 | 0.77 |
 | 6 | gpt-6-luna-decisions | 0.30 [0.10, 0.50] | 4/7 | 7 | 61.2% | 0.212 | 0.454 | no | $0.0001701 | 0.53 · **3 failed** |
 | 7 | jev-1.14 | 0.30 [0.10, 0.50] | 2/7 | 7 | 60.4% | 0.659 | 0.028 | no | $0.0000638 | 0.49 |
-| 8 | mercury-decide-free | 0.15 [0.00, 0.30] | 1/7 | 0 | 5.7% | 0.753 | 0.144 | no | $0 | 0.67 |
-| 9 | kev-4b-q4km-lmstudio | 0.15 [0.00, 0.30] | 0/7 | 0 | 0.0% | 0.404 | 0.110 | no | $0 | 5.97 · **4 failed** |
+| 8 | liquid-d1-ultra | 0.20 [0.05, 0.40] | 2/7 | 2 | 40.2% | 0.838 | 0.194 | no | $0.0001415 | 0.62 |
+| 9 | mercury-decide-free | 0.15 [0.00, 0.30] | 1/7 | 0 | 5.7% | 0.753 | 0.144 | no | $0 | 0.67 |
+| 10 | drex-v2.0 | 0.15 [0.00, 0.30] | 1/7 | 1 | 9.3% | 0.412 | 0.235 | no | $0.0000649 | 0.63 · **40 failed** |
+| 11 | kev-4b-q4km-lmstudio | 0.15 [0.00, 0.30] | 0/7 | 0 | 0.0% | 0.404 | 0.110 | no | $0 | 5.97 · **4 failed** |
+| 12 | kev-4b-siliconflow-fp8 | 0.10 [0.00, 0.25] | 0/7 | 0 | 0.0% | 0.396 | 0.096 | no | $0.0000491 | 1.35 |

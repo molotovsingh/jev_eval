@@ -1,0 +1,29 @@
+{
+ "job": "cold:3037669:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "jaredpalmer/kev-4b",
+ "state_sha256": "97cada2f2cc045abe6316ab4b8f91211ba2cb44955f4448ea9938cf0647dcbc7",
+ "state_chars": 722,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nIn Pioneer—which, as it happens, was also a bankruptcy case involving a late proof of claim—a creditor represented by “an experienced bankruptcy attorney” missed the deadline for filing pre-petition claims because his lawyer overlooked the filing date in the bankruptcy court’s notice. 507 U.S. at 384. The bankruptcy court refused to find excusable neglect for the creditor’s late filing, and the district court affirmed. See id. at 384-86.\n\nCLAIM:\nIn Pioneer, a creditor missed the bankruptcy deadline for pre-petition claims because his experienced bankruptcy lawyer overlooked the date in the tribunal's notice; the bankruptcy court refused to find excusable neglect, and the district court overturned.",
+ "response": {
+  "model": "jaredpalmer/kev-4b-20260924",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.3147
+   }
+  },
+  "usage": {
+   "input_tokens": 224,
+   "output_tokens": 22,
+   "cost": 9.408e-06
+  },
+  "id": "gen-dec-1792118036-kpqDLWnupLvFDtstRX79",
+  "provider": "SiliconFlow"
+ },
+ "ok": true,
+ "latency_s": 0.8422,
+ "error": null,
+ "ended_at": "2026-10-16T08:03:56+0530"
+}

@@ -1,0 +1,29 @@
+{
+ "job": "cold:6246056:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "5881e0672f052704b915b2c8b50825b57dbc15f225c861213b27a679043791bc",
+ "state_chars": 798,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nBaude alleges the Officers failed to warn him and the allegedly peaceful group that they were about to be surrounded, herded into a confined area, and arrested. Baude also alleges that he was at all times peaceful, but the Officers denied his request to leave the area. The Officers themselves have admitted that this course of action “was not a model operation.” The allegations and the accompanying video of the encounter give rise to a question of fact on the reasonableness of the seizure.\n\nCLAIM:\nBaude alleges the Officers gave no warning before surrounding, herding, and arresting the group and refused his peaceful request to leave; these allegations, the video, and the Officers' admission it was not a model operation raise a fact question on the seizure's reasonableness.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.8553419909260975
+   }
+  },
+  "usage": {
+   "input_tokens": 254,
+   "output_tokens": 0,
+   "cost": 1.0668e-05
+  },
+  "id": "gen-dec-1792118686-LtjXLu9h9SFaeKREhylK",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6094,
+ "error": null,
+ "ended_at": "2026-10-16T08:14:47+0530"
+}

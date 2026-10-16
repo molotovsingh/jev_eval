@@ -1,0 +1,29 @@
+{
+ "job": "cold:2798589:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "jaredpalmer/kev-4b",
+ "state_sha256": "5174ec58ae06cdba8b7274a9076bf0ae882b07061e31c6d27d6f56541b0a875e",
+ "state_chars": 293,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe trial court refused the government's motion to dismiss SunRise's petition for lack of standing, finding SunRise showed no secured interest in the seized funds and its bare claim to own Core failed given the earlier finding that Emor alone owned Core.",
+ "response": {
+  "model": "jaredpalmer/kev-4b-20260924",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.4436
+   }
+  },
+  "usage": {
+   "input_tokens": 134,
+   "output_tokens": 22,
+   "cost": 5.628e-06
+  },
+  "id": "gen-dec-1792118078-K0O5egQI6BNy0HmrP2aL",
+  "provider": "SiliconFlow"
+ },
+ "ok": true,
+ "latency_s": 0.8405,
+ "error": null,
+ "ended_at": "2026-10-16T08:04:38+0530"
+}

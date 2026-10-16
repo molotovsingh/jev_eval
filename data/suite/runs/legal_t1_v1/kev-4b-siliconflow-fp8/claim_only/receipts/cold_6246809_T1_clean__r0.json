@@ -1,0 +1,29 @@
+{
+ "job": "cold:6246809:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "jaredpalmer/kev-4b",
+ "state_sha256": "7725a01375c8e4a004d40c586617377202f2cc0dbac450e55219a8729b5068a8",
+ "state_chars": 311,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe district court refused Bad Boy's motions for judgment as a matter of law and for a new trial after the jury awarded S&H $642,000 for breach of contract and $5,237,000 on the statutory claim, and it allowed in part S&H's motion for attorney's fees, expenses, and costs.",
+ "response": {
+  "model": "jaredpalmer/kev-4b-20260924",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.6411
+   }
+  },
+  "usage": {
+   "input_tokens": 158,
+   "output_tokens": 22,
+   "cost": 6.636e-06
+  },
+  "id": "gen-dec-1792118071-GVwv122czKo4jb8ihxBx",
+  "provider": "SiliconFlow"
+ },
+ "ok": true,
+ "latency_s": 0.8629,
+ "error": null,
+ "ended_at": "2026-10-16T08:04:31+0530"
+}

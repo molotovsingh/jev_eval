@@ -1,0 +1,12 @@
+{
+ "job": "vegavid:factual_coverage:B19__r2",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v2.0",
+ "state_sha256": "6afa00ece1b5ee72e7c72d38a04cbc907a487d19b98482cad86a8481d5ff79b3",
+ "state_chars": 890,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "ok": false,
+ "latency_s": 2.5203,
+ "error": "HTTP 429: {\"error\":{\"message\":\"HTTP 429: {\\\"detail\\\":\\\"Model busy, retry later\\\"}\",\"code\":429}}",
+ "ended_at": "2026-10-16T08:00:56+0530"
+}

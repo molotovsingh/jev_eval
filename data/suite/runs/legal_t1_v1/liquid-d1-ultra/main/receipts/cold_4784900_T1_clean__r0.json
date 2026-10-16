@@ -1,0 +1,29 @@
+{
+ "job": "cold:4784900:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "2641a68bd1c266a4741679d41ed7d99df6c4d087ad2835fbb9ec75d22b177a43",
+ "state_chars": 957,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe Government moved to dismiss, arguing that judicial review of Plaintiffs’ claims was barred by 8 U.S.C. § 1254a(b)(5)(A) and that in any event, the claims failed as a matter of law. After a hearing, the district court denied the motion. The district court held that the statutory bar on judicial review of TPS decisions did not apply to Plaintiffs’ claims because the provision did not bar either challenges to general collateral practices or colorable constitutional claims. As to the merits of the claims that the Government sought to dismiss, the district court concluded that Plaintiffs had plausibly alleged both APA and EPC claims.\n\nCLAIM:\nThe district court refused the Government's motion to dismiss, holding that the statutory bar on judicial review of TPS decisions did not reach Plaintiffs' challenges to general collateral practices or colorable constitutional claims, and that Plaintiffs plausibly alleged APA and EPC claims.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9349716830344039
+   }
+  },
+  "usage": {
+   "input_tokens": 291,
+   "output_tokens": 0,
+   "cost": 1.2222e-05
+  },
+  "id": "gen-dec-1792118672-yR5vbbIa9eIOgXoGZhcq",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 1.7339,
+ "error": null,
+ "ended_at": "2026-10-16T08:14:34+0530"
+}

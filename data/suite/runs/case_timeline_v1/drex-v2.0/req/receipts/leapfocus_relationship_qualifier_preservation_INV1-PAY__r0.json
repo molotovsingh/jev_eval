@@ -1,0 +1,12 @@
+{
+ "job": "leapfocus:relationship_qualifier_preservation:INV1-PAY__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v2.0",
+ "state_sha256": "a2ddf848b922e37177d07e69db460c97d5d4e602e909e923eefaa036c2c240e2",
+ "state_chars": 2703,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "ok": false,
+ "latency_s": 2.5259,
+ "error": "HTTP 429: {\"error\":{\"message\":\"HTTP 429: {\\\"detail\\\":\\\"Model busy, retry later\\\"}\",\"code\":429}}",
+ "ended_at": "2026-10-16T08:01:59+0530"
+}

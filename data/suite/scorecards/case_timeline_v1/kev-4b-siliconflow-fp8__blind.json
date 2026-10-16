@@ -1,0 +1,73 @@
+{
+ "baselines": {
+  "credit_always_full": 0.9203,
+  "gate_majority_always_noncritical": 0.65
+ },
+ "fixture": "case_timeline_v1",
+ "fixture_fingerprint": "d721bb2e8dbb28348c49a28de40b7e93b516fa398185ae96718c9b30e4262890",
+ "metrics": {
+  "headline": {
+   "any_rule_fires_share_of_calls": 0.105,
+   "coherence": 0.895,
+   "credit_brier": 0.4577,
+   "credit_ece": 0.0956,
+   "credit_ece_ci95": [
+    0.0744,
+    0.1491
+   ],
+   "credit_exact": 0.3958,
+   "credit_exact_ci95": [
+    0.3347,
+    0.4555
+   ],
+   "credit_flip_rate": 0.004,
+   "credit_top1": 0.6799,
+   "credit_units": 251,
+   "critical_recall": "0/7",
+   "false_criticals": 0,
+   "gate_agreement": 0.1,
+   "gate_agreement_ci95": [
+    0.0,
+    0.25
+   ],
+   "gate_criticals": 7,
+   "gate_units": 20,
+   "verdict_critical_share_of_calls": 0.0,
+   "verdict_flip_rate": 0.0
+  }
+ },
+ "mode": "blind",
+ "model_id": "kev-4b-siliconflow-fp8",
+ "ops": {
+  "builds": [
+   "jaredpalmer/kev-4b-20260924"
+  ],
+  "cost_per_call_usd": 4.9081e-05,
+  "cost_usd": 0.0369577,
+  "failed": 0,
+  "input_tokens_per_call": 1168.6,
+  "ok": 753,
+  "p50_latency_s": 1.3532,
+  "requests": 753
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "7c2e2556b0ada7e426ae3568d9d38864b4dc73ca5fb1515c179daeddc9ddcc16",
+ "run_manifest": {
+  "created": "2026-10-16T08:04:51+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Hosted Kev-4B pinned to SiliconFlow, which declares fp8. Compare with kev-4b-q4km-lmstudio (local Q4_K_M) to separate quantisation/serving from the model. Context 8192. The other host, Phala, declares no quantisation, hence the pin. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "provider_routing": {
+    "allow_fallbacks": false,
+    "only": [
+     "SiliconFlow"
+    ]
+   },
+   "request_model": "jaredpalmer/kev-4b",
+   "required_build": "jaredpalmer/kev-4b-20260924"
+  },
+  "pinned_build": "jaredpalmer/kev-4b-20260924"
+ },
+ "scorecard_version": 1
+}

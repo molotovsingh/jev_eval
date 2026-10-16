@@ -1,0 +1,29 @@
+{
+ "job": "cold:3041839:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "21bf89578f014a10de43bc99ada70c875e2aa432a758159da10d6799a37634db",
+ "state_chars": 296,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAppellant argues that failing to admit the testimony was structural error because it denied the right to present a defense, but the tribunal says this situation fits none of the three categories that may be raised for the first time in a Rule 37 proceeding.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.1928532307580912
+   }
+  },
+  "usage": {
+   "input_tokens": 150,
+   "output_tokens": 0,
+   "cost": 6.3e-06
+  },
+  "id": "gen-dec-1792118698-FVegjHYbBqgivZjrbbjq",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5421,
+ "error": null,
+ "ended_at": "2026-10-16T08:14:59+0530"
+}

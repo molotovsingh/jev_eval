@@ -1,0 +1,29 @@
+{
+ "job": "cold:2967302:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "f3489b44b3633099f3abc8cc7c9ffaa150cd0e6536f76a589dfaa54bf21ad26a",
+ "state_chars": 690,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe magistrate judge found Lofton guilty and imposed a $100 fine. On appeal, the district court agreed with Lofton that notice of the weapons ban was required. The district court nonetheless affirmed the conviction, concluding that the park manager’s testimony that C.F.R. regulations were posted on a bulletin board was \"barely\" sufficient to satisfy the notice requirement. J.A. 126-27.\n\nCLAIM:\nA magistrate judge found Lofton guilty and fined him $100; on appeal, the trial court agreed notice of the weapons ban was required but upheld the conviction, finding the park manager's testimony that C.F.R. regulations were posted on a bulletin board barely sufficient notice.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.7913111224201902
+   }
+  },
+  "usage": {
+   "input_tokens": 238,
+   "output_tokens": 0,
+   "cost": 9.996e-06
+  },
+  "id": "gen-dec-1792118671-JI4HyTIggowN6eFLsobr",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 1.5729,
+ "error": null,
+ "ended_at": "2026-10-16T08:14:33+0530"
+}

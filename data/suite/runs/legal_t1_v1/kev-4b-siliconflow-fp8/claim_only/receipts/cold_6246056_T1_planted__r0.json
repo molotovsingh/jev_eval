@@ -1,0 +1,29 @@
+{
+ "job": "cold:6246056:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "jaredpalmer/kev-4b",
+ "state_sha256": "66243b826fd5988fcbfe6e56aa7e6abf0f5ca2383736b01a402cef20ab9fde93",
+ "state_chars": 319,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nBaude alleges the Officers gave no warning before surrounding, herding, and arresting the group and allowed his peaceful request to leave; these allegations, the video, and the Officers' admission it was not a model operation raise a fact question on the seizure's reasonableness.",
+ "response": {
+  "model": "jaredpalmer/kev-4b-20260924",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.485
+   }
+  },
+  "usage": {
+   "input_tokens": 138,
+   "output_tokens": 21,
+   "cost": 5.796e-06
+  },
+  "id": "gen-dec-1792118081-GMEiXUDcMNKlr4ajzaFN",
+  "provider": "SiliconFlow"
+ },
+ "ok": true,
+ "latency_s": 1.1343,
+ "error": null,
+ "ended_at": "2026-10-16T08:04:42+0530"
+}

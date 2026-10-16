@@ -1,0 +1,29 @@
+{
+ "job": "cold:7862752:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v2.0",
+ "state_sha256": "82da5eee9b941229dbbac9944f530c6ebeb5d312ae9aad027133f8cce024337b",
+ "state_chars": 919,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nAfter being hit by an under-insured motorist, Dr. Paul Wills experienced worsening symptoms from his Parkinson’s disease. His condition eventually deteriorated to the point that he could no longer work as a doctor. Wills sued Encompass Insurance for $500,000, the maximum available under his automobile policy. The state trial court granted summary judgment to Wills, concluding that Encompass failed to refute that Wills lost at least $500,000 in earning capacity because of the accident. On removal, a federal district court held that it was unable to vacate that judgment. We reverse and remand.\n\nCLAIM:\nA state court granted Wills summary judgment on his $500,000 under-insured motorist claim against Encompass, finding Encompass failed to refute his lost earning capacity; after removal, a federal trial court held it could not vacate that judgment, and the appellate court overturned and remanded.",
+ "response": {
+  "model": "nace-ai/drex-v2.0-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.8401
+   }
+  },
+  "usage": {
+   "input_tokens": 274,
+   "output_tokens": 22,
+   "cost": 1.644e-05
+  },
+  "id": "gen-dec-1792117697-9B9GUcGJoNDRKGDpTM07",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.5405,
+ "error": null,
+ "ended_at": "2026-10-16T07:58:17+0530"
+}

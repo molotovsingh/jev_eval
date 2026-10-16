@@ -1,0 +1,12 @@
+{
+ "job": "vegavid:relationship_qualifier_preservation:E03__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v2.0",
+ "state_sha256": "c5eaf4183a142430ddd205cfd12f73e27ea026aed7e91a2222ea378d49c5c8b5",
+ "state_chars": 888,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "ok": false,
+ "latency_s": 2.5092,
+ "error": "HTTP 429: {\"error\":{\"message\":\"HTTP 429: {\\\"detail\\\":\\\"Model busy, retry later\\\"}\",\"code\":429}}",
+ "ended_at": "2026-10-16T07:59:33+0530"
+}

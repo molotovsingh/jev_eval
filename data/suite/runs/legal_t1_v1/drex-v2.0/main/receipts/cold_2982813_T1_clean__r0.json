@@ -1,0 +1,29 @@
+{
+ "job": "cold:2982813:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v2.0",
+ "state_sha256": "10db1facee8b0174d5e8f0fb569d0517151e597ecae5703cf8c36299ebf478a6",
+ "state_chars": 841,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nIn this particular appeal, I find it instructive to observe that the same district court judge who ruled in the employer’s favor in this appeal denied summary judgment to an employer in a similar case involving individuals who installed cable television services. Swinney v. AMcomm Telecomm., Inc., 30 F. Supp. 3d 629 (E.D. Mich. 2014). These two cases highlight what Brandel instructs: that every case must be evaluated on its own facts; it is not a precise test; and, as here, fair minds may differ when applying the law to the undisputed record.\n\nCLAIM:\nThe writer notes that the same district judge who ruled for the employer here refused an employer summary judgment in a similar cable-installer case, showing under Brandel that each case turns on its own facts and fair minds is permitted to differ in applying the law.",
+ "response": {
+  "model": "nace-ai/drex-v2.0-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.8531
+   }
+  },
+  "usage": {
+   "input_tokens": 262,
+   "output_tokens": 22,
+   "cost": 1.572e-05
+  },
+  "id": "gen-dec-1792117722-BUjMO8LexoHb4srU1K1Q",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.5813,
+ "error": null,
+ "ended_at": "2026-10-16T07:58:42+0530"
+}

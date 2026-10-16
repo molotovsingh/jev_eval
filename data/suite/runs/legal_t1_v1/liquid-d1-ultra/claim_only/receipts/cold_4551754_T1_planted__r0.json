@@ -1,0 +1,29 @@
+{
+ "job": "cold:4551754:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "cbefc7e52b1c8bc606c1cab4a04b66d509c9549a0a81fb7457815f3b5d109c3f",
+ "state_chars": 322,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nGiles fails the meritorious defense factor because Giles never offered a meritorious defense or showed why Saint Luke's was entitled to summary judgment, even seeking more time in the reconsideration motion, and the district court independently allowed Saint Luke's summary judgment.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.2006540753001129
+   }
+  },
+  "usage": {
+   "input_tokens": 154,
+   "output_tokens": 0,
+   "cost": 6.468e-06
+  },
+  "id": "gen-dec-1792118701-a2DEbs3RhoGbvNvEtrWz",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6104,
+ "error": null,
+ "ended_at": "2026-10-16T08:15:02+0530"
+}

@@ -1,0 +1,29 @@
+{
+ "job": "cold:3026505:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "5f8ab38abb81f9c82427f70412149b88fc41b90f8e591369915afb41777cc0ec",
+ "state_chars": 336,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nGranting the writ on Grove's second § 2241 petition, the trial court adopted the magistrate judge's view that the BOP must reconsider Grove only under the rules in place at its initial eligibility decision and Martin, and ordered the BOP to declare Grove not ineligible for possible early release.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.31220406155612357
+   }
+  },
+  "usage": {
+   "input_tokens": 164,
+   "output_tokens": 0,
+   "cost": 6.888e-06
+  },
+  "id": "gen-dec-1792118698-btXDJQutCYRQclSdC9or",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5876,
+ "error": null,
+ "ended_at": "2026-10-16T08:14:59+0530"
+}

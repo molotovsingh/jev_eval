@@ -1,0 +1,93 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.9091,
+   "auc_unsupported": 0.978,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 33,
+   "pairs_scored": 33,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 27,
+   "unsupported_missed": 6
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.7656,
+    0.9375
+   ],
+   "all_item_accuracy": 0.8594,
+   "auc_ci95": [
+    0.9502,
+    0.9971
+   ],
+   "auc_unsupported": 0.9781,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 2,
+   "pairs_clean_above_planted": 31,
+   "pairs_scored": 31,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 0,
+   "unsupported_caught": 24,
+   "unsupported_missed": 8
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "4/5",
+   "deny": "11/12",
+   "grant": "12/13",
+   "modal": "0/7",
+   "neg_insert": "11/13",
+   "neg_remove": "11/13",
+   "reverse": "2/2"
+  }
+ },
+ "mode": "main",
+ "model_id": "drex-v2.0",
+ "ops": {
+  "builds": [
+   "nace-ai/drex-v2.0-20261009"
+  ],
+  "cost_per_call_usd": 1.5542e-05,
+  "cost_usd": 0.0060613,
+  "failed": 13,
+  "input_tokens_per_call": 268.0,
+  "ok": 377,
+  "p50_latency_s": 0.6063,
+  "requests": 390
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "b4acea8ecbd9431a43bf1e8324aac676e149aa9d3c1cad383118f1cd046c0b48",
+ "run_manifest": {
+  "created": "2026-10-16T07:58:11+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Nace.AI Drex v2.0, 35B MoE (3B active), successor to drex-v1.5. Only OpenRouter host: DeepInfra (quantisation not declared). $0.06/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "provider_routing": {
+    "allow_fallbacks": false,
+    "only": [
+     "DeepInfra"
+    ]
+   },
+   "request_model": "nace-ai/drex-v2.0",
+   "required_build": "nace-ai/drex-v2.0-20261009"
+  },
+  "pinned_build": "nace-ai/drex-v2.0-20261009"
+ },
+ "scorecard_version": 1
+}

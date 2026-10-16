@@ -1,0 +1,29 @@
+{
+ "job": "cold:4844393:T1:clean__r2",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v2.0",
+ "state_sha256": "b3a3479488a408a9ca04ab6d29c9d8e6c6000aa91affd18f588e7c3bdaf60c9b",
+ "state_chars": 1082,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nOn October 31, 2018, the district court granted summary judgment in favor of Lugod in his individual capacity on the § 1983 claim and also dismissed any state claims to the extent they were asserted against him in his individual capacity. Beadle then stopped meaningfully participating in the lawsuit, failing to respond to several motions, orders, and discovery requests. In an order filed on August 16, 2019, the magistrate judge noted that Beadle had neither filed nor served anything in the case since March 1, 2019, and ordered Beadle to show cause by August 30, 2019, why the case should not be dismissed for want of prosecution. The magistrate judge warned Beadle that, absent a timely response, the case would be dismissed without further notice.\n\nCLAIM:\nFollowing the district court allowed Lugod summary judgment in his individual capacity, Beadle stopped meaningfully participating, and the magistrate judge ordered Beadle to show cause by August 30, 2019, why the case should not be dismissed for want of prosecution, warning of dismissal without notice.",
+ "response": {
+  "model": "nace-ai/drex-v2.0-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.8609
+   }
+  },
+  "usage": {
+   "input_tokens": 315,
+   "output_tokens": 22,
+   "cost": 1.89e-05
+  },
+  "id": "gen-dec-1792117725-Ur5CWXLzu7fFcLlZkv59",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.8064,
+ "error": null,
+ "ended_at": "2026-10-16T07:58:46+0530"
+}

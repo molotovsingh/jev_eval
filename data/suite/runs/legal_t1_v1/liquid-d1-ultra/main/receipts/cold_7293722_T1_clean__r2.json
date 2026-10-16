@@ -1,0 +1,29 @@
+{
+ "job": "cold:7293722:T1:clean__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "2eadea8c7a899e88928feff5a9ba0d0fb5de992157e6c6b10351531007e98d61",
+ "state_chars": 1148,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nOn the first day of trial, without objection from Jacobs, the District Court dismissed his 42 U.S.C. § 1985 claim, because Jacobs failed to allege that the conspiracy to violate his constitutional rights was motivated by a racial or class-based animus. At the same time, his claim against the New York City Department of Correction was dismissed because it is not a suable entity, and his claims against correctional officers William Sheridan and Terry Fowler were dismissed because, as Jacobs conceded, they had no involvement with the particular incident at issue. At the close of Jacobs's case, the District Court granted the Rule 50 motion to dismiss the claim against correctional officer Larry Johnson, against whom Jacobs had alleged the denial of necessary medical care following the incident.\n\nCLAIM:\nOn the first day of trial the District Court dismissed, without objection, Jacobs's § 1985 claim for lack of alleged class-based or racial animus, plus claims against the non-suable Department of Correction and uninvolved officers; following Jacobs's case, it allowed a Rule 50 motion on the claim against officer Johnson.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9253664250111268
+   }
+  },
+  "usage": {
+   "input_tokens": 323,
+   "output_tokens": 0,
+   "cost": 1.3566e-05
+  },
+  "id": "gen-dec-1792118676-OGpEbRZhuJk2IsqnVPhJ",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5978,
+ "error": null,
+ "ended_at": "2026-10-16T08:14:37+0530"
+}

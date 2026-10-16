@@ -1,0 +1,29 @@
+{
+ "job": "cold:3045548:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v2.0",
+ "state_sha256": "71c6598fc98993fb136934c739619b9101b7ee01b32b105c4d343f21c4864634",
+ "state_chars": 756,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nFinch’s primary challenge to the ALJ’s physical residual functional capacity determination is his contention that the ALJ dismissed the opinion of Finch’s treating physician, Dr. Kurt Andersen, particularly Dr. Andersen’s statement that Finch could not sit or stand for more than fifteen minutes at a time without experiencing increased pain. The ALJ found instead that Finch could sit or stand for thirty minutes at a time.\n\nCLAIM:\nFinch mainly challenges the ALJ's physical residual functional capacity finding by arguing the ALJ dismissed treating physician Dr. Kurt Andersen's opinion that Finch could not not sit or stand over fifteen minutes at a time without more pain; the ALJ instead concluded Finch could do so for thirty minutes.",
+ "response": {
+  "model": "nace-ai/drex-v2.0-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.7759
+   }
+  },
+  "usage": {
+   "input_tokens": 217,
+   "output_tokens": 22,
+   "cost": 1.302e-05
+  },
+  "id": "gen-dec-1792117701-rUktneRzz13l8FPbMc94",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.6775,
+ "error": null,
+ "ended_at": "2026-10-16T07:58:22+0530"
+}

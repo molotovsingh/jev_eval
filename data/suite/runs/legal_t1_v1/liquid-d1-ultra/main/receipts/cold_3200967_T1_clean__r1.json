@@ -1,0 +1,29 @@
+{
+ "job": "cold:3200967:T1:clean__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "b857dfa070536837c87a907a6b9a1acbb28461f5cb7c4c92b5e568bd0d64c4de",
+ "state_chars": 1086,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe district court granted the motion to remand to state court. Citing Dart Cherokee Basin Operating Co., LLC v. Owens, 135 S. Ct. 547, 554 (2014), the court noted that there was no presumption against removal for CAFA cases. It further noted that the general criteria for a CAFA suit were present: the parties were minimally diverse, the putative class consisted of at least 100 members, and the aggregate amount in controversy exceeded $5 million. The district court noted that Boeing did not dispute that: (1) more than two-thirds of the Plaintiffs were Washington citizens; (2) Landau is a citizen of Washington; (3) Plaintiffs’ principal injuries were incurred in Washington; and (4) no similar class action has been filed against Boeing and Landau in the last three years.\n\nCLAIM:\nThe district court allowed the motion to remand to state court, noting no presumption against removal applies in CAFA cases and the general CAFA criteria were met, and that Boeing did not dispute facts including that over two-thirds of Plaintiffs and Landau were Washington citizens.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.8781030221063416
+   }
+  },
+  "usage": {
+   "input_tokens": 329,
+   "output_tokens": 0,
+   "cost": 1.3818e-05
+  },
+  "id": "gen-dec-1792118682-zBAZ1AJ00ROqbfwvwxSt",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6292,
+ "error": null,
+ "ended_at": "2026-10-16T08:14:43+0530"
+}

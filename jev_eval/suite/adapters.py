@@ -34,7 +34,8 @@ class OpenRouterDecisions:
 
     def decide(self, state: str, questions: dict) -> dict:
         try:
-            return self.client.evaluate(state, questions, model=self.spec["request_model"], user="jev-eval-suite")
+            return self.client.evaluate(state, questions, model=self.spec["request_model"], user="jev-eval-suite",
+                                        provider=self.spec.get("provider_routing"))
         except jc.JevError as e:
             raise AdapterError(str(e)) from e
 

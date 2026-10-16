@@ -1,0 +1,93 @@
+{
+ "baselines": {
+  "lexical_threshold_fit_on_dev": 0.2581,
+  "test_lexical_accuracy": 0.5,
+  "test_lexical_auc": 0.4976,
+  "test_majority_accuracy": 0.5
+ },
+ "fixture": "legal_t1_v1",
+ "fixture_fingerprint": "3ebe041129884bf761473e20b2c790ada520df4c1ef3d8f0f5aaf712914f81c9",
+ "metrics": {
+  "dev_for_information": {
+   "all_item_accuracy": 0.5606,
+   "auc_unsupported": 0.641,
+   "flip_rate": 0.0,
+   "n_items": 66,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 26,
+   "pairs_scored": 33,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 11,
+   "unsupported_caught": 15,
+   "unsupported_missed": 18
+  },
+  "headline_test": {
+   "accuracy_ci95": [
+    0.5312,
+    0.6875
+   ],
+   "all_item_accuracy": 0.6094,
+   "auc_ci95": [
+    0.5596,
+    0.7441
+   ],
+   "auc_unsupported": 0.6465,
+   "flip_rate": 0.0,
+   "n_items": 64,
+   "no_decision": 0,
+   "pairs_clean_above_planted": 23,
+   "pairs_scored": 32,
+   "pairs_tied": 0,
+   "supported_wrongly_flagged": 7,
+   "unsupported_caught": 14,
+   "unsupported_missed": 18
+  },
+  "known_defects_scored_as_is": [
+   "cold:3045548:T1:planted",
+   "cold:4521325:T1:planted"
+  ],
+  "planted_caught_by_subtype_all_splits": {
+   "affirm": "3/5",
+   "deny": "5/12",
+   "grant": "3/13",
+   "modal": "4/7",
+   "neg_insert": "5/13",
+   "neg_remove": "7/13",
+   "reverse": "2/2"
+  }
+ },
+ "mode": "claim_only",
+ "model_id": "kev-4b-siliconflow-fp8",
+ "ops": {
+  "builds": [
+   "jaredpalmer/kev-4b-20260924"
+  ],
+  "cost_per_call_usd": 5.844e-06,
+  "cost_usd": 0.0007597,
+  "failed": 0,
+  "input_tokens_per_call": 139.1,
+  "ok": 130,
+  "p50_latency_s": 0.9764,
+  "requests": 130
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "2a636e59477189d42b2e091e334a66391834b29cd33f8fa03f23d5b8513d567a",
+ "run_manifest": {
+  "created": "2026-10-16T08:04:16+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Hosted Kev-4B pinned to SiliconFlow, which declares fp8. Compare with kev-4b-q4km-lmstudio (local Q4_K_M) to separate quantisation/serving from the model. Context 8192. The other host, Phala, declares no quantisation, hence the pin. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "provider_routing": {
+    "allow_fallbacks": false,
+    "only": [
+     "SiliconFlow"
+    ]
+   },
+   "request_model": "jaredpalmer/kev-4b",
+   "required_build": "jaredpalmer/kev-4b-20260924"
+  },
+  "pinned_build": "jaredpalmer/kev-4b-20260924"
+ },
+ "scorecard_version": 1
+}

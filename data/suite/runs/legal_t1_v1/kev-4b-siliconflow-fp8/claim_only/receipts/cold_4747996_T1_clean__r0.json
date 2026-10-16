@@ -1,0 +1,29 @@
+{
+ "job": "cold:4747996:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "jaredpalmer/kev-4b",
+ "state_sha256": "f1f0481f8b54eae767d75e2fc2ae2d4ec1f017b7f6cb07b417d34d0c25acc4d6",
+ "state_chars": 361,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAlthough it concluded Defendants were proper parties, the district court dismissed the complaint on the merits, finding no proper comparator or irrational state action for equal protection and an inadequately pleaded attendance theory. It held a basic minimum education is not a fundamental right, and Plaintiffs appealed.",
+ "response": {
+  "model": "jaredpalmer/kev-4b-20260924",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.6633
+   }
+  },
+  "usage": {
+   "input_tokens": 138,
+   "output_tokens": 22,
+   "cost": 5.796e-06
+  },
+  "id": "gen-dec-1792118088-TNeQJy9zEuo7oZGuWZdY",
+  "provider": "SiliconFlow"
+ },
+ "ok": true,
+ "latency_s": 0.8474,
+ "error": null,
+ "ended_at": "2026-10-16T08:04:49+0530"
+}

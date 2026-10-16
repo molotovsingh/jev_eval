@@ -1,0 +1,29 @@
+{
+ "job": "cold:3014694:T1:planted__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "76e32aadceb51dcd9e5f66dd216913f05760b17b66318a5c169a8808f354e2a8",
+ "state_chars": 948,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe IJ refused the petitioner’s requests for a continuance of the proceedings and, after a hearing, denied asylum, withholding of removal and relief under the Convention Against Torture. The IJ also rejected the petitioner’s contention that, because she was born out of wedlock, she was eligible for derivative citizenship under 8 U.S.C. § 1432 upon her mother’s naturalization. Petitioner appealed to the Board of Immigration Appeals (“BIA”), again asserting derivative citizenship, but on this occasion she contended that she was eligible because her mother and father were legally separated at the time of the naturalization.\n\nCLAIM:\nThe IJ refused the petitioner a continuance, refused asylum, withholding, and CAT relief, and rejected her derivative citizenship claim based on birth out of wedlock; before the BIA she claimed derivative citizenship because her parents were not legally separated at her mother's naturalization.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.07129506702841829
+   }
+  },
+  "usage": {
+   "input_tokens": 286,
+   "output_tokens": 0,
+   "cost": 1.2012e-05
+  },
+  "id": "gen-dec-1792118688-viOb8CFBi6L6h0nKIjiT",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.586,
+ "error": null,
+ "ended_at": "2026-10-16T08:14:49+0530"
+}

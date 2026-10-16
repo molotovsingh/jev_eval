@@ -1,0 +1,12 @@
+{
+ "job": "leapfocus:factual_coverage:M12__r2",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v2.0",
+ "state_sha256": "7037a06d134f03c5af0792552665335c1fc654484a73e068b99e94b53018f74e",
+ "state_chars": 1981,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "ok": false,
+ "latency_s": 2.5095,
+ "error": "HTTP 429: {\"error\":{\"message\":\"HTTP 429: {\\\"detail\\\":\\\"Model busy, retry later\\\"}\",\"code\":429}}",
+ "ended_at": "2026-10-16T08:01:34+0530"
+}

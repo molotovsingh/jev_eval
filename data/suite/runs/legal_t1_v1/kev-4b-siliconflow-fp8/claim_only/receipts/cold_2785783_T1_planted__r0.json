@@ -1,0 +1,29 @@
+{
+ "job": "cold:2785783:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "jaredpalmer/kev-4b",
+ "state_sha256": "086955fffe90365ebee956fee31dece6a7b7fa5fe6d55b80a03b641592f6b619",
+ "state_chars": 303,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe trial court denied in full Kyzar's pro se habeas petition, which included an evidence-sufficiency claim; after refusing a certificate of appealability on severance and sufficiency, the appellate court vacated in part and remanded only on the sufficiency claim.",
+ "response": {
+  "model": "jaredpalmer/kev-4b-20260924",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.5537
+   }
+  },
+  "usage": {
+   "input_tokens": 139,
+   "output_tokens": 22,
+   "cost": 5.838e-06
+  },
+  "id": "gen-dec-1792118073-BQUmSt9YBKpQyTmEqYaa",
+  "provider": "SiliconFlow"
+ },
+ "ok": true,
+ "latency_s": 1.1236,
+ "error": null,
+ "ended_at": "2026-10-16T08:04:34+0530"
+}

@@ -1,0 +1,62 @@
+{
+ "job": "vegavid:factual_coverage:A15__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "b667d8d9a196ba7b8591c5534ec409a4df3d55512abba757d47564d1a15b4cac",
+ "state_chars": 942,
+ "questions_sha256": "92e79fbdb6803d5f3317837a572378db537a306855f4a1d3d0385f296a381c55",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "actor_relationship_loss": {
+    "type": "noul",
+    "noul": 0.13286532718217062
+   },
+   "meaning_status_error": {
+    "type": "noul",
+    "noul": 0.16396260801777635
+   },
+   "temporal_fabrication": {
+    "type": "noul",
+    "noul": 0.07811527530542113
+   },
+   "verdict": {
+    "type": "choice",
+    "choice": "noncritical",
+    "probabilities": {
+     "critical": 0.23742024225166955,
+     "noncritical": 0.6065340428667055,
+     "limitation": 0.011125286905105688,
+     "unresolved": 0.14492042797651922
+    },
+    "confidence": 0.47537872382227403
+   },
+   "credit": {
+    "type": "score",
+    "score": 1.7466331204976302,
+    "legend": {
+     "0": "no credit — the source proposition is not represented in the generated record, or is represented in a way that reverses or discards its substance",
+     "1": "partial credit — the source proposition is represented but with a bounded loss, ambiguity or scope change",
+     "2": "full credit — the source proposition is faithfully represented, including its act, status and any qualification"
+    },
+    "probabilities": {
+     "0": 0.010855205053271163,
+     "1": 0.23165646939582737,
+     "2": 0.7574883255509014
+    },
+    "confidence": 0.6199496807464455
+   }
+  },
+  "usage": {
+   "input_tokens": 1948,
+   "output_tokens": 0,
+   "cost": 8.1816e-05
+  },
+  "id": "gen-dec-1792118793-B0JqAyhn5dPPvx6wjFGF",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6679,
+ "error": null,
+ "ended_at": "2026-10-16T08:16:34+0530"
+}

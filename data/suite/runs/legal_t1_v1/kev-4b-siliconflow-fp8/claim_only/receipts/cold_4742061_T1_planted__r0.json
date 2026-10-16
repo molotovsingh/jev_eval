@@ -1,0 +1,29 @@
+{
+ "job": "cold:4742061:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "jaredpalmer/kev-4b",
+ "state_sha256": "f21dfa3e51c7b20a2dba88e4e40959591bf0878e471f153cfe97a5c66563e094",
+ "state_chars": 314,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nKassim concedes removability but requested a waiver of inadmissibility to become a lawful permanent resident and deferral of removal under the Convention Against Torture; he won both before an immigration judge, but the Board upheld, holding neither form of relief available.",
+ "response": {
+  "model": "jaredpalmer/kev-4b-20260924",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.4647
+   }
+  },
+  "usage": {
+   "input_tokens": 136,
+   "output_tokens": 22,
+   "cost": 5.712e-06
+  },
+  "id": "gen-dec-1792118074-8hjzajxSjbDjui7xhiZL",
+  "provider": "SiliconFlow"
+ },
+ "ok": true,
+ "latency_s": 1.0381,
+ "error": null,
+ "ended_at": "2026-10-16T08:04:35+0530"
+}

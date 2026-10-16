@@ -1,0 +1,29 @@
+{
+ "job": "cold:2982584:T1:planted__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "1451a833b585cf8718b63e185bc9e951f10a23d481edbb06627777af3a4b3fa5",
+ "state_chars": 895,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nIn August 1988, a man abducted a woman at gunpoint from a parking lot near Dayton, Ohio, took her to a remote area, and forced her to perform oral sex on him. Fifteen days later the same thing happened again, except on that occasion the man abducted two women. A grand jury indicted Gillispie for these crimes in October 1990. The following year, a jury convicted him of nine counts of rape and three counts of kidnapping, among other counts. The trial court sentenced Gillispie to 22 to 56 years in prison. The Ohio Court of Appeals affirmed Gillispie’s convictions and sentence. The Ohio Supreme Court denied leave to appeal.\n\nCLAIM:\nA jury convicted Gillispie of nine counts of rape and three counts of kidnapping, among other counts, and he was not sentenced to 22 to 56 years in prison; the Ohio Court of Appeals affirmed, and the Ohio Supreme Court refused leave to appeal.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.012207073625033827
+   }
+  },
+  "usage": {
+   "input_tokens": 298,
+   "output_tokens": 0,
+   "cost": 1.2516e-05
+  },
+  "id": "gen-dec-1792118693-pngspGUrJiyl3c9Fz2dW",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6625,
+ "error": null,
+ "ended_at": "2026-10-16T08:14:54+0530"
+}

@@ -124,8 +124,11 @@ class Jev:
         self.cost = 0.0
         self.latency = 0.0
 
-    def evaluate(self, state: str, questions: dict, model: str = MODEL, tag: str = "", user: str = "jev-eval") -> dict:
+    def evaluate(self, state: str, questions: dict, model: str = MODEL, tag: str = "", user: str = "jev-eval",
+                 provider: dict | None = None) -> dict:
         body = {"model": model, "state": state, "questions": questions, "user": user}
+        if provider:  # OpenRouter provider routing, e.g. {"only": ["SiliconFlow"], "allow_fallbacks": false}
+            body["provider"] = provider
         raw = json.dumps(body, ensure_ascii=False).encode()
         req = urllib.request.Request(
             ENDPOINT,

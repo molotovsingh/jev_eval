@@ -1,0 +1,29 @@
+{
+ "job": "cold:220565:T1:clean__r0",
+ "attempt": 0,
+ "model_requested": "jaredpalmer/kev-4b",
+ "state_sha256": "fdc171ccce0a04daf5bca1ec913398c20de799db168e2e4483123dfd70a88557",
+ "state_chars": 645,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\nThe Trust filed this action seeking declaratory relief in the district court, claiming that the Policy requires Continental to defend the Trust against the Vellumoid claims. Continental moved to dismiss the complaint under Federal Rule of Civil Procedure 12(b)(6). At a hearing, the district court orally granted Continental’s motion to dismiss. The Trust appeals.\n\nCLAIM:\nThe Trust requested a declaratory judgment that Continental's Policy obliges Continental to defend the Trust against the Vellumoid claims; at a hearing, the district court orally allowed Continental's Rule 12(b)(6) motion to dismiss, and the Trust appeals.",
+ "response": {
+  "model": "jaredpalmer/kev-4b-20260924",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.9113
+   }
+  },
+  "usage": {
+   "input_tokens": 203,
+   "output_tokens": 22,
+   "cost": 8.526e-06
+  },
+  "id": "gen-dec-1792118012-dS34vb9oMbgx4XmDSTcO",
+  "provider": "SiliconFlow"
+ },
+ "ok": true,
+ "latency_s": 1.682,
+ "error": null,
+ "ended_at": "2026-10-16T08:03:33+0530"
+}

@@ -1,0 +1,29 @@
+{
+ "job": "cold:4404428:T1:planted__r0",
+ "attempt": 0,
+ "model_requested": "nace-ai/drex-v2.0",
+ "state_sha256": "17ebe4338a16c8d7947c848188565d65f363448cf57cded82b87d8271c709ac1",
+ "state_chars": 318,
+ "questions_sha256": "7533b70462ae99e91ae1feea9172757f1eed8a0adffbe79826e161ef15b45050",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nBoth sides' attorneys agreed to withdraw pending motions so Plaintiffs could not file amended complaints challenging the November 30, 2009 protocol, Defendants agreed not to raise a statute-of-limitations defense to them, and the district court allowed Plaintiffs leave to amend.",
+ "response": {
+  "model": "nace-ai/drex-v2.0-20261009",
+  "answers": {
+   "supported": {
+    "type": "noul",
+    "noul": 0.1008
+   }
+  },
+  "usage": {
+   "input_tokens": 139,
+   "output_tokens": 22,
+   "cost": 8.34e-06
+  },
+  "id": "gen-dec-1792117738-hJ7GF5zsu2eZVWBIyTLq",
+  "provider": "DeepInfra"
+ },
+ "ok": true,
+ "latency_s": 0.8065,
+ "error": null,
+ "ended_at": "2026-10-16T07:58:58+0530"
+}

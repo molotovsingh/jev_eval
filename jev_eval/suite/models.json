@@ -76,5 +76,41 @@
   "request_model": "liquid/d1",
   "required_build": "liquid/d1-20260930",
   "notes": "Liquid AI d1. $0.02/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "drex-v2.0": {
+  "adapter": "openrouter_decisions",
+  "request_model": "nace-ai/drex-v2.0",
+  "required_build": "nace-ai/drex-v2.0-20261009",
+  "provider_routing": {
+   "only": [
+    "DeepInfra"
+   ],
+   "allow_fallbacks": false
+  },
+  "notes": "Nace.AI Drex v2.0, 35B MoE (3B active), successor to drex-v1.5. Only OpenRouter host: DeepInfra (quantisation not declared). $0.06/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "kev-4b-siliconflow-fp8": {
+  "adapter": "openrouter_decisions",
+  "request_model": "jaredpalmer/kev-4b",
+  "required_build": "jaredpalmer/kev-4b-20260924",
+  "provider_routing": {
+   "only": [
+    "SiliconFlow"
+   ],
+   "allow_fallbacks": false
+  },
+  "notes": "Hosted Kev-4B pinned to SiliconFlow, which declares fp8. Compare with kev-4b-q4km-lmstudio (local Q4_K_M) to separate quantisation/serving from the model. Context 8192. The other host, Phala, declares no quantisation, hence the pin. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "liquid-d1-ultra": {
+  "adapter": "openrouter_decisions",
+  "request_model": "liquid/d1-ultra",
+  "required_build": "liquid/d1-ultra-20261015",
+  "provider_routing": {
+   "only": [
+    "Liquid"
+   ],
+   "allow_fallbacks": false
+  },
+  "notes": "Liquid AI d1-ultra, largest d1, released 2026-10-15. Context 32768. $0.042/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
  }
 }

@@ -24,3 +24,10 @@ missing from credit scoring in the affected mode.
    the other 1,496 answers.
 Distinguishing evidence: the same run on bf16 weights via `kev.serve` (GPU), and an LM Studio run with a larger loaded
 context. Kev's own card lists "fully automated decisions with legal … consequences" as out of scope.
+
+## Update 2026-10-16: hosted fp8 comparison
+
+`kev-4b-siliconflow-fp8` (same model, SiliconFlow, declared fp8) scores the same as this local Q4_K_M run on every metric
+(no paired difference; see BATCH-2026-10-16-NOTES.md). Explanations 2 (Q4 quantisation) and 3 (LM Studio limits, beyond
+the 10 recorded failures) are now unlikely at fp8; explanation 1 (the 4B model cannot do this task) is favoured.
+bf16 is still untested.
