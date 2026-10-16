@@ -91,6 +91,16 @@ already one unblinded reviewer's, and the owner's own lawyer reading is the chea
 4. Models remain necessary for the parts this rule cannot see (CT-K2 meaning/status, CT-K3 temporal, and every task
    outside this fixture).
 
+## Verification of the implementation
+
+`tests/test_suite.py::RecipientRule` (7 tests, offline, no provider call) covers the recipient parse, the mention test,
+the short-identifier rule, lookalike lines (`Bill To:`, `Dear Client,`, `Hi,`, instruction text), the salutation and
+@-mention shapes this version deliberately does not parse, and the credit scale. Mutation check: seven deliberate bugs
+were planted in the rule one at a time (email matching loosened, email branch bypassed, mention test always true, To/Cc
+parsing disabled, flagging without any generated statement, credit on the wrong scale, short identifiers flagged) and all
+seven are caught by those tests. Note the limit of the check: a mutant that drops the `^` anchor from the To/Cc pattern
+changes no behaviour, because the code matches with `.match()` — an invalid mutant, not a coverage gap.
+
 ## Reproduce
 
 ```sh

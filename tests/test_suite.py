@@ -278,6 +278,17 @@ GENERATED RECORD (what the timeline-generation model produced):
                      "[G1] statement: Mohit stated that he had attached the rent agreement.\n")
             self.assertEqual(rule_recipients.recipient_identifiers(state), [], line)
 
+    def test_identifiers_too_short_to_match_do_not_flag(self):
+        # contract step 4: a recipient with no word of 4+ characters cannot be matched on, so it is not evidence of a
+        # dropped recipient. "Cc: Al Bo" must not flag on its own.
+        state = ("[S] FILE-0001 p1.b1: \"From: Mohit Sirohi\nCc: Al Bo and J K\"\n\n"
+                 "GENERATED RECORD (what the timeline-generation model produced):\n"
+                 "[G1] statement: Mohit stated that he had attached the rent agreement.\n")
+        ids = rule_recipients.recipient_identifiers(state)
+        self.assertTrue(ids, "expected the short names to be parsed as identifiers")
+        out = rule_recipients.decide(state, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]}})
+        self.assertEqual(out["verdict"]["choice"], "noncritical")
+
     def test_a_dropped_name_alone_fires(self):
         # the email address is echoed but the Cc'd person is not named anywhere -> still critical. Without this case
         # the name-matching branch of the rule would be untestable (an email miss alone already fires).
