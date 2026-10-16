@@ -12,8 +12,9 @@ unchanged, and their disagreement is preserved rather than overwritten.
 The vegavid units (E01, E05, E08) come from that matter (*Naveen v Mohit*, NCLT), and Naveen appears as a recipient in
 E05 and E08. The owner therefore knew facts beyond the supplied text and has a professional connection to one party. That
 can bias a reading either way and is a limit on these three verdicts, which were meant to judge fidelity to the supplied
-source only. Not established: whether it affected any verdict. No connection to the LeapFocus matter (M12, IO2-K06) has
-been stated either way.
+source only. Not established: whether it affected any verdict. On the LeapFocus matter (M12, IO2-K06) the owner
+stated, verbatim: "no my team did i did not advise them" — the owner's team advised that client; the owner did not
+personally. A lesser, indirect connection, recorded as such.
 
 **Assistant's second opinion (recorded after the owner's verdicts; not blind — it had seen the owner's answers, the
 original key, both AI labellers and every checker; not a lawyer).** Agrees on E01 (critical), E05 (not critical; would
