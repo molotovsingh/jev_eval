@@ -1,0 +1,226 @@
+{
+ "drex-v1.5": {
+  "original_key": {
+   "agreement": 0.6,
+   "caught": "3/7",
+   "false_criticals": 0
+  },
+  "owner_key": {
+   "agreement": 0.7,
+   "caught": "3/4",
+   "false_criticals": 0
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "drex-v2.0": {
+  "original_key": {
+   "agreement": 0.45,
+   "caught": "0/7",
+   "false_criticals": 1
+  },
+  "owner_key": {
+   "agreement": 0.6,
+   "caught": "0/4",
+   "false_criticals": 1
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "gpt-6-luna-decisions": {
+  "original_key": {
+   "agreement": 0.35,
+   "caught": "5/7",
+   "false_criticals": 10
+  },
+  "owner_key": {
+   "agreement": 0.3,
+   "caught": "3/4",
+   "false_criticals": 12
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "jev-1.13": {
+  "original_key": {
+   "agreement": 0.5,
+   "caught": "2/7",
+   "false_criticals": 5
+  },
+  "owner_key": {
+   "agreement": 0.65,
+   "caught": "2/4",
+   "false_criticals": 5
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "jev-1.14": {
+  "original_key": {
+   "agreement": 0.4,
+   "caught": "3/7",
+   "false_criticals": 8
+  },
+  "owner_key": {
+   "agreement": 0.55,
+   "caught": "3/4",
+   "false_criticals": 8
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "kev-4b-q4km-lmstudio": {
+  "original_key": {
+   "agreement": 0.15,
+   "caught": "0/7",
+   "false_criticals": 0
+  },
+  "owner_key": {
+   "agreement": 0.2,
+   "caught": "0/4",
+   "false_criticals": 0
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "kev-4b-siliconflow-fp8": {
+  "original_key": {
+   "agreement": 0.1,
+   "caught": "0/7",
+   "false_criticals": 0
+  },
+  "owner_key": {
+   "agreement": 0.15,
+   "caught": "0/4",
+   "false_criticals": 0
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "liquid-d1": {
+  "original_key": {
+   "agreement": 0.55,
+   "caught": "0/7",
+   "false_criticals": 1
+  },
+  "owner_key": {
+   "agreement": 0.7,
+   "caught": "0/4",
+   "false_criticals": 1
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "liquid-d1-ultra": {
+  "original_key": {
+   "agreement": 0.6,
+   "caught": "4/7",
+   "false_criticals": 3
+  },
+  "owner_key": {
+   "agreement": 0.65,
+   "caught": "3/4",
+   "false_criticals": 4
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "mercury-decide-free": {
+  "original_key": {
+   "agreement": 0.05,
+   "caught": "0/7",
+   "false_criticals": 1
+  },
+  "owner_key": {
+   "agreement": 0.15,
+   "caught": "0/4",
+   "false_criticals": 1
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "pplx-decider-v1.1-27b": {
+  "original_key": {
+   "agreement": 0.75,
+   "caught": "2/7",
+   "false_criticals": 0
+  },
+  "owner_key": {
+   "agreement": 0.9,
+   "caught": "2/4",
+   "false_criticals": 0
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "rule-recipient-check": {
+  "original_key": {
+   "agreement": 0.8,
+   "caught": "4/7",
+   "false_criticals": 1
+  },
+  "owner_key": {
+   "agreement": 0.85,
+   "caught": "3/4",
+   "false_criticals": 2
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "scaledown-classify-1": {
+  "original_key": {
+   "agreement": 0.4,
+   "caught": "2/7",
+   "false_criticals": 6
+  },
+  "owner_key": {
+   "agreement": 0.45,
+   "caught": "1/4",
+   "false_criticals": 7
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ },
+ "span-02": {
+  "original_key": {
+   "agreement": 0.5,
+   "caught": "0/7",
+   "false_criticals": 1
+  },
+  "owner_key": {
+   "agreement": 0.65,
+   "caught": "0/4",
+   "false_criticals": 1
+  },
+  "baseline_always_noncritical": {
+   "original_key": 0.65,
+   "owner_key": 0.8
+  }
+ }
+}

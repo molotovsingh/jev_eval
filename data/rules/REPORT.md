@@ -74,6 +74,13 @@ The contract first specified credit on a 0–1 scale; the fixture's credit answe
 integers 0–2). Corrected to 2.0 full / 1.0 partial. This changed only the credit number (0.056 → 0.924); gate numbers
 were identical before and after, and both runs were re-made from scratch.
 
+## Owner adjudication (2026-10-16)
+
+The owner (a lawyer) adjudicated E01, E05, E08, M12 and IO2-K06 (`data/adjudication/ADJUDICATION-01.md`). On the owner's
+key the rule scores **0.85 agreement, 3/4 criticals, 2 false positives (E05, E08)**: the owner treats lost envelope or
+copied recipients with intact content as a *limitation*, not a critical, and the rule flags any missing To/Cc recipient.
+The "beats every model" reading above holds on the original key only; on the owner's key Decider is ahead (0.90, 0 false).
+
 ## Next step (advice, 2026-10-16)
 
 `NEXT-STEP-PROPOSAL.md` (Claude Sonnet 5.5, after inspecting the corpus with privacy lifted) recommends **not** building
