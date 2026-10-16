@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" font-family="Helvetica,Arial" font-size="12">
+<rect width="760" height="460" fill="white"/>
+<text x="70" y="24" font-size="15" font-weight="bold">legal_grounding_v1/main/False clearance (lower better)</text>
+<text x="70" y="40" font-size="11" fill="#555">x: measured USD per call (log scale) · y: False clearance (lower better)  (lower is better) · p50 latency ceiling 1.0 s (hollow = over)</text>
+<line x1="70" y1="408" x2="550" y2="408" stroke="#999"/>
+<line x1="70" y1="46" x2="70" y2="408" stroke="#999"/>
+<line x1="70" y1="408.0" x2="550" y2="408.0" stroke="#eee"/>
+<text x="64" y="412.0" text-anchor="end" fill="#666">-0.020</text>
+<line x1="70" y1="317.5" x2="550" y2="317.5" stroke="#eee"/>
+<text x="64" y="321.5" text-anchor="end" fill="#666">-0.004</text>
+<line x1="70" y1="227.0" x2="550" y2="227.0" stroke="#eee"/>
+<text x="64" y="231.0" text-anchor="end" fill="#666">0.012</text>
+<line x1="70" y1="136.5" x2="550" y2="136.5" stroke="#eee"/>
+<text x="64" y="140.5" text-anchor="end" fill="#666">0.028</text>
+<line x1="70" y1="46.0" x2="550" y2="46.0" stroke="#eee"/>
+<text x="64" y="50.0" text-anchor="end" fill="#666">0.043</text>
+<circle cx="550.0" cy="294.0" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="433.8" cy="294.0" r="5.5" fill="#0a7d32" stroke="#0a7d32" stroke-width="2"/>
+<circle cx="263.4" cy="160.0" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="70.0" cy="226.7" r="5.5" fill="#0a7d32" stroke="#0a7d32" stroke-width="2"/>
+<path d="M 70.0 226.7 L 433.8 226.7 L 433.8 294.0" fill="none" stroke="#0a7d32" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="558" y="298.0" fill="#333">jev-1.14</text>
+<text x="558" y="298.0" fill="#333">liquid-d1-ultra <tspan fill="#0a7d32">◀ frontier</tspan></text>
+<text x="558" y="230.7" fill="#333">span-02 <tspan fill="#0a7d32">◀ frontier</tspan></text>
+<text x="558" y="164.0" fill="#333">pplx-decider-v1.1-27b</text>
+</svg>

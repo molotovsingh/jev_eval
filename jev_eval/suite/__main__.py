@@ -6,7 +6,7 @@ import argparse
 import json
 import sys
 
-from jev_eval.suite import adapters, fixtures, leaderboard, legacy, runner, scoring
+from jev_eval.suite import adapters, fixtures, leaderboard, legacy, pareto, runner, scoring
 
 
 def _runs():
@@ -95,6 +95,10 @@ def cmd_paired(a):
     print(json.dumps(scoring.paired(a.fixture, a.mode, a.a, a.b), indent=1))
 
 
+def cmd_pareto(_):
+    print(json.dumps(pareto.build(), indent=1))
+
+
 def cmd_verify(_):
     """Every fixture hash, every run manifest, and every stored scorecard recomputed byte-for-byte."""
     problems = 0
@@ -145,6 +149,7 @@ def main():
     pr.add_argument("--fixture", required=True); pr.add_argument("--mode", required=True)
     pr.add_argument("--a", required=True); pr.add_argument("--b", required=True)
     sub.add_parser("leaderboard").set_defaults(fn=cmd_leaderboard)
+    sub.add_parser("pareto").set_defaults(fn=cmd_pareto)
     sub.add_parser("verify").set_defaults(fn=cmd_verify)
     i = sub.add_parser("import-legacy"); i.set_defaults(fn=cmd_import); i.add_argument("--overwrite", action="store_true")
     a = ap.parse_args()

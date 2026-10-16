@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" font-family="Helvetica,Arial" font-size="12">
+<rect width="760" height="460" fill="white"/>
+<text x="70" y="24" font-size="15" font-weight="bold">legal_t1_v1/main/AUC (unsupported)</text>
+<text x="70" y="40" font-size="11" fill="#555">x: measured USD per call (log scale) · y: AUC (unsupported) · p50 latency ceiling 1.0 s (hollow = over)</text>
+<line x1="70" y1="408" x2="550" y2="408" stroke="#999"/>
+<line x1="70" y1="46" x2="70" y2="408" stroke="#999"/>
+<line x1="70" y1="408.0" x2="550" y2="408.0" stroke="#eee"/>
+<text x="64" y="412.0" text-anchor="end" fill="#666">0.450</text>
+<line x1="70" y1="317.5" x2="550" y2="317.5" stroke="#eee"/>
+<text x="64" y="321.5" text-anchor="end" fill="#666">0.600</text>
+<line x1="70" y1="227.0" x2="550" y2="227.0" stroke="#eee"/>
+<text x="64" y="231.0" text-anchor="end" fill="#666">0.750</text>
+<line x1="70" y1="136.5" x2="550" y2="136.5" stroke="#eee"/>
+<text x="64" y="140.5" text-anchor="end" fill="#666">0.900</text>
+<line x1="70" y1="46.0" x2="550" y2="46.0" stroke="#eee"/>
+<text x="64" y="50.0" text-anchor="end" fill="#666">1.050</text>
+<circle cx="70.0" cy="377.8" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="371.2" cy="105.1" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="422.2" cy="89.4" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="550.0" cy="95.0" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="470.8" cy="81.2" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="470.8" cy="79.1" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="70.0" cy="122.7" r="5.5" fill="white" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="377.8" cy="119.8" r="5.5" fill="white" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="385.5" cy="76.2" r="5.5" fill="#0a7d32" stroke="#0a7d32" stroke-width="2"/>
+<circle cx="284.3" cy="85.6" r="5.5" fill="#0a7d32" stroke="#0a7d32" stroke-width="2"/>
+<circle cx="70.0" cy="92.6" r="5.5" fill="#0a7d32" stroke="#0a7d32" stroke-width="2"/>
+<circle cx="308.4" cy="80.3" r="5.5" fill="#0a7d32" stroke="#0a7d32" stroke-width="2"/>
+<circle cx="450.8" cy="104.2" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="517.4" cy="146.3" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="517.4" cy="143.9" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<circle cx="219.8" cy="90.3" r="5.5" fill="#0a7d32" stroke="#0a7d32" stroke-width="2"/>
+<circle cx="411.4" cy="109.8" r="5.5" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="2"/>
+<path d="M 70.0 92.6 L 219.8 92.6 L 219.8 90.3 L 284.3 90.3 L 284.3 85.6 L 308.4 85.6 L 308.4 80.3 L 385.5 80.3 L 385.5 76.2" fill="none" stroke="#0a7d32" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="558" y="381.8" fill="#333">baseline-constant</text>
+<text x="558" y="150.3" fill="#333">solar-decide-flash</text>
+<text x="558" y="147.9" fill="#333">solar-decide</text>
+<text x="558" y="126.7" fill="#333">kev-4b-q4km-lmstudio</text>
+<text x="558" y="123.8" fill="#333">kev-4b-siliconflow-fp8</text>
+<text x="558" y="113.8" fill="#333">tev1-4b-experimental</text>
+<text x="558" y="109.1" fill="#333">drex-v1.5</text>
+<text x="558" y="108.2" fill="#333">scaledown-classify-1</text>
+<text x="558" y="99.0" fill="#333">gpt-6-luna-decisions</text>
+<text x="558" y="96.6" fill="#333">mercury-decide-free <tspan fill="#0a7d32">◀ frontier</tspan></text>
+<text x="558" y="94.3" fill="#333">span-02 <tspan fill="#0a7d32">◀ frontier</tspan></text>
+<text x="558" y="93.4" fill="#333">drex-v2.0</text>
+<text x="558" y="89.6" fill="#333">liquid-d1 <tspan fill="#0a7d32">◀ frontier</tspan></text>
+<text x="558" y="85.2" fill="#333">jev-1.13</text>
+<text x="558" y="84.3" fill="#333">pplx-decider-v1.1-27b <tspan fill="#0a7d32">◀ frontier</tspan></text>
+<text x="558" y="83.1" fill="#333">jev-1.14</text>
+<text x="558" y="80.2" fill="#333">liquid-d1-ultra <tspan fill="#0a7d32">◀ frontier</tspan></text>
+</svg>

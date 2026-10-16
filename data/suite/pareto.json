@@ -1,0 +1,1262 @@
+{
+ "source": "data/suite/scorecards",
+ "latency_ceiling_s": 1.0,
+ "rows": [
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "baseline-constant",
+   "quality": 0.5,
+   "quality_ci95": [
+    0.5,
+    0.5
+   ],
+   "cost_per_call_usd": 0.0,
+   "p50_latency_s": 0.0005,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "drex-v1.5",
+   "quality": 0.9521,
+   "quality_ci95": [
+    0.9004,
+    0.9902
+   ],
+   "cost_per_call_usd": 1.069e-05,
+   "p50_latency_s": 0.5314,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "drex-v2.0",
+   "quality": 0.9781,
+   "quality_ci95": [
+    0.9502,
+    0.9971
+   ],
+   "cost_per_call_usd": 1.5542e-05,
+   "p50_latency_s": 0.6063,
+   "failed": 13,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "gpt-6-luna-decisions",
+   "quality": 0.9688,
+   "quality_ci95": [
+    0.9321,
+    0.9932
+   ],
+   "cost_per_call_usd": 3.9675e-05,
+   "p50_latency_s": 0.4872,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "jev-1.13",
+   "quality": 0.9917,
+   "quality_ci95": [
+    0.9751,
+    1.0
+   ],
+   "cost_per_call_usd": 2.2193e-05,
+   "p50_latency_s": 0.5045,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "jev-1.14",
+   "quality": 0.9951,
+   "quality_ci95": [
+    0.9844,
+    1.0
+   ],
+   "cost_per_call_usd": 2.2193e-05,
+   "p50_latency_s": 0.4769,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "kev-4b-q4km-lmstudio",
+   "quality": 0.9229,
+   "quality_ci95": [
+    0.8584,
+    0.9824
+   ],
+   "cost_per_call_usd": 0.0,
+   "p50_latency_s": 1.0661,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "kev-4b-siliconflow-fp8",
+   "quality": 0.9277,
+   "quality_ci95": [
+    0.8604,
+    0.9902
+   ],
+   "cost_per_call_usd": 1.1225e-05,
+   "p50_latency_s": 1.0332,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "liquid-d1-ultra",
+   "quality": 1.0,
+   "quality_ci95": [
+    1.0,
+    1.0
+   ],
+   "cost_per_call_usd": 1.1872e-05,
+   "p50_latency_s": 0.5943,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "liquid-d1",
+   "quality": 0.9844,
+   "quality_ci95": [
+    0.9609,
+    1.0
+   ],
+   "cost_per_call_usd": 5.654e-06,
+   "p50_latency_s": 0.5741,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "mercury-decide-free",
+   "quality": 0.9727,
+   "quality_ci95": [
+    0.9326,
+    1.0
+   ],
+   "cost_per_call_usd": 0.0,
+   "p50_latency_s": 0.4356,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "pplx-decider-v1.1-27b",
+   "quality": 0.9932,
+   "quality_ci95": [
+    0.9785,
+    1.0
+   ],
+   "cost_per_call_usd": 6.745e-06,
+   "p50_latency_s": 0.5614,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "scaledown-classify-1",
+   "quality": 0.9536,
+   "quality_ci95": [
+    0.9053,
+    0.9961
+   ],
+   "cost_per_call_usd": 1.917e-05,
+   "p50_latency_s": 0.5655,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "solar-decide-flash",
+   "quality": 0.8838,
+   "quality_ci95": [
+    0.8164,
+    0.9551
+   ],
+   "cost_per_call_usd": 3.1239e-05,
+   "p50_latency_s": 0.6905,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "solar-decide",
+   "quality": 0.8877,
+   "quality_ci95": [
+    0.8174,
+    0.9609
+   ],
+   "cost_per_call_usd": 3.1239e-05,
+   "p50_latency_s": 0.6769,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "span-02",
+   "quality": 0.9766,
+   "quality_ci95": [
+    0.9414,
+    0.999
+   ],
+   "cost_per_call_usd": 3.523e-06,
+   "p50_latency_s": 0.5365,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_t1_v1",
+   "mode": "main",
+   "metric": "AUC (unsupported)",
+   "model": "tev1-4b-experimental",
+   "quality": 0.9443,
+   "quality_ci95": [
+    0.8828,
+    0.9893
+   ],
+   "cost_per_call_usd": 1.4355e-05,
+   "p50_latency_s": 0.5379,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_grounding_v1",
+   "mode": "main",
+   "metric": "4-way accuracy",
+   "model": "jev-1.14",
+   "quality": 0.8839,
+   "quality_ci95": [
+    0.8291,
+    0.9364
+   ],
+   "cost_per_call_usd": 3.7819e-05,
+   "p50_latency_s": 0.5203,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_grounding_v1",
+   "mode": "main",
+   "metric": "4-way accuracy",
+   "model": "liquid-d1-ultra",
+   "quality": 0.8393,
+   "quality_ci95": [
+    0.7706,
+    0.9035
+   ],
+   "cost_per_call_usd": 2.4428e-05,
+   "p50_latency_s": 0.6056,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_grounding_v1",
+   "mode": "main",
+   "metric": "4-way accuracy",
+   "model": "pplx-decider-v1.1-27b",
+   "quality": 0.9286,
+   "quality_ci95": [
+    0.886,
+    0.9652
+   ],
+   "cost_per_call_usd": 1.2871e-05,
+   "p50_latency_s": 0.5852,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_grounding_v1",
+   "mode": "main",
+   "metric": "4-way accuracy",
+   "model": "span-02",
+   "quality": 0.7946,
+   "quality_ci95": [
+    0.7143,
+    0.8707
+   ],
+   "cost_per_call_usd": 6.218e-06,
+   "p50_latency_s": 0.5715,
+   "failed": 20,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "legal_grounding_v1",
+   "mode": "main",
+   "metric": "False clearance (lower better)",
+   "model": "jev-1.14",
+   "quality": 0.0,
+   "quality_ci95": [
+    0.0,
+    0.0
+   ],
+   "cost_per_call_usd": 3.7819e-05,
+   "p50_latency_s": 0.5203,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": true
+  },
+  {
+   "fixture": "legal_grounding_v1",
+   "mode": "main",
+   "metric": "False clearance (lower better)",
+   "model": "liquid-d1-ultra",
+   "quality": 0.0,
+   "quality_ci95": [
+    0.0,
+    0.0
+   ],
+   "cost_per_call_usd": 2.4428e-05,
+   "p50_latency_s": 0.6056,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": true
+  },
+  {
+   "fixture": "legal_grounding_v1",
+   "mode": "main",
+   "metric": "False clearance (lower better)",
+   "model": "pplx-decider-v1.1-27b",
+   "quality": 0.0235,
+   "quality_ci95": [
+    0.0,
+    0.0588
+   ],
+   "cost_per_call_usd": 1.2871e-05,
+   "p50_latency_s": 0.5852,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": true
+  },
+  {
+   "fixture": "legal_grounding_v1",
+   "mode": "main",
+   "metric": "False clearance (lower better)",
+   "model": "span-02",
+   "quality": 0.0118,
+   "quality_ci95": [
+    0.0,
+    0.0361
+   ],
+   "cost_per_call_usd": 6.218e-06,
+   "p50_latency_s": 0.5715,
+   "failed": 20,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": true
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "drex-v1.5",
+   "quality": 0.6,
+   "quality_ci95": [
+    0.4,
+    0.8
+   ],
+   "cost_per_call_usd": 4.8037e-05,
+   "p50_latency_s": 0.5883,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "drex-v2.0",
+   "quality": 0.45,
+   "quality_ci95": [
+    0.25,
+    0.65
+   ],
+   "cost_per_call_usd": 6.7599e-05,
+   "p50_latency_s": 0.6271,
+   "failed": 44,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "gpt-6-luna-decisions",
+   "quality": 0.35,
+   "quality_ci95": [
+    0.15,
+    0.55
+   ],
+   "cost_per_call_usd": 0.000173737,
+   "p50_latency_s": 0.5255,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "jev-1.13",
+   "quality": 0.5,
+   "quality_ci95": [
+    0.3,
+    0.7
+   ],
+   "cost_per_call_usd": 6.5361e-05,
+   "p50_latency_s": 0.3877,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "jev-1.14",
+   "quality": 0.4,
+   "quality_ci95": [
+    0.2,
+    0.6
+   ],
+   "cost_per_call_usd": 6.5361e-05,
+   "p50_latency_s": 0.4869,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "kev-4b-q4km-lmstudio",
+   "quality": 0.15,
+   "quality_ci95": [
+    0.0,
+    0.3
+   ],
+   "cost_per_call_usd": 0.0,
+   "p50_latency_s": 6.1739,
+   "failed": 6,
+   "on_frontier": true,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "kev-4b-siliconflow-fp8",
+   "quality": 0.1,
+   "quality_ci95": [
+    0.0,
+    0.25
+   ],
+   "cost_per_call_usd": 5.0439e-05,
+   "p50_latency_s": 1.3392,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "liquid-d1-ultra",
+   "quality": 0.6,
+   "quality_ci95": [
+    0.4,
+    0.8
+   ],
+   "cost_per_call_usd": 0.000148972,
+   "p50_latency_s": 0.6242,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "liquid-d1",
+   "quality": 0.55,
+   "quality_ci95": [
+    0.35,
+    0.75
+   ],
+   "cost_per_call_usd": 7.0939e-05,
+   "p50_latency_s": 0.6296,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "mercury-decide-free",
+   "quality": 0.05,
+   "quality_ci95": [
+    0.0,
+    0.15
+   ],
+   "cost_per_call_usd": 0.0,
+   "p50_latency_s": 0.6709,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "pplx-decider-v1.1-27b",
+   "quality": 0.75,
+   "quality_ci95": [
+    0.55,
+    0.9
+   ],
+   "cost_per_call_usd": 7.6954e-05,
+   "p50_latency_s": 0.871,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "scaledown-classify-1",
+   "quality": 0.4,
+   "quality_ci95": [
+    0.2,
+    0.6
+   ],
+   "cost_per_call_usd": 0.000195467,
+   "p50_latency_s": 0.715,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Gate agreement",
+   "model": "span-02",
+   "quality": 0.5,
+   "quality_ci95": [
+    0.3,
+    0.7
+   ],
+   "cost_per_call_usd": 4.1509e-05,
+   "p50_latency_s": 2.3577,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "drex-v1.5",
+   "quality": 0.7131,
+   "quality_ci95": [
+    0.6574,
+    0.7689
+   ],
+   "cost_per_call_usd": 4.8037e-05,
+   "p50_latency_s": 0.5883,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "drex-v2.0",
+   "quality": 0.5506,
+   "quality_ci95": [
+    0.4899,
+    0.6113
+   ],
+   "cost_per_call_usd": 6.7599e-05,
+   "p50_latency_s": 0.6271,
+   "failed": 44,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "gpt-6-luna-decisions",
+   "quality": 0.4143,
+   "quality_ci95": [
+    0.3506,
+    0.4741
+   ],
+   "cost_per_call_usd": 0.000173737,
+   "p50_latency_s": 0.5255,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "jev-1.13",
+   "quality": 0.6454,
+   "quality_ci95": [
+    0.587,
+    0.7025
+   ],
+   "cost_per_call_usd": 6.5361e-05,
+   "p50_latency_s": 0.3877,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "jev-1.14",
+   "quality": 0.6985,
+   "quality_ci95": [
+    0.6428,
+    0.7517
+   ],
+   "cost_per_call_usd": 6.5361e-05,
+   "p50_latency_s": 0.4869,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "kev-4b-q4km-lmstudio",
+   "quality": 0.4859,
+   "quality_ci95": [
+    0.4257,
+    0.5462
+   ],
+   "cost_per_call_usd": 0.0,
+   "p50_latency_s": 6.1739,
+   "failed": 6,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "kev-4b-siliconflow-fp8",
+   "quality": 0.494,
+   "quality_ci95": [
+    0.4303,
+    0.5578
+   ],
+   "cost_per_call_usd": 5.0439e-05,
+   "p50_latency_s": 1.3392,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "liquid-d1-ultra",
+   "quality": 0.8499,
+   "quality_ci95": [
+    0.8061,
+    0.8911
+   ],
+   "cost_per_call_usd": 0.000148972,
+   "p50_latency_s": 0.6242,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "liquid-d1",
+   "quality": 0.7995,
+   "quality_ci95": [
+    0.7503,
+    0.8473
+   ],
+   "cost_per_call_usd": 7.0939e-05,
+   "p50_latency_s": 0.6296,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "mercury-decide-free",
+   "quality": 0.7304,
+   "quality_ci95": [
+    0.676,
+    0.7835
+   ],
+   "cost_per_call_usd": 0.0,
+   "p50_latency_s": 0.6709,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "pplx-decider-v1.1-27b",
+   "quality": 0.8446,
+   "quality_ci95": [
+    0.7968,
+    0.8884
+   ],
+   "cost_per_call_usd": 7.6954e-05,
+   "p50_latency_s": 0.871,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": true,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "scaledown-classify-1",
+   "quality": 0.6826,
+   "quality_ci95": [
+    0.6255,
+    0.7397
+   ],
+   "cost_per_call_usd": 0.000195467,
+   "p50_latency_s": 0.715,
+   "failed": 0,
+   "on_frontier": false,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  },
+  {
+   "fixture": "case_timeline_v1",
+   "mode": "req",
+   "metric": "Credit exact",
+   "model": "span-02",
+   "quality": 0.8752,
+   "quality_ci95": [
+    0.834,
+    0.9137
+   ],
+   "cost_per_call_usd": 4.1509e-05,
+   "p50_latency_s": 2.3577,
+   "failed": 0,
+   "on_frontier": true,
+   "on_frontier_under_1s": false,
+   "lower_is_better": false
+  }
+ ],
+ "charts": {
+  "legal_t1_v1/main/AUC (unsupported)": {
+   "lower_is_better": false,
+   "latency_ceiling_s": 1.0,
+   "points": [
+    {
+     "model": "baseline-constant",
+     "cost": 0.0,
+     "quality": 0.5,
+     "latency": 0.0005,
+     "on": false
+    },
+    {
+     "model": "drex-v1.5",
+     "cost": 1.069e-05,
+     "quality": 0.9521,
+     "latency": 0.5314,
+     "on": false
+    },
+    {
+     "model": "drex-v2.0",
+     "cost": 1.5542e-05,
+     "quality": 0.9781,
+     "latency": 0.6063,
+     "on": false
+    },
+    {
+     "model": "gpt-6-luna-decisions",
+     "cost": 3.9675e-05,
+     "quality": 0.9688,
+     "latency": 0.4872,
+     "on": false
+    },
+    {
+     "model": "jev-1.13",
+     "cost": 2.2193e-05,
+     "quality": 0.9917,
+     "latency": 0.5045,
+     "on": false
+    },
+    {
+     "model": "jev-1.14",
+     "cost": 2.2193e-05,
+     "quality": 0.9951,
+     "latency": 0.4769,
+     "on": false
+    },
+    {
+     "model": "kev-4b-q4km-lmstudio",
+     "cost": 0.0,
+     "quality": 0.9229,
+     "latency": 1.0661,
+     "on": false
+    },
+    {
+     "model": "kev-4b-siliconflow-fp8",
+     "cost": 1.1225e-05,
+     "quality": 0.9277,
+     "latency": 1.0332,
+     "on": false
+    },
+    {
+     "model": "liquid-d1-ultra",
+     "cost": 1.1872e-05,
+     "quality": 1.0,
+     "latency": 0.5943,
+     "on": true
+    },
+    {
+     "model": "liquid-d1",
+     "cost": 5.654e-06,
+     "quality": 0.9844,
+     "latency": 0.5741,
+     "on": true
+    },
+    {
+     "model": "mercury-decide-free",
+     "cost": 0.0,
+     "quality": 0.9727,
+     "latency": 0.4356,
+     "on": true
+    },
+    {
+     "model": "pplx-decider-v1.1-27b",
+     "cost": 6.745e-06,
+     "quality": 0.9932,
+     "latency": 0.5614,
+     "on": true
+    },
+    {
+     "model": "scaledown-classify-1",
+     "cost": 1.917e-05,
+     "quality": 0.9536,
+     "latency": 0.5655,
+     "on": false
+    },
+    {
+     "model": "solar-decide-flash",
+     "cost": 3.1239e-05,
+     "quality": 0.8838,
+     "latency": 0.6905,
+     "on": false
+    },
+    {
+     "model": "solar-decide",
+     "cost": 3.1239e-05,
+     "quality": 0.8877,
+     "latency": 0.6769,
+     "on": false
+    },
+    {
+     "model": "span-02",
+     "cost": 3.523e-06,
+     "quality": 0.9766,
+     "latency": 0.5365,
+     "on": true
+    },
+    {
+     "model": "tev1-4b-experimental",
+     "cost": 1.4355e-05,
+     "quality": 0.9443,
+     "latency": 0.5379,
+     "on": false
+    }
+   ]
+  },
+  "legal_grounding_v1/main/4-way accuracy": {
+   "lower_is_better": false,
+   "latency_ceiling_s": 1.0,
+   "points": [
+    {
+     "model": "jev-1.14",
+     "cost": 3.7819e-05,
+     "quality": 0.8839,
+     "latency": 0.5203,
+     "on": false
+    },
+    {
+     "model": "liquid-d1-ultra",
+     "cost": 2.4428e-05,
+     "quality": 0.8393,
+     "latency": 0.6056,
+     "on": false
+    },
+    {
+     "model": "pplx-decider-v1.1-27b",
+     "cost": 1.2871e-05,
+     "quality": 0.9286,
+     "latency": 0.5852,
+     "on": true
+    },
+    {
+     "model": "span-02",
+     "cost": 6.218e-06,
+     "quality": 0.7946,
+     "latency": 0.5715,
+     "on": true
+    }
+   ]
+  },
+  "legal_grounding_v1/main/False clearance (lower better)": {
+   "lower_is_better": true,
+   "latency_ceiling_s": 1.0,
+   "points": [
+    {
+     "model": "jev-1.14",
+     "cost": 3.7819e-05,
+     "quality": 0.0,
+     "latency": 0.5203,
+     "on": false
+    },
+    {
+     "model": "liquid-d1-ultra",
+     "cost": 2.4428e-05,
+     "quality": 0.0,
+     "latency": 0.6056,
+     "on": true
+    },
+    {
+     "model": "pplx-decider-v1.1-27b",
+     "cost": 1.2871e-05,
+     "quality": 0.0235,
+     "latency": 0.5852,
+     "on": false
+    },
+    {
+     "model": "span-02",
+     "cost": 6.218e-06,
+     "quality": 0.0118,
+     "latency": 0.5715,
+     "on": true
+    }
+   ]
+  },
+  "case_timeline_v1/req/Gate agreement": {
+   "lower_is_better": false,
+   "latency_ceiling_s": 1.0,
+   "points": [
+    {
+     "model": "drex-v1.5",
+     "cost": 4.8037e-05,
+     "quality": 0.6,
+     "latency": 0.5883,
+     "on": true
+    },
+    {
+     "model": "drex-v2.0",
+     "cost": 6.7599e-05,
+     "quality": 0.45,
+     "latency": 0.6271,
+     "on": false
+    },
+    {
+     "model": "gpt-6-luna-decisions",
+     "cost": 0.000173737,
+     "quality": 0.35,
+     "latency": 0.5255,
+     "on": false
+    },
+    {
+     "model": "jev-1.13",
+     "cost": 6.5361e-05,
+     "quality": 0.5,
+     "latency": 0.3877,
+     "on": false
+    },
+    {
+     "model": "jev-1.14",
+     "cost": 6.5361e-05,
+     "quality": 0.4,
+     "latency": 0.4869,
+     "on": false
+    },
+    {
+     "model": "kev-4b-q4km-lmstudio",
+     "cost": 0.0,
+     "quality": 0.15,
+     "latency": 6.1739,
+     "on": true
+    },
+    {
+     "model": "kev-4b-siliconflow-fp8",
+     "cost": 5.0439e-05,
+     "quality": 0.1,
+     "latency": 1.3392,
+     "on": false
+    },
+    {
+     "model": "liquid-d1-ultra",
+     "cost": 0.000148972,
+     "quality": 0.6,
+     "latency": 0.6242,
+     "on": false
+    },
+    {
+     "model": "liquid-d1",
+     "cost": 7.0939e-05,
+     "quality": 0.55,
+     "latency": 0.6296,
+     "on": false
+    },
+    {
+     "model": "mercury-decide-free",
+     "cost": 0.0,
+     "quality": 0.05,
+     "latency": 0.6709,
+     "on": false
+    },
+    {
+     "model": "pplx-decider-v1.1-27b",
+     "cost": 7.6954e-05,
+     "quality": 0.75,
+     "latency": 0.871,
+     "on": true
+    },
+    {
+     "model": "scaledown-classify-1",
+     "cost": 0.000195467,
+     "quality": 0.4,
+     "latency": 0.715,
+     "on": false
+    },
+    {
+     "model": "span-02",
+     "cost": 4.1509e-05,
+     "quality": 0.5,
+     "latency": 2.3577,
+     "on": true
+    }
+   ]
+  },
+  "case_timeline_v1/req/Credit exact": {
+   "lower_is_better": false,
+   "latency_ceiling_s": 1.0,
+   "points": [
+    {
+     "model": "drex-v1.5",
+     "cost": 4.8037e-05,
+     "quality": 0.7131,
+     "latency": 0.5883,
+     "on": false
+    },
+    {
+     "model": "drex-v2.0",
+     "cost": 6.7599e-05,
+     "quality": 0.5506,
+     "latency": 0.6271,
+     "on": false
+    },
+    {
+     "model": "gpt-6-luna-decisions",
+     "cost": 0.000173737,
+     "quality": 0.4143,
+     "latency": 0.5255,
+     "on": false
+    },
+    {
+     "model": "jev-1.13",
+     "cost": 6.5361e-05,
+     "quality": 0.6454,
+     "latency": 0.3877,
+     "on": false
+    },
+    {
+     "model": "jev-1.14",
+     "cost": 6.5361e-05,
+     "quality": 0.6985,
+     "latency": 0.4869,
+     "on": false
+    },
+    {
+     "model": "kev-4b-q4km-lmstudio",
+     "cost": 0.0,
+     "quality": 0.4859,
+     "latency": 6.1739,
+     "on": false
+    },
+    {
+     "model": "kev-4b-siliconflow-fp8",
+     "cost": 5.0439e-05,
+     "quality": 0.494,
+     "latency": 1.3392,
+     "on": false
+    },
+    {
+     "model": "liquid-d1-ultra",
+     "cost": 0.000148972,
+     "quality": 0.8499,
+     "latency": 0.6242,
+     "on": false
+    },
+    {
+     "model": "liquid-d1",
+     "cost": 7.0939e-05,
+     "quality": 0.7995,
+     "latency": 0.6296,
+     "on": false
+    },
+    {
+     "model": "mercury-decide-free",
+     "cost": 0.0,
+     "quality": 0.7304,
+     "latency": 0.6709,
+     "on": true
+    },
+    {
+     "model": "pplx-decider-v1.1-27b",
+     "cost": 7.6954e-05,
+     "quality": 0.8446,
+     "latency": 0.871,
+     "on": false
+    },
+    {
+     "model": "scaledown-classify-1",
+     "cost": 0.000195467,
+     "quality": 0.6826,
+     "latency": 0.715,
+     "on": false
+    },
+    {
+     "model": "span-02",
+     "cost": 4.1509e-05,
+     "quality": 0.8752,
+     "latency": 2.3577,
+     "on": true
+    }
+   ]
+  }
+ }
+}

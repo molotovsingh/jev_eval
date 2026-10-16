@@ -10,10 +10,20 @@ python3 -m jev_eval.suite run --fixture legal_t1_v1 --model MODEL --mode main   
 python3 -m jev_eval.suite compare --fixture legal_t1_v1 --mode main
 python3 -m jev_eval.suite paired  --fixture legal_t1_v1 --mode main --a MODEL_A --b MODEL_B   # is A really better?
 python3 -m jev_eval.suite leaderboard   # rewrite data/suite/LEADERBOARD.md (score does this too)
+python3 -m jev_eval.suite pareto        # chart-ready cost x quality data + SVG charts
 python3 -m jev_eval.suite verify                                 # fixtures, manifests, every scorecard byte-for-byte
 python3 -m unittest tests.test_suite                             # suite contracts (~1 min)
 ```
 
+
+## Cost x quality charts (`pareto.py`)
+
+`pareto` reads the stored scorecards and writes, under `data/suite/`: `pareto.csv` and `pareto.json` (one row per
+fixture/mode/metric/model: quality, its 95% interval, measured USD per call and per 1,000 calls, p50 latency, failures,
+and two frontier flags) and one `pareto-<fixture>.svg` scatter per metric. A point is on the **frontier** when no other
+point of the same fixture is at most as expensive and at least as good, one of the two strictly; `on_frontier_under_1s`
+repeats that within the 1.0 s p50 latency ceiling, shown as a hollow marker. Lower-is-better metrics (false clearance)
+invert the quality comparison. The SVGs are dependency-free; the PNGs in this repo were made with `qlmanage -t`.
 
 ## Choosing a model to add (owner rule, 2026-10-16)
 
