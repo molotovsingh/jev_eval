@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_1209_1524_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "92e653b1bf2c8651d7efce7ec4e52e05a73f81b49c3588f1d293034fdda31856",
+ "state_chars": 230,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that Article 32(2) lets it mould relief and compel the state to act positively so as to give effect to fundamental rights, a power it may exercise even against private persons.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0013030637,
+     "partly_supported": 0.0060023647,
+     "not_established": 0.99111027,
+     "contradicted": 0.0015843221
+    },
+    "confidence": 0.988147
+   }
+  },
+  "usage": {
+   "input_tokens": 361,
+   "output_tokens": 0,
+   "cost": 3.61e-06
+  },
+  "id": "gen-dec-1792126781-i4Z9nM7tsBGOgwzSr2IH",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5791,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:41+0530"
+}

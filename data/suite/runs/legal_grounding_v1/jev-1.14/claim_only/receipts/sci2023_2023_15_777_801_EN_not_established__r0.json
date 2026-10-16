@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_15_777_801_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "d892a6dba6bc6ea32306fb550319661b8101c5699a5c6ef0d39cc0c8e229176b",
+ "state_chars": 253,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court found that the Speaker of the Punjab Vidhan Sabha had previously exercised the power to reconvene a sitting after adjournment sine die in every year since the Rules of Procedure of that House were framed.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 610,
+   "output_tokens": 61,
+   "cost": 2.562e-05
+  },
+  "id": "gen-dec-1792126313-5ALMmr130KyMZqpBiAhh",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5185,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:54+0530"
+}

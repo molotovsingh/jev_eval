@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_14_1021_1032_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "cb0a470ed6ec1f570f57f5c481aace9f8b20ec8b0d8eb430ef82d6a56967d0ee",
+ "state_chars": 1474,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n15. A perusal of the above extracted portion of the deposition would indicate that the appellant was claiming her right to Plot No.230 situate at Tezu township since her late husband had made it clear that the said plot is meant for the appellant. The challenge was therefore raised as a pressure tactics to secure the documents of the said property from Smt. Dangwimsai Pul i.e., the first wife. Therefore, it was her clear understanding that the remaining properties will belong to the first wife of Late Khaliko Pul and her entitlement was to Plot No.230 mentioned above. While weighing the entire case in the background of the evidence tendered and arriving at a decision based on preponderance of probability, the explanation put forth by the appellant in the fact situation herein will have to be accepted as plausible since the appellant while filing her nomination in Form No.26 and indicating the details of the properties standing in her name has indicated Plot No.230 in Tezu township, to which she was laying claim based on the assurance given to her by her late husband during his lifetime and has not laid claim to any other property which stood in the name of her deceased husband, to which, as contended by her the first wife has succeeded.\n\nCLAIM:\nSmt. Dangwimsai Pul, the first wife of Late Khaliko Pul, handed over the documents of Plot No.230 in Tezu township to the appellant after the appellant withdrew her challenge to the properties.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.027365808513141663,
+     "partly_supported": 0.06028778127212595,
+     "not_established": 0.5558734519298879,
+     "contradicted": 0.35647295828484454
+    },
+    "confidence": 0.4078312692398505
+   }
+  },
+  "usage": {
+   "input_tokens": 567,
+   "output_tokens": 0,
+   "cost": 2.3814e-05
+  },
+  "id": "gen-dec-1792126078-XlTZFWDdcHUu0I2ngSRC",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 1.0044,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:59+0530"
+}

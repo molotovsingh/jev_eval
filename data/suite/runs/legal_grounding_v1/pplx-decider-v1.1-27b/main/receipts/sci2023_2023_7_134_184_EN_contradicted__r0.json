@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_7_134_184_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "9776dc77e58e9a6e9cc96ff43e1e021760c4a6531485a4ec5ba6639f831ff1cd",
+ "state_chars": 1570,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n22. On 15.12.2015, the High Court allowed the Crl. O.P. No. 11101 of 2015 and Crl. O.P. No. 15873 of 2015 respectively by a common order, holding inter alia as follows: (i) That on receipt of a final report under Section 173 of the CrPC, the Magistrate has three options – either to accept the report and close the case, to disagree with the report and proceed with the case or to order further investigation under Section 156(3) of the CrPC. (ii) That the Magistrate is only empowered to direct “further investigation” and not to direct a “re-investigation/ de-novo investigation”. (iii) In terms of the judgment in Vinay Tyagi(supra)no investigation agency is empowered to conduct a fresh, denovo or reinvestigation once a report under Section 173(2) of the CrPC is filed. (iv) The petition seeking “re-opening”/ “further investigation” was filed after a lapse of 4 years. STATE THROUGH CENTRAL BUREAU OF INVESTIGATION v. (v) In order to empower the Magistrate to permit further investigation, something should have been pending before the Magistrate, but no matter was pending as the investigation had already been closed. (vi) The Special Court thus had no power to grant permission to conduct a further investigation. (vii) The judgment of Vinay Tyagi (supra) had not been brought to the attention of the High Court at the time of deciding Crl. O.P. No. 6371 of 2014.\n\nCLAIM:\nThe High Court recorded that the judgment of Vinay Tyagi had been brought to its attention when it decided Crl. O.P. No. 6371 of 2014, and so it applied the principle there.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.00203523170199726,
+     "partly_supported": 0.006141039903386392,
+     "not_established": 0.003679870866723153,
+     "contradicted": 0.9881438575278932
+    },
+    "confidence": 0.984191810037191
+   }
+  },
+  "usage": {
+   "input_tokens": 734,
+   "output_tokens": 1,
+   "cost": 1.468e-05
+  },
+  "id": "gen-dec-1792126155-ia82uItcXQaHMbgOrUSf",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.567,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:15+0530"
+}

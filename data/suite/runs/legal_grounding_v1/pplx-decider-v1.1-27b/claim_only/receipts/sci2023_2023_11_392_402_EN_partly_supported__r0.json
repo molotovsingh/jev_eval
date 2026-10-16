@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_392_402_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "3c193a7335323222b044a7992bc55fa4b7155f6058d7bfa57c6012a08df640d4",
+ "state_chars": 260,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the affidavit in the election petition substantially complied with Section 83(1)(c), and that a separate affidavit for corrupt practice allegations is therefore never required in any election petition.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.02177358879451421,
+     "partly_supported": 0.19466775650430868,
+     "not_established": 0.6675702592587712,
+     "contradicted": 0.11598839544240573
+    },
+    "confidence": 0.5567603456783616
+   }
+  },
+  "usage": {
+   "input_tokens": 357,
+   "output_tokens": 1,
+   "cost": 7.14e-06
+  },
+  "id": "gen-dec-1792126211-1c3urQFdzX1NNi9nYjkH",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5605,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:11+0530"
+}

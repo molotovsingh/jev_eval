@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_701_705_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "a7c9d11c81b0e8cab484e1982e7ef013f8a07639a5d092acbe3f5e9b1a47ff9f",
+ "state_chars": 1739,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n5. We have examined point involved in this petition independent of the ratio laid down in the case of Alapan Bandyopadhyay (supra) and tested the petitioner’s plea for transfer on merit. We have done so with the objective that in case we found any outstanding legal merit in petitioner’s plea for transfer of the case to Ahmedabad, we could have directed so in exercise of our jurisdiction under Article 142 of the Constitution of India. 6. But so far as the plea of the petitioner is concerned, it is not a case of the petitioner that the Tribunal, which is hearing the matter at present is without jurisdiction. He himself had instituted the application in the Tribunal at Hyderabad. His submission is the Bench of the Tribunal at Ahmedabad also has jurisdiction to hear the case, as at present he is residing in Ahmedabad after retirement. His submission is that in the event his transfer plea is not accepted, it would cause inconvenience and undue hardship. It is on this ground he had applied for transfer of his case from the Bench of the Tribunal at Hyderabad to the Bench at Ahmedabad. The matter has reached final stage of hearing in the Tribunal at Hyderabad. That appears to be the main reason for which the Principal Bench of the Tribunal has rejected the petitioner’s transfer application. We do not find any flaw in such reasoning. In such circumstances, we decline to invoke our jurisdiction under Article 136 of the Constitution of India in the present matter.\n\nCLAIM:\nThe Principal Bench of the Tribunal rejected the transfer application only after the petitioner declined to appear for the final hearing of the case at Hyderabad, after which he approached this Court seeking directions under Article 142.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.007196563473706178,
+     "partly_supported": 0.43130024821996793,
+     "not_established": 0.4015795894980849,
+     "contradicted": 0.15992359880824106
+    },
+    "confidence": 0.24173366429329057
+   }
+  },
+  "usage": {
+   "input_tokens": 653,
+   "output_tokens": 1,
+   "cost": 1.306e-05
+  },
+  "id": "gen-dec-1792126145-ldN8AEIMGh7nT10K53cK",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5695,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:06+0530"
+}

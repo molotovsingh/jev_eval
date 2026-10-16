@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_4_133_139_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "068abfe2379b1f473cab10cde76126bb091629967e7ea6edc3c46c4a2a9e7b67",
+ "state_chars": 236,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court recorded that the prosecution examined 12 witnesses, among whom the complainant PW-2 fully supported the prosecution case on the demand made by the appellant and was not declared hostile.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0998038362723324,
+     "partly_supported": 0.07064404198472855,
+     "not_established": 0.7553332490551447,
+     "contradicted": 0.0742188726877944
+    },
+    "confidence": 0.6737776654068596
+   }
+  },
+  "usage": {
+   "input_tokens": 300,
+   "output_tokens": 0,
+   "cost": 1.26e-05
+  },
+  "id": "gen-dec-1792126127-jsVj4WX8nPYglX1fFDJ6",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6809,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:47+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_775_823_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "ff11c11337d2037e91eba7f25debc4b897924253057e1d63f0352521643d52eb",
+ "state_chars": 240,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court directed the RBI to apply the reservation policy from 29 December 2005 in filling Group A and B vacancies and to consider the petitioner's promotion, and to complete this within three months.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.09364915595723565,
+     "partly_supported": 0.06964196009804385,
+     "not_established": 0.7822991104379771,
+     "contradicted": 0.05440977350674349
+    },
+    "confidence": 0.709732147250636
+   }
+  },
+  "usage": {
+   "input_tokens": 304,
+   "output_tokens": 0,
+   "cost": 1.2768e-05
+  },
+  "id": "gen-dec-1792126127-1GLgNCkcrFHJUckf4r3K",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5873,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:48+0530"
+}

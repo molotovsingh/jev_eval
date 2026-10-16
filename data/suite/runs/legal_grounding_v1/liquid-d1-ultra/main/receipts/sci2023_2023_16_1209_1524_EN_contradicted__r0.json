@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_1209_1524_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "3184003ff68cf44474017e98dc24eeee88909301a45de3e0b65cf62385940336",
+ "state_chars": 1953,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n63. Similarly, Clause (2) is worded expansively and enlarges the scope of the powers of this Court to enforce fundamental rights. This is evident from two parts of the clause: a. First, Clause (2) provides this Court with the power to issue “directions, orders, or writs,” which indicates that this Court may mould the relief according to the requirements of the case before it and that it is not constrained to a particular set of cases in which a particular relief or set of reliefs may be granted. This expression indicates that the power of this Court is not limited to striking down an offending statute, rule, or policy. Rather, it extends to issuing directions or orders or writs for the enforcement of fundamental rights. Put differently, this means that the power of this Court is not only ‘negative’ in the sense that it may restrain the state from doing something which infringes upon the fundamental rights of people but is also ‘positive’ in the sense that it may compel the state to do something or act in a manner which gives effect to such rights; and b. Second, the word “including” in Clause (2) indicates that the five writs mentioned in that clause are illustrative. The word “including” is used as a word of enlargement. This Court may issue directions, orders, or writs other than the five writs specified.62 61 Daryao v. State of U.P, (1962) 1 SCR 574 62 State of W.B. v. Committee for Protection of Democratic Rights, (2010) 3 SCC 571 OF INDIA [DR. DHANANJAYA Y CHANDRACHUD, CJI] Therefore, the manner in which Article 32 has been drafted does not limit the powers of this Court. To the contrary, it clearly and unambiguously vests this Court with the power to conduct judicial review and give effect to the fundamental rights enumerated in Part III.\n\nCLAIM:\nThe Court held that the word including in Clause (2) of Article 32 is a word of limitation, so that only the five named writs may be issued by this Court.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.00940252435290609,
+     "partly_supported": 0.0047108695335862025,
+     "not_established": 0.012034790509187012,
+     "contradicted": 0.9738518156043205
+    },
+    "confidence": 0.965135754139094
+   }
+  },
+  "usage": {
+   "input_tokens": 704,
+   "output_tokens": 0,
+   "cost": 2.9568e-05
+  },
+  "id": "gen-dec-1792126085-dIJjKYEfyvxzHsygiVH2",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6178,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:06+0530"
+}

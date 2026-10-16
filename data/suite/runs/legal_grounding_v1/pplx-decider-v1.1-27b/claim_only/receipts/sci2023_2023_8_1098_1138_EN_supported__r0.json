@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_8_1098_1138_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "6eb7184e2f6b88796d7de06ccda0038409a2231d24745805f945b21307388865",
+ "state_chars": 226,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that because the respondents gave up their exemption claim, the Division Bench never examined the appellants' stand, so the second appellant may look into that aspect too.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0457084823085994,
+     "partly_supported": 0.1015182361155103,
+     "not_established": 0.8075508948207835,
+     "contradicted": 0.04522238675510674
+    },
+    "confidence": 0.7434011930943779
+   }
+  },
+  "usage": {
+   "input_tokens": 352,
+   "output_tokens": 1,
+   "cost": 7.04e-06
+  },
+  "id": "gen-dec-1792126210-SMRJLAGWXMG2bt4CeGAh",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6466,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:11+0530"
+}

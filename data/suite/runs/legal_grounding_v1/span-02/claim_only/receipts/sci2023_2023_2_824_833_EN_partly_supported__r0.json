@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_824_833_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "c8f815568d3a1348e740ede8ee07d69b329f44c46a2b79946ca57076345054c3",
+ "state_chars": 246,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe accused applied for default bail on 10.05.2022 on the ground that the first extension was invalid, and the Trial Court rejected it because the second extension, granted in his presence, cured the defect.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0013313676,
+     "partly_supported": 0.0026272964,
+     "not_established": 0.994028,
+     "contradicted": 0.0020133425
+    },
+    "confidence": 0.9920373
+   }
+  },
+  "usage": {
+   "input_tokens": 368,
+   "output_tokens": 0,
+   "cost": 3.68e-06
+  },
+  "id": "gen-dec-1792126798-9a29USn04Y6h93xUo8ph",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5626,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:58+0530"
+}

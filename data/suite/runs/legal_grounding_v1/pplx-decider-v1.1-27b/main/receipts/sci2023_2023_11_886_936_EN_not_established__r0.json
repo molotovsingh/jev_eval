@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_886_936_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "331a575d8415b852c0f543c7325a3a24eeb6013a0b4ec89d7a294fc56eca50b6",
+ "state_chars": 1221,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n14. Mr. Jayesh Gaurav, the learned counsel appearing for the appellant convict vehemently submitted that the Courts below committed a serious error in holding that the prosecution was successful in establishing its case against the appellant convict beyond reasonable doubt. He submitted that the conviction of the appellant convict is essentially based on the evidence of the PW 1 – Sushil Kumar. According to the learned counsel, there is no other evidence on record to connect the appellant convict with the alleged crime. 15. The learned counsel laid much stress on the fact that the case of the prosecution is one of robbery and murder. The time of the alleged incident is early in the morning at 3.30. He argued that although the incident occurred at a vegetable market, yet there were no sufficient lights in that area to enable the assailants to easily identify or to put it in other words, the PW 1 as an injured eye witness must not have had the occasion to even have a bare glimpse of the appellant.\n\nCLAIM:\nMr Jayesh Gaurav argued that PW 1 Sushil Kumar had a prior enmity with the appellant and falsely implicated him in the robbery and murder case, which the Courts below failed to consider.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0016784164886010729,
+     "partly_supported": 0.18537353832884926,
+     "not_established": 0.8011402669114749,
+     "contradicted": 0.011807778271074832
+    },
+    "confidence": 0.7348536892152998
+   }
+  },
+  "usage": {
+   "input_tokens": 560,
+   "output_tokens": 1,
+   "cost": 1.12e-05
+  },
+  "id": "gen-dec-1792126146-GOVQ63I3U5aN9AC0U3Hw",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.8311,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:07+0530"
+}

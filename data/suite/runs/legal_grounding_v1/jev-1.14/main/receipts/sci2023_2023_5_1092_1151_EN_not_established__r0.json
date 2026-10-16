@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_1092_1151_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "07f63e04f680d2fce06937997bce7b482b2619324ddb5d48ea9962321441e545",
+ "state_chars": 2303,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n22. The synthesis of the cited decisions aforesaid, for the present purpose, leads to the result that none of these decisions could be taken as guide for award of compound interest in an action before the Consumer Fora under the Act of 1986. In regard to such cases, in our view, the forum would be entitled to provide for the amount of compensation as deemed fit, having regard to the facts and circumstances of the case and the gravity of the negligence of the opposite party and consequential injury suffered by the consumer. The forum could award even punitive damages but that would depend on the relevant circumstances and for that matter, the relevant factors shall have to be specified. In regard to such awarding of compensation and/or punitive damages, the forum concerned could take all the relevant factors into account and award such amount as deemed fit and necessary but ordinarily, in the matters of money refund, awarding of compound interest as a measure of punitive damages is not envisaged. As to what would be the quantum of compensation and for that matter, what would be the quantum of punitive damages, would depend on facts and circumstances of each case but while awarding so, the forum would be advised to specify all the relevant factors and basis of its quantification. A shortcut of awarding compound interest is neither envisaged by the statute nor do we find any such term of contract between the parties or any such usage. As noticed, the attempt to seek compound interest in such real estate dealings did not meet with approval of this Court and in the case of Ireo Grace Realtech (supra) such a claim was declined by a 3-Judge Bench of this Court for having no nexus with the commercial realities of the prevailing market. Going by the principles governing the nature of jurisdiction of the Consumer Fora as also the principles enunciated by this Court including those in the 3-Judge Bench decision, we need to disapprove the proposition of awarding compound interest in the cases of monetary refund in such dealings.\n\nCLAIM:\nThe 3-Judge Bench decision in Ireo Grace Realtech directed the opposite party to refund the consumer's money with simple interest at nine percent under the Act of 1986 after finding deficiency in service by the opposite party.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.09,
+     "not_established": 0.56,
+     "contradicted": 0.35
+    },
+    "confidence": 0.41
+   }
+  },
+  "usage": {
+   "input_tokens": 1028,
+   "output_tokens": 61,
+   "cost": 4.3176e-05
+  },
+  "id": "gen-dec-1792126272-uLtzczzShLoI9TmQ3yvJ",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.8624,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:13+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_431_447_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "6f116a4b52a1c44d90690cd63c175c0fa2233dee6aa64eb2fc27943d97cfb61d",
+ "state_chars": 240,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nAfter the Authority rejected his statutory petition on 02.11.1996, the appellant filed Criminal Writ Petition No. 3 of 1997 to quash his trial and consequential orders, and the High Court dismissed it.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 622,
+   "output_tokens": 61,
+   "cost": 2.6124e-05
+  },
+  "id": "gen-dec-1792126317-HFb8NxtZTHKYJiqwkt75",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5238,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:57+0530"
+}

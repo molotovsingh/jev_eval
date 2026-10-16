@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_502_516_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "9ad1a1c43142fa3144ab068c70442dd2e7182f5bd3d9511b1ae1bbbb75c8c4f4",
+ "state_chars": 227,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court recorded that the first bail application of Vikas Vishnoi was rejected by the High Court because Budharam and Rajendra Bishnoi were named alongside him in F.I.R. No. 134 of 2020.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.002614063,
+     "partly_supported": 0.0052117202,
+     "not_established": 0.99114,
+     "contradicted": 0.0010342108
+    },
+    "confidence": 0.98818666
+   }
+  },
+  "usage": {
+   "input_tokens": 370,
+   "output_tokens": 0,
+   "cost": 3.7e-06
+  },
+  "id": "gen-dec-1792126804-mYokwe4U9GCNdTOjKw6D",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5198,
+ "error": null,
+ "ended_at": "2026-10-16T10:30:05+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_392_402_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "2a4af672c6e86b75cbcdf3c912adbef05f594b154575021181b58cd4794bd2c6",
+ "state_chars": 1054,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n15. In the instant case, the election petition contained an affidavit and also a verification. In this very affidavit, the election petitioner has sworn on oath that the paragraphs where he has raised allegations of corrupt practice are true to the best of his knowledge. Though there is no separate and an independent affidavit with respect to the allegations of corrupt practice, there is substantial compliance of the requirements under Section 83(1)(c) of the Act. 16. We are in agreement with the conclusion of the High Court that there is substantial compliance of the requirements under Section 83(1) (c) of the Act and this finding satisfies the test laid down by this Court in Siddeshwar(supra). Even the subsequent decision of this Court in Revanna(supra) supports the final conclusion arrived at by the High Court.\n\nCLAIM:\nThe Court reversed the High Court, holding that the lack of a separate affidavit on the corrupt practice allegations meant Section 83(1)(c) was not complied with and the Siddeshwar test was not satisfied.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.007060909163982559,
+     "partly_supported": 0.0037166875070198534,
+     "not_established": 0.00579569296630281,
+     "contradicted": 0.9834267103626948
+    },
+    "confidence": 0.9779022804835931
+   }
+  },
+  "usage": {
+   "input_tokens": 484,
+   "output_tokens": 0,
+   "cost": 2.0328e-05
+  },
+  "id": "gen-dec-1792126089-RXCgbyPoCwfNLySmOOfA",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5767,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:09+0530"
+}

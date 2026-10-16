@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_845_860_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "1aae96586a27f9006cb47389ba80dff624f5c9389ef31e69825815e91c0e06f2",
+ "state_chars": 245,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe prosecution alleged that the appellant, angered by Sangeetha talking to Sudhakar, entered her house and dashed her head against the wall, having earlier threatened her mother with harm for warning them.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06488809048659928,
+     "partly_supported": 0.04825386584978461,
+     "not_established": 0.845246323258806,
+     "contradicted": 0.041611720404810155
+    },
+    "confidence": 0.7936617643450746
+   }
+  },
+  "usage": {
+   "input_tokens": 305,
+   "output_tokens": 0,
+   "cost": 1.281e-05
+  },
+  "id": "gen-dec-1792126127-qyOlZC5RaeSMWePbueIq",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.593,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:48+0530"
+}

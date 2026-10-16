@@ -66,6 +66,31 @@ def _legal() -> list[str]:
     return out
 
 
+def _grounding() -> list[str]:
+    cards = _cards("legal_grounding_v1", "main")
+    if not cards:
+        return []
+    control = {c["model_id"]: c["metrics"]["headline_test"]["accuracy"] for c in _cards("legal_grounding_v1", "claim_only")}
+    cards.sort(key=lambda c: (-c["metrics"]["headline_test"]["accuracy"], c["metrics"]["headline_test"]["false_clearance_rate"]))
+    b = cards[0]["baselines"]
+    out = ["## Four-way grounding — `legal_grounding_v1` / main (test half: 112 items, Supreme Court of India passages)", "",
+           f"Labels: supported / partly_supported / not_established / contradicted. Baselines: majority accuracy "
+           f"{b['test_majority_accuracy']}, surface-feature classifier {b['surface_classifier_test_accuracy']}, always-'supported' "
+           "false clearance 1.0. Ranked by 4-way accuracy. **False clearance** = non-supported claims passed as supported "
+           "(lower is better); check `paired` before reading a difference into it. NE→C = not-established claims called "
+           "contradicted (\"unsupported is not automatically contradicted\"). Claim-only accuracy near the majority "
+           "baseline means the answers depend on the passage.", "",
+           "| # | Model | False clearance [95%] | Accuracy [95%] | Macro F1 | NE→C | C→NE | Claim-only acc | $/call | p50 s |",
+           "|---|---|---|---|---|---|---|---|---|---|"]
+    for i, c in enumerate(cards, 1):
+        h = c["metrics"]["headline_test"]
+        co = control.get(c["model_id"])
+        out.append(f"| {i} | {c['model_id']} | {h['false_clearance_rate']:.3f} {_ci(h['false_clearance_rate_ci95'])} | "
+                   f"{h['accuracy']:.3f} {_ci(h['accuracy_ci95'])} | {h['macro_f1']:.3f} | {h['not_established_as_contradicted']} | "
+                   f"{h['contradicted_as_not_established']} | {'—' if co is None else f'{co:.3f}'} | {_ops(c)} |")
+    return out
+
+
 def _gate(mode: str) -> list[str]:
     cards = _cards("case_timeline_v1", mode)
     ref = next((c["metrics"]["headline"]["gate_agreement"] for c in cards if c["model_id"] == GATE_REFERENCE_MODEL), None)
@@ -99,7 +124,7 @@ def render() -> str:
              "Gate rule (frozen in `data/DECIDER-ARM-CONTRACT.md`): a model is a gate *candidate* if its agreement interval "
              f"lies above {GATE_BASELINE}, or it catches more than {JEV_BEST_RECALL}/7 criticals with agreement no lower than "
              f"{GATE_REFERENCE_MODEL} on the same mode. Candidate is not qualified for production.", ""]
-    lines += _legal() + [""] + _gate("req") + [""] + _gate("blind") + [""]
+    lines += _legal() + [""] + (_grounding() + [""] if _grounding() else []) + _gate("req") + [""] + _gate("blind") + [""]
     return "\n".join(lines)
 
 

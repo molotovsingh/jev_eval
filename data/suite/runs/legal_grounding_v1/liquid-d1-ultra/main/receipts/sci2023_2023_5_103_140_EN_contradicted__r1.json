@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_103_140_EN:contradicted__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "288afeb2eeec8669254019412795a069587e9c893273ed60beed76be36d5eb32",
+ "state_chars": 1058,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n7. Even during the currency of the license agreement, plaintiff has paid other amounts also for and on behalf of the defendant No. 1 towards wages to the workers, revenue taxes, electricity bills, excise duty, etc. 8. The cause of action has arisen because in lieu of all these financial help from plaintiff, defendant No. 1 entered into tripartite agreement and subsequently amended tripartite agreement with plaintiff and defendant No. 2 Bank, whereby defendant No. 1 mortgaged the suit property with defendant No. 2 Bank and stood as guarantor towards the corporate loan which was obtained by plaintiff in its name to help out the defendant No. 1, wherein it has been specifically agreed by defendant No. 1 that unless all and full legitimate dues of the plaintiff has been paid up, plaintiff shall enjoy the possession of the suit property.\n\nCLAIM:\nThe plaintiff mortgaged the suit property with defendant No. 2 Bank and stood guarantor for the corporate loan obtained by defendant No. 1, under the tripartite agreement and its amendment.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.038494685637884704,
+     "partly_supported": 0.024686041518906007,
+     "not_established": 0.030075074334810825,
+     "contradicted": 0.9067441985083985
+    },
+    "confidence": 0.8756589313445313
+   }
+  },
+  "usage": {
+   "input_tokens": 478,
+   "output_tokens": 0,
+   "cost": 2.0076e-05
+  },
+  "id": "gen-dec-1792126077-2b2DhILq8xwRD0fX9ZAL",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5988,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:58+0530"
+}

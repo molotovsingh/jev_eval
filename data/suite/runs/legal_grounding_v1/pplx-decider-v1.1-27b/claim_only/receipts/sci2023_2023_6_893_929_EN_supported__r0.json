@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_893_929_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "0b8098455795555bd5fd61cc1b2cd272640caeef1c40a1906cb04bf3963745c9",
+ "state_chars": 245,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court understood that Harihar Prasad, the Plaintiffs' father, pledged the suit property through a deed of 1957 for Rs. 700 to Gulab Chand, who was the Defendant's father and later occupied it as tenant.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.05675809261586131,
+     "partly_supported": 0.08881944127983574,
+     "not_established": 0.8245690784203301,
+     "contradicted": 0.02985338768397295
+    },
+    "confidence": 0.7660921045604402
+   }
+  },
+  "usage": {
+   "input_tokens": 370,
+   "output_tokens": 1,
+   "cost": 7.4e-06
+  },
+  "id": "gen-dec-1792126208-IIgla2G7nRcAYfEsWSsH",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.609,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:09+0530"
+}

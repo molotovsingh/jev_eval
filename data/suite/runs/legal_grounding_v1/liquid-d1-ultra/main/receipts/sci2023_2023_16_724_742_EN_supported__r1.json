@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_724_742_EN:supported__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "41ab455459d6992f749ce2ecf440da13473de5f94a0492c30de935b28642e035",
+ "state_chars": 1225,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. Based on the provisions of law regarding redevelopment of a slum, the procedure for the implementation of a Slum Rehabilitation Scheme has been summarised and published by SRA in form of “Guidelines for the Implementation of Slum Rehabilitation Schemes in Greater Mumbai” which was published in September, 1997. The procedure mandates that: “70% or more of the eligible hutment-dwellers in a slum or pavement in a viable stretch at one place have to show their willingness to join Slum Rehabilitation Scheme and come together to form a cooperative housing society of all eligible hutment-dwellers through a resolution to that effect.” 11. This Court has upheld this procedure in a catena of Judgments which include Ram Chandra Mahadev Jagpat and Ors. vs Chief Executive Officer and Others (2006) 11 SCC 6611; Pramila Singh Suman vs State of Maharashtra and Others (2009) 2 SCC 7292; Balasaheb Arjun Torbole and Others vs Administrator and Divisional Commissioner and Others (2015) 6 SCC 5343\n\nCLAIM:\nSRA's September 1997 Guidelines require that at least 70% of eligible hutment-dwellers in a viable stretch voice willingness to join the scheme and jointly form a cooperative housing society by resolution.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.8905606875155604,
+     "partly_supported": 0.08750629044744469,
+     "not_established": 0.003902959257230333,
+     "contradicted": 0.018030062779764523
+    },
+    "confidence": 0.8540809166874138
+   }
+  },
+  "usage": {
+   "input_tokens": 535,
+   "output_tokens": 0,
+   "cost": 2.247e-05
+  },
+  "id": "gen-dec-1792126064-VUBJGMn2oFRaZzD79W6y",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7478,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:44+0530"
+}

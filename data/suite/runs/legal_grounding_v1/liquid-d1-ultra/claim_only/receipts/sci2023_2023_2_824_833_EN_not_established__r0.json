@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_824_833_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "224b9abb42df07a152c7a1a3d66f90cc8314614bc1aaddb472620cbc5958b4dd",
+ "state_chars": 246,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the Investigating Officer completed the investigation and filed the final report within the second extension granted on 22.05.2022 in the presence of the accused, before the Trial Court.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07452174655169957,
+     "partly_supported": 0.06116849152081129,
+     "not_established": 0.79679396509398,
+     "contradicted": 0.06751579683350914
+    },
+    "confidence": 0.7290586201253068
+   }
+  },
+  "usage": {
+   "input_tokens": 302,
+   "output_tokens": 0,
+   "cost": 1.2684e-05
+  },
+  "id": "gen-dec-1792126126-1f5Bys46axFabq93HYYJ",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6877,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:47+0530"
+}

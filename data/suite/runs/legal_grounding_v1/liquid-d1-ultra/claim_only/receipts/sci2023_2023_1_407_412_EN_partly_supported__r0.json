@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_407_412_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "c5c30f679f26baf67d1c46c086338ebbe0b98c19d70b14c0dcfc0410390ca64d",
+ "state_chars": 275,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nRelying on Jagjit Singh and Pune Municipal Corporation, the High Court declared the acquisition lapsed under Section 24(2) because possession was not taken and compensation unpaid, and this Court agreed that the declaration was correct.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08770548924033963,
+     "partly_supported": 0.08348106135010919,
+     "not_established": 0.7697231396257207,
+     "contradicted": 0.059090309783830404
+    },
+    "confidence": 0.6929641861676276
+   }
+  },
+  "usage": {
+   "input_tokens": 309,
+   "output_tokens": 0,
+   "cost": 1.2978e-05
+  },
+  "id": "gen-dec-1792126114-teLgmf0yqt5M4pJReyAc",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6065,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:34+0530"
+}

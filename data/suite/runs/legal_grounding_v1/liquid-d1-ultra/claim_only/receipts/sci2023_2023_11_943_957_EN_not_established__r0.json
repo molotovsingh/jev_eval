@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_943_957_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "d44c40f01ee1e6a024934d658e9b241d0046a934581b6d927a5f9fb0160ed319",
+ "state_chars": 243,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nMr Navare contended that the Ministry of Home Affairs issued the notification dated 04.03.2021 because OCI card holders had secured seats in NEET ahead of Indian citizens, as the Central government found.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08817337251781025,
+     "partly_supported": 0.06241166334615212,
+     "not_established": 0.7365571796824,
+     "contradicted": 0.1128577844536376
+    },
+    "confidence": 0.6487429062432
+   }
+  },
+  "usage": {
+   "input_tokens": 305,
+   "output_tokens": 0,
+   "cost": 1.281e-05
+  },
+  "id": "gen-dec-1792126113-ChorQypS16Y4wRWjA2Lp",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 1.2821,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:34+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_942_984_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "f5dadcae16d469d9ebf4d61db4548da74152489904d5c083b13e7216c35d32fe",
+ "state_chars": 217,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nPW-6 Jamal Mohammed, the appellant's father, supported the prosecution case and stated that the appellant was not with him at his village Kolakkudi at the time of the occurrence.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07637137905790356,
+     "partly_supported": 0.04437145636246525,
+     "not_established": 0.8165704688364608,
+     "contradicted": 0.06268669574317028
+    },
+    "confidence": 0.7554272917819477
+   }
+  },
+  "usage": {
+   "input_tokens": 303,
+   "output_tokens": 0,
+   "cost": 1.2726e-05
+  },
+  "id": "gen-dec-1792126119-dMTTZowd4Ku7BMwORnmf",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5258,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:40+0530"
+}

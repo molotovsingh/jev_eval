@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_985_1013_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "ada8620a964816212f9439d4ffb5d321290db73544d5ef37da56f535a88a6f05",
+ "state_chars": 224,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the suo motu power of the Gauhati High Court under section 24(1) clauses (a) and (b) was conferred only by the Amendment Act and not by the 1962 Act or the 1971 Act.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06592473439607696,
+     "partly_supported": 0.04024021133290983,
+     "not_established": 0.817387282855072,
+     "contradicted": 0.0764477714159411
+    },
+    "confidence": 0.756516377140096
+   }
+  },
+  "usage": {
+   "input_tokens": 315,
+   "output_tokens": 0,
+   "cost": 1.323e-05
+  },
+  "id": "gen-dec-1792126120-mM0Sd0PINR0Fx2jqw3fg",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5814,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:41+0530"
+}

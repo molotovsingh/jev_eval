@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_502_516_EN:supported__r2",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "a0025a40f167327468c2b0f7d8d3e7eab795da0b311db431b8c0299ab5f36433",
+ "state_chars": 1267,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n11. Thereafter, respondent-accused, Vikas Vishnoi filed a second bail application, being S.B. Criminal Miscellaneous Bail Application Nos. 16016 of 2021, before the High Court. By the impugned judgment dated 14 February, 2022, the High Court granted him bail in connection with F.I.R. No. 134 of 2020 registered at Police Station Mandore, District Jodhpur, Rajasthan. 12. Subsequently, the High Court vide impugned judgment dated 02 February, 2023 allowed S.B. Criminal Miscellaneous Bail Nos. 4265 of 2022 and 4823 of 2022 and thereby granted bail to the respondentsaccused herein, namely, Budharam and Rajendra Bishnoi respectively. Being aggrieved, the appellant-informant has preferred these appeals before this Court. 13. We have heard Sri Pradeep Chhindra, learned counsel appearing for the appellant, Sri B.S. Rajesh Agrajit, learned counsel appearing for the State alongwith Sri Asad Alvi, Sri Hamid Irfan and Sri Nishant Bishnoi and Ms. Srishti Prabhakar, learned counsel appearing for the respondents-accused.\n\nCLAIM:\nThe Court recorded that the High Court, by judgment of 02 February, 2023, released respondents-accused Budharam and Rajendra Bishnoi on bail, whereupon the appellant-informant, aggrieved, approached this Court with appeals.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.8821202,
+     "partly_supported": 0.09821592,
+     "not_established": 0.0069944477,
+     "contradicted": 0.012669465
+    },
+    "confidence": 0.8428269
+   }
+  },
+  "usage": {
+   "input_tokens": 642,
+   "output_tokens": 0,
+   "cost": 6.42e-06
+  },
+  "id": "gen-dec-1792126724-QR3Gm4d6bhlZj1yJXSdt",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5413,
+ "error": null,
+ "ended_at": "2026-10-16T10:28:44+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_942_984_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "63a14485f7d9798f07f69335061cc8670a88ffaacf8eee0c4f759df2def96bcc",
+ "state_chars": 1700,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n4. In trial, a total of fourteen witnesses were examined by the prosecution. The first witness PW-1 Basheera, mother-in-law of the appellant and the informant, was examined as the key witness related with the occurrence. Four other witnesses, PW-2 Mumtaz, daughter of PW-1; PW-3 Asha Begum, other daughter-in-law of PW-1; PW-4 Sharfunisha, landlord of PW-1; and PW-5 Thiru-Jothi, neighbour of PW1 were claimed to be the witnesses who reached the scene of crime immediately after the occurrence. PW-8 Dr. Saravanan and PW-13 Dr. ‘IO’, for short. Karthikeyan A. testified respectively to the post-mortem report and the report with respect to the thyroid cartilage bone of the victim child. PW9 Devaraj, Village Administrative Officer and PW-7 Sadiq Ali were examined as attesting witnesses related with the process of investigation. PW-10 Subbulakshmi had recorded the statement of PW-1 and scribed the FIR whereas PW-11 Mohammed Munwar Khan was the photographer who had taken photographs at the scene of occurrence. As noticed, PW-12 Thiru G. Ayyanar carried out the initial investigation whereas PW-14 D. Sivasubramanian, SI, Perambalur completed the investigation and filed charge-sheet. Apart from these witnesses who supported the prosecution case, there had been another witness PW-6 Jamal Mohammed, father of the appellant, who stated to the contrary and asserted that the appellant was with him at his village Kolakkudi. In other words, this witness supported the appellant’s plea of alibi.\n\nCLAIM:\nPW-6 Jamal Mohammed, the appellant's father, testified that the appellant was with him at Kolakkudi, and the Court found this alibi credible enough to defeat the prosecution case.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.89,
+     "not_established": 0.07,
+     "contradicted": 0.04
+    },
+    "confidence": 0.85
+   }
+  },
+  "usage": {
+   "input_tokens": 961,
+   "output_tokens": 59,
+   "cost": 4.0362e-05
+  },
+  "id": "gen-dec-1792126284-Vf4GhFThs5dfccyir9da",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4974,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:24+0530"
+}

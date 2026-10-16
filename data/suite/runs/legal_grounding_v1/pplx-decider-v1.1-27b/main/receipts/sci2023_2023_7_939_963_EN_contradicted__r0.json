@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_7_939_963_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "97d543088084709cdd3700bd073c368e2f689d09191c980f3c5dac2fedb0ee49",
+ "state_chars": 1551,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n32. On the other hand, Mr. K.K. Venugopal, learned senior counsel, would point out that the timelines fixed in the new LA Act are not sacrosanct as the provisions thereof permit extension of time in certain circumstances. It is pointed out that, once such an extension is granted, no outer limit is prescribed and, therefore, the argument that the new LA Act places binding temporal constraints on the State is not correct. It is pointed out that the second proviso to Section 19(7) of the new LA Act empowers the Government to extend the period of 12 months if, in its opinion, circumstances exist to justify the same and, in effect, there is no distinction between the Highways Act and the new LA Act. Reference is made in this regard to State of Kerala and others Vs. T.M. Peter and others [(1980) 3 SCC 554]. Reliance is placed upon the State of Karnataka Vs. Ranganatha Reddy [(1977) 4 SCC 471] in support of the contention that a State law enacted on a subject in the Concurrent List in the Seventh Schedule to the Constitution would stand protected after it receives the assent of the President under Article 254(2), even if it is repugnant to the Central legislation on the same subject, and it is argued that any such repugnancy would stand cured and would no longer be a ground to invalidate the Highways Act.\n\nCLAIM:\nMr Venugopal pointed out that the second proviso to Section 19(7) of the new LA Act allows the Government to extend the period of 24 months if circumstances justify it, and that no outer limit is prescribed.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.011644255066213584,
+     "partly_supported": 0.03978643267468468,
+     "not_established": 0.0013994262886567782,
+     "contradicted": 0.9471698859704449
+    },
+    "confidence": 0.9295598479605932
+   }
+  },
+  "usage": {
+   "input_tokens": 670,
+   "output_tokens": 1,
+   "cost": 1.34e-05
+  },
+  "id": "gen-dec-1792126141-XNeAjC4Yb31eKDUoP8m2",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.7325,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:01+0530"
+}

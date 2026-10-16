@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_8_1098_1138_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "6eb7184e2f6b88796d7de06ccda0038409a2231d24745805f945b21307388865",
+ "state_chars": 226,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that because the respondents gave up their exemption claim, the Division Bench never examined the appellants' stand, so the second appellant may look into that aspect too.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08224169442534283,
+     "partly_supported": 0.0745099757989818,
+     "not_established": 0.6870067483318323,
+     "contradicted": 0.15624158144384304
+    },
+    "confidence": 0.582675664442443
+   }
+  },
+  "usage": {
+   "input_tokens": 300,
+   "output_tokens": 0,
+   "cost": 1.26e-05
+  },
+  "id": "gen-dec-1792126121-hzxqfD0L1TfmWWMGlIU6",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.8575,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:42+0530"
+}

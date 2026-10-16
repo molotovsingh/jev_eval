@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_392_402_EN:supported__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "07823966b9ea2751fe5907b858ddeb90084e21a1e4ed73b3d565f6da6b4a0464",
+ "state_chars": 1056,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n15. In the instant case, the election petition contained an affidavit and also a verification. In this very affidavit, the election petitioner has sworn on oath that the paragraphs where he has raised allegations of corrupt practice are true to the best of his knowledge. Though there is no separate and an independent affidavit with respect to the allegations of corrupt practice, there is substantial compliance of the requirements under Section 83(1)(c) of the Act. 16. We are in agreement with the conclusion of the High Court that there is substantial compliance of the requirements under Section 83(1) (c) of the Act and this finding satisfies the test laid down by this Court in Siddeshwar(supra). Even the subsequent decision of this Court in Revanna(supra) supports the final conclusion arrived at by the High Court.\n\nCLAIM:\nThe Court agreed with the High Court that the election petition's sworn statement, though not a separate affidavit on corrupt practice, meets Section 83(1)(c) in substance and satisfies the Siddeshwar test.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.830758809191719,
+     "partly_supported": 0.12729168001335633,
+     "not_established": 0.004895966115803216,
+     "contradicted": 0.037053544679121454
+    },
+    "confidence": 0.774345078922292
+   }
+  },
+  "usage": {
+   "input_tokens": 484,
+   "output_tokens": 0,
+   "cost": 2.0328e-05
+  },
+  "id": "gen-dec-1792126088-WTqBjpwPCPcDiCc2vYyU",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7956,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:09+0530"
+}

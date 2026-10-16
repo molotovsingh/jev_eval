@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_1_55_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "368fad0bc5c19922cfd6a0d9f4cb498272a1e07fadc3e3f9ee1ef13e665542c0",
+ "state_chars": 1000,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n24. In the last, Mr. Jain pointed out that the trial of all the accused persons is in progress and twelve witnesses have been examined so far. The accused persons are facing trial for very serious offences relating to National security. If the accused persons have anything to say in regard to the legality and validity of the sanctions or the mode and manner in which the cognizance was taken then such issues could be raised before the trial court. According to Mr. Jain, there is no scope for the accused persons at this point of time to say that they be released on default bail. FEW RELEVANT STATUTORY PROVISIONS 25. Before adverting to the rival submissions canvassed on either side, we must look into the few relevant statutory provisions of the CrPC, the UAPA, the 1908 Act and the NIA Act.\n\nCLAIM:\nThe Court held that the accused cannot seek default bail because twelve witnesses have been examined and the validity of the sanctions can be raised only before the trial court.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.97,
+     "not_established": 0,
+     "contradicted": 0.03
+    },
+    "confidence": 0.96
+   }
+  },
+  "usage": {
+   "input_tokens": 773,
+   "output_tokens": 59,
+   "cost": 3.2466e-05
+  },
+  "id": "gen-dec-1792126289-FCEB3hsGGsWaprS6f1bf",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.521,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:30+0530"
+}

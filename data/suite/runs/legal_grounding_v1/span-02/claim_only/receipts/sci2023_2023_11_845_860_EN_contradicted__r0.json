@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_845_860_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "c56dc61f6a7a71088b84c5f45333fb7a41fcf6567083578bb5db54bae131fadd",
+ "state_chars": 232,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the Madurai bench of the High Court allowed the appellant's appeal and set aside the conviction and sentence passed by the First Additional District Judge, Tiruchirappalli.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0016417133,
+     "partly_supported": 0.002810871,
+     "not_established": 0.9946064,
+     "contradicted": 0.0009410553
+    },
+    "confidence": 0.9928085
+   }
+  },
+  "usage": {
+   "input_tokens": 359,
+   "output_tokens": 0,
+   "cost": 3.59e-06
+  },
+  "id": "gen-dec-1792126801-IzzP7kfwSScFMcwJbj2P",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5811,
+ "error": null,
+ "ended_at": "2026-10-16T10:30:02+0530"
+}

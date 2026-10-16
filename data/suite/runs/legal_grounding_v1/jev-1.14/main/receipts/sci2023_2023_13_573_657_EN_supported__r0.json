@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_573_657_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "0d357b6c80064a130aff3eb684a007946aff70e32ec5834170fc2d69aaa974a1",
+ "state_chars": 1251,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n44. In the instant case the principle of admission is the best proof that can be applied to conclude that the assessee itself had classified the product as ‘zarda/jarda scented tobacco’ based on the declaration in ER-I returns for April 2006 and onwards. On advent of 8-digit era under the CETA, ‘chewing tobacco’ was classified under CET SH 2403 9910, and ‘zarda/jarda scented tobacco’ came to be separately classified under CET SH 2403 9930 from 01.03.2005 despite such classification, the notification issued in respect of goods to be assessed on the basis on MRP continued to show the tariff heading and the goods covered under ‘chewing tobacco’ head as 2404.41. When Notification No.2 of 2006 dated 01.03.2006 came to be issued and it reflected under Serial No.28 that all goods classified under entry SH 2403 9910 to 2403 9920 were covered for MRP assessment and the product ‘zarda/jarda scented tobacco’ was not included under said entry, it necessarily meant that ‘zarda scented tobacco’ could not be determined under MRP assessment scheme.\n\nCLAIM:\nThe Court held that Notification No. 2 of 2006 covered only goods under SH 2403 9910 to 2403 9920 for MRP assessment, so zarda/jarda scented tobacco could not be assessed on MRP.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.41,
+     "partly_supported": 0.57,
+     "not_established": 0.01,
+     "contradicted": 0.01
+    },
+    "confidence": 0.43
+   }
+  },
+  "usage": {
+   "input_tokens": 914,
+   "output_tokens": 59,
+   "cost": 3.8388e-05
+  },
+  "id": "gen-dec-1792126301-HjaZreExzoMDgvoPTWC2",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4797,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:42+0530"
+}

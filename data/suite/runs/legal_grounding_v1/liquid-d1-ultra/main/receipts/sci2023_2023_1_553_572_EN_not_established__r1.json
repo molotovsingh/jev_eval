@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_553_572_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "600e1e76c0605b1cfc354876c128237b8b4d4e673e5517dcd8f9c9e08d81f0f8",
+ "state_chars": 1182,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n3. Civil Appeal Nos. 8972, 8973 and 8974 of 2022 have been preferred against the common impugned judgment and order dated 12.04.2022 passed by the High Court of Madhya Pradesh, Bench at Indore in respective Writ Petition Nos. 5494/2021, 5470/2021 and 5478/ 2021, by which the High Court has dismissed the said writ petitions preferred by the original writ petitioners – auction purchasers and has confirmed the orders passed by the Debt Recovery Appellate Tribunal, Allahabad (for short, ‘DRAT’), by which the DRAT while entertaining the appeals under Section 18 of the SARFAESI Act held that the borrower is not liable to deposit 50% of the amount of debt as the secured property has been sold and the amount is realised as the same was paid by the auction purchasers and is to be appropriated towards the amount liable to be deposited as pre-deposit under Section 18 of the SARFAESI Act. Factual aspects in Civil Appeal Nos.8969 & 8970 of 2022:\n\nCLAIM:\nThe Court recorded that the borrower had challenged the auction sale before the DRAT, Allahabad, alleging that the auction purchasers had paid an inadequate price for the secured property under the SARFAESI Act.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.03386562807159271,
+     "partly_supported": 0.1726791820434417,
+     "not_established": 0.593212595037626,
+     "contradicted": 0.20024259484733956
+    },
+    "confidence": 0.45761679338350136
+   }
+  },
+  "usage": {
+   "input_tokens": 544,
+   "output_tokens": 0,
+   "cost": 2.2848e-05
+  },
+  "id": "gen-dec-1792126099-mKSFyl5cMuOaykv6fLEe",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5876,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:19+0530"
+}

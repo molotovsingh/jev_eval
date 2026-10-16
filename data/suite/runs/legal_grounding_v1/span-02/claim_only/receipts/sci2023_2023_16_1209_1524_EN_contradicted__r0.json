@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_1209_1524_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "5b75341d63577be27967dc32e0698178a7a4073486adb1ba31a8b167097c3ea8",
+ "state_chars": 193,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the word including in Clause (2) of Article 32 is a word of limitation, so that only the five named writs may be issued by this Court.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0011814834,
+     "partly_supported": 0.003431239,
+     "not_established": 0.99376094,
+     "contradicted": 0.0016263177
+    },
+    "confidence": 0.9916813
+   }
+  },
+  "usage": {
+   "input_tokens": 357,
+   "output_tokens": 0,
+   "cost": 3.57e-06
+  },
+  "id": "gen-dec-1792126781-vL23kE1ZxJMeb78VYWdP",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.523,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:42+0530"
+}

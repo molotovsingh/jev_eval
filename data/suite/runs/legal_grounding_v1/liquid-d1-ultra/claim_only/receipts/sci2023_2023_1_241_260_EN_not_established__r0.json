@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_241_260_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "29751d881538f3cd5b0cd7dc6efa5fd103615901c4cf5456aa7d8ac2f458b64b",
+ "state_chars": 219,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel stated that the axes used by the two appellants were recovered near the septic tank, which corroborated the testimonies of PW1, PW2, PW3 and PW4 on the attack on Vrindawan.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07706396707468713,
+     "partly_supported": 0.05192073753942083,
+     "not_established": 0.8239757380839766,
+     "contradicted": 0.0470395573019154
+    },
+    "confidence": 0.7653009841119688
+   }
+  },
+  "usage": {
+   "input_tokens": 310,
+   "output_tokens": 0,
+   "cost": 1.302e-05
+  },
+  "id": "gen-dec-1792126125-MZ3vz6MD7rRtjlCOQ2W2",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6017,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:46+0530"
+}

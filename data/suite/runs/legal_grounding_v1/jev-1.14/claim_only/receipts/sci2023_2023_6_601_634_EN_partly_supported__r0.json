@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_601_634_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "27b0a94e86a6e7217a4deeb8145db807e9e002ca090411c6e96c5d5133630a0a",
+ "state_chars": 261,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court warned that if proposals were not sent within four weeks, it would notify the areas within 10 km of sanctuaries and national parks as ecosensitive, and States that failed to respond would do so at their own risk.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 617,
+   "output_tokens": 61,
+   "cost": 2.5914e-05
+  },
+  "id": "gen-dec-1792126312-23uPac7sf2R2zUeaN6Is",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5206,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:53+0530"
+}

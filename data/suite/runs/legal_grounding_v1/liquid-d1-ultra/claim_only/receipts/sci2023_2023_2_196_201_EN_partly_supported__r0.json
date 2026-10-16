@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_196_201_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "0817757db45132d9bb7da825471a469f1871e88f2d55f1aa29e9c202ba5999af",
+ "state_chars": 232,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the High Court declared the acquisition deemed lapsed as possession was not taken and compensation not tendered, and this Court affirmed that declaration as correct in law.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07197962538914102,
+     "partly_supported": 0.05094926074946036,
+     "not_established": 0.8085584634547354,
+     "contradicted": 0.06851265040666335
+    },
+    "confidence": 0.7447446179396472
+   }
+  },
+  "usage": {
+   "input_tokens": 297,
+   "output_tokens": 0,
+   "cost": 1.2474e-05
+  },
+  "id": "gen-dec-1792126125-Zr4EXxprbfZcESI1V3ZE",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5903,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:46+0530"
+}

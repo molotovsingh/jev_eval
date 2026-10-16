@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_775_823_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "283fa8caf0d4d1580cbc53a6233f867c14b86dbac1fbc86aa98ee5d6d77a27c2",
+ "state_chars": 206,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court directed the Reserve Bank of India to pay the petitioner arrears of salary from 29 December 2005 if the petitioner is promoted in the cadre of Asst. Manager.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.03219537574298493,
+     "partly_supported": 0.051587301373293246,
+     "not_established": 0.894641541719698,
+     "contradicted": 0.021575781164023783
+    },
+    "confidence": 0.859522055626264
+   }
+  },
+  "usage": {
+   "input_tokens": 357,
+   "output_tokens": 1,
+   "cost": 7.14e-06
+  },
+  "id": "gen-dec-1792126216-10jfxq2P4Ob6oF8gfVX6",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5718,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:16+0530"
+}

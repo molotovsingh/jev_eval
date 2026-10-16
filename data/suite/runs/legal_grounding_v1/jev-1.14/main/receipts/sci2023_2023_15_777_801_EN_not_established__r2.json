@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_15_777_801_EN:not_established__r2",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "57457e3b0c7020bdcf7164e68e859d6c09fc3a2ab6352e0ab1cfc7b6cf24b006",
+ "state_chars": 1172,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n35. The provision empowering the Speaker to reconvene a sitting of the Vidhan Sabha on any date after it has been adjourned sine die is not unique to the Rules of Procedure of the Punjab Vidhan Sabha. A review of the Rules of Procedure of State Legislatures for various states indicates that almost all of them contain an identical or similar provision. By way of illustration, to name a few, the Rules of Procedure for the State Legislatures of Rajasthan,9 Haryana,10 Tamil Nadu,11 Kerala,12 and West Bengal expressly permit the Speaker to call a sitting of the House any time after it has been adjourned. A similar provision is also contained in the first proviso to Rule 15(1) of the Rules of Procedure and Conduct of Business in Lok Sabha.14 Therefore, it is common practice for the Rules of Procedure of State Legislatures and Parliament to permit the Speaker to call a sitting of the House after it has been adjourned sine die.\n\nCLAIM:\nThe Court found that the Speaker of the Punjab Vidhan Sabha had previously exercised the power to reconvene a sitting after adjournment sine die in every year since the Rules of Procedure of that House were framed.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.07,
+     "not_established": 0.92,
+     "contradicted": 0.01
+    },
+    "confidence": 0.89
+   }
+  },
+  "usage": {
+   "input_tokens": 816,
+   "output_tokens": 61,
+   "cost": 3.4272e-05
+  },
+  "id": "gen-dec-1792126267-9LkZNFwanzU6FlAIrv4T",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5849,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:08+0530"
+}

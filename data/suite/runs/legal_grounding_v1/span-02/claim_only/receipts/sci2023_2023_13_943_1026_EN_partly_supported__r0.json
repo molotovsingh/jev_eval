@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_943_1026_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "882c2c7383b9c26ec24bf3f8999c4ddec6a30b7fd601cdd8de91a4e3467a4c2e",
+ "state_chars": 225,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe High Court considered ICOMM Tele and S.K. Jain, followed the dictum in S.K. Jain, and on that basis refused to enforce the deposit requirement against the party invoking arbitration.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0050773737,
+     "partly_supported": 0.007269937,
+     "not_established": 0.9851912,
+     "contradicted": 0.0024614423
+    },
+    "confidence": 0.98025495
+   }
+  },
+  "usage": {
+   "input_tokens": 360,
+   "output_tokens": 0,
+   "cost": 3.6e-06
+  },
+  "id": "gen-dec-1792126768-yB1zgBNN46OxSSs15Jxg",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5349,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:29+0530"
+}

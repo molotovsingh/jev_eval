@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_519_528_EN:supported__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "ec69c54f6993e5e841a18815b5957ab01e35a61101da98bcbf4bd03853988882",
+ "state_chars": 992,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n7. The aggrieved Respondent No. 1, approached the High Court under Section 482, Cr.P.C. and vide impugned order dated 27.01.2020 his petition was allowed and the appellants were summoned to face trial. The High Court observed that the FIR as well as the testimony of Respondent No. 1 during the trial revealed that the insinuations against the Appellants were exactly the same as those attributed to the accused already facing trial. Hence, in the absence of any distinguishable features, the Appellants were also liable to be tried along with Aamir and Akhlima. The High Court further viewed that there existed sufficient grounds for summoning the Appellants as additional accused. 8. Discontented with their summoning by the High Court, the Appellants are before us. B. CONTENTIONS\n\nCLAIM:\nThe High Court noted that the FIR and Respondent No. 1's trial testimony alleged identical conduct by the Appellants as by Aamir and Akhlima, so it summoned them to be tried alongside.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.9269854664097872,
+     "partly_supported": 0.06315071193197898,
+     "not_established": 0.00089409338224791,
+     "contradicted": 0.0089697282759859
+    },
+    "confidence": 0.9026472885463829
+   }
+  },
+  "usage": {
+   "input_tokens": 542,
+   "output_tokens": 1,
+   "cost": 1.084e-05
+  },
+  "id": "gen-dec-1792126189-tdjvhmCVadYSbWXp3OFz",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6445,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:49+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_327_353_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "3773d46de52e4ff417230f852776d3ea1b527ddfb558f37be3d55f25b385e519",
+ "state_chars": 244,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThis Court held that Parmar Constructions and Pardeep Vinod Construction are per incuriam for not considering BCCI, and that the High Court erred in opining on accord and satisfaction under Section 11(6A).",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06750165216451681,
+     "partly_supported": 0.047779621782640974,
+     "not_established": 0.8369391042702014,
+     "contradicted": 0.047779621782640974
+    },
+    "confidence": 0.7825854723602684
+   }
+  },
+  "usage": {
+   "input_tokens": 310,
+   "output_tokens": 0,
+   "cost": 1.302e-05
+  },
+  "id": "gen-dec-1792126116-GNgm83nnvtsxNgT9IfKh",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6324,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:37+0530"
+}

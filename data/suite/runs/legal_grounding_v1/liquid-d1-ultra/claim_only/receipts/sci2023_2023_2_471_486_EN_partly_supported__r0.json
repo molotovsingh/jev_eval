@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_471_486_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "90f06ee6e827a08d5f39d2ef07e545d60d87b760745b7d26ea658a1cb40ee10f",
+ "state_chars": 242,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the Rs. 1 lakh costs on the University were incongruent, and that the High Court's observations on the status of teachers came from its anguish at the original examiner's infirmities.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07498652848935912,
+     "partly_supported": 0.05858537044935356,
+     "not_established": 0.8017634694783968,
+     "contradicted": 0.06466463158289049
+    },
+    "confidence": 0.7356846259711958
+   }
+  },
+  "usage": {
+   "input_tokens": 309,
+   "output_tokens": 0,
+   "cost": 1.2978e-05
+  },
+  "id": "gen-dec-1792126123-2I8x7iFrTCy3BSlH1Z5P",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5564,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:43+0530"
+}

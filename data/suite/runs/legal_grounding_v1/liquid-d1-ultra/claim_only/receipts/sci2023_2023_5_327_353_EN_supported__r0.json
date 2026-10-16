@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_327_353_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "c413b76755a99854222b8e514201178c92d6377f8a02068aeb87a18d90322bc2",
+ "state_chars": 250,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe appellant contends that Parmar Constructions Company and Pardeep Vinod Construction Company are per incuriam since they overlooked the binding BCCI decision, so the Amendment Act, 2015 must govern this case.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07939981782159906,
+     "partly_supported": 0.05349448332704858,
+     "not_established": 0.8080602233422213,
+     "contradicted": 0.05904547550913106
+    },
+    "confidence": 0.7440802977896284
+   }
+  },
+  "usage": {
+   "input_tokens": 308,
+   "output_tokens": 0,
+   "cost": 1.2936e-05
+  },
+  "id": "gen-dec-1792126116-maKT8WCCLKLb7vkVp8TP",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5329,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:37+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_723_730_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "80ba76bd7553a2a9ae1cfbcb4f917212ad63ea78695c59a3536e4a746b74946e",
+ "state_chars": 966,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n12. Having considered the matter and surveyed the law supra, the Court finds that a case for interference has been made out. Under the peculiar facts of the present case, the request for recall of the appellant under Section 311, CrPC was justified, as at the relevant point of time in his initial deposition, there was no occasion for him to bring the relevant facts relating to similarity of data before the Court, which arose after the CFSL expert was examined. 13. Further, we find that if opportunity is given for re-examination, respondents no.2 to 9 will not be prejudiced as they will have ample opportunity to cross-examine the appellant. We have noted their apprehension apropos delay and issued appropriate direction infra.\n\nCLAIM:\nThe Court held that a witness may be recalled under Section 311 CrPC whenever new facts emerge after another expert has testified, and that respondents no.2 to 9 will not be prejudiced by the re-examination.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.42037254231360316,
+     "partly_supported": 0.5675270311528933,
+     "not_established": 0.0029724536808383916,
+     "contradicted": 0.009127972852665254
+    },
+    "confidence": 0.42336937487052434
+   }
+  },
+  "usage": {
+   "input_tokens": 514,
+   "output_tokens": 1,
+   "cost": 1.028e-05
+  },
+  "id": "gen-dec-1792126139-JpqCb4DwRAUVJQNPa6gX",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.598,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:00+0530"
+}

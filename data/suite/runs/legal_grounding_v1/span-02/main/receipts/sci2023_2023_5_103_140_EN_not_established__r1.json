@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_103_140_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "1b7f55bba5a9451bf2e1ae13f16bac4df3905887d81c79f008e524df99852c4f",
+ "state_chars": 1088,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n7. Even during the currency of the license agreement, plaintiff has paid other amounts also for and on behalf of the defendant No. 1 towards wages to the workers, revenue taxes, electricity bills, excise duty, etc. 8. The cause of action has arisen because in lieu of all these financial help from plaintiff, defendant No. 1 entered into tripartite agreement and subsequently amended tripartite agreement with plaintiff and defendant No. 2 Bank, whereby defendant No. 1 mortgaged the suit property with defendant No. 2 Bank and stood as guarantor towards the corporate loan which was obtained by plaintiff in its name to help out the defendant No. 1, wherein it has been specifically agreed by defendant No. 1 that unless all and full legitimate dues of the plaintiff has been paid up, plaintiff shall enjoy the possession of the suit property.\n\nCLAIM:\nDefendant No. 2 Bank sanctioned the corporate loan to the plaintiff only after the tripartite agreement was amended to record defendant No. 1's guarantee, and the plaintiff then used that loan to pay the workers' wages.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.025588723,
+     "partly_supported": 0.35576025,
+     "not_established": 0.0592411,
+     "contradicted": 0.5594099
+    },
+    "confidence": 0.41254655
+   }
+  },
+  "usage": {
+   "input_tokens": 532,
+   "output_tokens": 0,
+   "cost": 5.32e-06
+  },
+  "id": "gen-dec-1792126529-LMxLcOqHKeahzX4FuXnp",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 2.3652,
+ "error": null,
+ "ended_at": "2026-10-16T10:25:31+0530"
+}

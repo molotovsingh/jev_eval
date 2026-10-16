@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_392_402_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "569468870dda1dc83f88a155554f873f1fe11e1bcd84a0b82819c75a37517746",
+ "state_chars": 227,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the election petitioner's allegations of corrupt practice were proved on the evidence, relying on the High Court's findings and the decisions in Siddeshwar and Revanna.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06249840093235475,
+     "partly_supported": 0.04007924976436103,
+     "not_established": 0.8553149521030156,
+     "contradicted": 0.04210739720026874
+    },
+    "confidence": 0.8070866028040208
+   }
+  },
+  "usage": {
+   "input_tokens": 299,
+   "output_tokens": 0,
+   "cost": 1.2558e-05
+  },
+  "id": "gen-dec-1792126122-eZi093iIdJzAmeB9tCXm",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5792,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:42+0530"
+}

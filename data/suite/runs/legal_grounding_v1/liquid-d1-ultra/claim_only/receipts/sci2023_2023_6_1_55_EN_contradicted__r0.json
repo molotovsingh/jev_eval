@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_1_55_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "8ad22971b757168811a45fab817ebc7b08c38e58c65946b16204ded9f0c4d4a3",
+ "state_chars": 256,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nMr. Jain pointed out that the trial is in progress with only two witnesses examined so far, and that the accused, facing serious charges relating to National security, may raise sanction issues before the trial court.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.10132014031972562,
+     "partly_supported": 0.05886658379478752,
+     "not_established": 0.8056120398411702,
+     "contradicted": 0.03420123604431667
+    },
+    "confidence": 0.7408160531215603
+   }
+  },
+  "usage": {
+   "input_tokens": 302,
+   "output_tokens": 0,
+   "cost": 1.2684e-05
+  },
+  "id": "gen-dec-1792126121-Jjd3A5a48GPPXipW9lF5",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7836,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:42+0530"
+}

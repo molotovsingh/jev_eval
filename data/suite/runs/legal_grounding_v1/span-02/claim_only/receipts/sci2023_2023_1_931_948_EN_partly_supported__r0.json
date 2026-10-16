@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_931_948_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "bfc4efe0fb890640497bc73ed7364ac3a7973ab09efeafe99b9b91884d63181c",
+ "state_chars": 248,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the HAMA Act, 1956 rights concern only the adoptive family and cannot be claimed against the government, and therefore rejected the appellant's claim to family pension under Rule 54(14)(b).",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0014611308,
+     "partly_supported": 0.004092633,
+     "not_established": 0.9893783,
+     "contradicted": 0.0050679357
+    },
+    "confidence": 0.9858377
+   }
+  },
+  "usage": {
+   "input_tokens": 370,
+   "output_tokens": 0,
+   "cost": 3.7e-06
+  },
+  "id": "gen-dec-1792126786-FvIAGmsBtnvvnJPCtAvI",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5301,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:46+0530"
+}

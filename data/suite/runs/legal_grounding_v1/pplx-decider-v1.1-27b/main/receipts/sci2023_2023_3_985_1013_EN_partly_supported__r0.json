@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_985_1013_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "dd27a21f0b0ed6a4b13bdbc5e66c1972fff70e8cabb7a091d45858c32e8bcf35",
+ "state_chars": 1148,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n43. The States of Assam and Nagaland by reason of the provisions of the 1962 Act, then the 1971 Act and finally the Amendment Act have the Gauhati High Court as their common High Court and it is the Gauhati High Court that enjoys power of judicial superintendence over all courts within the territories of these two States. Gauhati High Court also exercises administrative control over all district courts and courts subordinate to them. Although the States of Assam and Nagaland in the political map of India have well demarcated areas, for the purpose of administration of justice, both States are mandatorily subject to the jurisdiction of the Gauhati High Court. Having regard to the special nature of jurisdiction that is vested in a common High Court like the Gauhati High Court, there cannot be a truncation of the power available under clauses (a) and (b) of section 24(1), which includes suo motu power.\n\nCLAIM:\nThe Court held that, as the common High Court of Assam and Nagaland, the Gauhati High Court's power under section 24(1) clauses (a) and (b) cannot be truncated, and that it may be exercised only by a Full Bench.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.016638903299074984,
+     "partly_supported": 0.8808283149830762,
+     "not_established": 0.09215885951441018,
+     "contradicted": 0.010373922203438642
+    },
+    "confidence": 0.841104419977435
+   }
+  },
+  "usage": {
+   "input_tokens": 568,
+   "output_tokens": 1,
+   "cost": 1.136e-05
+  },
+  "id": "gen-dec-1792126164-KeXjOo7Yh4VxHX5jEQPb",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.562,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:25+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_8_1098_1138_EN:not_established__r2",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "fd358eec8ac478963a07856fc289b44a891f952b4e7a2f71ac98eef43d266e59",
+ "state_chars": 1437,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n42. As noticed by us, the appellants had also appealed against the Judgment of the learned Single Judge. The Single Judge, it must be remembered, while upholding the Order of the second appellant (District Registrar) in regard to the value of the plant and machinery, had directed deducting the value of the current assets and also directed making available benefits of GoMS 103 dated 07.02.2001. Apparently, Respondents 1 and 2 in the Appeal gave up their claim to the exemption on the basis that they succeeded in having the sale deed registered without having to include the value of plant and machinery before the Division Bench. The stand of the appellants would appear to be that GoMS 103 dated 07.02.2001 applied to new industrial units other than those listed as ineligible under GoMS 9 dated 05.01.2001. It appears to be their case that the subject industry is a mini steel industry and mini steel industry plants were not eligible and the item appears as Item 56 in Annexure 1 to GoMS 9 dated 05.01.2001.Since, the respondents gave up their claim for exemption, the case of the appellants was not gone into by the Division Bench. We are of the view that the second appellant can look into this aspect as well.\n\nCLAIM:\nThe Court noted that the second appellant, the District Registrar, had imposed a penalty on Respondents 1 and 2 for registering the sale deed without including the value of plant and machinery.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.02,
+     "partly_supported": 0.26,
+     "not_established": 0.46,
+     "contradicted": 0.26
+    },
+    "confidence": 0.28
+   }
+  },
+  "usage": {
+   "input_tokens": 905,
+   "output_tokens": 61,
+   "cost": 3.801e-05
+  },
+  "id": "gen-dec-1792126290-jmKUDEwXQNZ0yCwwiwHf",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5211,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:31+0530"
+}

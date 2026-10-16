@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_7_134_184_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "aa9fba58f48ee40ba844b8f349aaf13faa3388a70a677430425daf1c3249f578",
+ "state_chars": 212,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe High Court recorded that the judgment of Vinay Tyagi had been brought to its attention when it decided Crl. O.P. No. 6371 of 2014, and so it applied the principle there.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07290913730534167,
+     "partly_supported": 0.05421869721196454,
+     "not_established": 0.7795518867211565,
+     "contradicted": 0.09332027876153727
+    },
+    "confidence": 0.7060691822948754
+   }
+  },
+  "usage": {
+   "input_tokens": 306,
+   "output_tokens": 0,
+   "cost": 1.2852e-05
+  },
+  "id": "gen-dec-1792126118-MUN1P7P3StKFU0iUQXLA",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5731,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:38+0530"
+}

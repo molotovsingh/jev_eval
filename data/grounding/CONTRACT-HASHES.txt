@@ -1,0 +1,21 @@
+frozen 2026-10-16T04:30:13Z
+076f52e3489e644523a1a524a38e18bc0d7238083d11e6d4f7d2c5c22b2fbffa  CONTRACT.md
+445e29d7cc622a5d9fad8208070d9186eefeebe740efcc53d4d7c09daccdd5c6  writer/WRITER-PROMPT.txt
+e27a7f23e01a00209856c4726df87e00117f88279e9a77fa395c56e79dad9378  passages.jsonl
+bc68f2d678ac8e89bd1634cc4510e6c2422b5e8dfed5e896b9ac37634aa7dbbe  passages_reserve.jsonl
+4a0a48e79986f0b1aea3df29fce08beca5e4b8a17254f714ab6ee1cfbcda1e45  BOUNDARY-CHECK.md
+b5dea77a5ad6bcd661af475d914564299f1c830c9ca2c64ccdc28891ddd0d7ec  ../../jev_eval/grounding_sample.py
+amendment 1 2026-10-16T04:31:18Z: reviewer prompt written after freeze, before any reviewer call; implements the contract's reviewer section
+8ff4802ec35d21656335776af65253a3c9890952e6ff168f8c42317b2d87cb41  reviewer/REVIEWER-PROMPT.txt
+amendment 2 2026-10-16T04:31:38Z: question for models under test, written before any model-under-test call; definitions and rules verbatim from this contract
+62c70300bb298d7fda0a1c9bea0f6061888cef7924f480de6e027c01272e00c4  ../suite/fixtures/legal_grounding_v1.questions.json
+amendment 3 2026-10-16T04:38:23Z: shortcut audit round 1 FAILED (surface classifier test accuracy 0.6667 >= 0.50; one-vs-rest feature AUC: not_established novel_share 0.93 / jaccard 0.05, supported length 0.94 / jaccard 0.86). Taking the ONE declared rebuild for the offending labels supported and not_established; partly_supported and contradicted claims kept. Round-1 files preserved (*-round1.*).
+aac060d4079809f42f8819d5bf06a3d635b3a51c6234469308c0c4a20789e216  writer/REBUILD-PROMPT.txt
+af58b9a1639166061e6f5dbff403746d449be81767a73787e11b854d08fe6a9a  audit-round1.json
+final 2026-10-16T04:47:12Z: round-2 review agreement 224/240; audit round 2 PASS (surface classifier test accuracy 0.3125). Fixture frozen before any model-under-test call.
+3998b28ccce5a47db7621553843666dedc40249e63dc9bef887168d5c761d651  items_final.jsonl
+20ce0f25d5edb4391364b2532d0732868268b684d0b8760cb39e0aa68ce67b3d  audit.json
+96ccd5d651f9c62688233e97326e2da5db5a7599b4d39d492763be404782a6a5  items.jsonl
+b7d545c4f4f98f06e54a3d74fa646612bd76daf991dcdf287124e2c31ceaa266  items_rejected.jsonl
+1175595205893d71cd44d1cb8d32295c84cc621c48a2acafb3c0d26d48e2e768  writer/claims.jsonl
+4d6e4503f7cf676393c7af3017df0ed08386ee365777245e17cade2133feeaba  reviewer/labels.jsonl

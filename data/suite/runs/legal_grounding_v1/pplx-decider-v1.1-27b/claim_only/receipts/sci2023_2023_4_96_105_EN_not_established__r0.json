@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_4_96_105_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "03ebd05b78e98f07f04e031aa8b9dc1b89c3cede861fd039cdd8aecbdf6254e1",
+ "state_chars": 233,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nIn Gandi Doddabasappa, this Court relied on its earlier decision in State of Uttar Pradesh v. Krishna Master while commuting the death sentence of the accused who murdered his pregnant daughter.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.016800150674481987,
+     "partly_supported": 0.03337834972215302,
+     "not_established": 0.9320671694252534,
+     "contradicted": 0.01775433017811167
+    },
+    "confidence": 0.9094228925670045
+   }
+  },
+  "usage": {
+   "input_tokens": 354,
+   "output_tokens": 1,
+   "cost": 7.08e-06
+  },
+  "id": "gen-dec-1792126201-caTT6L2Ugx6tS4AdvTQm",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5881,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:01+0530"
+}

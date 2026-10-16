@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_4_96_105_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "133369cc79caa956bcc3964a35d4b9cedabcc0fc252e15ec160c673d9e6ff5ab",
+ "state_chars": 1165,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n20. However, the only question that arises is, as to whether the present case could be considered as one to be ‘rarest of the rare’ so as to award death penalty. 21. In the case of State of Uttar Pradesh v. Krishna Master and others, the accused had killed six persons and wiped of almost the whole family on the ground of saving the honour of the family. In the said case, though this Court found that the same would fall within the ‘rarest of the rare’ case, it commuted the capital sentence to the one to rigorous imprisonment for life and fine of Rs.25,000/- each. 22. This Court in the case of Gandi Doddabasappa alias Gandhi Basavaraj v. State of Karnataka, wherein the accused had committed murder of his daughter, who was in the advanced stage of pregnancy, though upheld the conviction of the accused under Section 302 IPC, but commuted the sentence from capital punishment to imprisonment for life.\n\nCLAIM:\nIn Gandi Doddabasappa, where the accused murdered his daughter in advanced pregnancy, this Court upheld the Section 302 IPC conviction but commuted the death sentence to life imprisonment because the case was not rarest of the rare.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.06599552,
+     "partly_supported": 0.7929152,
+     "not_established": 0.033834364,
+     "contradicted": 0.10725488
+    },
+    "confidence": 0.72388697
+   }
+  },
+  "usage": {
+   "input_tokens": 572,
+   "output_tokens": 0,
+   "cost": 5.72e-06
+  },
+  "id": "gen-dec-1792126375-inAASimtQXne1uymjHE7",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 2.3633,
+ "error": null,
+ "ended_at": "2026-10-16T10:22:57+0530"
+}

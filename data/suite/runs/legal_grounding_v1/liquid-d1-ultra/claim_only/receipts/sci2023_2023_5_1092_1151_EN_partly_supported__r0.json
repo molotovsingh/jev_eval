@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_1092_1151_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "f280779c33b348908c3e727b69236a2ca894b9767a281ae2912a76517f88ce32",
+ "state_chars": 251,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that compound interest can never be awarded by Consumer Fora in money refund cases, though the forum may still fix compensation and punitive damages after specifying the relevant factors and basis.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.042921594308098755,
+     "partly_supported": 0.054937629133460154,
+     "not_established": 0.6483515779105877,
+     "contradicted": 0.2537891986478534
+    },
+    "confidence": 0.5311354372141169
+   }
+  },
+  "usage": {
+   "input_tokens": 299,
+   "output_tokens": 0,
+   "cost": 1.2558e-05
+  },
+  "id": "gen-dec-1792126114-DbP7iTDfQLfnpDtgGloM",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6823,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:35+0530"
+}

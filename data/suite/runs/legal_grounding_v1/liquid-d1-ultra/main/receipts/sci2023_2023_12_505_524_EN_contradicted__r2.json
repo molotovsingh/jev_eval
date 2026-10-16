@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_505_524_EN:contradicted__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "0a0a81ce75d87d735ceedb484c56008373a576eb310de978335280a43ce4106e",
+ "state_chars": 1099,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. Relying on replies received (under the Right to Information Act, 2005) from the respective jails in which the petitioner has been lodged – counsel demonstrated that from 2000-2016, a total of 28 convicts sentenced to life imprisonment, who were involved in the murder of a woman, had been granted premature release. However, despite being recommended three times by the Advisory Board with detailed remarks on his reformation, the State government had rejected his case for premature release without assigning any reasoning, in its orders. This, it was argued, was grounds for setting aside these orders. 11. Lastly, counsel pointed to material produced by the respondent state itself, to demonstrate that the Jail Advisory Board had found the petitioner, who is aged 67 years old, to be hardworking, disciplined, and reformed, and prayed for his premature release.\n\nCLAIM:\nCounsel pointed to the respondent State's own material showing that the Jail Advisory Board found the petitioner, aged 57, to be hardworking, disciplined and reformed, and prayed for his premature release.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.06593785908617235,
+     "partly_supported": 0.023384051388829385,
+     "not_established": 0.008292866449315525,
+     "contradicted": 0.9023852230756828
+    },
+    "confidence": 0.8698469641009104
+   }
+  },
+  "usage": {
+   "input_tokens": 488,
+   "output_tokens": 0,
+   "cost": 2.0496e-05
+  },
+  "id": "gen-dec-1792126085-jTxa8N8Az4m25IcpEDdf",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 1.6254,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:05+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_724_742_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "bd3c73ffa04bf92c1a10cf8a9db311724c48f68db5a45d3673e08ee0101855c3",
+ "state_chars": 1145,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n16. Shri Rakesh Dwivedi, learned Senior Counsel for the respondents contrarily urged that under the Building Regulations, 2/3rd area of the ‘vacant land’ can be utilized for construction and not 50% as claimed by the appellants. Secondly, the lands which are to be excluded under sub-clause (i) of Section 2(q) are such lands where no construction is permissible at all under the Building Regulations. He illustratively refers to the lands notified as ‘green belt’, ‘forest land’, ‘playground’ or for such other public purposes as may have been described in the Town Planning Scheme whereunder construction of a building is prohibited in an area. Shri Dwivedi maintains that entire land measuring 3429 sq.m. has been rightly treated as ‘vacant land’, out of which the appellants are entitled to retain 500 sq.m. only. Hence, the Competent Authority is right in determining the surplus ‘vacant land’ in the hands of the appellants.\n\nCLAIM:\nShri Rakesh Dwivedi urged that the appellants had already sold part of the 3429 sq.m. before the Competent Authority began determining the surplus vacant land, and that the sale was invalid.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.001594963,
+     "partly_supported": 0.01622732,
+     "not_established": 0.7523616,
+     "contradicted": 0.22981612
+    },
+    "confidence": 0.6698155
+   }
+  },
+  "usage": {
+   "input_tokens": 575,
+   "output_tokens": 0,
+   "cost": 5.75e-06
+  },
+  "id": "gen-dec-1792126472-JsN2DlR4d5EjuH1FTHad",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.6453,
+ "error": null,
+ "ended_at": "2026-10-16T10:24:33+0530"
+}

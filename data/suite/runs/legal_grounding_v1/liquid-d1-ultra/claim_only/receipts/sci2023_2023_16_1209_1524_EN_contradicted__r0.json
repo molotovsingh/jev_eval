@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_1209_1524_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "5b75341d63577be27967dc32e0698178a7a4073486adb1ba31a8b167097c3ea8",
+ "state_chars": 193,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the word including in Clause (2) of Article 32 is a word of limitation, so that only the five named writs may be issued by this Court.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.087374802552049,
+     "partly_supported": 0.058867514391868846,
+     "not_established": 0.6612681031328911,
+     "contradicted": 0.192489579923191
+    },
+    "confidence": 0.5483574708438548
+   }
+  },
+  "usage": {
+   "input_tokens": 298,
+   "output_tokens": 0,
+   "cost": 1.2516e-05
+  },
+  "id": "gen-dec-1792126121-mEzVhDDUAKzQVjz8RjQm",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6129,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:41+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_232_245_EN:supported__r2",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "3d3d9034f6736cd96bd15c407e1fe877492591d2e1beff5f9be05334a11228c5",
+ "state_chars": 1541,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n3. The eligibility criterion provided for admission to engineering courses and the same reads as under: “1. Must have secured at least 75% aggregate marks in the Class XII (or equivalent) Board Examination. The aggregate marks for SC, ST and PwD candidates should be at least 65%.’’ The respondent issued the admission brochure for academic year 2023-24 for four reserved categories. The eligibility criterion applicable, inter alia, to sports candidates was mentioned in clause 1(b) which is extracted below: “b. The candidate has secured minimum 75% marks in the Class XII (or equivalent) examination of respective stream and Board.” 4. Seventeen (17) seats were earmarked for the sports category (under the 2% quota). The university received a total of 34 applications -of which 28 applicants fulfilled the eligibility criterion -of securing 75% marks and above. The remaining six applications included that of the appellant who did not secure the basic 75% marks. Further, 16 out of the total 17 seats in the Sports Category have already been allocated to eligible candidates and only 1 seat has fallen vacant as on date in Materials and Metallurgical Engineering branch for which the counselling is scheduled to be held on 10.08.2023. It is acknowledged that the applicable Sports Policy for the UT had been published earlier.\n\nCLAIM:\nThe Court noted that out of 34 applications for the 17 sports-category seats, 28 applicants satisfied the minimum 75% marks requirement, and the appellant was among the six who did not.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.19,
+     "partly_supported": 0.8,
+     "not_established": 0,
+     "contradicted": 0.01
+    },
+    "confidence": 0.73
+   }
+  },
+  "usage": {
+   "input_tokens": 906,
+   "output_tokens": 59,
+   "cost": 3.8052e-05
+  },
+  "id": "gen-dec-1792126296-eSAO5rn8bhRvSiWI3gRq",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5118,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:37+0530"
+}

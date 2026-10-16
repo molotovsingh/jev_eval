@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_573_657_EN:partly_supported__r1",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "4f1d9fee4fa3f5ff2b6ffcadf36ada1d09d5709bca39d44d333deaff2b751766",
+ "state_chars": 1267,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n44. In the instant case the principle of admission is the best proof that can be applied to conclude that the assessee itself had classified the product as ‘zarda/jarda scented tobacco’ based on the declaration in ER-I returns for April 2006 and onwards. On advent of 8-digit era under the CETA, ‘chewing tobacco’ was classified under CET SH 2403 9910, and ‘zarda/jarda scented tobacco’ came to be separately classified under CET SH 2403 9930 from 01.03.2005 despite such classification, the notification issued in respect of goods to be assessed on the basis on MRP continued to show the tariff heading and the goods covered under ‘chewing tobacco’ head as 2404.41. When Notification No.2 of 2006 dated 01.03.2006 came to be issued and it reflected under Serial No.28 that all goods classified under entry SH 2403 9910 to 2403 9920 were covered for MRP assessment and the product ‘zarda/jarda scented tobacco’ was not included under said entry, it necessarily meant that ‘zarda scented tobacco’ could not be determined under MRP assessment scheme.\n\nCLAIM:\nThe Court held that the assessee's own ER-I declarations from April 2006 amounted to an admission that the product was zarda/jarda scented tobacco, so it had to be assessed on transaction value.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.3138016126880764,
+     "partly_supported": 0.605242316425819,
+     "not_established": 0.04343865484654167,
+     "contradicted": 0.037517416039562955
+    },
+    "confidence": 0.4736564219010921
+   }
+  },
+  "usage": {
+   "input_tokens": 646,
+   "output_tokens": 1,
+   "cost": 1.292e-05
+  },
+  "id": "gen-dec-1792126184-dQ1hLWiThtRlJiTZTvUE",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 1.3593,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:45+0530"
+}

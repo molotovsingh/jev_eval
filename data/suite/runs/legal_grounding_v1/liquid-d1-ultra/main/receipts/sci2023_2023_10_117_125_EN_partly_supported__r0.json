@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_117_125_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "5181bb18bf85e6d08cf40794c9a13b8dc1b5bba34ea2acb2f4c8e86105352749",
+ "state_chars": 1653,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n15. In the case on hand, the management of FCI filed a writ petition challenging the Award passed by the Tribunal but having secured conditional interim relief therein, the management chose to implement the impugned Award though it was under no compulsion to do so. As pointed out hereinbefore, the management did not stop short at just reinstating the workmen in service but went further and absorbed them in regular service. Such absorption in service was not at all required under the interim order dated 05.08.1999 and was, therefore, squarely attributable to the will and volition of the management of FCI itself. In effect, the management of FCI, be it for whatever reason, chose to acquiesce with and accept the Award in its entirety, though it made such compliance subject to the result of the writ petition. Its somnolence, thereafter, in taking timely measures for expeditious disposal of the writ THEIR WORKMEN THROUGH THE JOINT SECRETARY (WELFARE), FCI petition compounded the matter further, leading to the passing of 18 long years, which conclusively weighed with the learned Judge and, in our considered opinion, rightly so. A party to a proceeding cannot be permitted to challenge the same but thereafter abide by it out of its own free will; garner benefit from it; get the opposite party to effectively alter its position; and then press its challenge after the passage of a considerable length of time.\n\nCLAIM:\nThe Court held that FCI's management implemented the Award and absorbed the workmen of its own volition, and that its delay of 18 years in pursuing the writ petition alone justified dismissing its challenge.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.07135574059448953,
+     "partly_supported": 0.19151605611236422,
+     "not_established": 0.010933366839509311,
+     "contradicted": 0.7261948364536369
+    },
+    "confidence": 0.6349264486048493
+   }
+  },
+  "usage": {
+   "input_tokens": 601,
+   "output_tokens": 0,
+   "cost": 2.5242e-05
+  },
+  "id": "gen-dec-1792126106-y9GPzw9Vyx67NGtwNYeZ",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5951,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:27+0530"
+}

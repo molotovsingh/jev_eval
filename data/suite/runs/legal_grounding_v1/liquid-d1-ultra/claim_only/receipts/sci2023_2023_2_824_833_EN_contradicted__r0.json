@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_824_833_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "734192a760622e970dd240cab6e2a4f1c204ce1e5ff3d9d9aa55333cd1a7a5ea",
+ "state_chars": 242,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe accused was arrested on 29.01.2022 and the 90 days were to expire on 29.04.2022; the first extension on 22.04.2022 was granted in his presence, while the second on 22.05.2022 was granted without him.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07583306814116479,
+     "partly_supported": 0.06870383825919293,
+     "not_established": 0.7717610127638155,
+     "contradicted": 0.08370208083582686
+    },
+    "confidence": 0.6956813503517539
+   }
+  },
+  "usage": {
+   "input_tokens": 324,
+   "output_tokens": 0,
+   "cost": 1.3608e-05
+  },
+  "id": "gen-dec-1792126126-9yXx7JkwZesLNbxAEaVC",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6785,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:47+0530"
+}

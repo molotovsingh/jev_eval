@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_724_742_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "60a813029b4bc799166966faa01635b0110df3d8ec46aeededa91e8973a02abc",
+ "state_chars": 257,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nShri Rakesh Dwivedi, for the respondents, contended that sub-clause (i) of Section 2(q) excludes only land on which the Building Regulations allow no construction at all, such as green belt, forest land or playgrounds.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.09744257163986754,
+     "partly_supported": 0.04210066018222911,
+     "not_established": 0.8139874250774134,
+     "contradicted": 0.04646934310048992
+    },
+    "confidence": 0.7519832334365512
+   }
+  },
+  "usage": {
+   "input_tokens": 314,
+   "output_tokens": 0,
+   "cost": 1.3188e-05
+  },
+  "id": "gen-dec-1792126116-prvH6AxRFkyhJaZAhKUu",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6352,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:36+0530"
+}

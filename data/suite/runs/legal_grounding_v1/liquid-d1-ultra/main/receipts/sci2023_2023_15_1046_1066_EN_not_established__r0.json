@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_15_1046_1066_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "2fc7640d23c27b504ec3d9b53bb52aeae766ebb6b9d348ee09c97e24e9ae60ba",
+ "state_chars": 1540,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n18. The NFC was established much after the 1946 Act and the CCA Rules, 1965 had come into force. Yet a conscious decision was taken by the management of NFC to submit draft Standing Orders under Section 3 of the 1946 Act, which was duly certified by the certifying authority and then notified which then became applicable since then. Once the standing orders have been notified and have come into force, there is a procedure prescribed under the 1946 Act for modifying or withdrawing such a standing order, which we have stated in the preceding paragraphs. There is nothing or record to show that after the standing orders, which stood certified in the year 1973 and were in force, any subsequent modification was made or any order passed curtailing these standing orders, under Section 10 of the 1946 Act. Nothing has also been placed on record to suggest that a notification under Section 13B of the 1946 Act was made by Government of India, making its intentions clear that from henceforth for such and such matters, it will be the CCA Rules, 1965 which will be applicable and not the standing orders. In the absence of such notification, we do not find any fault with the order of the Andhra Pradesh High Court which has held that it will be the standing orders and not the CCA Rules, 1965 which will be applicable.\n\nCLAIM:\nThe Court held that the CCA Rules, 1965 stood repealed for NFC employees from 1973, when the certifying authority certified the draft Standing Orders submitted by NFC's management under Section 3.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.11944999379185085,
+     "partly_supported": 0.08882868848452158,
+     "not_established": 0.11944999379185085,
+     "contradicted": 0.6722713239317767
+    },
+    "confidence": 0.5630284319090356
+   }
+  },
+  "usage": {
+   "input_tokens": 588,
+   "output_tokens": 0,
+   "cost": 2.4696e-05
+  },
+  "id": "gen-dec-1792126093-1eacJenNI2M2DSrJlRhX",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5884,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:13+0530"
+}

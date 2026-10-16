@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_1181_1190_EN:partly_supported__r1",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "baacf4a4b1abf321df313bab3d5cd7076e941722ee39a1c422105395bcfc226c",
+ "state_chars": 1182,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n20. If one may say the indulgence to the junior members of the Bar, in a sense, is more than to the senior members because it is also part of the duty of the Bench to help with the evolution of the Bar. The underlying principle for ages has been that the credit should go to the junior counsel without the discredit going to him, and through ages, many lawyers have learnt in this process, including the persons who now form the Bench. 21. We have, thus, not the slightest hesitation in coming to the conclusion that this writ petition is a misadventure largely of petitioner No.1 in continuation of some of his past misadventures. It appears that the judgments and orders passed earlier do not seem to have had any salutary or counselling effect on petitioner No.1 for any self-introspection, but he seeks to carry on a vilification campaign against all and sundry. Obviously, the system is not able to correct petitioner No.1 in his approach.\n\nCLAIM:\nThe Court concluded that the writ petition was a misadventure of petitioner No.1 and that earlier judgments had no corrective effect on him, and so it imposed heavy costs on him to deter his vilification campaign.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.02381537349865492,
+     "partly_supported": 0.8690064458833306,
+     "not_established": 0.10141577785712846,
+     "contradicted": 0.0057624027608859174
+    },
+    "confidence": 0.8253419278444408
+   }
+  },
+  "usage": {
+   "input_tokens": 560,
+   "output_tokens": 1,
+   "cost": 1.12e-05
+  },
+  "id": "gen-dec-1792126163-sqQdda2ENkkokF7Lmffy",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5663,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:23+0530"
+}

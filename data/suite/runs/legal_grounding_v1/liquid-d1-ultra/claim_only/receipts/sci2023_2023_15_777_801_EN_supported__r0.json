@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_15_777_801_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "64b7c7c8dec39aee437f8a4008ad7c93bf2de29a474c34d62d07382d78ab55aa",
+ "state_chars": 260,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the Rules of Procedure in Rajasthan, Haryana, Tamil Nadu, Kerala and West Bengal expressly let the Speaker call the House to sit after adjournment, and Lok Sabha's Rule 15(1) first proviso is similar.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06529528925692016,
+     "partly_supported": 0.046217894301018955,
+     "not_established": 0.8505505225885568,
+     "contradicted": 0.03793629385350412
+    },
+    "confidence": 0.8007340301180758
+   }
+  },
+  "usage": {
+   "input_tokens": 315,
+   "output_tokens": 0,
+   "cost": 1.323e-05
+  },
+  "id": "gen-dec-1792126113-dgs8av7Awch6YkqGWKYi",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5468,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:33+0530"
+}

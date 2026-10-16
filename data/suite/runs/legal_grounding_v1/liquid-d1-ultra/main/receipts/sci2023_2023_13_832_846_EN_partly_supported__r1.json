@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_832_846_EN:partly_supported__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "20ef7bbd26ae25188bf1bcd4d6127c637f086ef5588704af46ec626d831633f9",
+ "state_chars": 1120,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n11. Similarly, the law is also well settled as to what could be said to be “Desertion” in the divorce proceedings filed under Section 13 of the said Act. The expression “Desertion” had come up under the judicial scrutiny of this Court in BipinChandra JaiSinghBai Shah vs. Prabhavati, which was again considered in case of Lachman UtamChand Kirpalani vs. Meena alias Mota. This Court collating the observations made in the earlier decisions, stated its view as under: - “Collating the aforesaid observations, the view of this Court may be stated thus: Heavy burden lies upon a petitioner who seeks divorce on the ground of desertion to prove four essential conditions, namely, (1) the factum of separation; (2) animus deserendi; (3) absence of his or her consent; and (4) absence of his or her conduct giving reasonable cause to the deserting spouse to leave the matrimonial home.”\n\nCLAIM:\nCollating Bipin Chandra and Lachman Utam Chand Kirpalani, this Court held that the petitioner must prove the four essential conditions of desertion, and that the desertion must have continued for at least two years.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.050577118790766776,
+     "partly_supported": 0.802652682747929,
+     "not_established": 0.04582225504246169,
+     "contradicted": 0.10094794341884247
+    },
+    "confidence": 0.7368702436639053
+   }
+  },
+  "usage": {
+   "input_tokens": 519,
+   "output_tokens": 0,
+   "cost": 2.1798e-05
+  },
+  "id": "gen-dec-1792126079-ywa3U6K0NZt1MGWqAEFl",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5769,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:59+0530"
+}

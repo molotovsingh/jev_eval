@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_771_787_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "5bdfd37ca55afca36c88c78cfaed9d2119eb1caefa590bdec449139278dd6125",
+ "state_chars": 224,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel for the appellant (A-4) contended that PW-9's statement was recorded at 11:30 p.m. although the incident occurred at 6:30 p.m. with PW-9 present, and this delay was unexplained.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06851022260362177,
+     "partly_supported": 0.05094745531981369,
+     "not_established": 0.8494441917365604,
+     "contradicted": 0.031098130340004176
+    },
+    "confidence": 0.7992589223154138
+   }
+  },
+  "usage": {
+   "input_tokens": 317,
+   "output_tokens": 0,
+   "cost": 1.3314e-05
+  },
+  "id": "gen-dec-1792126123-a6t2T5OdAlkBd1u9v6VH",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5674,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:44+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_832_846_EN:supported__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "fc8dabf7184f05739d7569c6cfa9707c21e14884bc2a4e4ba97058845ae3d23d",
+ "state_chars": 1108,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n11. Similarly, the law is also well settled as to what could be said to be “Desertion” in the divorce proceedings filed under Section 13 of the said Act. The expression “Desertion” had come up under the judicial scrutiny of this Court in BipinChandra JaiSinghBai Shah vs. Prabhavati, which was again considered in case of Lachman UtamChand Kirpalani vs. Meena alias Mota. This Court collating the observations made in the earlier decisions, stated its view as under: - “Collating the aforesaid observations, the view of this Court may be stated thus: Heavy burden lies upon a petitioner who seeks divorce on the ground of desertion to prove four essential conditions, namely, (1) the factum of separation; (2) animus deserendi; (3) absence of his or her consent; and (4) absence of his or her conduct giving reasonable cause to the deserting spouse to leave the matrimonial home.”\n\nCLAIM:\nThis Court held that a petitioner seeking divorce on ground of desertion carries a heavy burden to prove separation, intention to desert, lack of consent, and no conduct giving reasonable cause to leave.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.8193927967771183,
+     "partly_supported": 0.16069830216488584,
+     "not_established": 0.008732153641518435,
+     "contradicted": 0.011176747416477388
+    },
+    "confidence": 0.7591903957028244
+   }
+  },
+  "usage": {
+   "input_tokens": 509,
+   "output_tokens": 0,
+   "cost": 2.1378e-05
+  },
+  "id": "gen-dec-1792126079-JgLX0wdmSz7vgiW43zqB",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7418,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:59+0530"
+}

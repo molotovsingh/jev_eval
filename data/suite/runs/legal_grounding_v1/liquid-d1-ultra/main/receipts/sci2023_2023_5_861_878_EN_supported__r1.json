@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_861_878_EN:supported__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "94b002fa43d714f6507e026f54361d66aa1e34f89234d13c9a01cb3bc66af13f",
+ "state_chars": 1235,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. The orders passed by the State Registrar and the Registrar General, Haryana were challenged before the High Court of Punjab & Haryana, at Chandigarh, in C.W.P. No. 19666 of 2021 together with an application for stay. Though, the matter is still pending adjudication there is no interim order as of now. 11. Before the National Commission, an additional affidavit was filed by the respondent in the review application, placing reliance upon the order dated 07.09.2021 of the Registrar General, Haryana which is pending adjudication before the High Court. Similarly, the appellant also filed an application bringing to the notice of the National Commission, the pendency of the writ petition and the stay application. By the impugned orders, all the matters along with the interlocutory applications were adjourned awaiting appropriate orders in the writ petition. Seeking to set aside the aforesaid orders passed by the National Commission, the present appeals are filed before us. SUBMISSIONS\n\nCLAIM:\nBecause the National Commission adjourned every matter and interlocutory application pending suitable orders in the writ petition, the appellant has brought appeals before this Court to have those orders set aside.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.6667748872805463,
+     "partly_supported": 0.23646351951725625,
+     "not_established": 0.031244443391468514,
+     "contradicted": 0.06551714981072884
+    },
+    "confidence": 0.5556998497073952
+   }
+  },
+  "usage": {
+   "input_tokens": 518,
+   "output_tokens": 0,
+   "cost": 2.1756e-05
+  },
+  "id": "gen-dec-1792126053-LiHlCARdTcXJrdloNwbK",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5937,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:34+0530"
+}

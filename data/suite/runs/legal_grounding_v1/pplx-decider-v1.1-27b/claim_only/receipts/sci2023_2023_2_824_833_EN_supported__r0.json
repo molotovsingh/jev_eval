@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_824_833_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "fb5d69804b1a4dac2ecba3e6b736afd4cbc8d506d1a161d2d1427f1e7bd06110",
+ "state_chars": 241,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the Trial Court granted the first thirty-day extension on 22.04.2022, and that the accused was told about it on 23.04.2022, before the 90 days from his arrest on 29.01.2022 expired.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.03249876571588197,
+     "partly_supported": 0.055482226243851546,
+     "not_established": 0.8873771207237667,
+     "contradicted": 0.024641887316499717
+    },
+    "confidence": 0.8498361609650223
+   }
+  },
+  "usage": {
+   "input_tokens": 387,
+   "output_tokens": 1,
+   "cost": 7.74e-06
+  },
+  "id": "gen-dec-1792126214-RdIKjmBgJJ08dAhuG4xp",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.565,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:15+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_1169_1196_EN:supported__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "1758b3d2448926151581a1b3494d50e4065ad2d765108fb6a6de6a966057d592",
+ "state_chars": 1560,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n12. Mr. Salva further submitted that the total liability of the MSFC is not more than ` 32 crores, in respect of past employees, including those who had retired, sought VRS, or had died before the pay revision was made effective. The figure of existing employees, as on the date of the issuance of the order was 114; 130 had retired and 631 had sought voluntary retirement. However, all of them had benefited and secured interim relief to the extent of 30%, through the orders of the MSFC itself. In these circumstances, singling out existing employees from a homogenous larger group, amounted to hostile discrimination against those left out. 13. It was submitted that those who had sought voluntary retirement cannot be left out, on the ground that they had secured benefits and not completed their tenure. In this regard, Mr. Salva placed reliance on the following condition (Clause 5) of the VRS scheme: “The officers/employees whose request for voluntary retirement is accepted by the Corporation will be entitled for payment of arrears on account of revision of pay-scales and allowances as also for the difference of voluntary retirement benefits accruing to them on account of revision of pay-scales, if and as may be made effective retrospectively to the employees of the Corporation by the Board and approved by Govt. of Maharashtra and IDBI.”\n\nCLAIM:\nMr Salva argued that MSFC's total liability was no more than 32 crores for past employees, and that all of them had already received 30% interim relief through the MSFC's own orders.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.9742109507118892,
+     "partly_supported": 0.024219533555407853,
+     "not_established": 0.00032468944903548547,
+     "contradicted": 0.0012448262836673497
+    },
+    "confidence": 0.9656146009491856
+   }
+  },
+  "usage": {
+   "input_tokens": 647,
+   "output_tokens": 1,
+   "cost": 1.294e-05
+  },
+  "id": "gen-dec-1792126149-h4wVoeCtgLzbogqj2875",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 14.742,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:24+0530"
+}

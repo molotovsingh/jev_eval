@@ -1,0 +1,143 @@
+{
+ "baselines": {
+  "always_supported_false_clearance_rate": 1.0,
+  "surface_classifier_test_accuracy": 0.3125,
+  "test_majority_accuracy": 0.2679
+ },
+ "fixture": "legal_grounding_v1",
+ "fixture_fingerprint": "63c1530a052dd7255ae42a9b00e367e425c08f70a29893f733214ef3c202a724",
+ "metrics": {
+  "dev_for_information": {
+   "accuracy": 0.8125,
+   "auc_supported_vs_rest": 0.9974,
+   "confusion_true_by_pred": {
+    "contradicted": {
+     "contradicted": 30,
+     "not_established": 0,
+     "partly_supported": 0,
+     "supported": 0
+    },
+    "not_established": {
+     "contradicted": 5,
+     "not_established": 10,
+     "partly_supported": 8,
+     "supported": 1
+    },
+    "partly_supported": {
+     "contradicted": 4,
+     "not_established": 0,
+     "partly_supported": 25,
+     "supported": 0
+    },
+    "supported": {
+     "contradicted": 0,
+     "not_established": 0,
+     "partly_supported": 2,
+     "supported": 26
+    }
+   },
+   "contradicted_as_not_established": 0,
+   "false_clearance_rate": 0.012,
+   "flip_rate": 0.0631,
+   "macro_f1": 0.7961,
+   "n_items": 112,
+   "not_established_as_contradicted": 5,
+   "recall_by_label": {
+    "contradicted": "30/30",
+    "not_established": "10/24",
+    "partly_supported": "25/29",
+    "supported": "26/28"
+   },
+   "scored": 111
+  },
+  "headline_test": {
+   "accuracy": 0.7946,
+   "accuracy_ci95": [
+    0.7143,
+    0.8707
+   ],
+   "auc_supported_vs_rest": 0.9874,
+   "confusion_true_by_pred": {
+    "contradicted": {
+     "contradicted": 30,
+     "not_established": 0,
+     "partly_supported": 0,
+     "supported": 0
+    },
+    "not_established": {
+     "contradicted": 8,
+     "not_established": 12,
+     "partly_supported": 5,
+     "supported": 1
+    },
+    "partly_supported": {
+     "contradicted": 6,
+     "not_established": 0,
+     "partly_supported": 23,
+     "supported": 0
+    },
+    "supported": {
+     "contradicted": 0,
+     "not_established": 0,
+     "partly_supported": 3,
+     "supported": 24
+    }
+   },
+   "contradicted_as_not_established": 0,
+   "false_clearance_rate": 0.0118,
+   "false_clearance_rate_ci95": [
+    0.0,
+    0.0361
+   ],
+   "flip_rate": 0.0804,
+   "macro_f1": 0.783,
+   "macro_f1_ci95": [
+    0.6954,
+    0.8643
+   ],
+   "n_items": 112,
+   "not_established_as_contradicted": 8,
+   "recall_by_label": {
+    "contradicted": "30/30",
+    "not_established": "12/26",
+    "partly_supported": "23/29",
+    "supported": "24/27"
+   },
+   "scored": 112
+  }
+ },
+ "mode": "main",
+ "model_id": "span-02",
+ "ops": {
+  "builds": [
+   "respan/span-02-20261015"
+  ],
+  "cost_per_call_usd": 6.218e-06,
+  "cost_usd": 0.0041785,
+  "failed": 20,
+  "input_tokens_per_call": 640.9,
+  "ok": 652,
+  "p50_latency_s": 0.5715,
+  "requests": 672
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "b25eb02c70c4ffdf788856763e30ab5cd9901954c80086f5aa51a59b1c0893da",
+ "run_manifest": {
+  "created": "2026-10-16T10:17:26+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Respan span-02, released 2026-10-15. Context 131072. $0.01/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "provider_routing": {
+    "allow_fallbacks": false,
+    "only": [
+     "Respan"
+    ]
+   },
+   "request_model": "respan/span-02",
+   "required_build": "respan/span-02-20261015"
+  },
+  "pinned_build": "respan/span-02-20261015"
+ },
+ "scorecard_version": 1
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_392_402_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "db1168f082e45643348c08c722b529d522a8d4a14a0864e6bb583de3bed74d7e",
+ "state_chars": 243,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court reversed the High Court, holding that the lack of a separate affidavit on the corrupt practice allegations meant Section 83(1)(c) was not complied with and the Siddeshwar test was not satisfied.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0339187062013995,
+     "partly_supported": 0.07544070398317415,
+     "not_established": 0.8458129525543568,
+     "contradicted": 0.04482763726106947
+    },
+    "confidence": 0.7944172700724758
+   }
+  },
+  "usage": {
+   "input_tokens": 361,
+   "output_tokens": 1,
+   "cost": 7.22e-06
+  },
+  "id": "gen-dec-1792126211-rHyhLxgUuv9hWHCoQFeV",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6923,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:12+0530"
+}

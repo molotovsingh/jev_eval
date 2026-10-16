@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_933_940_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "93676013a12efd3ad82f880c5af7877f169a1a3b105f7ad5a1ad1eb8b6faeb26",
+ "state_chars": 245,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court accepted the appellant's submission that the respondent never paid the 25% earnest money for plot No. 103 and held that this default defeated the respondent's later claim for refund with interest.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.029283996709287767,
+     "partly_supported": 0.10259009988783453,
+     "not_established": 0.800689253804502,
+     "contradicted": 0.06743664959837575
+    },
+    "confidence": 0.7342523384060026
+   }
+  },
+  "usage": {
+   "input_tokens": 360,
+   "output_tokens": 1,
+   "cost": 7.2e-06
+  },
+  "id": "gen-dec-1792126210-hqzS5H63pWi6LwG7fSWF",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6729,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:10+0530"
+}

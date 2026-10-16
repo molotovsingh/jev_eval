@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_449_462_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "db84d51da431f75ce14b8749efb57c7bb276756ed7cae71c0699c34787586465",
+ "state_chars": 255,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe two earlier suits for specific performance, numbered 28/2012 and 29/2012, were decreed in the Appellant's favour by the District Judge, Kullu on 30.12.2016, and the opposite side then sought to file appeals late.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.104156900215218,
+     "partly_supported": 0.06679419562951158,
+     "not_established": 0.7882779769370454,
+     "contradicted": 0.040770927218225006
+    },
+    "confidence": 0.7177039692493938
+   }
+  },
+  "usage": {
+   "input_tokens": 320,
+   "output_tokens": 0,
+   "cost": 1.344e-05
+  },
+  "id": "gen-dec-1792126112-B4LlUOdXVxxcT90Mpdyq",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5864,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:33+0530"
+}

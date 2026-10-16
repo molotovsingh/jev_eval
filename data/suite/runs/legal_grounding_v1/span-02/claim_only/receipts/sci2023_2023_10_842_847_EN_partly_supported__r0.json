@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_842_847_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "8ce96c5722d134d3dcf2a88dc127b2af0bedb769535221d5e44af3ac960e1912",
+ "state_chars": 265,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nSince the Central Government's notification of 8 May 2023 invoked Section 6(5), the NIA acted within jurisdiction, and the Solicitor General conceded that the High Court's directions of 27 April 2023 were without jurisdiction.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0030264214,
+     "partly_supported": 0.0048252433,
+     "not_established": 0.9878357,
+     "contradicted": 0.0043126093
+    },
+    "confidence": 0.9837809
+   }
+  },
+  "usage": {
+   "input_tokens": 376,
+   "output_tokens": 0,
+   "cost": 3.76e-06
+  },
+  "id": "gen-dec-1792126756-S9sX0XbUOnliIPiu39hV",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5415,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:16+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_696_712_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "510a5956686f7942a0a535734320c789328a360674e238ee1f6169100fa326ca",
+ "state_chars": 268,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the 21.01.2009 order was not under challenge in the writ petition before the High Court, which instead attacked the Section 11 award and the 05.04.2010 communication from the Special Land Acquisition Officer.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 627,
+   "output_tokens": 61,
+   "cost": 2.6334e-05
+  },
+  "id": "gen-dec-1792126312-CRrR0aL6qpTydiLnJ9GC",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.581,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:52+0530"
+}

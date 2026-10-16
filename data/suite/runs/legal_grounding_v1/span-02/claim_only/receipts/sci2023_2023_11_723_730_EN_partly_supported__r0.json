@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_723_730_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "689c62158809fc41d37591c95a0e9a681b2dbbfd50d819ba34873818f6ff17cb",
+ "state_chars": 246,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that a witness may be recalled under Section 311 CrPC whenever new facts emerge after another expert has testified, and that respondents no.2 to 9 will not be prejudiced by the re-examination.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0015083065,
+     "partly_supported": 0.0030839778,
+     "not_established": 0.9947962,
+     "contradicted": 0.00061151024
+    },
+    "confidence": 0.9930616
+   }
+  },
+  "usage": {
+   "input_tokens": 366,
+   "output_tokens": 0,
+   "cost": 3.66e-06
+  },
+  "id": "gen-dec-1792126754-Tavfrec0ixDLAG8yRDCx",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5143,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:14+0530"
+}

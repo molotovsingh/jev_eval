@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_7_939_963_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "663e25f1d9a76066c2d9db07196b646af20ec808f7066f5a446e784c0a0343bb",
+ "state_chars": 246,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nMr Venugopal pointed out that the second proviso to Section 19(7) of the new LA Act allows the Government to extend the period of 24 months if circumstances justify it, and that no outer limit is prescribed.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.057051412188542906,
+     "partly_supported": 0.03658617394708185,
+     "not_established": 0.8617893660775471,
+     "contradicted": 0.0445730477868281
+    },
+    "confidence": 0.8157191547700627
+   }
+  },
+  "usage": {
+   "input_tokens": 307,
+   "output_tokens": 0,
+   "cost": 1.2894e-05
+  },
+  "id": "gen-dec-1792126113-0OyIUjgV3IClQeox6Hl1",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5746,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:34+0530"
+}

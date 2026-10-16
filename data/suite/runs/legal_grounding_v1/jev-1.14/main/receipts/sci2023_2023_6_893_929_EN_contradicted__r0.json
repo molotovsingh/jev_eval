@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_893_929_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "55ad762dfc5aa7b056dd2a8506ad319539b864cf5cba7395e77d477763cdc2c3",
+ "state_chars": 1528,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n41. The pleadings are so poor and pathetic that as a result, this Court found it extremely difficult to understand what the Plaintiffs intend to say by way of the amendment. With lot of effort, ultimately what we have been able to understand is that the father of the Appellant Defendant, namely, late Gulab Chand was the mortgagee of the suit property. The father of the Plaintiffs, namely, late Harihar Prasad was the mortgagor and he executed a mortgage deed dated 12.02.1957 in favour of the father of the Appellant Defendant for a sum of Rs. 700/-. The grandfather of the Appellant Defendant, namely, late Laxman Prasad remained in occupation of the suit property as a tenant from the year 1953 at the rate of Rs. 23 monthly rent and later the father of the Appellant Defendant occupied the suit property, as a tenant till the year 2005 i.e., the year of his demise. Thereafter, the Appellant Defendant became the tenant of the suit property. What is sought to be conveyed by the Appellant Defendant is that the grandfather and father of the Plaintiffs were tenants in the suit property and a mortgage deed was also drawn and executed in the year 1957 with respect to the same property. It is also the case of the Plaintiffs that the Appellant Defendant has inducted sub-tenants in the suit property.\n\nCLAIM:\nThe Court understood that Gulab Chand, father of the Plaintiffs, mortgaged the suit property to Harihar Prasad, father of the Appellant Defendant, under a deed dated 12.02.1957 for a sum of Rs. 700.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 0,
+     "contradicted": 1
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 946,
+   "output_tokens": 60,
+   "cost": 3.9732e-05
+  },
+  "id": "gen-dec-1792126285-P6f5O3NG7sh5JFz3a43j",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5244,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:25+0530"
+}

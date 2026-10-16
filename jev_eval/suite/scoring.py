@@ -252,13 +252,90 @@ def baselines_case_timeline(fx: fixtures.Fixture) -> dict:
             "credit_always_full": _r(sum(c == 1 for c in credit) / len(credit))}
 
 
+GLABELS = ["supported", "partly_supported", "not_established", "contradicted"]
+
+
+def grounding_item_preds(fx: fixtures.Fixture, rows: list[dict]) -> tuple[dict, dict, dict]:
+    """item_id -> modal choice over successful repeats (tie: highest mean probability); -> mean P(supported); -> flipped."""
+    by = defaultdict(list)
+    for r in rows:
+        a = r.get("answers") or {}
+        if r.get("ok") and a.get("grounding") in GLABELS:
+            by[r["item_id"]].append(a)
+    pred, psup, flip = {}, {}, {}
+    for iid, ans in by.items():
+        counts = Counter(a["grounding"] for a in ans)
+        top = max(counts.values())
+        tied = [l for l in GLABELS if counts.get(l) == top]
+        meanp = {l: statistics.mean((a.get("grounding_probabilities") or {}).get(l, 0) or 0 for a in ans) for l in GLABELS}
+        pred[iid] = max(tied, key=lambda l: meanp[l])
+        psup[iid] = meanp["supported"]
+        flip[iid] = len(counts) > 1
+    return pred, psup, flip
+
+
+def _grounding_metrics(items: list[dict], pred: dict, psup: dict) -> dict:
+    scored = [i for i in items if i["item_id"] in pred]
+    non = [i for i in scored if i["label"] != "supported"]
+    conf = {t: {p: sum(1 for i in scored if i["label"] == t and pred[i["item_id"]] == p) for p in GLABELS} for t in GLABELS}
+    f1s = []
+    for l in GLABELS:
+        tp = conf[l][l]; fp = sum(conf[t][l] for t in GLABELS if t != l); fn = sum(conf[l][p] for p in GLABELS if p != l)
+        f1s.append(2 * tp / (2 * tp + fp + fn) if tp else 0.0)
+    return {"n_items": len(items), "scored": len(scored),
+            "false_clearance_rate": _r(sum(pred[i["item_id"]] == "supported" for i in non) / len(non)) if non else None,
+            "accuracy": _r(sum(pred[i["item_id"]] == i["label"] for i in scored) / len(items)) if items else None,
+            "macro_f1": _r(statistics.mean(f1s)),
+            "contradicted_as_not_established": conf["contradicted"]["not_established"],
+            "not_established_as_contradicted": conf["not_established"]["contradicted"],
+            "auc_supported_vs_rest": _r(auc([(psup[i["item_id"]], 1 if i["label"] == "supported" else 0) for i in scored])),
+            "recall_by_label": {l: f"{conf[l][l]}/{sum(conf[l].values())}" for l in GLABELS},
+            "confusion_true_by_pred": conf}
+
+
+def score_grounding(fx: fixtures.Fixture, mode: str, rows: list[dict]) -> dict:
+    items = fx.records()
+    pred, psup, flip = grounding_item_preds(fx, rows)
+    out = {}
+    for split in ("test", "dev"):
+        S = [i for i in items if i["split"] == split]
+        m = _grounding_metrics(S, pred, psup)
+        m["flip_rate"] = _r(statistics.mean(flip[i["item_id"]] for i in S if i["item_id"] in flip)) if any(i["item_id"] in flip for i in S) else None
+        if split == "test":
+            groups = defaultdict(list)
+            for i in S:
+                groups[i["passage_id"]].append(i)
+            for key, fn in (("false_clearance_rate", "false_clearance_rate"), ("accuracy", "accuracy"), ("macro_f1", "macro_f1")):
+                m[key + "_ci95"] = _boot_groups(groups, lambda G, fn=fn: _grounding_metrics(G, pred, psup)[fn])
+        out["headline_test" if split == "test" else "dev_for_information"] = m
+    return out
+
+
+def baselines_grounding(fx: fixtures.Fixture) -> dict:
+    test = [i for i in fx.records() if i["split"] == "test"]
+    audit = json.loads(fx.files["audit"][0].read_text(encoding="utf-8"))
+    return {"test_majority_accuracy": _r(Counter(i["label"] for i in test).most_common(1)[0][1] / len(test)),
+            "surface_classifier_test_accuracy": audit["surface_classifier_test_accuracy"],
+            "always_supported_false_clearance_rate": 1.0}
+
+
 def paired(fixture_id: str, mode: str, model_a: str, model_b: str, root: Path = RUNS) -> dict:
     """model_a minus model_b on identical items, paired bootstrap (legal: over source groups, test half; case
     timeline: over units). An interval containing 0 reads 'no demonstrated difference under this analysis'."""
     fx = fixtures.get(fixture_id)
     rows = {m: read_rows(run_dir(fixture_id, m, mode, root)) for m in (model_a, model_b)}
     out = []
-    if fixture_id == "legal_t1_v1":
+    if fixture_id == "legal_grounding_v1":
+        pr = {m: grounding_item_preds(fx, rows[m]) for m in rows}
+        test = [i for i in fx.records() if i["split"] == "test"]
+        groups = defaultdict(list)
+        for i in test:
+            groups[i["passage_id"]].append(i)
+        for name in ("false_clearance_rate", "accuracy"):
+            f = lambda m, S, name=name: _grounding_metrics(S, pr[m][0], pr[m][1])[name]
+            out.append((name, f(model_a, test) - f(model_b, test),
+                        _boot_groups(groups, lambda S, f=f: None if f(model_a, S) is None or f(model_b, S) is None else f(model_a, S) - f(model_b, S))))
+    elif fixture_id == "legal_t1_v1":
         sc = {m: legal_item_scores(fx, mode, rows[m])[0] for m in rows}
         test = [i for i in fx.records() if i["split"] == "test"]
         groups = defaultdict(list)
@@ -286,7 +363,7 @@ def paired(fixture_id: str, mode: str, model_a: str, model_b: str, root: Path = 
         for n, p, ci in out]}
 
 
-SCORERS = {"legal_t1_v1": (score_legal, baselines_legal), "case_timeline_v1": (score_case_timeline, baselines_case_timeline)}
+SCORERS = {"legal_grounding_v1": (score_grounding, baselines_grounding), "legal_t1_v1": (score_legal, baselines_legal), "case_timeline_v1": (score_case_timeline, baselines_case_timeline)}
 
 
 def scorecard(fixture_id: str, model_id: str, mode: str, root: Path = RUNS) -> dict:

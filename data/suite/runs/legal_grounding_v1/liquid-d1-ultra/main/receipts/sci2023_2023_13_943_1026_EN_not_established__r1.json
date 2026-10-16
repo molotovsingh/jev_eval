@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_943_1026_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "b412f6a8896810a64fb2720a74509a08d2a1de5d28f75dd365c41c5771e62dda",
+ "state_chars": 1522,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n54. In the aforesaid decision of the Punjab and Haryana High Court, both the decisions of this Court i.e., ICOMM Tele Limited (supra) and S.K. Jain (supra) were taken into consideration and ultimately, the Court followed the dictum as laid down in S.K. Jain (supra). 55. Bathinda Railway Transhipment Cooperative L&C Society Ltd. v. Punjab Mandi Board & Ors., Civil Writ Petition No. 28981 of 2019 (O&M) Date of Order : 27.03.2023 Forum: High Court of Punjab and Haryana (Division Bench) Nature of Clause: “8. ... 25(viii) It shall be an essential term of this contract that in order to avoid frivolous claims, the party invoking arbitration shall specify the disputes based upon facts and calculations stating the amount claimed under each claim and shall furnish a “deposit-at call” for ten percent of the amount claimed, on a scheduled bank in the name of the Arbitrator/Chairman of the Arbitral Tribunal, by his official designation who shall keep the amount in deposit till the announcement of the award. In the event of an award in favour of the claimant, the deposit shall be refunded to him in proportion to the amount awarded with respect to the amount claimed and the balance, if any, shall be forfeited and paid to the other party.” (Emphasis supplied)\n\nCLAIM:\nThe Division Bench of the High Court held that the Bathinda Railway Transhipment Cooperative L&C Society had invoked arbitration without furnishing the ten percent deposit, so the Punjab Mandi Board was entitled to refuse arbitration.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0234435415396975,
+     "partly_supported": 0.040350616007783224,
+     "not_established": 0.9046807694254214,
+     "contradicted": 0.031525073027097804
+    },
+    "confidence": 0.8729076925672286
+   }
+  },
+  "usage": {
+   "input_tokens": 612,
+   "output_tokens": 0,
+   "cost": 2.5704e-05
+  },
+  "id": "gen-dec-1792126074-yNMHjFtvajHN9IjNDkEc",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5872,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:55+0530"
+}

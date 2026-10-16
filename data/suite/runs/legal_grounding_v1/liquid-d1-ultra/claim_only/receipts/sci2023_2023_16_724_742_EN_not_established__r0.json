@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_724_742_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "07e0d81a78acd5e8685af3d0c7f7d7aaccb1a838930fa3b1ec2cff059a9c0e18",
+ "state_chars": 268,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nSRA published the Guidelines in September 1997 after consulting the cooperative housing societies of eligible hutment-dwellers in Greater Mumbai on the 70% requirement, before this Court upheld the procedure in several judgments.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06233372577063036,
+     "partly_supported": 0.07228355886255458,
+     "not_established": 0.7728631476934316,
+     "contradicted": 0.09251956767338361
+    },
+    "confidence": 0.6971508635912421
+   }
+  },
+  "usage": {
+   "input_tokens": 306,
+   "output_tokens": 0,
+   "cost": 1.2852e-05
+  },
+  "id": "gen-dec-1792126114-hySI4y3wiBzFuidE0p6U",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7775,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:35+0530"
+}

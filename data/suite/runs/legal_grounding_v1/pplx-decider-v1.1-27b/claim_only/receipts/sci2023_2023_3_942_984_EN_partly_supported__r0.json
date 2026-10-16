@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_942_984_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "62b3b35f1379c5ba78c7fe41a5063c9e2f053cec6b3a6e333888b8a5ae7905f8",
+ "state_chars": 218,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nPW-6 Jamal Mohammed, the appellant's father, testified that the appellant was with him at Kolakkudi, and the Court found this alibi credible enough to defeat the prosecution case.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.027082923272687697,
+     "partly_supported": 0.07093807888719668,
+     "not_established": 0.833300390760094,
+     "contradicted": 0.06867860708002178
+    },
+    "confidence": 0.777733854346792
+   }
+  },
+  "usage": {
+   "input_tokens": 355,
+   "output_tokens": 1,
+   "cost": 7.1e-06
+  },
+  "id": "gen-dec-1792126208-FsqUTzvmdvINX2PaC1Qy",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6815,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:09+0530"
+}

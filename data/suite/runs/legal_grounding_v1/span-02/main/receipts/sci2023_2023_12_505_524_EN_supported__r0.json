@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_505_524_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "24148b7ee074e2a0f136b63094691464200c7e507cd7539b3201a7689e6eabd8",
+ "state_chars": 1100,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. Relying on replies received (under the Right to Information Act, 2005) from the respective jails in which the petitioner has been lodged – counsel demonstrated that from 2000-2016, a total of 28 convicts sentenced to life imprisonment, who were involved in the murder of a woman, had been granted premature release. However, despite being recommended three times by the Advisory Board with detailed remarks on his reformation, the State government had rejected his case for premature release without assigning any reasoning, in its orders. This, it was argued, was grounds for setting aside these orders. 11. Lastly, counsel pointed to material produced by the respondent state itself, to demonstrate that the Jail Advisory Board had found the petitioner, who is aged 67 years old, to be hardworking, disciplined, and reformed, and prayed for his premature release.\n\nCLAIM:\nCounsel argued that although the Advisory Board had thrice recommended the petitioner's release citing his reformation, the State government turned down his request in its orders without giving any reasons.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.88074434,
+     "partly_supported": 0.111184515,
+     "not_established": 0.0041281898,
+     "contradicted": 0.003942972
+    },
+    "confidence": 0.84099245
+   }
+  },
+  "usage": {
+   "input_tokens": 533,
+   "output_tokens": 0,
+   "cost": 5.33e-06
+  },
+  "id": "gen-dec-1792126567-lrBef89rhRzqBk4IHNib",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5349,
+ "error": null,
+ "ended_at": "2026-10-16T10:26:07+0530"
+}

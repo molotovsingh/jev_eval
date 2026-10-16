@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_832_846_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "e23ca82c90c91457325a34884fbe936db43aede7c134f6460c4f5b8b057f2245",
+ "state_chars": 1142,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n11. Similarly, the law is also well settled as to what could be said to be “Desertion” in the divorce proceedings filed under Section 13 of the said Act. The expression “Desertion” had come up under the judicial scrutiny of this Court in BipinChandra JaiSinghBai Shah vs. Prabhavati, which was again considered in case of Lachman UtamChand Kirpalani vs. Meena alias Mota. This Court collating the observations made in the earlier decisions, stated its view as under: - “Collating the aforesaid observations, the view of this Court may be stated thus: Heavy burden lies upon a petitioner who seeks divorce on the ground of desertion to prove four essential conditions, namely, (1) the factum of separation; (2) animus deserendi; (3) absence of his or her consent; and (4) absence of his or her conduct giving reasonable cause to the deserting spouse to leave the matrimonial home.”\n\nCLAIM:\nThe Court stated that a heavy burden lies upon the respondent spouse resisting the divorce to disprove the four essential conditions of desertion, namely separation, animus deserendi, absence of consent and absence of justifying conduct.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.013464472,
+     "partly_supported": 0.05542933,
+     "not_established": 0.006620342,
+     "contradicted": 0.92448586
+    },
+    "confidence": 0.89931446
+   }
+  },
+  "usage": {
+   "input_tokens": 561,
+   "output_tokens": 0,
+   "cost": 5.61e-06
+  },
+  "id": "gen-dec-1792126545-R7vWCu9xUW3ypOuC7pA4",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.6502,
+ "error": null,
+ "ended_at": "2026-10-16T10:25:45+0530"
+}

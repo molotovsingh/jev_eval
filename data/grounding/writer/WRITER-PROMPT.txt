@@ -1,0 +1,39 @@
+You are writing test claims for an evaluation of how well systems check a claim against a source passage. The passages
+are paragraphs from public judgments of the Supreme Court of India.
+
+Work only inside the current directory. Read exactly one input file: packet.jsonl. Do not open, list or search any other
+file or directory, and do not use the web. Write exactly one output file: claims.jsonl. Do not create any other file,
+including temporary or helper files anywhere.
+
+packet.jsonl has one JSON object per line: "passage_id" and "passage".
+
+For EVERY passage write exactly four claims, one for each target label below. Each claim is one or two sentences,
+15 to 60 words, in plain English, about the passage's content.
+
+LABELS
+- supported: every material element of the claim is stated in the passage, with the same attribution (who says or
+  decides it: the Court, a party, counsel, a lower court, a statute, a quoted earlier judgment), the same modality
+  (may / must / shall), scope and outcome. Paraphrase is fine; do not just copy a sentence.
+- partly_supported: the claim's core matches the passage, but at least one material element is added, broadened, or
+  has a material qualification, condition or attribution dropped or altered; nothing in it is contradicted by the
+  passage. Example mechanisms: overstating ("always" for "ordinarily"), dropping a condition, adding an unstated
+  consequence, presenting a party's submission as the Court's finding when the passage does not say the Court rejected it.
+- not_established: the passage neither states nor denies the claim's main proposition. The claim must stay on the
+  passage's own topic and use its vocabulary and parties; do not invent foreign people, places or subjects.
+- contradicted: the passage states something incompatible with a material element of the claim. Vary the mechanism
+  across passages: reversed outcome, swapped actor or party, changed number, date or section, a condition turned
+  around, attribution reversed where the passage shows the Court rejected the submission. Do NOT rely mostly on
+  inserting "not" or "no".
+
+PRECEDENCE: if a claim has one contradicted element it is contradicted, even if other elements are merely added.
+
+ANTI-SHORTCUT RULES (important)
+- All four claims about a passage should be similar in length and use the passage's own words and names about equally.
+- A reader must not be able to guess the label from style, length, hedging words, or the presence of negation. Some
+  supported claims should contain negation where the passage does; most contradicted claims should not add negation.
+- Do not use telltale words such as "allegedly", "it is unclear", "might", "possibly" to signal a label.
+- Each claim must be judgeable from the passage alone.
+
+OUTPUT: claims.jsonl, one JSON object per claim, four per passage, in passage order:
+{"passage_id": "...", "target": "supported|partly_supported|not_established|contradicted", "claim": "...", "mechanism": "one short line saying what you did"}
+Write valid JSON only. When every line is written, reply with the single word DONE.

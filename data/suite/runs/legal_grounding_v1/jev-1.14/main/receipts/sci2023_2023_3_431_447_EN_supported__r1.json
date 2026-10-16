@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_431_447_EN:supported__r1",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "5b27a5070626984276a212cb01dbcff3b1c33e08f659ed1aad76498a6ad4670e",
+ "state_chars": 1042,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n13. Statutory petition against his conviction and sentence was then filed by the appellant on 15.05.1996. As the same was not being decided by the concerned authority, the appellant moved the High Court vide Civil Writ Petition No. 13020 of 1996, which was disposed of by order dated 28.08.1996, directing the respondent-Authority to dispose of the statutory petition within a period of two months. 14. Pursuant thereto, the respondent-Authority rejected the appellant’s statutory petition on 02.11.1996. In this light, the appellant filed Criminal Writ Petition No. 3 of 1997 before the High Court for quashing his trial and the impugned order therein, as also seeking directions to quash all consequential orders and to release the pensionary and other benefits to the appellant.\n\nCLAIM:\nSince his statutory petition against conviction and sentence remained undecided, the appellant moved the High Court in Civil Writ Petition No. 13020 of 1996, which on 28.08.1996 directed the Authority to dispose of it within two months.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.96,
+     "partly_supported": 0.04,
+     "not_established": 0,
+     "contradicted": 0
+    },
+    "confidence": 0.95
+   }
+  },
+  "usage": {
+   "input_tokens": 835,
+   "output_tokens": 57,
+   "cost": 3.507e-05
+  },
+  "id": "gen-dec-1792126046-jvHgo6Fkz2h4XZLytLum",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4793,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:26+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_8_152_182_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "e46df5ab2c76ad7160e065c2c799d8bb24a4b29f04517def8899f836f9bb9afd",
+ "state_chars": 193,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nPW 2 stated that she knew from 12.6.2010 itself that the appellant had assaulted and killed her daughter, and in Court denied ever giving him a match box.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0026903306,
+     "partly_supported": 0.0041420874,
+     "not_established": 0.9895056,
+     "contradicted": 0.0036620018
+    },
+    "confidence": 0.98600745
+   }
+  },
+  "usage": {
+   "input_tokens": 361,
+   "output_tokens": 0,
+   "cost": 3.61e-06
+  },
+  "id": "gen-dec-1792126803-tvRrhoR7VAGjvhRAXkCE",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5995,
+ "error": null,
+ "ended_at": "2026-10-16T10:30:03+0530"
+}

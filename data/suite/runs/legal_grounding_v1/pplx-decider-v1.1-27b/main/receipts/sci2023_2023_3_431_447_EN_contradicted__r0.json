@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_431_447_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "4e327249c4dbb26677bb2a94bc24c52e84611986d2508213bee04adbdd14140c",
+ "state_chars": 1036,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n13. Statutory petition against his conviction and sentence was then filed by the appellant on 15.05.1996. As the same was not being decided by the concerned authority, the appellant moved the High Court vide Civil Writ Petition No. 13020 of 1996, which was disposed of by order dated 28.08.1996, directing the respondent-Authority to dispose of the statutory petition within a period of two months. 14. Pursuant thereto, the respondent-Authority rejected the appellant’s statutory petition on 02.11.1996. In this light, the appellant filed Criminal Writ Petition No. 3 of 1997 before the High Court for quashing his trial and the impugned order therein, as also seeking directions to quash all consequential orders and to release the pensionary and other benefits to the appellant.\n\nCLAIM:\nBy its order of 28.08.1996 in Civil Writ Petition No. 13020 of 1996, the High Court directed the respondent-Authority to dispose of the appellant's statutory petition within six months, and the Authority rejected it on 02.11.1996.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.007462397859947385,
+     "partly_supported": 0.023844792139526626,
+     "not_established": 0.0015155316517124562,
+     "contradicted": 0.9671772783488135
+    },
+    "confidence": 0.9562363711317513
+   }
+  },
+  "usage": {
+   "input_tokens": 590,
+   "output_tokens": 1,
+   "cost": 1.18e-05
+  },
+  "id": "gen-dec-1792126152-2vFSUg29UILmPbjnXrXC",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5765,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:12+0530"
+}

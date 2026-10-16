@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_723_730_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "6da80b6961cf16770a8d184f9125cb806d28fbda83d1afcfa7444b4d9cc0bd94",
+ "state_chars": 239,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court rejected the appellant's request for recall under Section 311 CrPC, finding that no case for interference was made out and that respondents no.2 to 9 would be prejudiced by a re-examination.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 615,
+   "output_tokens": 61,
+   "cost": 2.583e-05
+  },
+  "id": "gen-dec-1792126314-UoxXi8DCXaw2Jo0wU4Z1",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.523,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:54+0530"
+}

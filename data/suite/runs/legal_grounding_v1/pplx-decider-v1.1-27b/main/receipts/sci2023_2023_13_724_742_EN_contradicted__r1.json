@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_724_742_EN:contradicted__r1",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "a67434f5b9391c6addbd2926e4768bb0d6e8f69871b254cb830064edc31b6063",
+ "state_chars": 1157,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n16. Shri Rakesh Dwivedi, learned Senior Counsel for the respondents contrarily urged that under the Building Regulations, 2/3rd area of the ‘vacant land’ can be utilized for construction and not 50% as claimed by the appellants. Secondly, the lands which are to be excluded under sub-clause (i) of Section 2(q) are such lands where no construction is permissible at all under the Building Regulations. He illustratively refers to the lands notified as ‘green belt’, ‘forest land’, ‘playground’ or for such other public purposes as may have been described in the Town Planning Scheme whereunder construction of a building is prohibited in an area. Shri Dwivedi maintains that entire land measuring 3429 sq.m. has been rightly treated as ‘vacant land’, out of which the appellants are entitled to retain 500 sq.m. only. Hence, the Competent Authority is right in determining the surplus ‘vacant land’ in the hands of the appellants.\n\nCLAIM:\nShri Rakesh Dwivedi urged that under the Building Regulations only 50% of the vacant land can be used for construction, not 2/3rd as the appellants claimed, and that the whole 3429 sq.m. is vacant land.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.021853153414879218,
+     "partly_supported": 0.055053158805481985,
+     "not_established": 0.0013892292143482263,
+     "contradicted": 0.9217044585652905
+    },
+    "confidence": 0.8956059447537207
+   }
+  },
+  "usage": {
+   "input_tokens": 586,
+   "output_tokens": 1,
+   "cost": 1.172e-05
+  },
+  "id": "gen-dec-1792126148-dnhjkukABikgmtXIZsH3",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5847,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:09+0530"
+}

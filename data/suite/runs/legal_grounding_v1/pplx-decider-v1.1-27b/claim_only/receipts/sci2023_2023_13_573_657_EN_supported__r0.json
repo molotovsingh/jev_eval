@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_573_657_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "e7f1da16ff4c1b2fb4f2a1a901491ae3536431483f4b218eab5db28472d6c1a2",
+ "state_chars": 217,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that Notification No. 2 of 2006 covered only goods under SH 2403 9910 to 2403 9920 for MRP assessment, so zarda/jarda scented tobacco could not be assessed on MRP.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.043888485028238215,
+     "partly_supported": 0.06850157381711389,
+     "not_established": 0.8481413884990777,
+     "contradicted": 0.03946855265557019
+    },
+    "confidence": 0.7975218513321036
+   }
+  },
+  "usage": {
+   "input_tokens": 379,
+   "output_tokens": 1,
+   "cost": 7.58e-06
+  },
+  "id": "gen-dec-1792126215-dwaDTk0GDIpBlthotzmk",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5728,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:15+0530"
+}

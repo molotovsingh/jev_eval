@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_6_11_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "0fcea06e76e63a998772b12fdd2f6e502afdeb2f3cdc7e684e96e8725bca55d8",
+ "state_chars": 236,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe appellant submitted that the complainant applied under Section 319 CrPC to summon him as an accused only after he was examined as PW-6, relying on vague oral allegations by PW-1, PW-2 and PW-3.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.046044316737024985,
+     "partly_supported": 0.04382654339700663,
+     "not_established": 0.8902354069247478,
+     "contradicted": 0.019893732941220654
+    },
+    "confidence": 0.8536472092329971
+   }
+  },
+  "usage": {
+   "input_tokens": 312,
+   "output_tokens": 0,
+   "cost": 1.3104e-05
+  },
+  "id": "gen-dec-1792126115-XUXLPWHTKwINsHTGDUva",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.638,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:36+0530"
+}

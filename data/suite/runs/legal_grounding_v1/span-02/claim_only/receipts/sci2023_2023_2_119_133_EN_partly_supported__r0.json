@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_119_133_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "345fa6405171e96c50f5b2931d9733e892279843c8e2d00a47d54857e84c4fa0",
+ "state_chars": 263,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that all four requirements of Exception 4 to section 300 IPC were met and that the appellant was entitled to its benefit, so his conviction was altered and the sentence reduced to the period already undergone.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0035337007,
+     "partly_supported": 0.0069600916,
+     "not_established": 0.9882959,
+     "contradicted": 0.0012102694
+    },
+    "confidence": 0.98439455
+   }
+  },
+  "usage": {
+   "input_tokens": 365,
+   "output_tokens": 0,
+   "cost": 3.65e-06
+  },
+  "id": "gen-dec-1792126751-GWECyDdu0cHBRlgUJq9N",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5147,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:12+0530"
+}

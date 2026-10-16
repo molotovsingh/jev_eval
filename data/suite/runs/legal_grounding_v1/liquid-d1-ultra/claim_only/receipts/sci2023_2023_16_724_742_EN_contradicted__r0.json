@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_724_742_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "0d64bfdee01e69c17c84bb0352ff6b1194918623f2c128f52b9f18195d07bdcd",
+ "state_chars": 241,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Guidelines published by SRA in September 1997 mandate that 51% or more of eligible hutment-dwellers in a viable stretch must show willingness and come together to form a cooperative housing society.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07902643267199676,
+     "partly_supported": 0.03768687197499371,
+     "not_established": 0.8042602626810127,
+     "contradicted": 0.07902643267199676
+    },
+    "confidence": 0.7390136835746836
+   }
+  },
+  "usage": {
+   "input_tokens": 304,
+   "output_tokens": 0,
+   "cost": 1.2768e-05
+  },
+  "id": "gen-dec-1792126114-idneRJgvRFTLbXnCLXEB",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7377,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:35+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_505_524_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "fcb5df4baa537998c77738abf4962d108123e16477cae1189b72e9c220d16115",
+ "state_chars": 1066,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. Relying on replies received (under the Right to Information Act, 2005) from the respective jails in which the petitioner has been lodged – counsel demonstrated that from 2000-2016, a total of 28 convicts sentenced to life imprisonment, who were involved in the murder of a woman, had been granted premature release. However, despite being recommended three times by the Advisory Board with detailed remarks on his reformation, the State government had rejected his case for premature release without assigning any reasoning, in its orders. This, it was argued, was grounds for setting aside these orders. 11. Lastly, counsel pointed to material produced by the respondent state itself, to demonstrate that the Jail Advisory Board had found the petitioner, who is aged 67 years old, to be hardworking, disciplined, and reformed, and prayed for his premature release.\n\nCLAIM:\nCounsel submitted that the petitioner had spent more than fourteen years in the jails where he was lodged before the Advisory Board first recommended his premature release.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08199636483930242,
+     "partly_supported": 0.11026241001763414,
+     "not_established": 0.6519657172980896,
+     "contradicted": 0.15577550784497388
+    },
+    "confidence": 0.5359542897307862
+   }
+  },
+  "usage": {
+   "input_tokens": 475,
+   "output_tokens": 0,
+   "cost": 1.995e-05
+  },
+  "id": "gen-dec-1792126083-69ur8eJfcEJ8De2ee4b2",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7239,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:04+0530"
+}

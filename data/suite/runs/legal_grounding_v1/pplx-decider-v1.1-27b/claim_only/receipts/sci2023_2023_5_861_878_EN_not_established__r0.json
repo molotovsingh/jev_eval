@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_861_878_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "05c2596f26fe253ea9d344d4299e8fb0004b028379923928089bbb840677a781",
+ "state_chars": 227,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe High Court of Punjab & Haryana fixed a date for final hearing of C.W.P. No. 19666 of 2021 after the National Commission adjourned the review application and interlocutory applications.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.023440703678931155,
+     "partly_supported": 0.047875888960611464,
+     "not_established": 0.9058552174696234,
+     "contradicted": 0.022828189890833968
+    },
+    "confidence": 0.8744736232928312
+   }
+  },
+  "usage": {
+   "input_tokens": 365,
+   "output_tokens": 1,
+   "cost": 7.3e-06
+  },
+  "id": "gen-dec-1792126200-wN6XqElq7YPqXJ8PxC8U",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6424,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:00+0530"
+}

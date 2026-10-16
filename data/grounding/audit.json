@@ -1,0 +1,65 @@
+{
+ "dev_items": 112,
+ "test_items": 112,
+ "surface_classifier_test_accuracy": 0.3125,
+ "chance": 0.25,
+ "threshold": 0.5,
+ "verdict": "PASS",
+ "test_majority_accuracy": 0.2679,
+ "dev_one_vs_rest_feature_auc": {
+  "supported": {
+   "length": 0.55,
+   "jaccard": 0.6244,
+   "novel_share": 0.3778,
+   "negations": 0.5,
+   "numerals_absent": 0.4821
+  },
+  "partly_supported": {
+   "length": 0.5245,
+   "jaccard": 0.3801,
+   "novel_share": 0.6732,
+   "negations": 0.6049,
+   "numerals_absent": 0.4819
+  },
+  "not_established": {
+   "length": 0.4772,
+   "jaccard": 0.389,
+   "novel_share": 0.6398,
+   "negations": 0.4439,
+   "numerals_absent": 0.4828
+  },
+  "contradicted": {
+   "length": 0.4484,
+   "jaccard": 0.5965,
+   "novel_share": 0.3238,
+   "negations": 0.447,
+   "numerals_absent": 0.55
+  }
+ },
+ "test_confusion_target_by_pred": {
+  "supported": {
+   "contradicted": 9,
+   "partly_supported": 9,
+   "supported": 5,
+   "not_established": 4
+  },
+  "partly_supported": {
+   "not_established": 10,
+   "partly_supported": 10,
+   "supported": 4,
+   "contradicted": 5
+  },
+  "not_established": {
+   "contradicted": 11,
+   "partly_supported": 7,
+   "not_established": 7,
+   "supported": 1
+  },
+  "contradicted": {
+   "contradicted": 13,
+   "partly_supported": 7,
+   "supported": 4,
+   "not_established": 6
+  }
+ }
+}

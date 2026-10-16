@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_1181_1190_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "c5055fc9cfd18218374f31e6991ea6b189020ac44e6f77962503f7ec49170f58",
+ "state_chars": 233,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the earlier judgments and orders against petitioner No.1 were each passed after counselling by senior members of the Bar, who had advised self-introspection on his approach.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.040000625223529894,
+     "partly_supported": 0.07272885819011675,
+     "not_established": 0.8722333860618104,
+     "contradicted": 0.015037130524542997
+    },
+    "confidence": 0.8296445147490806
+   }
+  },
+  "usage": {
+   "input_tokens": 354,
+   "output_tokens": 1,
+   "cost": 7.08e-06
+  },
+  "id": "gen-dec-1792126209-XV4RyYxHlRxj91kDvYb9",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5886,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:09+0530"
+}

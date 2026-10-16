@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_553_572_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "7415171a681f55bf0d8a7184c3854590fbdb344daea5740c30979b58f433dde8",
+ "state_chars": 1216,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n3. Civil Appeal Nos. 8972, 8973 and 8974 of 2022 have been preferred against the common impugned judgment and order dated 12.04.2022 passed by the High Court of Madhya Pradesh, Bench at Indore in respective Writ Petition Nos. 5494/2021, 5470/2021 and 5478/ 2021, by which the High Court has dismissed the said writ petitions preferred by the original writ petitioners – auction purchasers and has confirmed the orders passed by the Debt Recovery Appellate Tribunal, Allahabad (for short, ‘DRAT’), by which the DRAT while entertaining the appeals under Section 18 of the SARFAESI Act held that the borrower is not liable to deposit 50% of the amount of debt as the secured property has been sold and the amount is realised as the same was paid by the auction purchasers and is to be appropriated towards the amount liable to be deposited as pre-deposit under Section 18 of the SARFAESI Act. Factual aspects in Civil Appeal Nos.8969 & 8970 of 2022:\n\nCLAIM:\nDRAT held that the borrower need not make the 50% pre-deposit under Section 18 of the SARFAESI Act since the auction purchasers' payment counts towards it, and the High Court confirmed this on the ground that the auction purchasers had no locus.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.08763078508684725,
+     "partly_supported": 0.7835484012227433,
+     "not_established": 0.09007348534500492,
+     "contradicted": 0.03874732834540463
+    },
+    "confidence": 0.711397868296991
+   }
+  },
+  "usage": {
+   "input_tokens": 635,
+   "output_tokens": 1,
+   "cost": 1.27e-05
+  },
+  "id": "gen-dec-1792126181-7cNSFAPlsU0TbeZ6gtzR",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5812,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:42+0530"
+}

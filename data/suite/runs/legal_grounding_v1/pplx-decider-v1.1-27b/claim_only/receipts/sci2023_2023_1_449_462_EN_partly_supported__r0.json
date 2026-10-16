@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_449_462_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "c2abc671ab2c3ad444d218cb22e1015e83fc6604d365fbc82281debbaf545d0f",
+ "state_chars": 239,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Appellant maintains that the delay should have been condoned and his appeal heard on merits, and the Court has agreed with him that the High Court's refusal to condone the 254-day delay was wrong.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.04860681774553236,
+     "partly_supported": 0.11414963986946157,
+     "not_established": 0.783098866065419,
+     "contradicted": 0.05414467631958708
+    },
+    "confidence": 0.7107984880872253
+   }
+  },
+  "usage": {
+   "input_tokens": 362,
+   "output_tokens": 1,
+   "cost": 7.24e-06
+  },
+  "id": "gen-dec-1792126200-86l7vue1RhvgJZBgAL0D",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 1.174,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:01+0530"
+}

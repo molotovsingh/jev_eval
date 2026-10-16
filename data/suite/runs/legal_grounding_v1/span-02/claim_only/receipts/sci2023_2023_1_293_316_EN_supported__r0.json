@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_293_316_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "9c1e91792ae85eaae1935b05302802cb1bd7d448e3197870b0ddb12a8fc6e6e8",
+ "state_chars": 251,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel urged that the practice of Baraat is regressive, since it amounts practically to civil death of the excommunicated person, and so must be held contrary to Constitutional morality that Article 26 subsumes.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0034825664,
+     "partly_supported": 0.01458976,
+     "not_established": 0.9786465,
+     "contradicted": 0.003281142
+    },
+    "confidence": 0.9715287
+   }
+  },
+  "usage": {
+   "input_tokens": 364,
+   "output_tokens": 0,
+   "cost": 3.64e-06
+  },
+  "id": "gen-dec-1792126766-5hJlqkUL25LkAYvVNohr",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.547,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:27+0530"
+}

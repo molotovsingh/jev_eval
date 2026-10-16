@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_196_201_EN:supported__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "1196467f14e036680da2dffcce43a189d2126025eaab17365d33960adc26cdc4",
+ "state_chars": 971,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n2. Having heard learned counsel appearing on behalf of the respective parties and having gone through the impugned judgment and order passed by the High Court it can be seen that by the impugned judgment and order the High Court has declared that the acquisition with respect to the land in question is deemed to have lapsed on the ground that neither the possession of the land in question was taken nor the compensation has been tendered/paid and relying upon the earlier decision of this Court in the case of Pune Municipal Corporation and Anr. Vs. Harakchand Misirimal Solanki and Ors., (2014) 3 SCC 183, and decision of the High Court in the case of Gyanender Singh & Ors. Vs. Union of India & Ors decided on 23.09.2014 in W.P. (C) No. 1393/2014.\n\nCLAIM:\nThe Court observed that the High Court, relying on Harakchand Misirimal Solanki, treated the acquisition as lapsed because neither had possession of the land been taken nor compensation tendered.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.8607339662717343,
+     "partly_supported": 0.1194858168904256,
+     "not_established": 0.0068212688831772745,
+     "contradicted": 0.012958947954662733
+    },
+    "confidence": 0.814311955028979
+   }
+  },
+  "usage": {
+   "input_tokens": 481,
+   "output_tokens": 0,
+   "cost": 2.0202e-05
+  },
+  "id": "gen-dec-1792126096-OPqOJ200NmxexXl0CNGk",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.553,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:17+0530"
+}

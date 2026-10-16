@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_399_411_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "7b60e5b147ba396e999493ad2f27b66784a64c440a7cb309771ac52d80668d0d",
+ "state_chars": 288,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court recorded that Manikandan bought his father a ticket from Lalapettai to Karur and that the father fell from the train at Mahadanapuram Railway Station because of an overcrowded compartment, suffering decapitation and an amputated right arm.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0055413903,
+     "partly_supported": 0.011564569,
+     "not_established": 0.9799095,
+     "contradicted": 0.0029845873
+    },
+    "confidence": 0.97321266
+   }
+  },
+  "usage": {
+   "input_tokens": 369,
+   "output_tokens": 0,
+   "cost": 3.69e-06
+  },
+  "id": "gen-dec-1792126789-XyAv65aprAs5zwwveNL1",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5106,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:49+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_931_948_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "79a82cccc5f50c9c1ecdf553a3b126e1e6f01368bf87ef7df3b40f94733ac848",
+ "state_chars": 259,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the rights of an adopted son under Hindu Law against his adoptive family extend automatically to the government, so the appellant's family pension entitlement follows directly from the HAMA Act, 1956.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.036915212446969214,
+     "partly_supported": 0.04280770002640445,
+     "not_established": 0.6793529182361879,
+     "contradicted": 0.24092416929043842
+    },
+    "confidence": 0.5724705576482506
+   }
+  },
+  "usage": {
+   "input_tokens": 308,
+   "output_tokens": 0,
+   "cost": 1.2936e-05
+  },
+  "id": "gen-dec-1792126122-828tmoMM7kzAOEqP1c7g",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6442,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:43+0530"
+}

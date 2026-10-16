@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_117_125_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "708fad47f9f0f1bfc1effc38f0e0115a0788e3df6d127263cad626d976514a3e",
+ "state_chars": 248,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the absorption of the workmen in regular service was required by the interim order dated 05.08.1999, so FCI's management was compelled and could not be said to have acquiesced in the Award.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 621,
+   "output_tokens": 61,
+   "cost": 2.6082e-05
+  },
+  "id": "gen-dec-1792126327-aefnJpEXhDPFuHAZIchu",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5249,
+ "error": null,
+ "ended_at": "2026-10-16T10:22:07+0530"
+}

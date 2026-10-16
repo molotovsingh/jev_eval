@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_505_524_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "e005d10a989bce09e28316ee74fcb526b35f31aeb3e159fb71ae12cbca730af6",
+ "state_chars": 246,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court found that the State had rejected the petitioner's premature release without assigning reasons despite three Advisory Board recommendations, and accordingly set aside the State government's orders.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07476485147821955,
+     "partly_supported": 0.06136803544355321,
+     "not_established": 0.8398453564646504,
+     "contradicted": 0.024021756613576698
+    },
+    "confidence": 0.7864604752862006
+   }
+  },
+  "usage": {
+   "input_tokens": 294,
+   "output_tokens": 0,
+   "cost": 1.2348e-05
+  },
+  "id": "gen-dec-1792126120-DolOvJxR1vrB7tLKvhDW",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5874,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:40+0530"
+}

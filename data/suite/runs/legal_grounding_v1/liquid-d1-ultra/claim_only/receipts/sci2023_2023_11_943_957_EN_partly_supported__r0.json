@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_943_957_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "6ec0448f53b69febd5b5c00df67c581b2e9be95bc716020389915bf9a3d82ad5",
+ "state_chars": 252,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that because the petitioner's OCI card was issued on 02.11.2015, before the notification of 04.03.2021, the notification does not apply and the petitioner is entitled to be considered for the seats.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.05981878973195149,
+     "partly_supported": 0.02852696045051271,
+     "not_established": 0.8600695174972506,
+     "contradicted": 0.051584732320285265
+    },
+    "confidence": 0.8134260233296674
+   }
+  },
+  "usage": {
+   "input_tokens": 314,
+   "output_tokens": 0,
+   "cost": 1.3188e-05
+  },
+  "id": "gen-dec-1792126113-PW2lFiEsMKjGFLBVfOSP",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.579,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:33+0530"
+}

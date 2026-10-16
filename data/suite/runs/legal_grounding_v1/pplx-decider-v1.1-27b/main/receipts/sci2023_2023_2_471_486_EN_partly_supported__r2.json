@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_471_486_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "d41e0055405776ebce63144b0a2ff13ec51c17d1238a902fa43309e221689137",
+ "state_chars": 1456,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n14. Moving on to the other relevant aspects of the matter emanating from the observations and directions in the order impugned, we are clearly of the view that even if we do not disturb the relief of award of modified marks as granted to the writ petitioner, the other observations and directions in the impugned order dated 21.05.2019 cannot be approved. 15. Having gone through the impugned order dated 21.05.2019, we are constrained to observe that major part of the observations occurring in paragraphs 17 to 28 thereof had been rather unnecessary. At any rate, in the adjudicatory process dealing with a prayer for issuance of a writ of mandamus with reference to the grievance of the writ petitioner and the facts emerging on record, the observations as to the status of teachers in the society and other co-related observations were, in our view, not even required. Be that as it may, even if we assume that the High Court was impelled to make such observations for its anguish in view of the infirmities referable to the original examiner, imposition of costs in the sum of Rs. 1 lakh on the appellant-University does not appear congruent to the subject-matter of the petition and consistent with role of the University.\n\nCLAIM:\nThe Court held that the Rs. 1 lakh costs on the University were incongruent, and that the High Court's observations on the status of teachers came from its anguish at the original examiner's infirmities.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.7792691734002078,
+     "partly_supported": 0.203524276893857,
+     "not_established": 0.0017682658895565606,
+     "contradicted": 0.015438283816378533
+    },
+    "confidence": 0.7056922312002771
+   }
+  },
+  "usage": {
+   "input_tokens": 631,
+   "output_tokens": 1,
+   "cost": 1.262e-05
+  },
+  "id": "gen-dec-1792126173-MeZNdpkvb5JuHFEJr7f4",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 5.5404,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:38+0530"
+}

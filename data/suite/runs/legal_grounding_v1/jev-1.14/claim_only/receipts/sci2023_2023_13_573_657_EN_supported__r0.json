@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_573_657_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "e7f1da16ff4c1b2fb4f2a1a901491ae3536431483f4b218eab5db28472d6c1a2",
+ "state_chars": 217,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that Notification No. 2 of 2006 covered only goods under SH 2403 9910 to 2403 9920 for MRP assessment, so zarda/jarda scented tobacco could not be assessed on MRP.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 629,
+   "output_tokens": 61,
+   "cost": 2.6418e-05
+  },
+  "id": "gen-dec-1792126325-bL0TmDEDdIWARkm7Uo04",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5148,
+ "error": null,
+ "ended_at": "2026-10-16T10:22:05+0530"
+}

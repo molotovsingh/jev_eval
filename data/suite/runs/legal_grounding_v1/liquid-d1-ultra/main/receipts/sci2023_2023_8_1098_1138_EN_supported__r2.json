@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_8_1098_1138_EN:supported__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "0e163d92f577f5d780f2f04c4bcd2016ccd75c82fdf85ee58ac67d0077dbd9a5",
+ "state_chars": 1431,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n42. As noticed by us, the appellants had also appealed against the Judgment of the learned Single Judge. The Single Judge, it must be remembered, while upholding the Order of the second appellant (District Registrar) in regard to the value of the plant and machinery, had directed deducting the value of the current assets and also directed making available benefits of GoMS 103 dated 07.02.2001. Apparently, Respondents 1 and 2 in the Appeal gave up their claim to the exemption on the basis that they succeeded in having the sale deed registered without having to include the value of plant and machinery before the Division Bench. The stand of the appellants would appear to be that GoMS 103 dated 07.02.2001 applied to new industrial units other than those listed as ineligible under GoMS 9 dated 05.01.2001. It appears to be their case that the subject industry is a mini steel industry and mini steel industry plants were not eligible and the item appears as Item 56 in Annexure 1 to GoMS 9 dated 05.01.2001.Since, the respondents gave up their claim for exemption, the case of the appellants was not gone into by the Division Bench. We are of the view that the second appellant can look into this aspect as well.\n\nCLAIM:\nThe Court noted that because the respondents gave up their exemption claim, the Division Bench never examined the appellants' stand, so the second appellant may look into that aspect too.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.8128574176956092,
+     "partly_supported": 0.1594165898238491,
+     "not_established": 0.009561394160296725,
+     "contradicted": 0.018164598320245005
+    },
+    "confidence": 0.7504765569274788
+   }
+  },
+  "usage": {
+   "input_tokens": 581,
+   "output_tokens": 0,
+   "cost": 2.4402e-05
+  },
+  "id": "gen-dec-1792126087-i7hh0lt438TUkvoLVdOo",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5454,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:08+0530"
+}

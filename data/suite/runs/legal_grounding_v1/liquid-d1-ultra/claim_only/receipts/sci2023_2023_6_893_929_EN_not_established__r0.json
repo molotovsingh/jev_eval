@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_893_929_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "257e440bb9cb28ce2c9a7a35292048c9132195ad536d6688b54337d805bcd093",
+ "state_chars": 246,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court understood that Laxman Prasad, the Defendant's grandfather, attested the mortgage deed executed by Harihar Prasad in favour of Gulab Chand on 12.02.1957 while occupying the suit property as tenant.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08777607715298909,
+     "partly_supported": 0.07204783139828656,
+     "not_established": 0.733238247923975,
+     "contradicted": 0.10693784352474936
+    },
+    "confidence": 0.6443176638986333
+   }
+  },
+  "usage": {
+   "input_tokens": 312,
+   "output_tokens": 0,
+   "cost": 1.3104e-05
+  },
+  "id": "gen-dec-1792126119-vQMGi05MLa5fdw2fHQQs",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5286,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:40+0530"
+}

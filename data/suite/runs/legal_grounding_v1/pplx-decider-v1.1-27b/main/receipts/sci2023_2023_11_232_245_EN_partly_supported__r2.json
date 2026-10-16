@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_232_245_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "6bbac204fbf9048482f59d601a4b5a71080cbdd270f1cc3395ff785466a05a67",
+ "state_chars": 1580,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n3. The eligibility criterion provided for admission to engineering courses and the same reads as under: “1. Must have secured at least 75% aggregate marks in the Class XII (or equivalent) Board Examination. The aggregate marks for SC, ST and PwD candidates should be at least 65%.’’ The respondent issued the admission brochure for academic year 2023-24 for four reserved categories. The eligibility criterion applicable, inter alia, to sports candidates was mentioned in clause 1(b) which is extracted below: “b. The candidate has secured minimum 75% marks in the Class XII (or equivalent) examination of respective stream and Board.” 4. Seventeen (17) seats were earmarked for the sports category (under the 2% quota). The university received a total of 34 applications -of which 28 applicants fulfilled the eligibility criterion -of securing 75% marks and above. The remaining six applications included that of the appellant who did not secure the basic 75% marks. Further, 16 out of the total 17 seats in the Sports Category have already been allocated to eligible candidates and only 1 seat has fallen vacant as on date in Materials and Metallurgical Engineering branch for which the counselling is scheduled to be held on 10.08.2023. It is acknowledged that the applicable Sports Policy for the UT had been published earlier.\n\nCLAIM:\nThe Court noted that 28 of 34 applicants met the 75% criterion and the appellant did not, and that the one vacant seat in Materials and Metallurgical Engineering would be given to the appellant at the 10.08.2023 counselling.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.07163773872910849,
+     "partly_supported": 0.7322005013324709,
+     "not_established": 0.08525815637498659,
+     "contradicted": 0.110903603563434
+    },
+    "confidence": 0.642934001776628
+   }
+  },
+  "usage": {
+   "input_tokens": 669,
+   "output_tokens": 1,
+   "cost": 1.338e-05
+  },
+  "id": "gen-dec-1792126178-1id0E4eju2FmQzxWRXqC",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5648,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:38+0530"
+}

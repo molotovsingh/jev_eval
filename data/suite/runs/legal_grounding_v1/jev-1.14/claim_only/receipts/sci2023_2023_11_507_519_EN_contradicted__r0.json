@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_507_519_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "8f4ae5438a70c795100fb16438ca21b3d136fadf607cf517bc6a4174ebdebdab",
+ "state_chars": 260,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court accepted the contention that the quash petition against the FIR was liable to be dismissed once the chargesheet was submitted and taken on file, since the High Court then lost its power under Section 482 Cr.P.C.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 615,
+   "output_tokens": 61,
+   "cost": 2.583e-05
+  },
+  "id": "gen-dec-1792126324-wbGqG895yAP4YDQI7sWB",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.494,
+ "error": null,
+ "ended_at": "2026-10-16T10:22:04+0530"
+}

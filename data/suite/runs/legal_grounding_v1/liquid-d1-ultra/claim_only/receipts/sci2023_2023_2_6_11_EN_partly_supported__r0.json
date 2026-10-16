@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_6_11_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "2c86f70047a67a0bb270bb9795779a10cfe5139501e973b43a03046a91ee542e",
+ "state_chars": 240,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Trial Court dismissed the Section 319 application on 15.03.2017 because none of the witnesses had implicated the appellant, and this Court has accepted the appellant's account of events as correct.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.061638048102271914,
+     "partly_supported": 0.0680340781572352,
+     "not_established": 0.7642375372513356,
+     "contradicted": 0.10609033648915737
+    },
+    "confidence": 0.6856500496684474
+   }
+  },
+  "usage": {
+   "input_tokens": 306,
+   "output_tokens": 0,
+   "cost": 1.2852e-05
+  },
+  "id": "gen-dec-1792126116-en661mJm0BODzFtGGMou",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5515,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:36+0530"
+}

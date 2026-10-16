@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_696_712_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "6543bad0fbd6ccb74f6da76e803ef26622f3c25978dd5345ab7225d78ea9e9d7",
+ "state_chars": 260,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court declined to remand because the 21.01.2009 order was never challenged before the High Court, and the land owner's refusal to accept the offered compensation also means he must bear the costs of these proceedings.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.046138690508257585,
+     "partly_supported": 0.10064775118815152,
+     "not_established": 0.824464621082403,
+     "contradicted": 0.028748937221187758
+    },
+    "confidence": 0.7659528281098708
+   }
+  },
+  "usage": {
+   "input_tokens": 367,
+   "output_tokens": 1,
+   "cost": 7.34e-06
+  },
+  "id": "gen-dec-1792126200-FJvn0dnY7xS63lh4m6CK",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6132,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:00+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_931_948_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "68efee13a8ec20d336ea280900b428ef54bcc49ba4e4b834f629d8442bd72b50",
+ "state_chars": 237,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the HAMA Act, 1956 governs an adopted son's rights only against his adoptive family, so they cannot automatically be invoked against the government under the CCS (Pension) Rules.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.05396787841647598,
+     "partly_supported": 0.051368458326196555,
+     "not_established": 0.856463637976965,
+     "contradicted": 0.03820002528036246
+    },
+    "confidence": 0.8086181839692866
+   }
+  },
+  "usage": {
+   "input_tokens": 306,
+   "output_tokens": 0,
+   "cost": 1.2852e-05
+  },
+  "id": "gen-dec-1792126122-oZ86SjIWKL3vapVqfR7c",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5926,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:42+0530"
+}

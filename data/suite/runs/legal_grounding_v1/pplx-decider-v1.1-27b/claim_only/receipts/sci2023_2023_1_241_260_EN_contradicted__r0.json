@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_241_260_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "58d2ce33ddbfecddfdc5f45c75aec38409526a22ad1db1588d3d856263530fc3",
+ "state_chars": 213,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel stated that PW3, the deceased's wife, witnessed the actual assault and saw both appellants strike Vrindawan with axes near the septic tank, corroborating PW1 and PW2.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.033868646283366895,
+     "partly_supported": 0.0913492935596912,
+     "not_established": 0.843042933502216,
+     "contradicted": 0.0317391266547259
+    },
+    "confidence": 0.790723911336288
+   }
+  },
+  "usage": {
+   "input_tokens": 358,
+   "output_tokens": 1,
+   "cost": 7.16e-06
+  },
+  "id": "gen-dec-1792126214-lsi17nJzUWKSygF4FEHM",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5788,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:14+0530"
+}

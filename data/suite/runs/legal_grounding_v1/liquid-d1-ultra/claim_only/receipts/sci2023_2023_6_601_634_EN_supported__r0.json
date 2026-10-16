@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_601_634_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "8aff1375c14bc862dc32aa0b14074e4981568fa370d6bfdbb4a6b1d24779efd0",
+ "state_chars": 256,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Ministry was directed to give the States and Union Territories one last chance to answer its letter of 27-5-2005, and Goa was allowed to submit a proposal beyond what it had already sent to the Central Government.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.10623719405750962,
+     "partly_supported": 0.06172337174400815,
+     "not_established": 0.8040219829622572,
+     "contradicted": 0.028017451236224955
+    },
+    "confidence": 0.7386959772830096
+   }
+  },
+  "usage": {
+   "input_tokens": 309,
+   "output_tokens": 0,
+   "cost": 1.2978e-05
+  },
+  "id": "gen-dec-1792126112-j0b8Irrst5TXesrZQSAQ",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5854,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:32+0530"
+}

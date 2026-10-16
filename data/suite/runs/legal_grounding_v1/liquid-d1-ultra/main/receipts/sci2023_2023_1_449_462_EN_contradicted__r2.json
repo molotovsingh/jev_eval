@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_449_462_EN:contradicted__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "a10b5f65a04b08bce88199053532e7ae14bf9f96219c7d0b41fe7fb349a02314",
+ "state_chars": 1016,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n3. In both the above appeals, there is a common challenge against order dated 17.12.2018 passed by the Single Judge of the High Court of Himachal Pradesh in CMP (M) No.75 of 2018 & CMP (M) No.76 of 2018. The impugned order dismisses the delay condonation applications filed under Section 5 of the Limitation Act, 1963, declining to condone a delay of 254 days, because the reasons assigned for the condonation were not sufficient reasons for condonation of the delay. The Appellant herein had earlier filed two suits (bearing nos. 28/2012 & 29/2012), for specific performance which were dismissed by the District Judge, Kullu vide order dated 30.12.2016. 4. According to the Appellant the delay ought to have been condoned and his appeal should have been heard on its merits.\n\nCLAIM:\nThe two earlier suits for specific performance, numbered 28/2012 and 29/2012, were decreed in the Appellant's favour by the District Judge, Kullu on 30.12.2016, and the opposite side then sought to file appeals late.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.014333880879381426,
+     "partly_supported": 0.014333880879381426,
+     "not_established": 0.019275101448262295,
+     "contradicted": 0.9520571367929749
+    },
+    "confidence": 0.9360761823906332
+   }
+  },
+  "usage": {
+   "input_tokens": 519,
+   "output_tokens": 0,
+   "cost": 2.1798e-05
+  },
+  "id": "gen-dec-1792126057-pPVLE4r6eQqO9RaVO7Jz",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.8295,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:38+0530"
+}

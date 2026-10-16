@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_1181_1190_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "1ceb765ac5b7ec510ade9f10ffaea337980f3342dbb4a7c3b4e8f7d441623be9",
+ "state_chars": 241,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court observed that petitioner No.1 was mainly responsible for this misadventure of a writ petition, since earlier judgments and orders had not reformed him and he keeps on vilifying all and sundry.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08363346565843671,
+     "partly_supported": 0.06219381711144997,
+     "not_established": 0.8101501346189296,
+     "contradicted": 0.044022582611183636
+    },
+    "confidence": 0.7468668461585728
+   }
+  },
+  "usage": {
+   "input_tokens": 306,
+   "output_tokens": 0,
+   "cost": 1.2852e-05
+  },
+  "id": "gen-dec-1792126120-5d4vT9tluarSOHksknSP",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6158,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:40+0530"
+}

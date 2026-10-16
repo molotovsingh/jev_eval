@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_407_412_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "831d1f77ab4aa4b00546d26b7aa5338e74e8a2071043bad87ead25cb7412bcbb",
+ "state_chars": 239,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe land owner who filed Writ Petition (C) No. 14129 of 2005 had challenged the acquisition proceedings under the Act, 1894 on the ground that the compensation for the land in question was inadequate.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06407294187320456,
+     "partly_supported": 0.03722611506315924,
+     "not_established": 0.8346280011904317,
+     "contradicted": 0.06407294187320456
+    },
+    "confidence": 0.7795040015872422
+   }
+  },
+  "usage": {
+   "input_tokens": 308,
+   "output_tokens": 0,
+   "cost": 1.2936e-05
+  },
+  "id": "gen-dec-1792126114-5sTklyoymTWIVT1gWwXO",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5309,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:34+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_407_412_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "fdb07bcc870f6ef233636a306ea2d4ef82ec9d2c8cffb6f7284d51e6c7cf12f0",
+ "state_chars": 236,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nPer the High Court's judgment and the counter affidavit, possession could not be taken because a stay in Writ Petition (C) No. 14129 of 2005, continued by this Court until 11.02.2015, was in force.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0019063338,
+     "partly_supported": 0.007900525,
+     "not_established": 0.98884547,
+     "contradicted": 0.0013476561
+    },
+    "confidence": 0.9851273
+   }
+  },
+  "usage": {
+   "input_tokens": 383,
+   "output_tokens": 0,
+   "cost": 3.83e-06
+  },
+  "id": "gen-dec-1792126757-LMbM4HkRaX4nWZVv6iPo",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.4736,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:17+0530"
+}

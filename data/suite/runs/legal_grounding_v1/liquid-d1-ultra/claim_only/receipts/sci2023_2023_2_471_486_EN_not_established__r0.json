@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_471_486_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "2617111f54e8111e91d8a7a4f6e1e728b3abf7c389b10a935c430c9be3392742",
+ "state_chars": 222,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the appellant-University may recover the Rs. 1 lakh costs from the original examiner, whose infirmities caused the anguish of the High Court in the impugned order.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.078828973192726,
+     "partly_supported": 0.07141809183151586,
+     "not_established": 0.7268293572977722,
+     "contradicted": 0.12292357767798597
+    },
+    "confidence": 0.6357724763970296
+   }
+  },
+  "usage": {
+   "input_tokens": 305,
+   "output_tokens": 0,
+   "cost": 1.281e-05
+  },
+  "id": "gen-dec-1792126123-MnQOLr0YLST0RzTdIkGF",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5647,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:43+0530"
+}

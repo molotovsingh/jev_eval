@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_754_771_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "b8795b2e112527f685c6e065365cd097337bfb0d8024036ccbb45ad554cf6dee",
+ "state_chars": 233,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court summarised that the explanation given by the accused under Section 313 amounts to evidence which the Court must weigh equally with the prosecution evidence in the trial of the accused.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08394740581852886,
+     "partly_supported": 0.05383416206940428,
+     "not_established": 0.774022999774505,
+     "contradicted": 0.08819543233756187
+    },
+    "confidence": 0.6986973330326732
+   }
+  },
+  "usage": {
+   "input_tokens": 296,
+   "output_tokens": 0,
+   "cost": 1.2432e-05
+  },
+  "id": "gen-dec-1792126124-CRTnK42PHayk3TShqtMQ",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 1.1175,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:45+0530"
+}

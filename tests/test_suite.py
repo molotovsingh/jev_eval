@@ -217,5 +217,75 @@ class PublishedNumbers(unittest.TestCase):
                                  (gate, recall, credit, ece))
 
 
+class GroundingScoring(unittest.TestCase):
+    """legal_grounding_v1 item scorer, hand-computed: modal choice over successful repeats, tie-break by mean
+    probability, ignored rows, and the metric summaries. Expected values are worked out in the test, not read
+    back from the scorer."""
+
+    def test_modal_choice_over_successful_repeats(self):
+        # contradicted is the mode (2 of 3), so it wins outright; the lone supported repeat does not.
+        rows = [
+            {"item_id": "a", "ok": True, "answers": {"grounding": "contradicted", "grounding_probabilities": {}}},
+            {"item_id": "a", "ok": True, "answers": {"grounding": "contradicted", "grounding_probabilities": {}}},
+            {"item_id": "a", "ok": True, "answers": {"grounding": "supported", "grounding_probabilities": {}}},
+        ]
+        pred, _, _ = scoring.grounding_item_preds(None, rows)
+        self.assertEqual(pred, {"a": "contradicted"})
+
+    def test_tie_goes_to_highest_mean_probability(self):
+        # 1 supported, 1 not_established -> tied on count. Mean P(not_established) = (0.25 + 0.75) / 2 = 0.5 beats
+        # mean P(supported) = (0.50 + 0.25) / 2 = 0.375, so not_established wins and psup is that 0.375 mean.
+        rows = [
+            {"item_id": "a", "ok": True, "answers": {"grounding": "supported",
+                "grounding_probabilities": {"supported": 0.50, "not_established": 0.25}}},
+            {"item_id": "a", "ok": True, "answers": {"grounding": "not_established",
+                "grounding_probabilities": {"supported": 0.25, "not_established": 0.75}}},
+        ]
+        pred, psup, _ = scoring.grounding_item_preds(None, rows)
+        self.assertEqual(pred, {"a": "not_established"})
+        self.assertEqual(psup, {"a": 0.375})
+
+    def test_failed_and_unknown_choices_are_ignored(self):
+        # item a: the failed row and the out-of-vocabulary "maybe" row are dropped, leaving supported. item b has no
+        # usable row at all, so it gets no prediction.
+        rows = [
+            {"item_id": "a", "ok": True, "answers": {"grounding": "supported", "grounding_probabilities": {}}},
+            {"item_id": "a", "ok": False, "answers": {"grounding": "contradicted", "grounding_probabilities": {}}},
+            {"item_id": "a", "ok": True, "answers": {"grounding": "maybe", "grounding_probabilities": {}}},
+            {"item_id": "b", "ok": True, "answers": {"grounding": "maybe", "grounding_probabilities": {}}},
+            {"item_id": "b", "ok": False, "answers": {"grounding": "supported", "grounding_probabilities": {}}},
+        ]
+        pred, _, _ = scoring.grounding_item_preds(None, rows)
+        self.assertEqual(pred, {"a": "supported"})
+
+    def test_grounding_metrics_hand_computed(self):
+        # Seven items, i6 deliberately unpredicted. Predictions: i1 supported, i2 not_established, i3 supported,
+        # i4 contradicted, i5 and i7 not_established. Non-supported scored items are {i3, i4, i5, i7}; only i3 is
+        # called supported -> false clearance 1/4. Only i1 (supported/supported) is correct out of all seven, and i6
+        # counts as wrong because it is unpredicted -> accuracy 1/7. The two contradiction confusions differ (2 vs 1)
+        # so a swap between them is caught.
+        items = [
+            {"item_id": "i1", "label": "supported", "split": "test", "passage_id": "p1"},
+            {"item_id": "i2", "label": "supported", "split": "test", "passage_id": "p1"},
+            {"item_id": "i3", "label": "contradicted", "split": "test", "passage_id": "p2"},
+            {"item_id": "i4", "label": "not_established", "split": "test", "passage_id": "p2"},
+            {"item_id": "i5", "label": "contradicted", "split": "test", "passage_id": "p3"},
+            {"item_id": "i6", "label": "partly_supported", "split": "test", "passage_id": "p3"},
+            {"item_id": "i7", "label": "contradicted", "split": "test", "passage_id": "p4"},
+        ]
+        pred = {"i1": "supported", "i2": "not_established", "i3": "supported",
+                "i4": "contradicted", "i5": "not_established", "i7": "not_established"}
+        psup = {"i1": 0.9, "i2": 0.4, "i3": 0.6, "i4": 0.2, "i5": 0.1, "i7": 0.3}
+        m = scoring._grounding_metrics(items, pred, psup)
+        self.assertEqual(m["n_items"], 7)
+        self.assertEqual(m["scored"], 6)
+        self.assertEqual(m["false_clearance_rate"], 0.25)
+        self.assertEqual(m["accuracy"], 0.1429)
+        self.assertEqual(m["contradicted_as_not_established"], 2)  # i5, i7
+        self.assertEqual(m["not_established_as_contradicted"], 1)  # i4
+        self.assertEqual(m["recall_by_label"], {"supported": "1/2", "partly_supported": "0/0",
+                                                "not_established": "0/1", "contradicted": "0/3"})
+
+
 if __name__ == "__main__":
     unittest.main()

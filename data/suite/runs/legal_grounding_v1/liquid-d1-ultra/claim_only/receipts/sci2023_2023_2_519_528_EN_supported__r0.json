@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_519_528_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "a83039a57d2956fa37ee5c0341de47089a80dd4506578d15a6228abb92d73be9",
+ "state_chars": 223,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe High Court noted that the FIR and Respondent No. 1's trial testimony alleged identical conduct by the Appellants as by Aamir and Akhlima, so it summoned them to be tried alongside.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07350209967650367,
+     "partly_supported": 0.0633845344210657,
+     "not_established": 0.7858918080057959,
+     "contradicted": 0.07722155789663465
+    },
+    "confidence": 0.7145224106743946
+   }
+  },
+  "usage": {
+   "input_tokens": 305,
+   "output_tokens": 0,
+   "cost": 1.281e-05
+  },
+  "id": "gen-dec-1792126128-mjQsJrEChk7FBp0h38ol",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5378,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:48+0530"
+}

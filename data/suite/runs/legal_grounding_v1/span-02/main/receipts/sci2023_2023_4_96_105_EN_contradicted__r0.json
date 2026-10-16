@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_4_96_105_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "0bde9beed4c53b793552e92c1f5c5be497609e35d7fa7cd0f41af0c766674278",
+ "state_chars": 1141,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n20. However, the only question that arises is, as to whether the present case could be considered as one to be ‘rarest of the rare’ so as to award death penalty. 21. In the case of State of Uttar Pradesh v. Krishna Master and others, the accused had killed six persons and wiped of almost the whole family on the ground of saving the honour of the family. In the said case, though this Court found that the same would fall within the ‘rarest of the rare’ case, it commuted the capital sentence to the one to rigorous imprisonment for life and fine of Rs.25,000/- each. 22. This Court in the case of Gandi Doddabasappa alias Gandhi Basavaraj v. State of Karnataka, wherein the accused had committed murder of his daughter, who was in the advanced stage of pregnancy, though upheld the conviction of the accused under Section 302 IPC, but commuted the sentence from capital punishment to imprisonment for life.\n\nCLAIM:\nIn State of Uttar Pradesh v. Krishna Master, where the accused killed six persons to protect family honour, this Court held that the case fell short of rarest of the rare and so commuted the sentence to life.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.026905082,
+     "partly_supported": 0.047616206,
+     "not_established": 0.013742951,
+     "contradicted": 0.9117358
+    },
+    "confidence": 0.8823144
+   }
+  },
+  "usage": {
+   "input_tokens": 568,
+   "output_tokens": 0,
+   "cost": 5.68e-06
+  },
+  "id": "gen-dec-1792126380-2SFAqdGPYw53Wcut0Ucf",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5395,
+ "error": null,
+ "ended_at": "2026-10-16T10:23:00+0530"
+}

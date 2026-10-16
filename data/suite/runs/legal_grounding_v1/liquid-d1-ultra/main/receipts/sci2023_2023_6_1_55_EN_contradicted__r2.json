@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_1_55_EN:contradicted__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "5eea54fac9b20b653b57b47c3fb4660c3eb090da5ffa401dc5c1fda5c964f48d",
+ "state_chars": 1040,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n24. In the last, Mr. Jain pointed out that the trial of all the accused persons is in progress and twelve witnesses have been examined so far. The accused persons are facing trial for very serious offences relating to National security. If the accused persons have anything to say in regard to the legality and validity of the sanctions or the mode and manner in which the cognizance was taken then such issues could be raised before the trial court. According to Mr. Jain, there is no scope for the accused persons at this point of time to say that they be released on default bail. FEW RELEVANT STATUTORY PROVISIONS 25. Before adverting to the rival submissions canvassed on either side, we must look into the few relevant statutory provisions of the CrPC, the UAPA, the 1908 Act and the NIA Act.\n\nCLAIM:\nMr. Jain pointed out that the trial is in progress with only two witnesses examined so far, and that the accused, facing serious charges relating to National security, may raise sanction issues before the trial court.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.04893677363690079,
+     "partly_supported": 0.04220062592355572,
+     "not_established": 0.008276334674529639,
+     "contradicted": 0.9005862657650138
+    },
+    "confidence": 0.8674483543533517
+   }
+  },
+  "usage": {
+   "input_tokens": 478,
+   "output_tokens": 0,
+   "cost": 2.0076e-05
+  },
+  "id": "gen-dec-1792126087-lwX0haMD8PMhMfoRFwEv",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5365,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:07+0530"
+}

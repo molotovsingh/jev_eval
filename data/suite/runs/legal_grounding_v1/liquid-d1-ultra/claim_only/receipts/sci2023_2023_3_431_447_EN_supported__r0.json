@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_431_447_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "a14bb24ccc3cd9ab4c4123f19a67391f7cc294ddbd13546b9201333664ed4849",
+ "state_chars": 275,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nSince his statutory petition against conviction and sentence remained undecided, the appellant moved the High Court in Civil Writ Petition No. 13020 of 1996, which on 28.08.1996 directed the Authority to dispose of it within two months.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06934602730278744,
+     "partly_supported": 0.042328555728363436,
+     "not_established": 0.8598071677537821,
+     "contradicted": 0.028518249215067133
+    },
+    "confidence": 0.8130762236717094
+   }
+  },
+  "usage": {
+   "input_tokens": 317,
+   "output_tokens": 0,
+   "cost": 1.3314e-05
+  },
+  "id": "gen-dec-1792126117-eyQBRjZoiX5tLYocLT7N",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6405,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:37+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_775_823_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "bde7022f5c3ff5b97d6bfb3e3bf3a2a18d04fa63ca3bf4afbf14697ed1b51a17",
+ "state_chars": 1020,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. If on the basis of above direction, any vacancy is required to be filled in the cadre of Asst. Manager and/or other equivalent posts in Group ‘A’ or Group ‘B’ on or after 29 December 2005, the Reserve Bank of India shall apply reservation policy with effect from 29 December 2005 and if as a consequence therefore the petitioner’s case is required to be considered for such promotion, respondents-Reserve Bank of India shall consider the petitioner ’s case for promotion. 11. It is clarified that this direction is only in the context of controversy about applicability of reservation policy to promotion and if there are other requirements under the relevant rules, this Court may not be treated to have expressed any opinion on the question of the petitioner satisfying such requirements.\n\nCLAIM:\nThe Court directed the RBI to apply the reservation policy from 29 December 2005 in filling Group A and B vacancies and to consider the petitioner's promotion, and to complete this within three months.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.06411977579652545,
+     "partly_supported": 0.7202675356368563,
+     "not_established": 0.07435470174038145,
+     "contradicted": 0.14125798682623672
+    },
+    "confidence": 0.6270233808491418
+   }
+  },
+  "usage": {
+   "input_tokens": 465,
+   "output_tokens": 0,
+   "cost": 1.953e-05
+  },
+  "id": "gen-dec-1792126104-MTeOhVkKt6NY4UqNERUZ",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5958,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:24+0530"
+}

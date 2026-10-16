@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_327_353_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "5544c37a03d8688a1d637dd90bf130ff37ba427716acde27f4c20fedd3579aaf",
+ "state_chars": 265,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe appellant argued that Section 11(6A) was introduced by the Amendment Act, 2015 to overrule Aravali Power Company Private Limited on accord and satisfaction, and that S.P. Singla Constructions did not consider that purpose.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.025194116309957448,
+     "partly_supported": 0.04973211228998571,
+     "not_established": 0.9064686222955786,
+     "contradicted": 0.01860514910447823
+    },
+    "confidence": 0.8752914963941048
+   }
+  },
+  "usage": {
+   "input_tokens": 371,
+   "output_tokens": 1,
+   "cost": 7.42e-06
+  },
+  "id": "gen-dec-1792126206-5yvvMaKjqLSoHgDpbPQi",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6284,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:06+0530"
+}

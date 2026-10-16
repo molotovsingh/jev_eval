@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_696_712_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "946407d0349c41e8716ab98b32581c820adc43eb9ee3c917fd9a5cbcea02fc86",
+ "state_chars": 244,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that if the order dated 21.01.2009 were bad in law and the order of 07.03.1995 restored, that would have a direct bearing on the question of deemed lapse under Section 24(2) of the 2013 Act.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06469381492916014,
+     "partly_supported": 0.05310158783245825,
+     "not_established": 0.8427157271085367,
+     "contradicted": 0.03948887012984495
+    },
+    "confidence": 0.7902876361447156
+   }
+  },
+  "usage": {
+   "input_tokens": 320,
+   "output_tokens": 0,
+   "cost": 1.344e-05
+  },
+  "id": "gen-dec-1792126112-TQ1Z6Z0Gi8H6cUGw9spu",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5509,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:32+0530"
+}

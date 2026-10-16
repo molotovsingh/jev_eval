@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_232_245_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "b60fc64328240060226895b66fad1aba47de0040f23aef58a2f91a80fee272c8",
+ "state_chars": 224,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that out of 34 applications for the 17 sports-category seats, 28 applicants satisfied the minimum 75% marks requirement, and the appellant was among the six who did not.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.03159803418818594,
+     "partly_supported": 0.06262272950151998,
+     "not_established": 0.8752677368182681,
+     "contradicted": 0.030511499492026046
+    },
+    "confidence": 0.8336903157576908
+   }
+  },
+  "usage": {
+   "input_tokens": 361,
+   "output_tokens": 1,
+   "cost": 7.22e-06
+  },
+  "id": "gen-dec-1792126213-UIQmPfXOVboLRmPrcibC",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5689,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:13+0530"
+}

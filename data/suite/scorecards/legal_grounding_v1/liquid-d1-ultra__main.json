@@ -1,0 +1,143 @@
+{
+ "baselines": {
+  "always_supported_false_clearance_rate": 1.0,
+  "surface_classifier_test_accuracy": 0.3125,
+  "test_majority_accuracy": 0.2679
+ },
+ "fixture": "legal_grounding_v1",
+ "fixture_fingerprint": "63c1530a052dd7255ae42a9b00e367e425c08f70a29893f733214ef3c202a724",
+ "metrics": {
+  "dev_for_information": {
+   "accuracy": 0.8571,
+   "auc_supported_vs_rest": 1.0,
+   "confusion_true_by_pred": {
+    "contradicted": {
+     "contradicted": 30,
+     "not_established": 0,
+     "partly_supported": 0,
+     "supported": 0
+    },
+    "not_established": {
+     "contradicted": 4,
+     "not_established": 20,
+     "partly_supported": 1,
+     "supported": 0
+    },
+    "partly_supported": {
+     "contradicted": 10,
+     "not_established": 1,
+     "partly_supported": 18,
+     "supported": 0
+    },
+    "supported": {
+     "contradicted": 0,
+     "not_established": 0,
+     "partly_supported": 0,
+     "supported": 28
+    }
+   },
+   "contradicted_as_not_established": 0,
+   "false_clearance_rate": 0.0,
+   "flip_rate": 0.0625,
+   "macro_f1": 0.8576,
+   "n_items": 112,
+   "not_established_as_contradicted": 4,
+   "recall_by_label": {
+    "contradicted": "30/30",
+    "not_established": "20/25",
+    "partly_supported": "18/29",
+    "supported": "28/28"
+   },
+   "scored": 112
+  },
+  "headline_test": {
+   "accuracy": 0.8393,
+   "accuracy_ci95": [
+    0.7706,
+    0.9035
+   ],
+   "auc_supported_vs_rest": 1.0,
+   "confusion_true_by_pred": {
+    "contradicted": {
+     "contradicted": 30,
+     "not_established": 0,
+     "partly_supported": 0,
+     "supported": 0
+    },
+    "not_established": {
+     "contradicted": 7,
+     "not_established": 19,
+     "partly_supported": 0,
+     "supported": 0
+    },
+    "partly_supported": {
+     "contradicted": 11,
+     "not_established": 0,
+     "partly_supported": 18,
+     "supported": 0
+    },
+    "supported": {
+     "contradicted": 0,
+     "not_established": 0,
+     "partly_supported": 0,
+     "supported": 27
+    }
+   },
+   "contradicted_as_not_established": 0,
+   "false_clearance_rate": 0.0,
+   "false_clearance_rate_ci95": [
+    0.0,
+    0.0
+   ],
+   "flip_rate": 0.0804,
+   "macro_f1": 0.8449,
+   "macro_f1_ci95": [
+    0.772,
+    0.908
+   ],
+   "n_items": 112,
+   "not_established_as_contradicted": 7,
+   "recall_by_label": {
+    "contradicted": "30/30",
+    "not_established": "19/26",
+    "partly_supported": "18/29",
+    "supported": "27/27"
+   },
+   "scored": 112
+  }
+ },
+ "mode": "main",
+ "model_id": "liquid-d1-ultra",
+ "ops": {
+  "builds": [
+   "liquid/d1-ultra-20261015"
+  ],
+  "cost_per_call_usd": 2.4428e-05,
+  "cost_usd": 0.0164154,
+  "failed": 0,
+  "input_tokens_per_call": 581.6,
+  "ok": 672,
+  "p50_latency_s": 0.6056,
+  "requests": 672
+ },
+ "reading": "agreement with this fixture's labels, not accuracy",
+ "results_sha256": "a39a506500f49b882dabd6634d4eabe3c067bc2b0961fa6d6a6a9b3b3647803d",
+ "run_manifest": {
+  "created": "2026-10-16T10:17:20+0530",
+  "imported_from": null,
+  "model_spec": {
+   "adapter": "openrouter_decisions",
+   "notes": "Liquid AI d1-ultra, largest d1, released 2026-10-15. Context 32768. $0.042/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling.",
+   "provider_routing": {
+    "allow_fallbacks": false,
+    "only": [
+     "Liquid"
+    ]
+   },
+   "request_model": "liquid/d1-ultra",
+   "required_build": "liquid/d1-ultra-20261015"
+  },
+  "pinned_build": "liquid/d1-ultra-20261015"
+ },
+ "scorecard_version": 1
+}

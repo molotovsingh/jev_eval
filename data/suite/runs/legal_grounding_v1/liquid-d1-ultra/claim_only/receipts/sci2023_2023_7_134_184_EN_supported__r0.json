@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_7_134_184_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "5bd2b9291ad9345df94159f5687c111047b6c297d3e90cd30dd44f6273b7e355",
+ "state_chars": 256,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe High Court held that a Magistrate receiving a final report under Section 173 CrPC may either accept it, disagree and proceed, or order further investigation under Section 156(3), but cannot order re-investigation.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07190679015664331,
+     "partly_supported": 0.07190679015664331,
+     "not_established": 0.8077402557952675,
+     "contradicted": 0.0484461638914459
+    },
+    "confidence": 0.74365367439369
+   }
+  },
+  "usage": {
+   "input_tokens": 308,
+   "output_tokens": 0,
+   "cost": 1.2936e-05
+  },
+  "id": "gen-dec-1792126117-caJetd3Pyi4jdvABD4yV",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6383,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:38+0530"
+}

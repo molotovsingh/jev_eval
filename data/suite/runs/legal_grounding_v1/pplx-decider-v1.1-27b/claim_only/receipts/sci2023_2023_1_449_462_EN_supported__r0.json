@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_449_462_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "6a61f000e4b364abfedb047970ba902adca77bf61df3ce5d05eb77e951034a9b",
+ "state_chars": 263,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nIn its order of 17.12.2018, challenged in both appeals, the Single Judge of the Himachal Pradesh High Court refused under Section 5 of the Limitation Act, 1963 to excuse a 254-day delay, finding the reasons given inadequate.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.028635140126333388,
+     "partly_supported": 0.05202346375772573,
+     "not_established": 0.9056692861107729,
+     "contradicted": 0.013672110005168133
+    },
+    "confidence": 0.8742257148143638
+   }
+  },
+  "usage": {
+   "input_tokens": 381,
+   "output_tokens": 1,
+   "cost": 7.62e-06
+  },
+  "id": "gen-dec-1792126200-MpnaS1vXIoT4YkVgkBjs",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5931,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:01+0530"
+}

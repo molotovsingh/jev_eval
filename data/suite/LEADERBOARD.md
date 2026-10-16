@@ -30,6 +30,17 @@ Baselines: majority accuracy 0.5, lexical AUC 0.4976. Ranked by AUC, then accura
 | 16 | solar-decide-flash | `upstage/solar-decide-flash-20261008` | 0.8838 [0.82, 0.96] | 0.7656 | 17 | 0 | 0/7 | 0.438 (passage-driven) | $0.0000312 | 0.69 |
 | 17 | baseline-constant | `local/constant-0.5` | 0.5000 [0.50, 0.50] | 0.0000 | 0 | 0 | 0/7 | — | $0 | 0.00 |
 
+## Four-way grounding — `legal_grounding_v1` / main (test half: 112 items, Supreme Court of India passages)
+
+Labels: supported / partly_supported / not_established / contradicted. Baselines: majority accuracy 0.2679, surface-feature classifier 0.3125, always-'supported' false clearance 1.0. Ranked by 4-way accuracy. **False clearance** = non-supported claims passed as supported (lower is better); check `paired` before reading a difference into it. NE→C = not-established claims called contradicted ("unsupported is not automatically contradicted"). Claim-only accuracy near the majority baseline means the answers depend on the passage.
+
+| # | Model | False clearance [95%] | Accuracy [95%] | Macro F1 | NE→C | C→NE | Claim-only acc | $/call | p50 s |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | pplx-decider-v1.1-27b | 0.024 [0.00, 0.06] | 0.929 [0.89, 0.97] | 0.926 | 1 | 0 | 0.232 | $0.0000129 | 0.59 |
+| 2 | jev-1.14 | 0.000 [0.00, 0.00] | 0.884 [0.83, 0.94] | 0.879 | 7 | 0 | 0.232 | $0.0000378 | 0.52 |
+| 3 | liquid-d1-ultra | 0.000 [0.00, 0.00] | 0.839 [0.77, 0.90] | 0.845 | 7 | 0 | 0.232 | $0.0000244 | 0.61 |
+| 4 | span-02 | 0.012 [0.00, 0.04] | 0.795 [0.71, 0.87] | 0.783 | 8 | 0 | 0.232 | $0.0000062 | 0.57 · **20 failed** |
+
 ## Case-timeline gate — `case_timeline_v1` / with requirement text
 
 20 labelled gate units (7 critical); 251 credit units. Baselines: always-noncritical gate agreement 0.65, always-full credit exact 0.9203. Ranked by gate agreement, then criticals caught, then fewest false criticals.

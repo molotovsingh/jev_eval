@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_943_1026_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "5fd20f5567711d1fe30029b7ce5312af87cf876686e8e7e09b4dc3e0a21418a0",
+ "state_chars": 273,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Division Bench of the High Court held that the Bathinda Railway Transhipment Cooperative L&C Society had invoked arbitration without furnishing the ten percent deposit, so the Punjab Mandi Board was entitled to refuse arbitration.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0775107042395461,
+     "partly_supported": 0.05222172026800611,
+     "not_established": 0.788834563899768,
+     "contradicted": 0.08143301159267978
+    },
+    "confidence": 0.7184460851996907
+   }
+  },
+  "usage": {
+   "input_tokens": 306,
+   "output_tokens": 0,
+   "cost": 1.2852e-05
+  },
+  "id": "gen-dec-1792126117-DqemGZxsC0sRSIfwNxBp",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5553,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:38+0530"
+}

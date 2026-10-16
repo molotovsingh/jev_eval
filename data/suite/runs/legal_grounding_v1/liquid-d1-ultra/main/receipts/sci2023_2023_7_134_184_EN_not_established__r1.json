@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_7_134_184_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "b690a4300bae7c7752566cea3e4d9d08dbea2757331cdc7797843bf5c3b078dc",
+ "state_chars": 1576,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n22. On 15.12.2015, the High Court allowed the Crl. O.P. No. 11101 of 2015 and Crl. O.P. No. 15873 of 2015 respectively by a common order, holding inter alia as follows: (i) That on receipt of a final report under Section 173 of the CrPC, the Magistrate has three options – either to accept the report and close the case, to disagree with the report and proceed with the case or to order further investigation under Section 156(3) of the CrPC. (ii) That the Magistrate is only empowered to direct “further investigation” and not to direct a “re-investigation/ de-novo investigation”. (iii) In terms of the judgment in Vinay Tyagi(supra)no investigation agency is empowered to conduct a fresh, denovo or reinvestigation once a report under Section 173(2) of the CrPC is filed. (iv) The petition seeking “re-opening”/ “further investigation” was filed after a lapse of 4 years. STATE THROUGH CENTRAL BUREAU OF INVESTIGATION v. (v) In order to empower the Magistrate to permit further investigation, something should have been pending before the Magistrate, but no matter was pending as the investigation had already been closed. (vi) The Special Court thus had no power to grant permission to conduct a further investigation. (vii) The judgment of Vinay Tyagi (supra) had not been brought to the attention of the High Court at the time of deciding Crl. O.P. No. 6371 of 2014.\n\nCLAIM:\nThe High Court held that the delay of 4 years in filing the petition seeking re-opening was caused by the CBI's failure to place the Vinay Tyagi judgment before the Special Court.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.010988696394692635,
+     "partly_supported": 0.03593169466672837,
+     "not_established": 0.7298695708956502,
+     "contradicted": 0.22321003804292883
+    },
+    "confidence": 0.6398260945275336
+   }
+  },
+  "usage": {
+   "input_tokens": 656,
+   "output_tokens": 0,
+   "cost": 2.7552e-05
+  },
+  "id": "gen-dec-1792126075-JkmUGoElrVHFwDsHYnPU",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6007,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:55+0530"
+}

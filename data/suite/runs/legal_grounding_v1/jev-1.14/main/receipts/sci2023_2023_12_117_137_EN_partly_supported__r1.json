@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_117_137_EN:partly_supported__r1",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "bc577a3c12d471ab5bbafbd0f57885da96cb2b3c50e63b8b9f62734fa0d41dcc",
+ "state_chars": 952,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n17. We have considered the submissions and have perused the record. As we notice that the order of dismissal from service was based on original petitioner’s acceptance of his guilt before the SSFC, before proceeding further, it would be useful to have a glimpse of the relevant provisions of the BSF Act, 1968 and the BSF Rules, 1969 concerning a “Security Force Court” and proceedings before it. 18. Section 2 (u) of the BSF Act, 1968 defines “Security Force Court” as, “means a court referred to in section 64”. Section 64 of the BSF Act provides: “... there shall be three kinds of Security Force Courts: (a) General Security Force Courts; (b) Petty Security Force Courts; and (c) Summary Security Force Courts.”\n\nCLAIM:\nSection 64 of the BSF Act provides for General, Petty and Summary Security Force Courts, and the Court held the dismissal invalid because the SSFC had no power to accept an admission of guilt from the petitioner.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.67,
+     "not_established": 0.3,
+     "contradicted": 0.03
+    },
+    "confidence": 0.56
+   }
+  },
+  "usage": {
+   "input_tokens": 789,
+   "output_tokens": 59,
+   "cost": 3.3138e-05
+  },
+  "id": "gen-dec-1792126281-3b5Aa1UcqxF9oryN5rfx",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4962,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:21+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_327_353_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "89e3582352b417cb4f823b13495db76ea3cc87df8dba08214e253912e2564ad8",
+ "state_chars": 2180,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n8. It is the case on behalf of the appellant that therefore in the case of BCCI (supra), the decision which has been subsequently followed in the case of Ssangyong Engg. & Construction Co. Ltd. (supra) and other decisions, it has been specifically observed and held that the Amendment Act, 2015 is prospective in nature. It is the case on behalf of the appellant that while taking a contrary view in the cases of Parmar Constructions Company (supra) and Pardeep Vinod Construction Company (supra), this Court had not noticed and/or considered the binding decision of this Court in the case of BCCI (supra) and therefore the decisions of this Court in the cases of Parmar Constructions Company (supra) and Pardeep Vinod Construction Company (supra) are per incuriam. It is also the case on behalf of the appellant that so far as the decision in the case of Aravali Power Company Private Limited (supra), which was considered by this Court in the case of Parmar Constructions Company (supra) is concerned, in the said decision also, there is no reference to the decision in the case of BCCI (supra). It is also the case on behalf of the appellant that though in the case of S.P. Singla Constrictions Private Limited (supra), there is a reference to the decision in the case of BCCI (supra), but in the said decision paragraphs 38 and 39 are not referred to and/or considered and except reproduction of para 37, there is no further discussion in the case of BCCI (supra). Therefore, it is the specific case on behalf of the appellant that as the decisions in the cases of Parmar Constructions Company (supra) and Pardeep Vinod Construction Company (supra) are per incuriam, we must hold that in the present case Amendment Act, 2015 shall be applicable and therefore the High Court has committed a very serious error in opining on accord and satisfaction which is not permissible as per the Amendment Act, 2015, i.e., Section 11(6A).\n\nCLAIM:\nThe appellant argued that Section 11(6A) was introduced by the Amendment Act, 2015 to overrule Aravali Power Company Private Limited on accord and satisfaction, and that S.P. Singla Constructions did not consider that purpose.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.01,
+     "partly_supported": 0.44,
+     "not_established": 0.45,
+     "contradicted": 0.1
+    },
+    "confidence": 0.27
+   }
+  },
+  "usage": {
+   "input_tokens": 1083,
+   "output_tokens": 61,
+   "cost": 4.5486e-05
+  },
+  "id": "gen-dec-1792126277-JqlCB0HidJhpcz6tVQKv",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5299,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:18+0530"
+}

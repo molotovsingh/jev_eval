@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_103_140_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "1f67c4c11817c8955b12e824da4248d7f9785dbaaa853a7f7bcdf02b8f2d364e",
+ "state_chars": 228,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe plaintiff mortgaged the suit property with defendant No. 2 Bank and stood guarantor for the corporate loan obtained by defendant No. 1, under the tripartite agreement and its amendment.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 609,
+   "output_tokens": 61,
+   "cost": 2.5578e-05
+  },
+  "id": "gen-dec-1792126319-bLZHrskwVMMEPbao13wZ",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 1.3414,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:59+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_943_1026_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "f843e75f73015f9607fe65293813656f80ec5fa65a0c034d97a44a2c533feeac",
+ "state_chars": 237,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nIn the Punjab and Haryana High Court decision, both ICOMM Tele and S.K. Jain were taken into consideration, and the Court ultimately followed the dictum laid down in ICOMM Tele instead of S.K. Jain.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07553819595875196,
+     "partly_supported": 0.05901637644083405,
+     "not_established": 0.7687600769770444,
+     "contradicted": 0.09668535062336961
+    },
+    "confidence": 0.6916801026360592
+   }
+  },
+  "usage": {
+   "input_tokens": 307,
+   "output_tokens": 0,
+   "cost": 1.2894e-05
+  },
+  "id": "gen-dec-1792126117-SU1XUNjhFpvdc1HySIcP",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.643,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:38+0530"
+}

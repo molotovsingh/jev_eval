@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_573_657_EN:contradicted__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "27c249b60e38bb4db73a328e3bfed938ca33367cdaa906cf395d4faef1dea3ec",
+ "state_chars": 1258,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n44. In the instant case the principle of admission is the best proof that can be applied to conclude that the assessee itself had classified the product as ‘zarda/jarda scented tobacco’ based on the declaration in ER-I returns for April 2006 and onwards. On advent of 8-digit era under the CETA, ‘chewing tobacco’ was classified under CET SH 2403 9910, and ‘zarda/jarda scented tobacco’ came to be separately classified under CET SH 2403 9930 from 01.03.2005 despite such classification, the notification issued in respect of goods to be assessed on the basis on MRP continued to show the tariff heading and the goods covered under ‘chewing tobacco’ head as 2404.41. When Notification No.2 of 2006 dated 01.03.2006 came to be issued and it reflected under Serial No.28 that all goods classified under entry SH 2403 9910 to 2403 9920 were covered for MRP assessment and the product ‘zarda/jarda scented tobacco’ was not included under said entry, it necessarily meant that ‘zarda scented tobacco’ could not be determined under MRP assessment scheme.\n\nCLAIM:\nThe Court held that Notification No. 2 of 2006 included zarda/jarda scented tobacco under entry 2403 9930 for MRP assessment, so the product was properly assessable on the basis of MRP.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.01522711198541958,
+     "partly_supported": 0.010778190283877397,
+     "not_established": 0.011323603661535215,
+     "contradicted": 0.9626710940691678
+    },
+    "confidence": 0.9502281254255571
+   }
+  },
+  "usage": {
+   "input_tokens": 565,
+   "output_tokens": 0,
+   "cost": 2.373e-05
+  },
+  "id": "gen-dec-1792126102-bGp8hTVD99yYL6IGAnEX",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6055,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:22+0530"
+}

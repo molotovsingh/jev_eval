@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_14_1021_1032_EN:partly_supported__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "aa6d970ae923c8857ec88025239c98392b737b4928d925fc0b7e0cf504a7f267",
+ "state_chars": 1501,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n15. A perusal of the above extracted portion of the deposition would indicate that the appellant was claiming her right to Plot No.230 situate at Tezu township since her late husband had made it clear that the said plot is meant for the appellant. The challenge was therefore raised as a pressure tactics to secure the documents of the said property from Smt. Dangwimsai Pul i.e., the first wife. Therefore, it was her clear understanding that the remaining properties will belong to the first wife of Late Khaliko Pul and her entitlement was to Plot No.230 mentioned above. While weighing the entire case in the background of the evidence tendered and arriving at a decision based on preponderance of probability, the explanation put forth by the appellant in the fact situation herein will have to be accepted as plausible since the appellant while filing her nomination in Form No.26 and indicating the details of the properties standing in her name has indicated Plot No.230 in Tezu township, to which she was laying claim based on the assurance given to her by her late husband during his lifetime and has not laid claim to any other property which stood in the name of her deceased husband, to which, as contended by her the first wife has succeeded.\n\nCLAIM:\nWeighing preponderance of probability, the Court accepted the appellant's explanation as plausible because she claimed only Plot No.230, and therefore held that her nomination was valid and the challenge to it must fail.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.17381287981794447,
+     "partly_supported": 0.6924185835457656,
+     "not_established": 0.07509691980990345,
+     "contradicted": 0.05867161682638648
+    },
+    "confidence": 0.5898914447276874
+   }
+  },
+  "usage": {
+   "input_tokens": 563,
+   "output_tokens": 0,
+   "cost": 2.3646e-05
+  },
+  "id": "gen-dec-1792126079-dfWEKMpgMTtIJHJ2ZDmj",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 2.43,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:00+0530"
+}

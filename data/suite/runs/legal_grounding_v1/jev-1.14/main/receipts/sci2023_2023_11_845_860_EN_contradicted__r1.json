@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_845_860_EN:contradicted__r1",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "ca69ab399a80f0465ae1880a5e900e55c577e243590875dd2414a0901ad9b9ca",
+ "state_chars": 1892,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n2. This appeal is at the instance of a Convict-Accused and is directed against the judgement and order passed by the Madurai bench of Madras High Court dated 28.10.2015 in Criminal Appeal (MD) No.334 of 2013 whereunder the High Court dismissed the appeal filed by the appellant herein thereby affirming the judgement and order of conviction and sentence passed by the First Additional District Judge (NCR) Tiruchirappalli in Case No.226 of 2010. 3. The facts in brief, shorn of unnecessary details leading to the filing of this appeal are as under: 4. The case of the prosecution was that the deceased Sangeetha was in love with the appellant and she was unhappy with the conduct of the appellant and her mother had also warned them in this regard. It is further case of prosecution that deceased stopped seeing the appellant and broke her relationship with the appellant and deceased was talking to her neighbour one Mr. Sudhakar and being agitated with the said turn of events, appellant is said to have trespassed into the house of the deceased on 19.06.2010 at about 10.30 p.m. and questioned her conduct of talking to another person. It is stated by the prosecution that appellant in a fit of rage, held the deceased by her ears and dashed her head against the wall and fled away from the spot. PW-1 and PW-2 had admitted the deceased to the hospital and after three days the complaint was lodged resulting in registration of FIR No.1659 of 2010 for the offence punishable under Sections 294(b), 448, 323 and 506(1) of the Indian Penal Code (hereinafter referred to as “IPC”) and Section 4 of the Tamil Nadu Prohibition of Harassment of Women Act against the appellant.\n\nCLAIM:\nThe Court noted that the Madurai bench of the High Court allowed the appellant's appeal and set aside the conviction and sentence passed by the First Additional District Judge, Tiruchirappalli.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 0,
+     "contradicted": 1
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 1019,
+   "output_tokens": 60,
+   "cost": 4.2798e-05
+  },
+  "id": "gen-dec-1792126303-ly37xQXF0rYecg6KWf8U",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5224,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:43+0530"
+}

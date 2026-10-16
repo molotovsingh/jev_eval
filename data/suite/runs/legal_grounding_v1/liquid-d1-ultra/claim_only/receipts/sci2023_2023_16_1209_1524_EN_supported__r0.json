@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_1209_1524_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "63c8910ff061c9d59f83ed7bd7ab17150f8e20151583e7c429e18fb4d0a6037a",
+ "state_chars": 223,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the word including in Clause (2) of Article 32 broadens it, showing the five listed writs are only illustrative, so this Court can also issue other orders or writs.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.11048535148818184,
+     "partly_supported": 0.07085253272945169,
+     "not_established": 0.7575624353735736,
+     "contradicted": 0.0610996804087929
+    },
+    "confidence": 0.6767499138314315
+   }
+  },
+  "usage": {
+   "input_tokens": 304,
+   "output_tokens": 0,
+   "cost": 1.2768e-05
+  },
+  "id": "gen-dec-1792126120-ddSLUAuhZkjNge8gE4vd",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6213,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:41+0530"
+}

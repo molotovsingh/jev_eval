@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_7_939_963_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "07c8df0c5b42559d9c71327a06ea2d0d49ddce7b4e223eac9f821386117eea20",
+ "state_chars": 1540,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n32. On the other hand, Mr. K.K. Venugopal, learned senior counsel, would point out that the timelines fixed in the new LA Act are not sacrosanct as the provisions thereof permit extension of time in certain circumstances. It is pointed out that, once such an extension is granted, no outer limit is prescribed and, therefore, the argument that the new LA Act places binding temporal constraints on the State is not correct. It is pointed out that the second proviso to Section 19(7) of the new LA Act empowers the Government to extend the period of 12 months if, in its opinion, circumstances exist to justify the same and, in effect, there is no distinction between the Highways Act and the new LA Act. Reference is made in this regard to State of Kerala and others Vs. T.M. Peter and others [(1980) 3 SCC 554]. Reliance is placed upon the State of Karnataka Vs. Ranganatha Reddy [(1977) 4 SCC 471] in support of the contention that a State law enacted on a subject in the Concurrent List in the Seventh Schedule to the Constitution would stand protected after it receives the assent of the President under Article 254(2), even if it is repugnant to the Central legislation on the same subject, and it is argued that any such repugnancy would stand cured and would no longer be a ground to invalidate the Highways Act.\n\nCLAIM:\nMr Venugopal contended that the new LA Act sets no ceiling once the Government extends the 12-month period under the second proviso to Section 19(7), leaving the Highways Act no different from it.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.83,
+     "partly_supported": 0.16,
+     "not_established": 0,
+     "contradicted": 0.01
+    },
+    "confidence": 0.77
+   }
+  },
+  "usage": {
+   "input_tokens": 923,
+   "output_tokens": 57,
+   "cost": 3.8766e-05
+  },
+  "id": "gen-dec-1792126268-B0qTiS7tFTqbH1Ogtyvu",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5127,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:09+0530"
+}

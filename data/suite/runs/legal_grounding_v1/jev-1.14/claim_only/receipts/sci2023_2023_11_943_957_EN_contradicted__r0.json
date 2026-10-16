@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_943_957_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "62de90045c8a1843853c39e36b63a3bcf7ebedcb92f75d9801af4604d32b779c",
+ "state_chars": 270,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nMr Navare submitted that the petitioner's OCI card was issued on 02.11.2021, after the Ministry of Home Affairs notification of 04.03.2021, so the prospective operation recognised in Anushka Rengunthwar did not help the petitioner.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 632,
+   "output_tokens": 61,
+   "cost": 2.6544e-05
+  },
+  "id": "gen-dec-1792126313-mVJNjKc5e7F1jUUKdBUn",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5224,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:54+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_1_55_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "73e80689ecec3e73ed37a352f8753cf447a574196aaa4c761a353a205827cfe0",
+ "state_chars": 216,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the accused cannot seek default bail because twelve witnesses have been examined and the validity of the sanctions can be raised only before the trial court.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.10206604251788763,
+     "partly_supported": 0.07974201542158926,
+     "not_established": 0.6998339151497387,
+     "contradicted": 0.11835802691078452
+    },
+    "confidence": 0.5997785535329849
+   }
+  },
+  "usage": {
+   "input_tokens": 292,
+   "output_tokens": 0,
+   "cost": 1.2264e-05
+  },
+  "id": "gen-dec-1792126121-074o7vM5lfctM7OVEIMR",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7397,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:42+0530"
+}

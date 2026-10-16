@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_553_572_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "3b627206e2065f85b0308a8eff1cd018227ec3de1ce507cdaae09f6d8d262fe4",
+ "state_chars": 241,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court recorded that the High Court allowed the writ petitions of the auction purchasers and set aside the DRAT orders, which had held that the borrower must deposit 50% of the debt under Section 18.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06974629508673477,
+     "partly_supported": 0.046990561464812224,
+     "not_established": 0.8231174270522702,
+     "contradicted": 0.06014571639618273
+    },
+    "confidence": 0.7641565694030269
+   }
+  },
+  "usage": {
+   "input_tokens": 306,
+   "output_tokens": 0,
+   "cost": 1.2852e-05
+  },
+  "id": "gen-dec-1792126126-lGEnocavQWerU8aAct0h",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5386,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:46+0530"
+}

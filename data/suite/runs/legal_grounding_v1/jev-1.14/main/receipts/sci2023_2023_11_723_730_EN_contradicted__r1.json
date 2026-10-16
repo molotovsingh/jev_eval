@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_723_730_EN:contradicted__r1",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "2fcd0483c902aca39243163f4787a0b32c3c338bf55267df1653732c49158ba4",
+ "state_chars": 959,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n12. Having considered the matter and surveyed the law supra, the Court finds that a case for interference has been made out. Under the peculiar facts of the present case, the request for recall of the appellant under Section 311, CrPC was justified, as at the relevant point of time in his initial deposition, there was no occasion for him to bring the relevant facts relating to similarity of data before the Court, which arose after the CFSL expert was examined. 13. Further, we find that if opportunity is given for re-examination, respondents no.2 to 9 will not be prejudiced as they will have ample opportunity to cross-examine the appellant. We have noted their apprehension apropos delay and issued appropriate direction infra.\n\nCLAIM:\nThe Court rejected the appellant's request for recall under Section 311 CrPC, finding that no case for interference was made out and that respondents no.2 to 9 would be prejudiced by a re-examination.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 0,
+     "contradicted": 1
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 769,
+   "output_tokens": 60,
+   "cost": 3.2298e-05
+  },
+  "id": "gen-dec-1792126268-XSnP5iuIJvlM2KRKatEB",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4923,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:09+0530"
+}

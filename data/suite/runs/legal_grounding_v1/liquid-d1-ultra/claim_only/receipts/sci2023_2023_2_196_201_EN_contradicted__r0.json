@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_196_201_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "65fc766e6e40c47ecb53b3fc930eee921340f069af8b45c853fa2dcb8b6fb2bf",
+ "state_chars": 243,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the High Court refused to declare the acquisition lapsed, finding that possession had been taken and compensation paid, and distinguished the decision in Harakchand Misirimal Solanki.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08209194093027418,
+     "partly_supported": 0.06738221291199595,
+     "not_established": 0.795217583672208,
+     "contradicted": 0.055308262485521766
+    },
+    "confidence": 0.7269567782296106
+   }
+  },
+  "usage": {
+   "input_tokens": 302,
+   "output_tokens": 0,
+   "cost": 1.2684e-05
+  },
+  "id": "gen-dec-1792126125-18l1yJlB0NHMTBHsfKur",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6448,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:46+0530"
+}

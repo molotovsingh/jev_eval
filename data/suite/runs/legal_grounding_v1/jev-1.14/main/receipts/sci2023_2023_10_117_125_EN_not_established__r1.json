@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_117_125_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "f47667723a0e6533c5fa319c8df9de2e60f8bc08e474bb200403ebab4681fa81",
+ "state_chars": 1643,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n15. In the case on hand, the management of FCI filed a writ petition challenging the Award passed by the Tribunal but having secured conditional interim relief therein, the management chose to implement the impugned Award though it was under no compulsion to do so. As pointed out hereinbefore, the management did not stop short at just reinstating the workmen in service but went further and absorbed them in regular service. Such absorption in service was not at all required under the interim order dated 05.08.1999 and was, therefore, squarely attributable to the will and volition of the management of FCI itself. In effect, the management of FCI, be it for whatever reason, chose to acquiesce with and accept the Award in its entirety, though it made such compliance subject to the result of the writ petition. Its somnolence, thereafter, in taking timely measures for expeditious disposal of the writ THEIR WORKMEN THROUGH THE JOINT SECRETARY (WELFARE), FCI petition compounded the matter further, leading to the passing of 18 long years, which conclusively weighed with the learned Judge and, in our considered opinion, rightly so. A party to a proceeding cannot be permitted to challenge the same but thereafter abide by it out of its own free will; garner benefit from it; get the opposite party to effectively alter its position; and then press its challenge after the passage of a considerable length of time.\n\nCLAIM:\nThe Court held that the workmen, after absorption in regular service, were entitled to back wages for the 18 years that the FCI management's writ petition remained pending before the learned Judge.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.01,
+     "partly_supported": 0.06,
+     "not_established": 0.56,
+     "contradicted": 0.37
+    },
+    "confidence": 0.41
+   }
+  },
+  "usage": {
+   "input_tokens": 912,
+   "output_tokens": 61,
+   "cost": 3.8304e-05
+  },
+  "id": "gen-dec-1792126307-VOcONCQhg2kxvqw5R8hR",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5107,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:48+0530"
+}

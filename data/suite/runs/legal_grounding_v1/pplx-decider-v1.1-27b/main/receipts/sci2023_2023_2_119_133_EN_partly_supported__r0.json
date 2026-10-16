@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_119_133_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "af7d62a45c3750028993328edcd9d39a3d37b3f6ceed9ed1d3c8b033cd0f3c83",
+ "state_chars": 1085,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n24. Exception 4 to section 300, IPC ordains that culpable homicide is not murder if it is committed without premeditation in a sudden fight in the heat of passion upon a sudden quarrel and without the offender having taken undue advantage or acted in a cruel or unusual manner. The explanation thereto clarifies that it is immaterial in such cases which party offers the provocation or commits the first assault. Four requirements must be satisfied to invoke this exception, viz. (i) it was a sudden fight; (ii) there was no premeditation; (iii) the act was done in a heat of passion; and (iv) the assailant had not taken any undue advantage or acted in a cruel or unusual manner. 25. Taking an overall view of the matter, we are inclined to the opinion that the appellant was entitled to the benefit of Exception 4 to section 300, IPC.\n\nCLAIM:\nThe Court held that all four requirements of Exception 4 to section 300 IPC were met and that the appellant was entitled to its benefit, so his conviction was altered and the sentence reduced to the period already undergone.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.037318571483121246,
+     "partly_supported": 0.874100822085266,
+     "not_established": 0.07965084478630115,
+     "contradicted": 0.00892976164531156
+    },
+    "confidence": 0.8321344294470213
+   }
+  },
+  "usage": {
+   "input_tokens": 551,
+   "output_tokens": 1,
+   "cost": 1.102e-05
+  },
+  "id": "gen-dec-1792126137-n22Ub8Bp0HSgAJGjRbSz",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5722,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:57+0530"
+}

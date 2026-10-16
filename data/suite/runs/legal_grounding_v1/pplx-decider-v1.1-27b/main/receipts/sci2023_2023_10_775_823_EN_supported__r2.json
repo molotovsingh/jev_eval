@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_775_823_EN:supported__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "f93fbde9e2fcdb39fe1dfaecce1c6ed41deaa069adbdc179da8cf2423e36af39",
+ "state_chars": 1035,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. If on the basis of above direction, any vacancy is required to be filled in the cadre of Asst. Manager and/or other equivalent posts in Group ‘A’ or Group ‘B’ on or after 29 December 2005, the Reserve Bank of India shall apply reservation policy with effect from 29 December 2005 and if as a consequence therefore the petitioner’s case is required to be considered for such promotion, respondents-Reserve Bank of India shall consider the petitioner ’s case for promotion. 11. It is clarified that this direction is only in the context of controversy about applicability of reservation policy to promotion and if there are other requirements under the relevant rules, this Court may not be treated to have expressed any opinion on the question of the petitioner satisfying such requirements.\n\nCLAIM:\nThe Court clarified that its direction addressed only whether the reservation policy applies to promotion, and that it expressed no opinion on whether the petitioner meets other requirements under the relevant rules.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.9659492436806211,
+     "partly_supported": 0.028813974362277055,
+     "not_established": 0.0005617455628032856,
+     "contradicted": 0.004675036394298593
+    },
+    "confidence": 0.9545989915741614
+   }
+  },
+  "usage": {
+   "input_tokens": 515,
+   "output_tokens": 1,
+   "cost": 1.03e-05
+  },
+  "id": "gen-dec-1792126187-Bnmb51iL6EAFO1kdx5X3",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6006,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:47+0530"
+}

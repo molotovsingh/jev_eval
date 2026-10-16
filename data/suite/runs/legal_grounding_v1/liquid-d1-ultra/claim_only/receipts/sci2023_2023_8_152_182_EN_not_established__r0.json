@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_8_152_182_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "f2a584f31507e7c465de736acbe24edf4b93f5f68a55416ca3ec934faf6c1e5c",
+ "state_chars": 180,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nPW 3 stated that the neighbour who informed PW 2 of the body in the gutter had seen the appellant with the prosecutrix on the evening before.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06906944166509268,
+     "partly_supported": 0.036356441499481765,
+     "not_established": 0.8563779147605981,
+     "contradicted": 0.03819620207482741
+    },
+    "confidence": 0.8085038863474642
+   }
+  },
+  "usage": {
+   "input_tokens": 296,
+   "output_tokens": 0,
+   "cost": 1.2432e-05
+  },
+  "id": "gen-dec-1792126127-9qGOk9b6kxMywEM68awK",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5417,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:48+0530"
+}

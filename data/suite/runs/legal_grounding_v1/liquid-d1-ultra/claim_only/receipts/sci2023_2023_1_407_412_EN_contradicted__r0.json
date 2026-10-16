@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_407_412_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "70b2f0acf426606132e8cdbc2f4817e46e9b8f87752cf6d463d50e0b97d0adfb",
+ "state_chars": 203,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe stay order in Writ Petition (C) No. 14129 of 2005 had been vacated by this Court in 2010, so possession was free to be taken when the Act, 2013 came into force.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08379071695884395,
+     "partly_supported": 0.05114554027479794,
+     "not_established": 0.7725782672858545,
+     "contradicted": 0.09248547548050347
+    },
+    "confidence": 0.696771023047806
+   }
+  },
+  "usage": {
+   "input_tokens": 311,
+   "output_tokens": 0,
+   "cost": 1.3062e-05
+  },
+  "id": "gen-dec-1792126114-Y5BYXvalTF0liUSrOW7l",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6735,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:34+0530"
+}

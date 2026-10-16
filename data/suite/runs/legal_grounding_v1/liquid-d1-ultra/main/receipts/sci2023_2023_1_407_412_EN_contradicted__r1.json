@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_407_412_EN:contradicted__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "56699b5b1f17b4b033ee73bfcf8edb29dba412dfa6315ba91d1e40c01817ecc4",
+ "state_chars": 1340,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n2. From the impugned judgment and order passed by the High Court and even so stated in the counter affidavit filed before the High Court, it appears that the possession of the land in question could not be taken because of the operation of the stay order in Writ Petition (C) No. 14129 of 2005 and the same came to be continued by this Court till 11.02.2015. Therefore, there was a stay operating against the taking over of the possession even on the day on which the Act, 2013 came into force. However, despite the above and relying upon its earlier decision in the case of Jagjit Singh and Ors. Vs. Union of India and Ors., Writ Petition (C) No. 2806 of 2004 and relying upon the decision of this Court in the case of Pune Municipal Corporation and Anr. Vs. Harakchand Misirimal Solanki and Ors., (2014) 3 SCC 183, the High Court has allowed the said writ petition and has declared that the land acquisition proceedings initiated under the Act, 1894 with respect to the land in question is deemed to have lapsed under Section 24(2) of the Act, 2013 as the physical possession of the subject land was not taken and the compensation has not been paid.\n\nCLAIM:\nThe stay order in Writ Petition (C) No. 14129 of 2005 had been vacated by this Court in 2010, so possession was free to be taken when the Act, 2013 came into force.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.006652922673171902,
+     "partly_supported": 0.005197786152135159,
+     "not_established": 0.014656608692849075,
+     "contradicted": 0.9734926824818438
+    },
+    "confidence": 0.9646569099757918
+   }
+  },
+  "usage": {
+   "input_tokens": 592,
+   "output_tokens": 0,
+   "cost": 2.4864e-05
+  },
+  "id": "gen-dec-1792126063-TjqLZsiHMZXQQ946CbJw",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6116,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:44+0530"
+}

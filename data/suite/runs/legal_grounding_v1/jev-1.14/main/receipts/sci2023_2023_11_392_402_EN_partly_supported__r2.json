@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_392_402_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "e07f4c274504ee22bc5c456b15e216da8463af11d9c312d664fb351c602947f6",
+ "state_chars": 1071,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n15. In the instant case, the election petition contained an affidavit and also a verification. In this very affidavit, the election petitioner has sworn on oath that the paragraphs where he has raised allegations of corrupt practice are true to the best of his knowledge. Though there is no separate and an independent affidavit with respect to the allegations of corrupt practice, there is substantial compliance of the requirements under Section 83(1)(c) of the Act. 16. We are in agreement with the conclusion of the High Court that there is substantial compliance of the requirements under Section 83(1) (c) of the Act and this finding satisfies the test laid down by this Court in Siddeshwar(supra). Even the subsequent decision of this Court in Revanna(supra) supports the final conclusion arrived at by the High Court.\n\nCLAIM:\nThe Court held that the affidavit in the election petition substantially complied with Section 83(1)(c), and that a separate affidavit for corrupt practice allegations is therefore never required in any election petition.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.87,
+     "not_established": 0,
+     "contradicted": 0.13
+    },
+    "confidence": 0.83
+   }
+  },
+  "usage": {
+   "input_tokens": 774,
+   "output_tokens": 59,
+   "cost": 3.2508e-05
+  },
+  "id": "gen-dec-1792126291-MqhjSxwOM4DfGMqTmKAv",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5202,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:31+0530"
+}

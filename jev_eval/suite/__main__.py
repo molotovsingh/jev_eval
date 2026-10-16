@@ -59,7 +59,16 @@ def cmd_compare(a):
         cards.append(json.loads(p.read_text(encoding="utf-8")))
     if not cards:
         sys.exit(f"no scorecards for {a.fixture}/{a.mode}; run `score` first")
-    if a.fixture == "legal_t1_v1":
+    if a.fixture == "legal_grounding_v1":
+        cols = [("false clear", lambda c: c["metrics"]["headline_test"]["false_clearance_rate"]),
+                ("FC 95%", lambda c: c["metrics"]["headline_test"]["false_clearance_rate_ci95"]),
+                ("accuracy", lambda c: c["metrics"]["headline_test"]["accuracy"]),
+                ("acc 95%", lambda c: c["metrics"]["headline_test"]["accuracy_ci95"]),
+                ("macro F1", lambda c: c["metrics"]["headline_test"]["macro_f1"]),
+                ("AUC sup", lambda c: c["metrics"]["headline_test"]["auc_supported_vs_rest"]),
+                ("C->NE", lambda c: c["metrics"]["headline_test"]["contradicted_as_not_established"]),
+                ("NE->C", lambda c: c["metrics"]["headline_test"]["not_established_as_contradicted"])]
+    elif a.fixture == "legal_t1_v1":
         cols = [("AUC", lambda c: c["metrics"]["headline_test"]["auc_unsupported"]),
                 ("AUC 95%", lambda c: c["metrics"]["headline_test"]["auc_ci95"]),
                 ("accuracy", lambda c: c["metrics"]["headline_test"]["all_item_accuracy"]),

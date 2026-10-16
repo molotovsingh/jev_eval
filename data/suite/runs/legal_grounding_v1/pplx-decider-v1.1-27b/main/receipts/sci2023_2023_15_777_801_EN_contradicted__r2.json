@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_15_777_801_EN:contradicted__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "08458f8bce6d8434c536d8f5977b85e65966d6ce12ca346e584452eb419ac4d2",
+ "state_chars": 1168,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n35. The provision empowering the Speaker to reconvene a sitting of the Vidhan Sabha on any date after it has been adjourned sine die is not unique to the Rules of Procedure of the Punjab Vidhan Sabha. A review of the Rules of Procedure of State Legislatures for various states indicates that almost all of them contain an identical or similar provision. By way of illustration, to name a few, the Rules of Procedure for the State Legislatures of Rajasthan,9 Haryana,10 Tamil Nadu,11 Kerala,12 and West Bengal expressly permit the Speaker to call a sitting of the House any time after it has been adjourned. A similar provision is also contained in the first proviso to Rule 15(1) of the Rules of Procedure and Conduct of Business in Lok Sabha.14 Therefore, it is common practice for the Rules of Procedure of State Legislatures and Parliament to permit the Speaker to call a sitting of the House after it has been adjourned sine die.\n\nCLAIM:\nThe Court observed that the Speaker's power to reconvene a sitting after adjournment sine die is peculiar to the Rules of Procedure of the Punjab Vidhan Sabha, unlike other State Legislatures and the Lok Sabha.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.005640315876879875,
+     "partly_supported": 0.004422627808819354,
+     "not_established": 0.0021279194727040034,
+     "contradicted": 0.9878091368415967
+    },
+    "confidence": 0.9837455157887955
+   }
+  },
+  "usage": {
+   "input_tokens": 560,
+   "output_tokens": 1,
+   "cost": 1.12e-05
+  },
+  "id": "gen-dec-1792126139-f6qNKKs0omRqDhwxt1hS",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5857,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:59+0530"
+}

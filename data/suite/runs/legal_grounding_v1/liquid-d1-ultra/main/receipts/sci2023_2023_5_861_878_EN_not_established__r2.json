@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_861_878_EN:not_established__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "0652233e980e9a632caedfe32fba6038bb9043f357ec9518b46ee3e4425db562",
+ "state_chars": 1209,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. The orders passed by the State Registrar and the Registrar General, Haryana were challenged before the High Court of Punjab & Haryana, at Chandigarh, in C.W.P. No. 19666 of 2021 together with an application for stay. Though, the matter is still pending adjudication there is no interim order as of now. 11. Before the National Commission, an additional affidavit was filed by the respondent in the review application, placing reliance upon the order dated 07.09.2021 of the Registrar General, Haryana which is pending adjudication before the High Court. Similarly, the appellant also filed an application bringing to the notice of the National Commission, the pendency of the writ petition and the stay application. By the impugned orders, all the matters along with the interlocutory applications were adjourned awaiting appropriate orders in the writ petition. Seeking to set aside the aforesaid orders passed by the National Commission, the present appeals are filed before us. SUBMISSIONS\n\nCLAIM:\nThe High Court of Punjab & Haryana fixed a date for final hearing of C.W.P. No. 19666 of 2021 after the National Commission adjourned the review application and interlocutory applications.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.028480982584164496,
+     "partly_supported": 0.05410774854711585,
+     "not_established": 0.7404855417335073,
+     "contradicted": 0.1769257271352124
+    },
+    "confidence": 0.6539807223113431
+   }
+  },
+  "usage": {
+   "input_tokens": 524,
+   "output_tokens": 0,
+   "cost": 2.2008e-05
+  },
+  "id": "gen-dec-1792126054-BHjRqWfhyTWIVHjmP0Ms",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.9031,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:35+0530"
+}

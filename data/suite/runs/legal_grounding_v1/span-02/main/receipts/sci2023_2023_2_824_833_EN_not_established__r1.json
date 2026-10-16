@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_824_833_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "17f40101782b1659a618ac84b959f86d4733322fa9262955c0d7752d9d457468",
+ "state_chars": 2053,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n2. Feeling aggrieved and dissatisfied with the impugned judgment and order dated 23.09.2022 passed by the High Court of Gujarat at Ahmedabad in Criminal Appeal Nos. 1215/2022 and 1216/2022, by which, the Division Bench of the High Court has dismissed the said appeals and has refused to release the appellant – accused on statutory bail (default bail) under Section 167(2) of the Cr.PC, the original accused has preferred the present appeals. 3. The facts leading to the present appeals in a nutshell are as under: 3.1 That the accused came to be arrested on 29.01.2022. The 90 days period as provided under Section 167 of the Cr.PC, therefore, was to expire on 29.04.2022. However, on 22.04.2022, the Investigating Officer prayed for extension of time to complete the investigation which came to be granted by the learned Trial Court by granting extension of 30 days period. The accused came to be informed about the extension on 23.04.2022 itself. On 22.05.2022, the Investigating Officer again prayed for further extension which came to be allowed by the learned Trial Court on 22.05.2022. At this stage, it is required to be noted that on 22.05.2022, the second extension was granted in the presence of the accused. In the meantime, the accused submitted the default bail application on 10.05.2022 on the ground that at the time when the first extension was granted on 22.04.2022, the same was not in the presence of the accused and the accused was not kept present and therefore, first extension was bad in law and therefore, the accused acquired right to get the default bail on 10.05.2022. The learned Trial Court rejected the said application(s). The Division Bench of the High Court by the impugned judgment and order has dismissed the appeals. Hence, the present appeals at the instance of the original accused.\n\nCLAIM:\nThe Court noted that the Investigating Officer completed the investigation and filed the final report within the second extension granted on 22.05.2022 in the presence of the accused, before the Trial Court.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.03205552,
+     "partly_supported": 0.47657633,
+     "not_established": 0.44006002,
+     "contradicted": 0.051308148
+    },
+    "confidence": 0.30210176
+   }
+  },
+  "usage": {
+   "input_tokens": 851,
+   "output_tokens": 0,
+   "cost": 8.51e-06
+  },
+  "id": "gen-dec-1792126682-Xk3ppxdFc5qXTpWrSde2",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 2.4314,
+ "error": null,
+ "ended_at": "2026-10-16T10:28:05+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_15_777_801_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "c00f02197e43328acaa2dc0c4decffd4b26ba57ce4685afdf591dcd3327b14d6",
+ "state_chars": 249,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court observed that the Speaker's power to reconvene a sitting after adjournment sine die is peculiar to the Rules of Procedure of the Punjab Vidhan Sabha, unlike other State Legislatures and the Lok Sabha.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06445240908984427,
+     "partly_supported": 0.05035528832912479,
+     "not_established": 0.8395710232412698,
+     "contradicted": 0.0456212793397611
+    },
+    "confidence": 0.7860946976550264
+   }
+  },
+  "usage": {
+   "input_tokens": 307,
+   "output_tokens": 0,
+   "cost": 1.2894e-05
+  },
+  "id": "gen-dec-1792126113-ewoCo03DtKVw36jeQIZp",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5874,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:33+0530"
+}

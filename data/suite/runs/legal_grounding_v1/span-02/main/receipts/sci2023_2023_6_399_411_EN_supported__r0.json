@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_399_411_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "86a03dc990f1485c940b99f9b8f0a2e42285963c579ec78432624b3c2de69d4a",
+ "state_chars": 1923,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n11. In view of the said legal position and on the basis of the pleadings and the material placed on record before the Claims Tribunal, it is required to be analysed whether the findings of the Claims Tribunal and High Court are just or perverse. 12. As per the material placed, the FIR of the incident is registered by the Railway Police Station, Karur on 27.9.2014 at 10 A.M. As per the averments of the FIR, it revealed that on 27.9.2014, complainant Manikandan (AW1) son of the deceased purchased a ticket of Erode Passenger Train from Lalapettai to Karur at Lalapettai Railway Station and gave it to his father Muchamy @ Muthusamy, who was going to Government Hospital, Karur for his medical treatment. At about 9 a.m., he received information from his uncle Ayyappan that the deceased had fallen from the train at Mahadanapuram Railway Station with decapitation and amputation of right arm. The inquest report was prepared on the same day by the Inquest Officer specifying the circumstances under which the accident took place, the relevant thereto is reproduced as under: “The deceased Muchamy @ Muthusamy age 50/14, s/o Mookkan, Kodikkal Street, Lalapettai, in order to take medical treatment for the wound on his leg on 27.09.2014 morning 81⁄4 hours he came to Lalapettai Railway Station along with his son Manikandan and his son purchased a train ticket for the deceased to travel from Lalapettai to Karur and he received the ticket and travelled to Trichy by Erode Passenger Train. While the train came to Mahadanapuram Railway Station the deceased adrift and fallen down from the train compartment and entangled with train result of head decapitated, hand amputated and died at the spot.”\n\nCLAIM:\nThe Court recorded that Manikandan, the deceased's son and complainant, purchased his father's ticket at Lalapettai and then learned from his uncle Ayyappan that the father had fallen from the train.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.13112904,
+     "partly_supported": 0.79923934,
+     "not_established": 0.016736407,
+     "contradicted": 0.052895214
+    },
+    "confidence": 0.7323191
+   }
+  },
+  "usage": {
+   "input_tokens": 766,
+   "output_tokens": 0,
+   "cost": 7.66e-06
+  },
+  "id": "gen-dec-1792126616-JO4BqhhufZyg5YGxJz3A",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 2.0094,
+ "error": null,
+ "ended_at": "2026-10-16T10:26:58+0530"
+}

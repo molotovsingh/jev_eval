@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_293_316_EN:contradicted__r1",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "3088b6c06c490558d667e45d1f00a25b235e3b359b84f849c7d459115a27bc4f",
+ "state_chars": 1499,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n9. He urged that as held in the case of Sabrimala Temple 5JJ6, the word ‘morality’ found in Article 26 would subsume within itself the concept of Constitutional morality and takes colour from the ideals of justice, liberty, equality and fraternity on which our Constitution has been founded. He urged that the practice of Baraat is regressive, which resulted in practically civil death of the person excommunicated. Therefore, the practice of Baraat will have to be held as contrary to Constitutional morality. 10. He urged that even the issue whether any protection is afforded by Article 17 to an ex-communicated person belonging to the Dawoodi Bohra community needs examination. He submitted that though Article 26 has not been expressly made subject to other provisions of Part III, in the event of its conflict with Articles 14, 19 and 21, it must give way to these three Articles unless the conflict can be reconciled. In other words, he submitted that the rights of a religious denomination under Article 26 cannot be determined in isolation and interpreted in a manner that renders the rights guaranteed to its members under other provisions of Part III nugatory. He urged that much water has flown after Sardar Syedna and therefore, it requires reconsideration.\n\nCLAIM:\nCounsel submitted that Article 26 has been expressly made subject to the other provisions of Part III, so that a conflict with Articles 14, 19 and 21 is always resolved against the religious denomination.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.01,
+     "not_established": 0,
+     "contradicted": 0.99
+    },
+    "confidence": 0.99
+   }
+  },
+  "usage": {
+   "input_tokens": 884,
+   "output_tokens": 60,
+   "cost": 3.7128e-05
+  },
+  "id": "gen-dec-1792126278-2oC7cVHBGbdO3pfXoNyj",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.632,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:19+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_449_462_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "9710996778f2ac48663be9d0edf83a72e240492d825e8c7abdbee3f01a974d18",
+ "state_chars": 263,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Appellant filed the delay condonation applications because the District Judge, Kullu had not given him notice of the order dated 30.12.2016 dismissing his two suits for specific performance, numbered 28/2012 and 29/2012.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.09042796002245945,
+     "partly_supported": 0.07064943055267442,
+     "not_established": 0.7936162314921686,
+     "contradicted": 0.04530637793269751
+    },
+    "confidence": 0.7248216419895582
+   }
+  },
+  "usage": {
+   "input_tokens": 318,
+   "output_tokens": 0,
+   "cost": 1.3356e-05
+  },
+  "id": "gen-dec-1792126112-RKTc5e8iah4Eyxw0MUsw",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5793,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:32+0530"
+}

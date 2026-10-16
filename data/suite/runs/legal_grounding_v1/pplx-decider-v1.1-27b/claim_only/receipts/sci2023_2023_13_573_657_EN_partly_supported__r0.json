@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_573_657_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "3b261c2bc7606c3dce150910498504018e51163e39bc9d37c50c4737cc185c34",
+ "state_chars": 233,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the assessee's own ER-I declarations from April 2006 amounted to an admission that the product was zarda/jarda scented tobacco, so it had to be assessed on transaction value.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.043830799172967984,
+     "partly_supported": 0.08142826650031537,
+     "not_established": 0.8441202696850562,
+     "contradicted": 0.03062066464166062
+    },
+    "confidence": 0.7921603595800749
+   }
+  },
+  "usage": {
+   "input_tokens": 362,
+   "output_tokens": 1,
+   "cost": 7.24e-06
+  },
+  "id": "gen-dec-1792126215-OsTFyt7Q2ufyrYezvF7l",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5672,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:15+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_103_140_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "1b03ee27d663d9d5e4846581fc324903d91a7a88f15ec3be2dbb7051f20c4caa",
+ "state_chars": 232,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nIn return for the plaintiff's financial help, defendant No. 1 mortgaged the suit property to defendant No. 2 Bank and guaranteed the corporate loan that the plaintiff had taken in its own name.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0045453203,
+     "partly_supported": 0.007658844,
+     "not_established": 0.98546267,
+     "contradicted": 0.002333175
+    },
+    "confidence": 0.98061687
+   }
+  },
+  "usage": {
+   "input_tokens": 363,
+   "output_tokens": 0,
+   "cost": 3.63e-06
+  },
+  "id": "gen-dec-1792126772-R4WZ3yJuDKvMr1FXMqU5",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.615,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:32+0530"
+}

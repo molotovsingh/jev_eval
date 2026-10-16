@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_933_940_EN:not_established__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "e0e5eb3a1ff4780f2a2b5f8c75467d10bb4dca0497fe32f064cbc7b11049aeeb",
+ "state_chars": 1883,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n4. Learned senior counsel for the appellant submitted that lay out plan of Ashoka Enclave Extension, Part-III, situated at Faridabad, developed by the appellant was approved in the year 1961. In 1963, an advertisement was issued by the appellant inviting applications from the public for sale of plots at the cost of ₹25/- per square yard. The respondent paid ₹500/and ₹950/- towards provisional booking of plot No. 103, for which the receipts were issued on 01.11.1963 and 09.11.1963, respectively. As per the conditions of sale,25% of the cost was to be paid as earnest money, however, the same was not paid. Even the subsequent payments which were spread over, commensurate with the development of the project were also not made by the respondent. On 22.11.1963, the 1963 Act was enacted. The area, on which the colony was being developed, was declared as part of the controlled area. The appellant got relevant permission from the competent authority under the 1963 Act with the approval of the new lay out plan on 11.04.1969. After six years of booking the plot, two further payments of ₹1165/- each were made by the respondent. While the appellant was in the process of complying with the conditions laid down in the permission granted under the 1963 Act, new 1971 Act was notified, in terms of which again the appellant was required to obtain permission for development of a colony. While the appellant was in the process, the respondent vide letter dated 27.01.1975 requested the appellant to refund the earnest money paid by him along with interest @12% per annum. The request was followed by another letter dated 01.01.1976 with similar prayer.\n\nCLAIM:\nCounsel submitted that the appellant declined the respondent's request dated 27.01.1975 for refund of earnest money with interest @12% per annum, because plot No. 103 had been allotted under the 1963 Act.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.047189369553744066,
+     "partly_supported": 0.11474739099752314,
+     "not_established": 0.5300856669375431,
+     "contradicted": 0.3079775725111897
+    },
+    "confidence": 0.3734475559167241
+   }
+  },
+  "usage": {
+   "input_tokens": 706,
+   "output_tokens": 0,
+   "cost": 2.9652e-05
+  },
+  "id": "gen-dec-1792126086-whaPA3KsyGv2mZsFLpt0",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.574,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:07+0530"
+}

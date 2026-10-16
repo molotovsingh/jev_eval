@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_933_940_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "c30b6e2ed1cfcec41ef9163f617a2a0a5ce5a8bdc57a2e997422a0d4d29bb5a9",
+ "state_chars": 242,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel submitted that the 1971 Act was enacted on 22.11.1963 and declared the colony area a controlled area, after which the appellant obtained permission with a new lay out plan approved on 11.04.1969.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.030462119415843533,
+     "partly_supported": 0.05531053193156496,
+     "not_established": 0.8841966598586667,
+     "contradicted": 0.030030688793924912
+    },
+    "confidence": 0.8455955464782222
+   }
+  },
+  "usage": {
+   "input_tokens": 377,
+   "output_tokens": 1,
+   "cost": 7.54e-06
+  },
+  "id": "gen-dec-1792126210-wEVb4xgIDrCnMEkxKbzg",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6504,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:10+0530"
+}

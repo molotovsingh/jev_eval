@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_507_519_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "2142a304bfdb0f70acbf951c3977a0e6fd5658cec38ce57a3ff35378f0cc57cc",
+ "state_chars": 209,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the High Court keeps its Section 482 Cr.P.C. power to quash an FIR after a chargesheet is filed, and therefore quashed the FIR against the appellants.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07960492100700692,
+     "partly_supported": 0.051049394287148414,
+     "not_established": 0.8101476847269717,
+     "contradicted": 0.05919799997887298
+    },
+    "confidence": 0.7468635796359623
+   }
+  },
+  "usage": {
+   "input_tokens": 302,
+   "output_tokens": 0,
+   "cost": 1.2684e-05
+  },
+  "id": "gen-dec-1792126125-69V2OmxknIesOkC0Dv7M",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5781,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:45+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_943_957_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "9f5f36011f4790d8a7376f0529dd8f791d3315635c7373899a26c20a944db0b5",
+ "state_chars": 255,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nMr Navare submitted that this Court in Anushka Rengunthwar held the notification of 04.03.2021 could operate only prospectively for OCI card holders, and that the petitioner's card, issued on 02.11.2015, predated it.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07318303968358601,
+     "partly_supported": 0.06006966220587777,
+     "not_established": 0.8220766443744254,
+     "contradicted": 0.04467065373611081
+    },
+    "confidence": 0.7627688591659005
+   }
+  },
+  "usage": {
+   "input_tokens": 321,
+   "output_tokens": 0,
+   "cost": 1.3482e-05
+  },
+  "id": "gen-dec-1792126112-kirhYJIlB1g46g3IerfV",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6059,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:33+0530"
+}

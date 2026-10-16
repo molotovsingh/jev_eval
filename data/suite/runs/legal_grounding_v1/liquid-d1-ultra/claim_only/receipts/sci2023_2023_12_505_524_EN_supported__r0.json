@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_505_524_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "a75f81cfdc08187ac40307c0240132dc2dca136035861a6e23e2c2fafb084809",
+ "state_chars": 245,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel argued that although the Advisory Board had thrice recommended the petitioner's release citing his reformation, the State government turned down his request in its orders without giving any reasons.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08163617984012268,
+     "partly_supported": 0.06378060078727765,
+     "not_established": 0.790802618585322,
+     "contradicted": 0.06378060078727765
+    },
+    "confidence": 0.7210701581137626
+   }
+  },
+  "usage": {
+   "input_tokens": 298,
+   "output_tokens": 0,
+   "cost": 1.2516e-05
+  },
+  "id": "gen-dec-1792126120-rPZpYQgLcxUHDWmcNFNW",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6005,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:40+0530"
+}

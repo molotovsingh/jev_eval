@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_701_705_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "1b587edb160f333b56aee5c570fee2fdc4f6e8cccfcb4c45d3dc39a04590e80d",
+ "state_chars": 232,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the petitioner's case was that the Tribunal at Hyderabad, presently hearing the matter, lacks jurisdiction, and it examined that plea before declining to transfer the case.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.046065685061489156,
+     "partly_supported": 0.037811351261225166,
+     "not_established": 0.8477494273006854,
+     "contradicted": 0.06837353637660033
+    },
+    "confidence": 0.7969992364009139
+   }
+  },
+  "usage": {
+   "input_tokens": 299,
+   "output_tokens": 0,
+   "cost": 1.2558e-05
+  },
+  "id": "gen-dec-1792126115-vqIvcXiYV801YBdP7Czt",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6773,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:36+0530"
+}

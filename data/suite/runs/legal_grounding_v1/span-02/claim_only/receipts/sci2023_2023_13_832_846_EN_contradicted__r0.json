@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_832_846_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "ef441b30d945c857821c31d96958b12a5cfeb3c7115ff2fc5d3cd46849b5f7d8",
+ "state_chars": 276,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court stated that a heavy burden lies upon the respondent spouse resisting the divorce to disprove the four essential conditions of desertion, namely separation, animus deserendi, absence of consent and absence of justifying conduct.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.003117681,
+     "partly_supported": 0.0076896097,
+     "not_established": 0.9885517,
+     "contradicted": 0.00064102176
+    },
+    "confidence": 0.98473555
+   }
+  },
+  "usage": {
+   "input_tokens": 362,
+   "output_tokens": 0,
+   "cost": 3.62e-06
+  },
+  "id": "gen-dec-1792126774-Ww7wbHUklJqM9PZk2J2C",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 1.1978,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:36+0530"
+}

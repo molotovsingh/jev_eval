@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_103_140_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "1f67c4c11817c8955b12e824da4248d7f9785dbaaa853a7f7bcdf02b8f2d364e",
+ "state_chars": 228,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe plaintiff mortgaged the suit property with defendant No. 2 Bank and stood guarantor for the corporate loan obtained by defendant No. 1, under the tripartite agreement and its amendment.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06622711151657094,
+     "partly_supported": 0.04247041370734845,
+     "not_established": 0.8626886454211401,
+     "contradicted": 0.0286138293549406
+    },
+    "confidence": 0.8169181938948534
+   }
+  },
+  "usage": {
+   "input_tokens": 303,
+   "output_tokens": 0,
+   "cost": 1.2726e-05
+  },
+  "id": "gen-dec-1792126118-JtcM66dhdRphxuYyvYEB",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5476,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:39+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_754_771_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "bb0635f519bbd317b7711dc24545d55848732ca202e48dc4719e4685985cb11b",
+ "state_chars": 248,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court summarised that circumstances not put to the accused may freely be relied on against him, and that the delay in raising the contention is the decisive factor in deciding whether prejudice was caused.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 606,
+   "output_tokens": 61,
+   "cost": 2.5452e-05
+  },
+  "id": "gen-dec-1792126323-3outkypC1luqIjkSFRAB",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5445,
+ "error": null,
+ "ended_at": "2026-10-16T10:22:04+0530"
+}

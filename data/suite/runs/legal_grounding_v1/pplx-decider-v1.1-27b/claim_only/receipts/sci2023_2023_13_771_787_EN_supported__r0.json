@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_771_787_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "5bdfd37ca55afca36c88c78cfaed9d2119eb1caefa590bdec449139278dd6125",
+ "state_chars": 224,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel for the appellant (A-4) contended that PW-9's statement was recorded at 11:30 p.m. although the incident occurred at 6:30 p.m. with PW-9 present, and this delay was unexplained.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.023894204880967062,
+     "partly_supported": 0.057450068189286566,
+     "not_established": 0.89821785247093,
+     "contradicted": 0.020437874458816493
+    },
+    "confidence": 0.86429046996124
+   }
+  },
+  "usage": {
+   "input_tokens": 373,
+   "output_tokens": 1,
+   "cost": 7.46e-06
+  },
+  "id": "gen-dec-1792126212-aeTd27kybuHEVIGfZMEo",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5862,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:13+0530"
+}

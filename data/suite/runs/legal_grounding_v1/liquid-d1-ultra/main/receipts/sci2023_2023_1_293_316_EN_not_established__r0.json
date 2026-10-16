@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_293_316_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "b5753d5926f63e1dc4a418727d5d0d1115ca9e4611696b20f439567955ed1a6d",
+ "state_chars": 1526,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n9. He urged that as held in the case of Sabrimala Temple 5JJ6, the word ‘morality’ found in Article 26 would subsume within itself the concept of Constitutional morality and takes colour from the ideals of justice, liberty, equality and fraternity on which our Constitution has been founded. He urged that the practice of Baraat is regressive, which resulted in practically civil death of the person excommunicated. Therefore, the practice of Baraat will have to be held as contrary to Constitutional morality. 10. He urged that even the issue whether any protection is afforded by Article 17 to an ex-communicated person belonging to the Dawoodi Bohra community needs examination. He submitted that though Article 26 has not been expressly made subject to other provisions of Part III, in the event of its conflict with Articles 14, 19 and 21, it must give way to these three Articles unless the conflict can be reconciled. In other words, he submitted that the rights of a religious denomination under Article 26 cannot be determined in isolation and interpreted in a manner that renders the rights guaranteed to its members under other provisions of Part III nugatory. He urged that much water has flown after Sardar Syedna and therefore, it requires reconsideration.\n\nCLAIM:\nCounsel submitted that the practice of Baraat among the Dawoodi Bohra community was introduced after Sardar Syedna to punish members who questioned the community's religious leadership, according to the history of the denomination.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.020536554584441823,
+     "partly_supported": 0.05246444992456405,
+     "not_established": 0.7179963115062924,
+     "contradicted": 0.20900268398470176
+    },
+    "confidence": 0.6239950820083898
+   }
+  },
+  "usage": {
+   "input_tokens": 573,
+   "output_tokens": 0,
+   "cost": 2.4066e-05
+  },
+  "id": "gen-dec-1792126073-WerNvDDEDS9kFkaJNpPx",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6147,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:53+0530"
+}

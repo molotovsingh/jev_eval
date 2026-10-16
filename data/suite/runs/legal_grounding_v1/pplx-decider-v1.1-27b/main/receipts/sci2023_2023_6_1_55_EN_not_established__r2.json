@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_1_55_EN:not_established__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "a8365f35aff5b6408023f513606ac1ccd5922a0689e702f79fad821b0e1885cf",
+ "state_chars": 991,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n24. In the last, Mr. Jain pointed out that the trial of all the accused persons is in progress and twelve witnesses have been examined so far. The accused persons are facing trial for very serious offences relating to National security. If the accused persons have anything to say in regard to the legality and validity of the sanctions or the mode and manner in which the cognizance was taken then such issues could be raised before the trial court. According to Mr. Jain, there is no scope for the accused persons at this point of time to say that they be released on default bail. FEW RELEVANT STATUTORY PROVISIONS 25. Before adverting to the rival submissions canvassed on either side, we must look into the few relevant statutory provisions of the CrPC, the UAPA, the 1908 Act and the NIA Act.\n\nCLAIM:\nMr. Jain pointed out that the sanctions were granted by the same authority for all the accused persons facing trial, which is why cognizance was taken on a single date.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.004056399581900324,
+     "partly_supported": 0.11581285619109037,
+     "not_established": 0.8696789598875264,
+     "contradicted": 0.01045178433948295
+    },
+    "confidence": 0.8262386131833686
+   }
+  },
+  "usage": {
+   "input_tokens": 525,
+   "output_tokens": 1,
+   "cost": 1.05e-05
+  },
+  "id": "gen-dec-1792126168-N9P0TVG424y7DV8Hnxvt",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.579,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:28+0530"
+}

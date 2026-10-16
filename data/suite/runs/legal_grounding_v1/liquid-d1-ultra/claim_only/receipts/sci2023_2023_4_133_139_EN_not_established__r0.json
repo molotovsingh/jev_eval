@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_4_133_139_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "392ffa4723b01aa69746f03fe2823c5d836a4c3faf3604494968288ee3fa822d",
+ "state_chars": 221,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court recorded that PW-1 N.Dhanam Jeyan, who proved the sanction order, was cross-examined by the appellant on the demands allegedly made on 6th August 2004 and 13th August 2004.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08802647264225749,
+     "partly_supported": 0.0623076833653848,
+     "not_established": 0.8116334670816922,
+     "contradicted": 0.03803237691066553
+    },
+    "confidence": 0.7488446227755895
+   }
+  },
+  "usage": {
+   "input_tokens": 314,
+   "output_tokens": 0,
+   "cost": 1.3188e-05
+  },
+  "id": "gen-dec-1792126127-YPuuPx1RJqfblQDtozsj",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6636,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:47+0530"
+}

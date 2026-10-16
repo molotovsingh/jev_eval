@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_1117_1126_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "49588cdc5ae44b371422ad36ea6014506d3b322573b19df8276d3cc2ef71c6a5",
+ "state_chars": 1030,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n13. Bearing in mind the above situation as it has emerged across the country in the High Courts, we nominate Mr Gaurav Agrawal and Mr K Parameshwar, counsel, as amici curiae. The amici curiae are requested to collate all the information which has been provided in the affidavits which have been filed before this Court in a tabulated chart so that further effective orders can be passed by this Court. The amici curiae may also distribute the work in connection with the High Courts between them and individually contact the Registrars General/Registrars (IT) of the High Courts so that necessary information can be placed before this Court in that regard. The amici curiae shall also place before this Court the steps which have been taken by all the High Courts to facilitate e-filing.\n\nCLAIM:\nThe amici curiae were asked to collate the affidavit information and contact the Registrars General of the High Courts, so that this Court can then pass final orders imposing uniform e-filing rules on every High Court.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.02750363994412517,
+     "partly_supported": 0.13348492097396852,
+     "not_established": 0.04973429167059538,
+     "contradicted": 0.7892771474113109
+    },
+    "confidence": 0.7190361965484146
+   }
+  },
+  "usage": {
+   "input_tokens": 473,
+   "output_tokens": 0,
+   "cost": 1.9866e-05
+  },
+  "id": "gen-dec-1792126054-7lXEnnjmVTv6PE2VlgkS",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6017,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:34+0530"
+}

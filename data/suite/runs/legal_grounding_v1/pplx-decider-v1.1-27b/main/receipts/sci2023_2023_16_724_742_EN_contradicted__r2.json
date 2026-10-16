@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_724_742_EN:contradicted__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "7fa2c5f7135d8b4c661b64c1a7c67d1705a7b1f8c0fcebaf0057964129b7b6bc",
+ "state_chars": 1222,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. Based on the provisions of law regarding redevelopment of a slum, the procedure for the implementation of a Slum Rehabilitation Scheme has been summarised and published by SRA in form of “Guidelines for the Implementation of Slum Rehabilitation Schemes in Greater Mumbai” which was published in September, 1997. The procedure mandates that: “70% or more of the eligible hutment-dwellers in a slum or pavement in a viable stretch at one place have to show their willingness to join Slum Rehabilitation Scheme and come together to form a cooperative housing society of all eligible hutment-dwellers through a resolution to that effect.” 11. This Court has upheld this procedure in a catena of Judgments which include Ram Chandra Mahadev Jagpat and Ors. vs Chief Executive Officer and Others (2006) 11 SCC 6611; Pramila Singh Suman vs State of Maharashtra and Others (2009) 2 SCC 7292; Balasaheb Arjun Torbole and Others vs Administrator and Divisional Commissioner and Others (2015) 6 SCC 5343\n\nCLAIM:\nThe Guidelines published by SRA in September 1997 mandate that 51% or more of eligible hutment-dwellers in a viable stretch must show willingness and come together to form a cooperative housing society.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.010311130746033478,
+     "partly_supported": 0.033333856280596076,
+     "not_established": 0.0021161010859909357,
+     "contradicted": 0.9542389118873795
+    },
+    "confidence": 0.9389852158498394
+   }
+  },
+  "usage": {
+   "input_tokens": 601,
+   "output_tokens": 1,
+   "cost": 1.202e-05
+  },
+  "id": "gen-dec-1792126144-vTXMqMpncMacb8H2bSz4",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5798,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:04+0530"
+}

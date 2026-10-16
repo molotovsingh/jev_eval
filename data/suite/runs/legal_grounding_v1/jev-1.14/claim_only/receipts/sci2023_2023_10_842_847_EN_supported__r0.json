@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_842_847_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "a016ede0a6bc41f3542a8be2b5caa5deaf96ca34b2f37100f720e85dd13cca85",
+ "state_chars": 264,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the sequence of the High Court's directions, the Section 6(5) notification, the six FIRs and the Special Court's cognizance, as put by Mr PS Patwalia and confirmed by the Solicitor General, is undisputed.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.01,
+     "partly_supported": 0.02,
+     "not_established": 0.97,
+     "contradicted": 0
+    },
+    "confidence": 0.96
+   }
+  },
+  "usage": {
+   "input_tokens": 625,
+   "output_tokens": 61,
+   "cost": 2.625e-05
+  },
+  "id": "gen-dec-1792126314-QI6POZHpqkUO0AXYfOeY",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4897,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:54+0530"
+}

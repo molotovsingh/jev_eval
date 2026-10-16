@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_724_742_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "4f73e4c0f66c0c30b46c77e3e8e335ef591c1886216c158b0a85c48548180520",
+ "state_chars": 1240,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. Based on the provisions of law regarding redevelopment of a slum, the procedure for the implementation of a Slum Rehabilitation Scheme has been summarised and published by SRA in form of “Guidelines for the Implementation of Slum Rehabilitation Schemes in Greater Mumbai” which was published in September, 1997. The procedure mandates that: “70% or more of the eligible hutment-dwellers in a slum or pavement in a viable stretch at one place have to show their willingness to join Slum Rehabilitation Scheme and come together to form a cooperative housing society of all eligible hutment-dwellers through a resolution to that effect.” 11. This Court has upheld this procedure in a catena of Judgments which include Ram Chandra Mahadev Jagpat and Ors. vs Chief Executive Officer and Others (2006) 11 SCC 6611; Pramila Singh Suman vs State of Maharashtra and Others (2009) 2 SCC 7292; Balasaheb Arjun Torbole and Others vs Administrator and Divisional Commissioner and Others (2015) 6 SCC 5343\n\nCLAIM:\nThis Court upheld the SRA procedure in Ram Chandra Mahadev Jagpat, Pramila Singh Suman and Balasaheb Torbole, holding the 70% consent of eligible hutment-dwellers to be a mandatory statutory condition under the Slum Act.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.04653084,
+     "partly_supported": 0.89507437,
+     "not_established": 0.008683752,
+     "contradicted": 0.04971101
+    },
+    "confidence": 0.86009914
+   }
+  },
+  "usage": {
+   "input_tokens": 606,
+   "output_tokens": 0,
+   "cost": 6.06e-06
+  },
+  "id": "gen-dec-1792126436-as1V6TLsf5Qlmjgm5jnN",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 2.3688,
+ "error": null,
+ "ended_at": "2026-10-16T10:23:58+0530"
+}

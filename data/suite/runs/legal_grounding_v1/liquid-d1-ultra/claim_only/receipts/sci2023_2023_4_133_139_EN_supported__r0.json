@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_4_133_139_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "f5c92a9e4ad2c435489be5d0186a4ab2906962d4cb3642f51f9d75a4618422a6",
+ "state_chars": 249,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel argued that the first charge framed by the Special Court concerned the demand allegedly made on 12th July 2004 at registration of the sale deed, though the prosecution case itself showed no demand then.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06558773180084423,
+     "partly_supported": 0.04877415235948726,
+     "not_established": 0.8543600126354489,
+     "contradicted": 0.03127810320421966
+    },
+    "confidence": 0.8058133501805985
+   }
+  },
+  "usage": {
+   "input_tokens": 304,
+   "output_tokens": 0,
+   "cost": 1.2768e-05
+  },
+  "id": "gen-dec-1792126126-k7d607kP9MlTWLKCgwFb",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6116,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:47+0530"
+}

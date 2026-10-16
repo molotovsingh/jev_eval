@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_942_984_EN:contradicted__r1",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "54ef0b2160acc6d01d846b2e07fabfeb10026cfdd7870409fabf695f451c5fdb",
+ "state_chars": 1699,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n4. In trial, a total of fourteen witnesses were examined by the prosecution. The first witness PW-1 Basheera, mother-in-law of the appellant and the informant, was examined as the key witness related with the occurrence. Four other witnesses, PW-2 Mumtaz, daughter of PW-1; PW-3 Asha Begum, other daughter-in-law of PW-1; PW-4 Sharfunisha, landlord of PW-1; and PW-5 Thiru-Jothi, neighbour of PW1 were claimed to be the witnesses who reached the scene of crime immediately after the occurrence. PW-8 Dr. Saravanan and PW-13 Dr. ‘IO’, for short. Karthikeyan A. testified respectively to the post-mortem report and the report with respect to the thyroid cartilage bone of the victim child. PW9 Devaraj, Village Administrative Officer and PW-7 Sadiq Ali were examined as attesting witnesses related with the process of investigation. PW-10 Subbulakshmi had recorded the statement of PW-1 and scribed the FIR whereas PW-11 Mohammed Munwar Khan was the photographer who had taken photographs at the scene of occurrence. As noticed, PW-12 Thiru G. Ayyanar carried out the initial investigation whereas PW-14 D. Sivasubramanian, SI, Perambalur completed the investigation and filed charge-sheet. Apart from these witnesses who supported the prosecution case, there had been another witness PW-6 Jamal Mohammed, father of the appellant, who stated to the contrary and asserted that the appellant was with him at his village Kolakkudi. In other words, this witness supported the appellant’s plea of alibi.\n\nCLAIM:\nPW-6 Jamal Mohammed, the appellant's father, supported the prosecution case and stated that the appellant was not with him at his village Kolakkudi at the time of the occurrence.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.0017703586,
+     "partly_supported": 0.0046014646,
+     "not_established": 0.00093939144,
+     "contradicted": 0.9926888
+    },
+    "confidence": 0.9902517
+   }
+  },
+  "usage": {
+   "input_tokens": 712,
+   "output_tokens": 0,
+   "cost": 7.12e-06
+  },
+  "id": "gen-dec-1792126551-eimVrDT62IBsdljJ0KHI",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5351,
+ "error": null,
+ "ended_at": "2026-10-16T10:25:52+0530"
+}

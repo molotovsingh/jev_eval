@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_407_412_EN:partly_supported__r1",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "af1b9928df9c00d3a60e94189c063e91d89e9d413913c5e05225be89e29317af",
+ "state_chars": 1412,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n2. From the impugned judgment and order passed by the High Court and even so stated in the counter affidavit filed before the High Court, it appears that the possession of the land in question could not be taken because of the operation of the stay order in Writ Petition (C) No. 14129 of 2005 and the same came to be continued by this Court till 11.02.2015. Therefore, there was a stay operating against the taking over of the possession even on the day on which the Act, 2013 came into force. However, despite the above and relying upon its earlier decision in the case of Jagjit Singh and Ors. Vs. Union of India and Ors., Writ Petition (C) No. 2806 of 2004 and relying upon the decision of this Court in the case of Pune Municipal Corporation and Anr. Vs. Harakchand Misirimal Solanki and Ors., (2014) 3 SCC 183, the High Court has allowed the said writ petition and has declared that the land acquisition proceedings initiated under the Act, 1894 with respect to the land in question is deemed to have lapsed under Section 24(2) of the Act, 2013 as the physical possession of the subject land was not taken and the compensation has not been paid.\n\nCLAIM:\nRelying on Jagjit Singh and Pune Municipal Corporation, the High Court declared the acquisition lapsed under Section 24(2) because possession was not taken and compensation unpaid, and this Court agreed that the declaration was correct.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.036471399729446005,
+     "partly_supported": 0.7904964444061731,
+     "not_established": 0.13929132979633344,
+     "contradicted": 0.03374082606804746
+    },
+    "confidence": 0.7206619258748974
+   }
+  },
+  "usage": {
+   "input_tokens": 663,
+   "output_tokens": 1,
+   "cost": 1.326e-05
+  },
+  "id": "gen-dec-1792126143-07pPjLcBMdusGc1sLsXs",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.9477,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:03+0530"
+}

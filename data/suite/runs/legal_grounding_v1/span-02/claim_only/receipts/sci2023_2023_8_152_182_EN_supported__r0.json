@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_8_152_182_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "aa8d7c7aaa28a0e5140bffb35bb9e545c86302bcb8fc33020d70e8a38512e0a2",
+ "state_chars": 217,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nPW 2 said she remained unaware of her daughter's assailant until 14.6.2010, yet in Court claimed she gave the appellant a match box when he asked in the early hours of 12.6.2010.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0010234352,
+     "partly_supported": 0.0025489035,
+     "not_established": 0.99350154,
+     "contradicted": 0.0029261361
+    },
+    "confidence": 0.9913354
+   }
+  },
+  "usage": {
+   "input_tokens": 376,
+   "output_tokens": 0,
+   "cost": 3.76e-06
+  },
+  "id": "gen-dec-1792126802-Rd5I0Vz3sdwnCko4o8ZL",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5309,
+ "error": null,
+ "ended_at": "2026-10-16T10:30:02+0530"
+}

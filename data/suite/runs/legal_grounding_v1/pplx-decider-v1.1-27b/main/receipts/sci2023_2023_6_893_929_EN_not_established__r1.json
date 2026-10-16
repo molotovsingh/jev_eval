@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_893_929_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "d47e49249c4f215fd26eb7be19a148fa3004e5c49cb6fc8c56a888580e0a0508",
+ "state_chars": 1537,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n41. The pleadings are so poor and pathetic that as a result, this Court found it extremely difficult to understand what the Plaintiffs intend to say by way of the amendment. With lot of effort, ultimately what we have been able to understand is that the father of the Appellant Defendant, namely, late Gulab Chand was the mortgagee of the suit property. The father of the Plaintiffs, namely, late Harihar Prasad was the mortgagor and he executed a mortgage deed dated 12.02.1957 in favour of the father of the Appellant Defendant for a sum of Rs. 700/-. The grandfather of the Appellant Defendant, namely, late Laxman Prasad remained in occupation of the suit property as a tenant from the year 1953 at the rate of Rs. 23 monthly rent and later the father of the Appellant Defendant occupied the suit property, as a tenant till the year 2005 i.e., the year of his demise. Thereafter, the Appellant Defendant became the tenant of the suit property. What is sought to be conveyed by the Appellant Defendant is that the grandfather and father of the Plaintiffs were tenants in the suit property and a mortgage deed was also drawn and executed in the year 1957 with respect to the same property. It is also the case of the Plaintiffs that the Appellant Defendant has inducted sub-tenants in the suit property.\n\nCLAIM:\nThe Court understood that Laxman Prasad, the Defendant's grandfather, attested the mortgage deed executed by Harihar Prasad in favour of Gulab Chand on 12.02.1957 while occupying the suit property as tenant.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.05261608730290075,
+     "partly_supported": 0.7318201904313575,
+     "not_established": 0.16542298956556684,
+     "contradicted": 0.05014073270017496
+    },
+    "confidence": 0.6424269205751433
+   }
+  },
+  "usage": {
+   "input_tokens": 671,
+   "output_tokens": 1,
+   "cost": 1.342e-05
+  },
+  "id": "gen-dec-1792126162-hXyD2vxE3RxZVf4LDZP6",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6467,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:23+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_103_140_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "1b03ee27d663d9d5e4846581fc324903d91a7a88f15ec3be2dbb7051f20c4caa",
+ "state_chars": 232,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nIn return for the plaintiff's financial help, defendant No. 1 mortgaged the suit property to defendant No. 2 Bank and guaranteed the corporate loan that the plaintiff had taken in its own name.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.04430130041005499,
+     "partly_supported": 0.06577077955399685,
+     "not_established": 0.8623120611181436,
+     "contradicted": 0.027615858917804492
+    },
+    "confidence": 0.8164160814908582
+   }
+  },
+  "usage": {
+   "input_tokens": 359,
+   "output_tokens": 1,
+   "cost": 7.18e-06
+  },
+  "id": "gen-dec-1792126207-MShJJX0wcCj0oWf1klq8",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5877,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:07+0530"
+}

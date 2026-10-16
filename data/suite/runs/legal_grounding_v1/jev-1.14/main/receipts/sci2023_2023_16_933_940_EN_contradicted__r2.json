@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_933_940_EN:contradicted__r2",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "f0ad737bcd5e3e6e635151fc32755a26c108d0d0e4da347a73e8e2dc86834ab7",
+ "state_chars": 1882,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n4. Learned senior counsel for the appellant submitted that lay out plan of Ashoka Enclave Extension, Part-III, situated at Faridabad, developed by the appellant was approved in the year 1961. In 1963, an advertisement was issued by the appellant inviting applications from the public for sale of plots at the cost of ₹25/- per square yard. The respondent paid ₹500/and ₹950/- towards provisional booking of plot No. 103, for which the receipts were issued on 01.11.1963 and 09.11.1963, respectively. As per the conditions of sale,25% of the cost was to be paid as earnest money, however, the same was not paid. Even the subsequent payments which were spread over, commensurate with the development of the project were also not made by the respondent. On 22.11.1963, the 1963 Act was enacted. The area, on which the colony was being developed, was declared as part of the controlled area. The appellant got relevant permission from the competent authority under the 1963 Act with the approval of the new lay out plan on 11.04.1969. After six years of booking the plot, two further payments of ₹1165/- each were made by the respondent. While the appellant was in the process of complying with the conditions laid down in the permission granted under the 1963 Act, new 1971 Act was notified, in terms of which again the appellant was required to obtain permission for development of a colony. While the appellant was in the process, the respondent vide letter dated 27.01.1975 requested the appellant to refund the earnest money paid by him along with interest @12% per annum. The request was followed by another letter dated 01.01.1976 with similar prayer.\n\nCLAIM:\nCounsel submitted that the 1971 Act was enacted on 22.11.1963 and declared the colony area a controlled area, after which the appellant obtained permission with a new lay out plan approved on 11.04.1969.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.01,
+     "partly_supported": 0.02,
+     "not_established": 0,
+     "contradicted": 0.97
+    },
+    "confidence": 0.96
+   }
+  },
+  "usage": {
+   "input_tokens": 1048,
+   "output_tokens": 60,
+   "cost": 4.4016e-05
+  },
+  "id": "gen-dec-1792126289-ZibiFeIPCt2udEPCCkuL",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5226,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:30+0530"
+}

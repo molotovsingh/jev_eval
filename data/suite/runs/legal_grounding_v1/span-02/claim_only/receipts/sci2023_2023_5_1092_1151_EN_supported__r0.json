@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_1092_1151_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "2c8bf21c1561fec7778162ca662321341c01206d6d108a93a154db1016ee3aa0",
+ "state_chars": 285,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court said a Consumer Forum may fix compensation, even punitive damages, according to the case's circumstances and the gravity of the opposite party's negligence, but is advised to specify the relevant factors and the basis of quantification.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0068498906,
+     "partly_supported": 0.02475271,
+     "not_established": 0.96674424,
+     "contradicted": 0.0016531679
+    },
+    "confidence": 0.955659
+   }
+  },
+  "usage": {
+   "input_tokens": 366,
+   "output_tokens": 0,
+   "cost": 3.66e-06
+  },
+  "id": "gen-dec-1792126759-LUnVVFXyeQITNwdHnsbc",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5441,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:20+0530"
+}

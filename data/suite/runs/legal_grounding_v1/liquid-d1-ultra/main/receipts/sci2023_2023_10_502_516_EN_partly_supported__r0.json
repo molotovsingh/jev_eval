@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_502_516_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "85db49dfa21c0752562c9b15c75404c85d5588ad402e2383070dd366b4cf8876",
+ "state_chars": 1234,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n11. Thereafter, respondent-accused, Vikas Vishnoi filed a second bail application, being S.B. Criminal Miscellaneous Bail Application Nos. 16016 of 2021, before the High Court. By the impugned judgment dated 14 February, 2022, the High Court granted him bail in connection with F.I.R. No. 134 of 2020 registered at Police Station Mandore, District Jodhpur, Rajasthan. 12. Subsequently, the High Court vide impugned judgment dated 02 February, 2023 allowed S.B. Criminal Miscellaneous Bail Nos. 4265 of 2022 and 4823 of 2022 and thereby granted bail to the respondentsaccused herein, namely, Budharam and Rajendra Bishnoi respectively. Being aggrieved, the appellant-informant has preferred these appeals before this Court. 13. We have heard Sri Pradeep Chhindra, learned counsel appearing for the appellant, Sri B.S. Rajesh Agrajit, learned counsel appearing for the State alongwith Sri Asad Alvi, Sri Hamid Irfan and Sri Nishant Bishnoi and Ms. Srishti Prabhakar, learned counsel appearing for the respondents-accused.\n\nCLAIM:\nThe Court recorded that the High Court granted bail to Vikas Vishnoi on 14 February 2022 in F.I.R. No. 134 of 2020, and this Court found the grant of bail to all three respondents erroneous.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.04281105596052554,
+     "partly_supported": 0.3083958204130683,
+     "not_established": 0.3083958204130683,
+     "contradicted": 0.3403973032133379
+    },
+    "confidence": 0.12052973761778385
+   }
+  },
+  "usage": {
+   "input_tokens": 576,
+   "output_tokens": 0,
+   "cost": 2.4192e-05
+  },
+  "id": "gen-dec-1792126105-sCYSP7C6B3Flk8YZjyhi",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5952,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:25+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_505_524_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "7504861af247562c0132c9142325da9c9fbe4b5cf42f220b674c4155e940f444",
+ "state_chars": 1101,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. Relying on replies received (under the Right to Information Act, 2005) from the respective jails in which the petitioner has been lodged – counsel demonstrated that from 2000-2016, a total of 28 convicts sentenced to life imprisonment, who were involved in the murder of a woman, had been granted premature release. However, despite being recommended three times by the Advisory Board with detailed remarks on his reformation, the State government had rejected his case for premature release without assigning any reasoning, in its orders. This, it was argued, was grounds for setting aside these orders. 11. Lastly, counsel pointed to material produced by the respondent state itself, to demonstrate that the Jail Advisory Board had found the petitioner, who is aged 67 years old, to be hardworking, disciplined, and reformed, and prayed for his premature release.\n\nCLAIM:\nThe Court found that the State had rejected the petitioner's premature release without assigning reasons despite three Advisory Board recommendations, and accordingly set aside the State government's orders.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.93,
+     "not_established": 0.05,
+     "contradicted": 0.01
+    },
+    "confidence": 0.91
+   }
+  },
+  "usage": {
+   "input_tokens": 786,
+   "output_tokens": 59,
+   "cost": 3.3012e-05
+  },
+  "id": "gen-dec-1792126286-XgpOjXv7gG3X7J5evySw",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 1.0184,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:27+0530"
+}

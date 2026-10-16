@@ -109,6 +109,23 @@ FIXTURES: dict[str, Fixture] = {
             "cold:4521325:T1:planted": "construction defect 'could not not' (scored as-is; see analysis_v1b_sensitivity.json)",
         },
     ),
+    "legal_grounding_v1": Fixture(
+        id="legal_grounding_v1",
+        description="Four-way claim grounding (choice: supported / partly_supported / not_established / contradicted) on "
+                    "public Supreme Court of India 2023 judgment passages (AWS Open Data, CC BY 4.0): 60 passages, 224 "
+                    "items, AI-written (Sonnet 5.5, one declared rebuild) and blind AI-reviewed (GPT-6.1 Sol) labels. "
+                    "Built under data/grounding/CONTRACT.md; shortcut audit round 2 PASS.",
+        files={
+            "items": (DATA / "grounding" / "items_final.jsonl", "3998b28ccce5a47db7621553843666dedc40249e63dc9bef887168d5c761d651"),
+            "questions": (DATA / "suite" / "fixtures" / "legal_grounding_v1.questions.json",
+                          "62c70300bb298d7fda0a1c9bea0f6061888cef7924f480de6e027c01272e00c4"),
+            "audit": (DATA / "grounding" / "audit.json", "20ce0f25d5edb4391364b2532d0732868268b684d0b8760cb39e0aa68ce67b3d"),
+        },
+        modes={
+            "main": Mode("main", 3, "SOURCE PASSAGE + CLAIM"),
+            "claim_only": Mode("claim_only", 1, "passage replaced by '[not provided]' (control: does the answer need the source?)"),
+        },
+    ),
     "case_timeline_v1": Fixture(
         id="case_timeline_v1",
         description="pi-lab case-timeline critical gate: 251 units from two real matters, 5 questions (3 rule noul, "

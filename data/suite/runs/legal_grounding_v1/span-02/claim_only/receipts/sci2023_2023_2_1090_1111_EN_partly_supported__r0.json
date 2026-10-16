@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_1090_1111_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "2657a687f33ccef691bce87bcbbce777af519e665150a6d3335dba3ab2f55e1b",
+ "state_chars": 262,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the Section 321 withdrawal was contrary to the scheme of the provision because the State Government decided it, and that the Link Judge acted in haste, and ordered that a special prosecutor be appointed.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.004784705,
+     "partly_supported": 0.010209191,
+     "not_established": 0.9742673,
+     "contradicted": 0.010738824
+    },
+    "confidence": 0.9656897
+   }
+  },
+  "usage": {
+   "input_tokens": 364,
+   "output_tokens": 0,
+   "cost": 3.64e-06
+  },
+  "id": "gen-dec-1792126787-DUWnaIyviamsTE9vlKIh",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5195,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:47+0530"
+}

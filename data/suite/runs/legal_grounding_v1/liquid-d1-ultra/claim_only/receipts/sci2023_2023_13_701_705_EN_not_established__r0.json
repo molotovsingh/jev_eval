@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_701_705_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "d56c59b55061d4e1b396dc2db3493d651a65febb88ff100198ff3d56bafd9466",
+ "state_chars": 276,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Principal Bench of the Tribunal rejected the transfer application only after the petitioner declined to appear for the final hearing of the case at Hyderabad, after which he approached this Court seeking directions under Article 142.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08146018989332994,
+     "partly_supported": 0.07753657346852613,
+     "not_established": 0.7510901213378274,
+     "contradicted": 0.08991311530031652
+    },
+    "confidence": 0.6681201617837699
+   }
+  },
+  "usage": {
+   "input_tokens": 305,
+   "output_tokens": 0,
+   "cost": 1.281e-05
+  },
+  "id": "gen-dec-1792126115-WRgAGWyiXepZIrZsybPI",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6902,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:36+0530"
+}

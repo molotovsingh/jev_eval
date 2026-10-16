@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_724_742_EN:supported__r1",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "44b355079d4c360d449de90fa58d2c384ad8ecd64a23c9e077f8cbb3bd0efa44",
+ "state_chars": 1173,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n16. Shri Rakesh Dwivedi, learned Senior Counsel for the respondents contrarily urged that under the Building Regulations, 2/3rd area of the ‘vacant land’ can be utilized for construction and not 50% as claimed by the appellants. Secondly, the lands which are to be excluded under sub-clause (i) of Section 2(q) are such lands where no construction is permissible at all under the Building Regulations. He illustratively refers to the lands notified as ‘green belt’, ‘forest land’, ‘playground’ or for such other public purposes as may have been described in the Town Planning Scheme whereunder construction of a building is prohibited in an area. Shri Dwivedi maintains that entire land measuring 3429 sq.m. has been rightly treated as ‘vacant land’, out of which the appellants are entitled to retain 500 sq.m. only. Hence, the Competent Authority is right in determining the surplus ‘vacant land’ in the hands of the appellants.\n\nCLAIM:\nShri Rakesh Dwivedi, for the respondents, contended that sub-clause (i) of Section 2(q) excludes only land on which the Building Regulations allow no construction at all, such as green belt, forest land or playgrounds.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.89092445,
+     "partly_supported": 0.099872686,
+     "not_established": 0.0046752663,
+     "contradicted": 0.004527593
+    },
+    "confidence": 0.8545659
+   }
+  },
+  "usage": {
+   "input_tokens": 581,
+   "output_tokens": 0,
+   "cost": 5.81e-06
+  },
+  "id": "gen-dec-1792126465-669cywbC6BbyBMI2VPEp",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 2.3546,
+ "error": null,
+ "ended_at": "2026-10-16T10:24:27+0530"
+}

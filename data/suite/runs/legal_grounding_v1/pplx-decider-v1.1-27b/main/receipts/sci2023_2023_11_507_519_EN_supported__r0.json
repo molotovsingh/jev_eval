@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_507_519_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "1abd3bbb43d1b2edd526706c9f60babcb044fec74254d107b83f9f802d56a1b8",
+ "state_chars": 1624,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. Notably, the examination-in-chief of Bhawna on 27.10.2018 in Nimish’s divorce petition in Civil Suit No. 153A of 2015 on the file of the Family Court, Narsinghpur, is made available. Therein, she asserted that her entire stridhan jewellery was with Nimish and in spite of repeated demands, he was not returning it to her as he wanted to snatch her jewellery. Further, during her cross-examination therein, she admitted that she had made a complaint to the Madhya Pradesh High Court against Abhishek. She however denied making any such complaint to the Anti-Corruption Unit at Mumbai. 11. This being the factual backdrop, we may note at the very outset that the contention that the appellants’ quash petition against the FIR was liable to be dismissed, in any event, as the chargesheet in relation thereto was submitted before the Court and taken on file, needs mention only to be rejected. It is well settled that the High Court would continue to have the power to entertain and act upon a petition filed under Section 482 Cr.P.C. to quash the FIR even when a chargesheet is filed by the police during the pendency of such petition [See Joseph Salvaraj A. vs. State of Gujarat and others {(2011) 7 SCC 59}]. This principle was reiterated in Anand Kumar Mohatta and another vs. State (NCT of Delhi), Department of Home and another [(2019) 11 SCC 706].This issue, therefore, needs no further elucidation on our part.\n\nCLAIM:\nThe Court held that the High Court may still entertain and act on a Section 482 Cr.P.C. petition to quash an FIR, even where police file a chargesheet while the petition is pending.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.9857211867846273,
+     "partly_supported": 0.012672717695511366,
+     "not_established": 0.0004707578564534361,
+     "contradicted": 0.0011353376634078917
+    },
+    "confidence": 0.980961582379503
+   }
+  },
+  "usage": {
+   "input_tokens": 709,
+   "output_tokens": 1,
+   "cost": 1.418e-05
+  },
+  "id": "gen-dec-1792126178-7hKuYqzy7XqzjujXWZm0",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.588,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:39+0530"
+}

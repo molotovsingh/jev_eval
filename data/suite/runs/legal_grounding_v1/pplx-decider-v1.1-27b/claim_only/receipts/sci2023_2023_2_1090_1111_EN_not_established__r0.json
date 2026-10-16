@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_1090_1111_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "0b5372324dedcf7d68d116e7f583577729f432b91f9dd2ff936311d620b31034",
+ "state_chars": 245,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the Link Judge, before allowing the Section 321 application, had called for a report from the State of West Bengal on the prosecution evidence against the main accused, Respondent No. 2.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.049314315388302166,
+     "partly_supported": 0.07833439521115129,
+     "not_established": 0.8536411286919858,
+     "contradicted": 0.01871016070856068
+    },
+    "confidence": 0.8048548382559811
+   }
+  },
+  "usage": {
+   "input_tokens": 362,
+   "output_tokens": 1,
+   "cost": 7.24e-06
+  },
+  "id": "gen-dec-1792126211-ZxVJkqnj9hHvoKR18E6r",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.568,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:12+0530"
+}

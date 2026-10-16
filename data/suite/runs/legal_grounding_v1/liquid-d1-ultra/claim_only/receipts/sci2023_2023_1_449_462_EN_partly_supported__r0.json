@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_449_462_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "c2abc671ab2c3ad444d218cb22e1015e83fc6604d365fbc82281debbaf545d0f",
+ "state_chars": 239,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Appellant maintains that the delay should have been condoned and his appeal heard on merits, and the Court has agreed with him that the High Court's refusal to condone the 254-day delay was wrong.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.047151240790159164,
+     "partly_supported": 0.052044010151094715,
+     "not_established": 0.7861500733524995,
+     "contradicted": 0.11465467570624668
+    },
+    "confidence": 0.7148667644699994
+   }
+  },
+  "usage": {
+   "input_tokens": 305,
+   "output_tokens": 0,
+   "cost": 1.281e-05
+  },
+  "id": "gen-dec-1792126112-1wnaELAw7LFCINHK5LXE",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.586,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:32+0530"
+}

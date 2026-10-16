@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_985_1013_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "16b1a786735c58147d8d19af43c7ac7404c0d75f1f8301c4ac31cf0e840f50a5",
+ "state_chars": 261,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that since Assam and Nagaland have well demarcated areas for administering justice, the Gauhati High Court's suo motu power under section 24(1)(a) and (b) is truncated and does not extend across both States.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06904232207913187,
+     "partly_supported": 0.06255150484395162,
+     "not_established": 0.7755633642453493,
+     "contradicted": 0.09284280883156719
+    },
+    "confidence": 0.7007511523271325
+   }
+  },
+  "usage": {
+   "input_tokens": 316,
+   "output_tokens": 0,
+   "cost": 1.3272e-05
+  },
+  "id": "gen-dec-1792126120-gt5OjGfVYDen4qUE8Rsk",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6478,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:41+0530"
+}

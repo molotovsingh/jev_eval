@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_7_939_963_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "a8164379040144ffa2fe95aa1c1b4b21fc83eb1e80c03f9ae578804f5572b61c",
+ "state_chars": 1550,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n32. On the other hand, Mr. K.K. Venugopal, learned senior counsel, would point out that the timelines fixed in the new LA Act are not sacrosanct as the provisions thereof permit extension of time in certain circumstances. It is pointed out that, once such an extension is granted, no outer limit is prescribed and, therefore, the argument that the new LA Act places binding temporal constraints on the State is not correct. It is pointed out that the second proviso to Section 19(7) of the new LA Act empowers the Government to extend the period of 12 months if, in its opinion, circumstances exist to justify the same and, in effect, there is no distinction between the Highways Act and the new LA Act. Reference is made in this regard to State of Kerala and others Vs. T.M. Peter and others [(1980) 3 SCC 554]. Reliance is placed upon the State of Karnataka Vs. Ranganatha Reddy [(1977) 4 SCC 471] in support of the contention that a State law enacted on a subject in the Concurrent List in the Seventh Schedule to the Constitution would stand protected after it receives the assent of the President under Article 254(2), even if it is repugnant to the Central legislation on the same subject, and it is argued that any such repugnancy would stand cured and would no longer be a ground to invalidate the Highways Act.\n\nCLAIM:\nThe Court held that the timelines in the new LA Act are not sacrosanct because the Government can extend the 12-month period under Section 19(7) without any outer limit, so the Highways Act is no different.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.04204934133991401,
+     "partly_supported": 0.33434079288307617,
+     "not_established": 0.1022487110454859,
+     "contradicted": 0.5213611547315239
+    },
+    "confidence": 0.3618148729753652
+   }
+  },
+  "usage": {
+   "input_tokens": 611,
+   "output_tokens": 0,
+   "cost": 2.5662e-05
+  },
+  "id": "gen-dec-1792126061-dzT0joeyuxUpOcMQWfWL",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6154,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:42+0530"
+}

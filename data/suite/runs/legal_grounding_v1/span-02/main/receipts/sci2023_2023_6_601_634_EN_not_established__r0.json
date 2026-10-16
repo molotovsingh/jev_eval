@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_601_634_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "41b26ba22e744122438b55ea304ac242da797cbff0b36f1f76f7abef8ff7caad",
+ "state_chars": 2247,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n19. The next order is passed on 4th December 20064. In the said order, the Court expressed its anguish towards the various State Governments for not responding to the letter issued by MoEF dated 27th May 2005 requiring them to initiate measures for identification of suitable areas and submit detailed proposals at the earliest. It will be relevant to refer to paragraphs 3 and 4 of the said order, which read thus: “3. The order earlier passed on 30-1-2006 [Goa Foundation v. Union of India, (2011) 15 SCC 793] refers to the decision which was taken on 21-1-2002 to notify the areas within 10 km of the boundaries of national parks and sanctuaries as ecosensitive areas. The Letter dated 27-5-2005 is a departure from the decision of 21-1-2002. For the present, in this case, we are not considering the correctness of this departure. That is being examined in another case separately. Be that as it may, it is evident that the States/Union Territories have not given the importance that is required to be given to most of the laws to protect environment made after Rio Declaration, 1992. 4. The Ministry is directed to give a final opportunity to all States/ Union Territories to respond to its Letter dated 27-5-2005. The State of Goa also is permitted to give appropriate proposal in addition to what is said to have already been sent to the Central Government. The communication sent to the States/Union Territories shall make it clear that if the proposals are not sent even now within a period of four weeks of receipt of the communication from the Ministry, this Court may have to consider passing orders for implementation of the decision that was taken on 21-1-2002, namely, notification of the areas within 10 km of the boundaries of the sanctuaries and national parks as ecosensitive areas with a view to conserve the forest, wildlife and environment, and having regard to the precautionary principles. If the States/Union Territories now fail to respond, they would do so at their own risk and peril.”\n\nCLAIM:\nMoEF issued the letter dated 27-5-2005 because the State of Goa had objected to the decision of 21-1-2002 to notify areas within 10 km of the boundaries of national parks and sanctuaries as ecosensitive areas.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0043081036,
+     "partly_supported": 0.20351851,
+     "not_established": 0.7426579,
+     "contradicted": 0.049515456
+    },
+    "confidence": 0.6568772
+   }
+  },
+  "usage": {
+   "input_tokens": 851,
+   "output_tokens": 0,
+   "cost": 8.51e-06
+  },
+  "id": "gen-dec-1792126353-aJgJc6xmjxzQLIfrR3m5",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 2.3853,
+ "error": null,
+ "ended_at": "2026-10-16T10:22:35+0530"
+}

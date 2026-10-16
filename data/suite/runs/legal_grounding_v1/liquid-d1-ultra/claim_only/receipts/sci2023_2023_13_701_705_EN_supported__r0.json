@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_701_705_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "781cbd948e30f3b83655ebd36fac68290915222bbc0521bf3799b75c5b65ed10",
+ "state_chars": 256,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court saw no flaw in the Tribunal's Principal Bench rejecting the transfer application since the matter had reached the final hearing stage at Hyderabad, and it declined to exercise jurisdiction under Article 136.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.09527605650937056,
+     "partly_supported": 0.061099049070639434,
+     "not_established": 0.7958895145321935,
+     "contradicted": 0.047735379887796615
+    },
+    "confidence": 0.7278526860429246
+   }
+  },
+  "usage": {
+   "input_tokens": 303,
+   "output_tokens": 0,
+   "cost": 1.2726e-05
+  },
+  "id": "gen-dec-1792126115-gj5d0ej0wLP5AWEEFzbd",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5643,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:35+0530"
+}

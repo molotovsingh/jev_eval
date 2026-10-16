@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_931_948_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "5d4d618532b832f04386a3ce4cf6dfda0ef67650565c6f93a6facc41155eb88c",
+ "state_chars": 2169,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. Having acknowledged the consequences of adoption under Hindu Law, it is necessary to highlight at this juncture that the said provisions of the HAMA Act, 1956 determine the rights of a son adopted by a Hindu widow only vis-à-vis his adoptive family. Rights and entitlements of an adopted son of a Hindu widow, as available in Hindu Law, as against his adoptive family, cannot axiomatically be held to be available to such adopted son, as against the government, in a case specifically governed by extant pension rules. The provisions of the HAMA Act, 1956, as discussed above, relate generally to the capacity of the female Hindu to take a son or daughter in adoption and the effects that follow such an adoption. The said provisions do not lend much assistance in the instant case which does not pertain to the rights of the adoptee such as the Appellant herein under Hindu Law, but to his rights and entitlements under the CCS (Pension) Rules. There exists a vital difference between the rights of an adopted son under Hindu Law and his rights to draw family pension, which creates a burden on the public exchequer. It is therefore necessary to determine the rights and entitlements of the Appellant having regard to Rule 54 (14) (b) of the CCS (Pension) Rules. 10.1 Rule 54 deals, inter alia, with the amount of family pension payable, and the procedure to be followed for payment thereof. Rule 54(14)(b) which is relevant to the present case, defines ‘family’ for the purpose of Rule 54. It is the case of the Appellant that a “son or daughter adopted legally” by a government servant is eligible to claim family pension after the death of the government servant, and therefore, such benefit ought to be extended in his favour also. That, although he was adopted by the widow of a government servant, he must be deemed to be the adopted son of the deceased government servant and therefore allowed the benefit of family person.\n\nCLAIM:\nThe Court held that the HAMA Act, 1956 rights concern only the adoptive family and cannot be claimed against the government, and therefore rejected the appellant's claim to family pension under Rule 54(14)(b).",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.08,
+     "partly_supported": 0.48,
+     "not_established": 0.19,
+     "contradicted": 0.25
+    },
+    "confidence": 0.31
+   }
+  },
+  "usage": {
+   "input_tokens": 1053,
+   "output_tokens": 59,
+   "cost": 4.4226e-05
+  },
+  "id": "gen-dec-1792126292-j4SakU6FoBQib7r43Stl",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5182,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:32+0530"
+}

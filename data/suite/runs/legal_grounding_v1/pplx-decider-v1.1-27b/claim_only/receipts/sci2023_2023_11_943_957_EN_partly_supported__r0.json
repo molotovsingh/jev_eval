@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_943_957_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "6ec0448f53b69febd5b5c00df67c581b2e9be95bc716020389915bf9a3d82ad5",
+ "state_chars": 252,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that because the petitioner's OCI card was issued on 02.11.2015, before the notification of 04.03.2021, the notification does not apply and the petitioner is entitled to be considered for the seats.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.09544007634763425,
+     "partly_supported": 0.07029757058974179,
+     "not_established": 0.7983215532491588,
+     "contradicted": 0.0359407998134653
+    },
+    "confidence": 0.7310954043322117
+   }
+  },
+  "usage": {
+   "input_tokens": 375,
+   "output_tokens": 1,
+   "cost": 7.5e-06
+  },
+  "id": "gen-dec-1792126201-MxETNBtSqSjA1UOuhGqV",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5854,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:02+0530"
+}

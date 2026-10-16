@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_1181_1190_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "cc9b5d358fa6089f6b184cb0130084a6bdbc31a1944c8a0a105bb1569363b630",
+ "state_chars": 252,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court concluded that the writ petition was a misadventure of petitioner No.1 and that earlier judgments had no corrective effect on him, and so it imposed heavy costs on him to deter his vilification campaign.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 612,
+   "output_tokens": 61,
+   "cost": 2.5704e-05
+  },
+  "id": "gen-dec-1792126319-27kZTuJa4OSKwRDsMrc8",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4901,
+ "error": null,
+ "ended_at": "2026-10-16T10:22:00+0530"
+}

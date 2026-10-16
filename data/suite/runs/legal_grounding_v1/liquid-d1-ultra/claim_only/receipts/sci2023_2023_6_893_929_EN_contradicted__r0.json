@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_893_929_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "55edc9e63b991ceac9f8c69f2caac4e17a7a30367d29b57c41ba06852547e69d",
+ "state_chars": 237,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court understood that Gulab Chand, father of the Plaintiffs, mortgaged the suit property to Harihar Prasad, father of the Appellant Defendant, under a deed dated 12.02.1957 for a sum of Rs. 700.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06327687511752939,
+     "partly_supported": 0.0405784731178752,
+     "not_established": 0.8659685776220379,
+     "contradicted": 0.03017607414255742
+    },
+    "confidence": 0.8212914368293839
+   }
+  },
+  "usage": {
+   "input_tokens": 317,
+   "output_tokens": 0,
+   "cost": 1.3314e-05
+  },
+  "id": "gen-dec-1792126120-juGISpHJ4DPqgQQ82jQ0",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6129,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:40+0530"
+}

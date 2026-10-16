@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_505_524_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "b69566fd134134ba2d35746531c9cb79f0c680b8abcdce67606ae018ead0c96a",
+ "state_chars": 211,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel submitted that the petitioner had spent more than fourteen years in the jails where he was lodged before the Advisory Board first recommended his premature release.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.09588312646777908,
+     "partly_supported": 0.050470500328005576,
+     "not_established": 0.7623815591951126,
+     "contradicted": 0.0912648140091026
+    },
+    "confidence": 0.6831754122601502
+   }
+  },
+  "usage": {
+   "input_tokens": 294,
+   "output_tokens": 0,
+   "cost": 1.2348e-05
+  },
+  "id": "gen-dec-1792126120-f75wIroCuxxjLcU76kzW",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5921,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:40+0530"
+}

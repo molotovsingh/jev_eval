@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_507_519_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "c3c9957f6eb166fa50413a5af2135dc52ce347f3e76cc3e52707c18bec14916e",
+ "state_chars": 234,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that Bhawna's stridhan jewellery was recovered from Nimish after the Family Court, Narsinghpur, passed orders in his divorce petition, Civil Suit No. 153A of 2015, on her demands.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0038399436,
+     "partly_supported": 0.0069071213,
+     "not_established": 0.9882688,
+     "contradicted": 0.000984129
+    },
+    "confidence": 0.9843584
+   }
+  },
+  "usage": {
+   "input_tokens": 375,
+   "output_tokens": 0,
+   "cost": 3.75e-06
+  },
+  "id": "gen-dec-1792126794-iIMn5E8Wgfb6O1E6gour",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5219,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:54+0530"
+}

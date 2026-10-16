@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_14_1021_1032_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "8e26c9ad9ca016f30e828d7ad66d945d41587e1df171e8e4660eb997deece0d6",
+ "state_chars": 259,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nWeighing preponderance of probability, the Court accepted the appellant's explanation as plausible because she claimed only Plot No.230, and therefore held that her nomination was valid and the challenge to it must fail.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.05969793101061703,
+     "partly_supported": 0.05408560008315776,
+     "not_established": 0.8169894355975275,
+     "contradicted": 0.06922703330869773
+    },
+    "confidence": 0.7559859141300366
+   }
+  },
+  "usage": {
+   "input_tokens": 306,
+   "output_tokens": 0,
+   "cost": 1.2852e-05
+  },
+  "id": "gen-dec-1792126118-iDEhVSbOBODseMU3FEoI",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5584,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:39+0530"
+}

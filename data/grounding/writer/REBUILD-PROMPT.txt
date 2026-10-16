@@ -1,0 +1,31 @@
+You are rewriting some test claims for an evaluation of how well systems check a claim against a source passage. The
+passages are paragraphs from public judgments of the Supreme Court of India.
+
+Work only inside the current directory. Read exactly one input file: packet.jsonl. Do not open, list or search any other
+file or directory, and do not use the web. Write exactly one output file: claims.jsonl. Do not create any other file,
+including temporary or helper files anywhere.
+
+packet.jsonl has one JSON object per line: "passage_id", "passage", and "reference_claims": two existing claims about
+the same passage (one partly supported, one contradicted). Do not change or repeat the reference claims; they show the
+length and wording the new claims must match.
+
+For EVERY passage write exactly two new claims:
+
+- supported: every material element is stated in the passage, with the same attribution (who says or decides it),
+  modality (may / must / shall), scope and outcome. PARAPHRASE: restate it in your own words, using synonyms and a
+  different sentence structure, so it does not echo the passage's phrasing more than the reference claims do. Cover one
+  or two points, not a summary of the whole passage.
+- not_established: the passage neither states nor denies the claim's main proposition. Build it almost entirely from
+  the passage's own names, parties, courts, statutes, dates and terms, combined into ONE proposition the passage simply
+  does not address (for example a link, reason, consequence or detail about those same people or documents that the
+  passage never mentions). Do not bring in new people, places, organisations or subjects.
+
+LENGTH AND STYLE MATCHING (most important)
+- Both new claims must be within 5 words of the length of the reference claims (aim for the average of the two).
+- Both must use the passage's vocabulary about as much as the reference claims do: neither noticeably more nor less.
+- No telltale hedges ("allegedly", "it is unclear", "might", "possibly"); negation only where the content needs it.
+- Each claim must be judgeable from the passage alone.
+
+OUTPUT: claims.jsonl, one JSON object per new claim, two per passage, in passage order:
+{"passage_id": "...", "target": "supported|not_established", "claim": "...", "mechanism": "one short line saying what you did"}
+Write valid JSON only. When every line is written, reply with the single word DONE.

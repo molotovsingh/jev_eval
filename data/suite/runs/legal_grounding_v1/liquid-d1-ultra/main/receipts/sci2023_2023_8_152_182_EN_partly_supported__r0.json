@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_8_152_182_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "14390a8bf1f7d2c53b509af45bfbe439539c8b62d22c6372523bbf7e89efda94",
+ "state_chars": 860,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n20. PW 2, the mother of the prosecutrix, while corroborating the testimony of her husband, added that till 14.6.2010 she was not aware as to who had assaulted and killed her daughter. However, in Court, she testified to having given the appellant a match box, upon his request, in the early hours of 12.6.2010. 21. PW 3, while corroborating the version of PW 1 and PW 2, only added that finding the prosecutrix not to have returned home, he thought that perhaps she had gone to the neighbour’s house to watch television. On the morning of 12.6.2010, a neighbour - whom he does not name - informed PW 2 of the dead body of the prosecutrix lying in a “gutter”.\n\nCLAIM:\nPW 2 testified to giving the appellant a match box on request in the early hours of 12.6.2010, which the Court treated as showing that the appellant used it to commit the crime.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.047883974632246334,
+     "partly_supported": 0.48732019596552856,
+     "not_established": 0.2323979147011125,
+     "contradicted": 0.2323979147011125
+    },
+    "confidence": 0.3164269279540381
+   }
+  },
+  "usage": {
+   "input_tokens": 482,
+   "output_tokens": 0,
+   "cost": 2.0244e-05
+  },
+  "id": "gen-dec-1792126103-TV6BWN3969FDpguG1BZi",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5581,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:23+0530"
+}

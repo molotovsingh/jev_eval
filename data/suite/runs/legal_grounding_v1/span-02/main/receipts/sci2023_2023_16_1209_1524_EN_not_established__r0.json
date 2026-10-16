@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_1209_1524_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "382d3930d25172e298e805e45377e704cd02af104993c68869e0d1d4854a2b9c",
+ "state_chars": 1989,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n63. Similarly, Clause (2) is worded expansively and enlarges the scope of the powers of this Court to enforce fundamental rights. This is evident from two parts of the clause: a. First, Clause (2) provides this Court with the power to issue “directions, orders, or writs,” which indicates that this Court may mould the relief according to the requirements of the case before it and that it is not constrained to a particular set of cases in which a particular relief or set of reliefs may be granted. This expression indicates that the power of this Court is not limited to striking down an offending statute, rule, or policy. Rather, it extends to issuing directions or orders or writs for the enforcement of fundamental rights. Put differently, this means that the power of this Court is not only ‘negative’ in the sense that it may restrain the state from doing something which infringes upon the fundamental rights of people but is also ‘positive’ in the sense that it may compel the state to do something or act in a manner which gives effect to such rights; and b. Second, the word “including” in Clause (2) indicates that the five writs mentioned in that clause are illustrative. The word “including” is used as a word of enlargement. This Court may issue directions, orders, or writs other than the five writs specified.62 61 Daryao v. State of U.P, (1962) 1 SCR 574 62 State of W.B. v. Committee for Protection of Democratic Rights, (2010) 3 SCC 571 OF INDIA [DR. DHANANJAYA Y CHANDRACHUD, CJI] Therefore, the manner in which Article 32 has been drafted does not limit the powers of this Court. To the contrary, it clearly and unambiguously vests this Court with the power to conduct judicial review and give effect to the fundamental rights enumerated in Part III.\n\nCLAIM:\nThe Court held that its power under Clause (2) of Article 32 to issue directions, orders or writs may be exercised suo motu, without any petition alleging infringement of fundamental rights.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.008049962,
+     "partly_supported": 0.08856838,
+     "not_established": 0.85946673,
+     "contradicted": 0.043914914
+    },
+    "confidence": 0.8126223
+   }
+  },
+  "usage": {
+   "input_tokens": 760,
+   "output_tokens": 0,
+   "cost": 7.6e-06
+  },
+  "id": "gen-dec-1792126578-ZGR1ez1KoUGcyCjTPHNl",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.4943,
+ "error": null,
+ "ended_at": "2026-10-16T10:26:19+0530"
+}

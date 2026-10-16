@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_293_316_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "e384d7d6b44afb79fd4375ad6bacffbf711579d9b2269662868e32e48c9e9299",
+ "state_chars": 270,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel submitted that the practice of Baraat among the Dawoodi Bohra community was introduced after Sardar Syedna to punish members who questioned the community's religious leadership, according to the history of the denomination.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.061092755947243886,
+     "partly_supported": 0.05014578827066896,
+     "not_established": 0.8360781187174495,
+     "contradicted": 0.05268333706463774
+    },
+    "confidence": 0.781437491623266
+   }
+  },
+  "usage": {
+   "input_tokens": 308,
+   "output_tokens": 0,
+   "cost": 1.2936e-05
+  },
+  "id": "gen-dec-1792126117-Ki4IwxVLcieEsTgFtJMP",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.604,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:37+0530"
+}

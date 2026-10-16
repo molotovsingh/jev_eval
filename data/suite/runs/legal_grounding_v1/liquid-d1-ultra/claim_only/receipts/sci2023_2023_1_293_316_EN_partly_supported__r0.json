@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_293_316_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "65b0c65d62ceca22d892725d35ed85a98da235fc37745566bfdbe96c9912eda0",
+ "state_chars": 229,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel submitted that although Article 26 is not expressly subject to other provisions of Part III, it must always give way to Articles 14, 19 and 21 whenever there is a conflict with them.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0791632795602759,
+     "partly_supported": 0.053335119081339706,
+     "not_established": 0.805653024654602,
+     "contradicted": 0.06184857670378251
+    },
+    "confidence": 0.7408706995394693
+   }
+  },
+  "usage": {
+   "input_tokens": 304,
+   "output_tokens": 0,
+   "cost": 1.2768e-05
+  },
+  "id": "gen-dec-1792126116-cilaju3WltciuodrRSh2",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7755,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:37+0530"
+}

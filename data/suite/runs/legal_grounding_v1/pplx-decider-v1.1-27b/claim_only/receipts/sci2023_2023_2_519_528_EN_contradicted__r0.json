@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_519_528_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "223d89728eede2d3c76590bc58db41f8098ab3524da7db5bdf39dc0fe229af54",
+ "state_chars": 243,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe High Court dismissed Respondent No. 1's petition under Section 482 Cr.P.C., holding that the appellants' alleged role was distinguishable from that of Aamir and Akhlima, and it refused to summon them.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.059545660301614886,
+     "partly_supported": 0.07870551136225772,
+     "not_established": 0.8345825546101684,
+     "contradicted": 0.027166273725959002
+    },
+    "confidence": 0.7794434061468912
+   }
+  },
+  "usage": {
+   "input_tokens": 368,
+   "output_tokens": 1,
+   "cost": 7.36e-06
+  },
+  "id": "gen-dec-1792126217-YD5SwWgS6ZNjknRmIkq9",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5796,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:17+0530"
+}

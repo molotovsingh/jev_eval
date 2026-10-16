@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_824_833_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "6b039586dd0cced7575af69e91592921f0d59c49e7da0a9d98ecc2d6760cde4f",
+ "state_chars": 2053,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n2. Feeling aggrieved and dissatisfied with the impugned judgment and order dated 23.09.2022 passed by the High Court of Gujarat at Ahmedabad in Criminal Appeal Nos. 1215/2022 and 1216/2022, by which, the Division Bench of the High Court has dismissed the said appeals and has refused to release the appellant – accused on statutory bail (default bail) under Section 167(2) of the Cr.PC, the original accused has preferred the present appeals. 3. The facts leading to the present appeals in a nutshell are as under: 3.1 That the accused came to be arrested on 29.01.2022. The 90 days period as provided under Section 167 of the Cr.PC, therefore, was to expire on 29.04.2022. However, on 22.04.2022, the Investigating Officer prayed for extension of time to complete the investigation which came to be granted by the learned Trial Court by granting extension of 30 days period. The accused came to be informed about the extension on 23.04.2022 itself. On 22.05.2022, the Investigating Officer again prayed for further extension which came to be allowed by the learned Trial Court on 22.05.2022. At this stage, it is required to be noted that on 22.05.2022, the second extension was granted in the presence of the accused. In the meantime, the accused submitted the default bail application on 10.05.2022 on the ground that at the time when the first extension was granted on 22.04.2022, the same was not in the presence of the accused and the accused was not kept present and therefore, first extension was bad in law and therefore, the accused acquired right to get the default bail on 10.05.2022. The learned Trial Court rejected the said application(s). The Division Bench of the High Court by the impugned judgment and order has dismissed the appeals. Hence, the present appeals at the instance of the original accused.\n\nCLAIM:\nThe accused applied for default bail on 10.05.2022 on the ground that the first extension was invalid, and the Trial Court rejected it because the second extension, granted in his presence, cured the defect.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.01,
+     "partly_supported": 0.59,
+     "not_established": 0.34,
+     "contradicted": 0.06
+    },
+    "confidence": 0.45
+   }
+  },
+  "usage": {
+   "input_tokens": 1112,
+   "output_tokens": 59,
+   "cost": 4.6704e-05
+  },
+  "id": "gen-dec-1792126300-x9EBFcE3iYFTv0DFeOps",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4697,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:41+0530"
+}

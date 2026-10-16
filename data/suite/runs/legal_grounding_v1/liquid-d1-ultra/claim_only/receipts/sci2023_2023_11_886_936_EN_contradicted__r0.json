@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_886_936_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "7dde78b0e0a545b416562d6d0d2180a23636359ca3d1733b9f7b6ecbf2e44885",
+ "state_chars": 226,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nMr Jayesh Gaurav, appearing for the State, submitted that the Courts below rightly held the prosecution had proved its case beyond reasonable doubt on the evidence of PW 1 – Sushil Kumar.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07175864915392162,
+     "partly_supported": 0.04169147930599241,
+     "not_established": 0.8468665065435933,
+     "contradicted": 0.0396833649964927
+    },
+    "confidence": 0.795822008724791
+   }
+  },
+  "usage": {
+   "input_tokens": 302,
+   "output_tokens": 0,
+   "cost": 1.2684e-05
+  },
+  "id": "gen-dec-1792126115-vAhG3rdRYpq05yy6n6Gu",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6387,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:36+0530"
+}

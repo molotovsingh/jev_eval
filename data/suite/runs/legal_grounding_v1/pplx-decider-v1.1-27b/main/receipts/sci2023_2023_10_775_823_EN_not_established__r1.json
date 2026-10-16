@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_775_823_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "fbecbb9e249ac8111bea6d9fda120db8ce4390f1194a078e05e48b8aeb0bd64a",
+ "state_chars": 986,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. If on the basis of above direction, any vacancy is required to be filled in the cadre of Asst. Manager and/or other equivalent posts in Group ‘A’ or Group ‘B’ on or after 29 December 2005, the Reserve Bank of India shall apply reservation policy with effect from 29 December 2005 and if as a consequence therefore the petitioner’s case is required to be considered for such promotion, respondents-Reserve Bank of India shall consider the petitioner ’s case for promotion. 11. It is clarified that this direction is only in the context of controversy about applicability of reservation policy to promotion and if there are other requirements under the relevant rules, this Court may not be treated to have expressed any opinion on the question of the petitioner satisfying such requirements.\n\nCLAIM:\nThe Court directed the Reserve Bank of India to pay the petitioner arrears of salary from 29 December 2005 if the petitioner is promoted in the cadre of Asst. Manager.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.006423857741510672,
+     "partly_supported": 0.15215035137639704,
+     "not_established": 0.83185311151874,
+     "contradicted": 0.009572679363352392
+    },
+    "confidence": 0.7758041486916533
+   }
+  },
+  "usage": {
+   "input_tokens": 521,
+   "output_tokens": 1,
+   "cost": 1.042e-05
+  },
+  "id": "gen-dec-1792126187-90BZRp8X9ZuYkYyuQxS9",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5743,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:48+0530"
+}

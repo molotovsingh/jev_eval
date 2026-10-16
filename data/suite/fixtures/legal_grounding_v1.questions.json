@@ -1,0 +1,12 @@
+{
+ "grounding": {
+  "type": "choice",
+  "instructions": "Compare the SOURCE PASSAGE with the CLAIM for this single item and classify how far the passage supports the claim. Judge fidelity to the passage only, not real-world truth or legal correctness. Precedence: contradicted over partly_supported over not_established; a claim with one contradicted element is contradicted. Presenting what the passage attributes only to a party or counsel as the Court's holding is partly_supported, unless the passage shows the Court rejected that submission, which is contradicted. Paraphrase that preserves meaning is supported.",
+  "criteria": {
+   "supported": "Every material element of the claim is stated in the passage, with the same attribution (who says or decides it), modality (may/must/shall), scope and outcome.",
+   "partly_supported": "The claim's core matches the passage, but at least one material element is added, broadened, or has a material qualification, condition or attribution dropped or altered; nothing in it is contradicted by the passage.",
+   "not_established": "The passage neither states nor denies the claim's main proposition.",
+   "contradicted": "The passage states something incompatible with a material element of the claim."
+  }
+ }
+}

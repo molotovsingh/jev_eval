@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_1169_1196_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "fa193714a4a14f12e302d54193c0315bce30f2be1d65c0db87a718a85a1b2ebb",
+ "state_chars": 1590,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n12. Mr. Salva further submitted that the total liability of the MSFC is not more than ` 32 crores, in respect of past employees, including those who had retired, sought VRS, or had died before the pay revision was made effective. The figure of existing employees, as on the date of the issuance of the order was 114; 130 had retired and 631 had sought voluntary retirement. However, all of them had benefited and secured interim relief to the extent of 30%, through the orders of the MSFC itself. In these circumstances, singling out existing employees from a homogenous larger group, amounted to hostile discrimination against those left out. 13. It was submitted that those who had sought voluntary retirement cannot be left out, on the ground that they had secured benefits and not completed their tenure. In this regard, Mr. Salva placed reliance on the following condition (Clause 5) of the VRS scheme: “The officers/employees whose request for voluntary retirement is accepted by the Corporation will be entitled for payment of arrears on account of revision of pay-scales and allowances as also for the difference of voluntary retirement benefits accruing to them on account of revision of pay-scales, if and as may be made effective retrospectively to the employees of the Corporation by the Board and approved by Govt. of Maharashtra and IDBI.”\n\nCLAIM:\nThe Court accepted that singling out the 114 existing employees from the homogenous larger group of MSFC staff amounted to hostile discrimination against those left out, including retirees and voluntary retirees.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.01650018651867725,
+     "partly_supported": 0.9648700134929673,
+     "not_established": 0.010173160703399537,
+     "contradicted": 0.008456639284955915
+    },
+    "confidence": 0.9531600179906231
+   }
+  },
+  "usage": {
+   "input_tokens": 641,
+   "output_tokens": 1,
+   "cost": 1.282e-05
+  },
+  "id": "gen-dec-1792126149-D38K75GuL5trJWYMA5xb",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6606,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:09+0530"
+}

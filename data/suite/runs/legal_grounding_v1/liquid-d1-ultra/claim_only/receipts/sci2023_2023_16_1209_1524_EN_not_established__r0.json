@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_1209_1524_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "1068aead4da07a5b30ad5ba365e0aa5e5bb54bb001d9a0949764a891d1263e54",
+ "state_chars": 229,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that its power under Clause (2) of Article 32 to issue directions, orders or writs may be exercised suo motu, without any petition alleging infringement of fundamental rights.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08828964451431509,
+     "partly_supported": 0.04882519710142399,
+     "not_established": 0.814059961282837,
+     "contradicted": 0.04882519710142399
+    },
+    "confidence": 0.752079948377116
+   }
+  },
+  "usage": {
+   "input_tokens": 302,
+   "output_tokens": 0,
+   "cost": 1.2684e-05
+  },
+  "id": "gen-dec-1792126121-8YHLwfig6VrNogyVnhxp",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6322,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:41+0530"
+}

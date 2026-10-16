@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_933_940_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "93676013a12efd3ad82f880c5af7877f169a1a3b105f7ad5a1ad1eb8b6faeb26",
+ "state_chars": 245,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court accepted the appellant's submission that the respondent never paid the 25% earnest money for plot No. 103 and held that this default defeated the respondent's later claim for refund with interest.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.05193992382019824,
+     "partly_supported": 0.05456826202354572,
+     "not_established": 0.7845778633634899,
+     "contradicted": 0.10891395079276621
+    },
+    "confidence": 0.7127704844846532
+   }
+  },
+  "usage": {
+   "input_tokens": 303,
+   "output_tokens": 0,
+   "cost": 1.2726e-05
+  },
+  "id": "gen-dec-1792126121-Mj0jijWlffoT0k4F5gNo",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5441,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:41+0530"
+}

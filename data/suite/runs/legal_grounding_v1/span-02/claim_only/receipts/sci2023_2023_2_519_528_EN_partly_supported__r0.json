@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_519_528_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "bc5217bd38a540f77434facd8cf1f08e5001a8796375cd0edf87a5e33aec9e12",
+ "state_chars": 235,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe High Court summoned the appellants, noting their alleged role was identical to that of Aamir and Akhlima, and further directed that the trial of all the accused be completed within six months.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0022655574,
+     "partly_supported": 0.0065189614,
+     "not_established": 0.9898975,
+     "contradicted": 0.0013180167
+    },
+    "confidence": 0.98653
+   }
+  },
+  "usage": {
+   "input_tokens": 358,
+   "output_tokens": 0,
+   "cost": 3.58e-06
+  },
+  "id": "gen-dec-1792126805-zJDgeds5XlrnYiWrYX3z",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5417,
+ "error": null,
+ "ended_at": "2026-10-16T10:30:06+0530"
+}

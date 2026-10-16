@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_327_353_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "96f5dd64cfbcf0cf7cb09df36674348f1dd0f12421bddc2b2bd5d3471ab9b634",
+ "state_chars": 240,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nIt is the appellant's case that BCCI, followed in Ssangyong Engg. & Construction, held the Amendment Act, 2015 to be retrospective in nature, and that Parmar Constructions rightly took a contrary view.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07073922596039213,
+     "partly_supported": 0.05260504807912799,
+     "not_established": 0.7946249642759478,
+     "contradicted": 0.08203076168453205
+    },
+    "confidence": 0.726166619034597
+   }
+  },
+  "usage": {
+   "input_tokens": 311,
+   "output_tokens": 0,
+   "cost": 1.3062e-05
+  },
+  "id": "gen-dec-1792126116-KbBL1Ni8OAxc8mb7t7eH",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5405,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:37+0530"
+}

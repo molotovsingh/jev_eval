@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_7_939_963_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "c18c9dd6b0c7427b1883cfaa661405e2e7e120cfb8557343ca28828d3346d9f1",
+ "state_chars": 245,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the timelines in the new LA Act are not sacrosanct because the Government can extend the 12-month period under Section 19(7) without any outer limit, so the Highways Act is no different.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.05904547101674716,
+     "partly_supported": 0.05349447925700338,
+     "not_established": 0.8080602379456631,
+     "contradicted": 0.07939981178058643
+    },
+    "confidence": 0.7440803172608841
+   }
+  },
+  "usage": {
+   "input_tokens": 310,
+   "output_tokens": 0,
+   "cost": 1.302e-05
+  },
+  "id": "gen-dec-1792126113-IPwpUfkJtYGnCTTOZquE",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5681,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:34+0530"
+}

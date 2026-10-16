@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_6_11_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "2c86f70047a67a0bb270bb9795779a10cfe5139501e973b43a03046a91ee542e",
+ "state_chars": 240,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Trial Court dismissed the Section 319 application on 15.03.2017 because none of the witnesses had implicated the appellant, and this Court has accepted the appellant's account of events as correct.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0018621194,
+     "partly_supported": 0.002346928,
+     "not_established": 0.99403197,
+     "contradicted": 0.0017589617
+    },
+    "confidence": 0.9920426
+   }
+  },
+  "usage": {
+   "input_tokens": 368,
+   "output_tokens": 0,
+   "cost": 3.68e-06
+  },
+  "id": "gen-dec-1792126762-xCjhulN69Mq9RHmADSAQ",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5311,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:23+0530"
+}

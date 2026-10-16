@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_601_634_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "44b5b637ac5a3b18c9fea1d58f9444562d660849f62e40fa0c807fd825fa5419",
+ "state_chars": 248,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nMoEF issued the letter dated 27-5-2005 because the State of Goa had objected to the decision of 21-1-2002 to notify areas within 10 km of the boundaries of national parks and sanctuaries as ecosensitive areas.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08630291672551955,
+     "partly_supported": 0.07083864072192536,
+     "not_established": 0.7209322060475645,
+     "contradicted": 0.12192623650499058
+    },
+    "confidence": 0.6279096080634193
+   }
+  },
+  "usage": {
+   "input_tokens": 317,
+   "output_tokens": 0,
+   "cost": 1.3314e-05
+  },
+  "id": "gen-dec-1792126112-kH8NMWLKJmQpwlFNw3JA",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5351,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:32+0530"
+}

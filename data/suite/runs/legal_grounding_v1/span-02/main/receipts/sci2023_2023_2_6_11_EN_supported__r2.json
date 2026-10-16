@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_6_11_EN:supported__r2",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "38802e50029d02acce83fcc8124fdf04adb6fcfcf01c6768b3600f696421ef76",
+ "state_chars": 2106,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n2. The High Court, vide impugned order had quashed the Order dated 15.03.2017 and remanded the matter back to the Trial Court for fresh examination. 3. Learned counsel for the appellant submitted that the appellant established his business of manufacture of tools in the year 2003. A complaint was filed by respondent no.2 regarding murder of his brother Bachchu Prasad. It was mentioned therein that he used to work in the appellant’s firm. On the basis of the aforesaid complaint, FIR No. 480/2013 was registered against unknown persons. Nearly two months after the complaint, wife of the deceased gave a complaint to the Superintendent of Police, Ghaziabad making false allegations against the appellant. The appellant was given notices by the Investigating Officer. Entire information sought was furnished by him. During investigation, the police found an eye witness namely Rajesh Kumar to the alleged murder whose statement was recorded under Section 164 of the Code of Criminal Procedure. The aforesaid fact was concealed by the complainant while making complaint against the appellant. After completion of investigation, the police filed chargesheet against two accused persons namely Pannelal @ Panna Lal and Ombeer Singh. The appellant was listed as a prosecution witness. During trial, statements of various witnesses were recorded. Even the appellant was examined as PW-6. None of the witnesses stated anything against the appellant. After the statement of the appellant (PW-6) was recorded, the complainant filed an application under Section 319 of the Cr.P.C. to summon the appellant as accused solely on the basis of certain vague oral allegation by PW-1, PW-2 and PW-3. After hearing arguments, the Trial Court dismissed the aforesaid application vide order dated 15.03.2017. It is the aforesaid order, which is under challenge in the present appeal before this Court.\n\nCLAIM:\nThe appellant submitted that the complainant applied under Section 319 CrPC to summon him as an accused only after he was examined as PW-6, relying on vague oral allegations by PW-1, PW-2 and PW-3.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.8548623,
+     "partly_supported": 0.13738537,
+     "not_established": 0.0037866186,
+     "contradicted": 0.003965718
+    },
+    "confidence": 0.80648303
+   }
+  },
+  "usage": {
+   "input_tokens": 761,
+   "output_tokens": 0,
+   "cost": 7.61e-06
+  },
+  "id": "gen-dec-1792126459-UvHV0YK1TjRxHFSmQjo5",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 2.3586,
+ "error": null,
+ "ended_at": "2026-10-16T10:24:21+0530"
+}

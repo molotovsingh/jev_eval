@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_241_260_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "f8b2c264bb5426176f124fa543885e182f972868e3be803200601d793fdcd387",
+ "state_chars": 1059,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. It was argued that the credibility of PW1 as an eyewitness cannot be questioned; she was, in fact, also a victim of the attack and had received injuries on her leg, due to an axe blow given by one of the accused/appellants. Likewise, learned counsel stated that PW2, another brother of the deceased, had corroborated the evidence of PW1 on all material aspects. He had seen both accused, armed in the manner deposed to by PW1, attacking the deceased. Further, PW3, the wife of the deceased also corroborated the testimonies of the other two witnesses. Though she did not witness the actual assault, she had seen the two appellants armed with axes. PW4, sister-in-law of PW3, too, deposed that Vrindawan was attacked by the accused whilst he was engaged in cleaning near the septic tank and that the two appellants attacked him with axes.\n\nCLAIM:\nCounsel stated that PW1, hurt on her leg by an axe blow, was credible, and that PW2, likewise a sibling of the deceased, backed her on every material point, having seen both accused attack him.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.9488696237567414,
+     "partly_supported": 0.04735479630272427,
+     "not_established": 0.0006495642544707566,
+     "contradicted": 0.003126015686063593
+    },
+    "confidence": 0.9318261650089886
+   }
+  },
+  "usage": {
+   "input_tokens": 548,
+   "output_tokens": 1,
+   "cost": 1.096e-05
+  },
+  "id": "gen-dec-1792126180-ih4P0imlJLUf9KQbqwWp",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5924,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:41+0530"
+}

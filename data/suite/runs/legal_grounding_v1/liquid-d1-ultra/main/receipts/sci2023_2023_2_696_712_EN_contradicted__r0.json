@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_696_712_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "9c34a04b8d1452fb1ebf67d8ebf7494fae4b9e280fcfbd1038b9fe9b64bb16a7",
+ "state_chars": 1505,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n8. Now, so far as the prayer on behalf of the land owner to remand the matter to the High Court to consider the legality and validity of the subsequent order dated 21.01.2009 cancelling the earlier order dated 07.03.1995 is concerned, at the outset it is required to be noted that the order dated 21.01.2009 was as such not the subject matter of the writ petition before the High Court. No prayer was made to set aside the order dated 21.01.2009 passed by the Assistant Commissioner, Sardar Sarovar Rehabilitation Agency. What was challenged before the High Court was award under Section 11 of the Act, 1894 and the subsequent communication dated 05.04.2010 issued by the Special Land Acquisition Officer calling upon the land owner to remain present in the office of Talati cum Mantri to accept the compensation and to release the land. Be that as it may, assuming that the order dated 21.01.2009 was bad in law and the earlier order dated 07.03.1995 is restored, in that case also, it would not have a bearing on the aspect of deemed lapse under Section 24(2) of the Act, 2013. The fact remains that though the amount of compensation was offered and the original land owner was called upon to accept the compensation as per the consent award, he refused to accept the same.\n\nCLAIM:\nThe Court held that if the order dated 21.01.2009 were bad in law and the order of 07.03.1995 restored, that would have a direct bearing on the question of deemed lapse under Section 24(2) of the 2013 Act.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.02014997668125749,
+     "partly_supported": 0.014262736301817588,
+     "not_established": 0.018255634023122625,
+     "contradicted": 0.9473316529938023
+    },
+    "confidence": 0.9297755373250697
+   }
+  },
+  "usage": {
+   "input_tokens": 614,
+   "output_tokens": 0,
+   "cost": 2.5788e-05
+  },
+  "id": "gen-dec-1792126040-dXgOjtpyNKPEGRRy2KYT",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 1.0127,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:21+0530"
+}

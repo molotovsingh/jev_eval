@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_842_847_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "f5a5db410f3bf866a9dceabdc718b12e434febce13b1781058e016b12892acf4",
+ "state_chars": 1140,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n11. The directions of the High Court in the impugned order were rendered on 27 April 2023. Following this, on 8 May 2023, the Central Government issued a notification in exercise of its power under Section 6(5). The notification which has been issued by the Central Government makes a reference to the order passed by the High Court but, having done so, it proceeds to expressly clarify that the power was also being exercised in terms of the provisions of Section 6(5). Pursuant thereto, six FIRs were registered on 10 May 2023. Cognizance has been taken by the Special Court on 11 May 2023. This sequence of events which has been indicated in the submissions of Mr PS Patwalia, senior counsel and as authenticated in the submission of the Solicitor General, is not in dispute. Hence, as the matter stands, the NIA has exercised its jurisdiction specifically with reference to its powers under Section 6(5).\n\nCLAIM:\nThe notification of 8 May 2023 acted solely on the High Court's direction of 27 April 2023 and did not invoke Section 6(5) as an independent power, according to the sequence which the Court found undisputed.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.0043241847415553935,
+     "partly_supported": 0.013287632504253044,
+     "not_established": 0.0017490240580358206,
+     "contradicted": 0.9806391586961556
+    },
+    "confidence": 0.9741855449282074
+   }
+  },
+  "usage": {
+   "input_tokens": 584,
+   "output_tokens": 1,
+   "cost": 1.168e-05
+  },
+  "id": "gen-dec-1792126142-9evgDv9pzPeUGpUxxzwn",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.8298,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:03+0530"
+}

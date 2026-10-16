@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_1090_1111_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "1b9e9ebeaccc8ff90ead8fc6f3af6575a483e7c3ff45c097680bcba7291be74a",
+ "state_chars": 260,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the procedure accorded with Section 321 CrPC, since the Public Prosecutor himself decided on withdrawal, and that the Link Judge allowed it only after the case had been listed for prosecution evidence.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06504619531761952,
+     "partly_supported": 0.04382393696071917,
+     "not_established": 0.8473059307609421,
+     "contradicted": 0.04382393696071917
+    },
+    "confidence": 0.7964079076812561
+   }
+  },
+  "usage": {
+   "input_tokens": 305,
+   "output_tokens": 0,
+   "cost": 1.281e-05
+  },
+  "id": "gen-dec-1792126123-axTer8tnsWKia8Jp2xnD",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5731,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:43+0530"
+}

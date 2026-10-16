@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_449_462_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "a10b5f65a04b08bce88199053532e7ae14bf9f96219c7d0b41fe7fb349a02314",
+ "state_chars": 1016,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n3. In both the above appeals, there is a common challenge against order dated 17.12.2018 passed by the Single Judge of the High Court of Himachal Pradesh in CMP (M) No.75 of 2018 & CMP (M) No.76 of 2018. The impugned order dismisses the delay condonation applications filed under Section 5 of the Limitation Act, 1963, declining to condone a delay of 254 days, because the reasons assigned for the condonation were not sufficient reasons for condonation of the delay. The Appellant herein had earlier filed two suits (bearing nos. 28/2012 & 29/2012), for specific performance which were dismissed by the District Judge, Kullu vide order dated 30.12.2016. 4. According to the Appellant the delay ought to have been condoned and his appeal should have been heard on its merits.\n\nCLAIM:\nThe two earlier suits for specific performance, numbered 28/2012 and 29/2012, were decreed in the Appellant's favour by the District Judge, Kullu on 30.12.2016, and the opposite side then sought to file appeals late.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.004180133732264718,
+     "partly_supported": 0.02452781383461026,
+     "not_established": 0.007458335517338817,
+     "contradicted": 0.9638337169157863
+    },
+    "confidence": 0.9517782892210485
+   }
+  },
+  "usage": {
+   "input_tokens": 601,
+   "output_tokens": 1,
+   "cost": 1.202e-05
+  },
+  "id": "gen-dec-1792126136-KbJIjRgKtEsqw25iWtf8",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5709,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:56+0530"
+}

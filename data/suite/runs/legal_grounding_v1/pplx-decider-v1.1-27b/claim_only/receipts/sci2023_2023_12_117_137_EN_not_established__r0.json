@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_117_137_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "d699bfef8e8468ece523b646d792754972c90d1dee30374cd279a56565d17beb",
+ "state_chars": 245,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nUnder the BSF Rules, 1969 the Summary Security Force Court must record the original petitioner's plea of guilty in writing before ordering his dismissal from service, in line with Section 64 of the BSF Act.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.030808829576291344,
+     "partly_supported": 0.05849087362647985,
+     "not_established": 0.887961355239165,
+     "contradicted": 0.022738941558063958
+    },
+    "confidence": 0.8506151403188866
+   }
+  },
+  "usage": {
+   "input_tokens": 364,
+   "output_tokens": 1,
+   "cost": 7.28e-06
+  },
+  "id": "gen-dec-1792126207-kg4pUhhbQ9dkN7bd8gc6",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.692,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:07+0530"
+}

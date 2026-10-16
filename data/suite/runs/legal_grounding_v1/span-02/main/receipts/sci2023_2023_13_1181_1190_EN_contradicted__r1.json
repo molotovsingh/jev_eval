@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_1181_1190_EN:contradicted__r1",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "f1476ce1603cf0bfc080631c2f756f74c2ed51aacda997af3a91c81c8330bd23",
+ "state_chars": 1188,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n20. If one may say the indulgence to the junior members of the Bar, in a sense, is more than to the senior members because it is also part of the duty of the Bench to help with the evolution of the Bar. The underlying principle for ages has been that the credit should go to the junior counsel without the discredit going to him, and through ages, many lawyers have learnt in this process, including the persons who now form the Bench. 21. We have, thus, not the slightest hesitation in coming to the conclusion that this writ petition is a misadventure largely of petitioner No.1 in continuation of some of his past misadventures. It appears that the judgments and orders passed earlier do not seem to have had any salutary or counselling effect on petitioner No.1 for any self-introspection, but he seeks to carry on a vilification campaign against all and sundry. Obviously, the system is not able to correct petitioner No.1 in his approach.\n\nCLAIM:\nThe Court found that earlier judgments against petitioner No.1 had a salutary counselling effect on him, prompting self-introspection, so that this writ petition was a rare departure from his otherwise correct approach.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.00072385545,
+     "partly_supported": 0.0033086408,
+     "not_established": 0.0002117856,
+     "contradicted": 0.99575573
+    },
+    "confidence": 0.99434096
+   }
+  },
+  "usage": {
+   "input_tokens": 555,
+   "output_tokens": 0,
+   "cost": 5.55e-06
+  },
+  "id": "gen-dec-1792126566-BTBX7D9CwKoF6nF8TyGk",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5648,
+ "error": null,
+ "ended_at": "2026-10-16T10:26:07+0530"
+}

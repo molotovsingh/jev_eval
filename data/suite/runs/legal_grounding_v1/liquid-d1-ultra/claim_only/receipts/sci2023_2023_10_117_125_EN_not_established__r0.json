@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_117_125_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "7ba0acc02f5c38c3c8e0050db6e1296ff9bad898bd014c171c416cafc87d0af6",
+ "state_chars": 236,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the workmen, after absorption in regular service, were entitled to back wages for the 18 years that the FCI management's writ petition remained pending before the learned Judge.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.09945141085354059,
+     "partly_supported": 0.05778085967948492,
+     "not_established": 0.752665959705912,
+     "contradicted": 0.09010176976106257
+    },
+    "confidence": 0.6702212796078827
+   }
+  },
+  "usage": {
+   "input_tokens": 300,
+   "output_tokens": 0,
+   "cost": 1.26e-05
+  },
+  "id": "gen-dec-1792126128-S9Z1b7S3rgLTsI8aLNzL",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6083,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:49+0530"
+}

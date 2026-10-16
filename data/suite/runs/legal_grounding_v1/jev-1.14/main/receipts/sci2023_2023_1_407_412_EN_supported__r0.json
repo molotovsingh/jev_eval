@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_407_412_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "a223dfd22a807e4421f2fc0ba7409e068addb50b91ad73b1dda9e1fa0d173edc",
+ "state_chars": 1373,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n2. From the impugned judgment and order passed by the High Court and even so stated in the counter affidavit filed before the High Court, it appears that the possession of the land in question could not be taken because of the operation of the stay order in Writ Petition (C) No. 14129 of 2005 and the same came to be continued by this Court till 11.02.2015. Therefore, there was a stay operating against the taking over of the possession even on the day on which the Act, 2013 came into force. However, despite the above and relying upon its earlier decision in the case of Jagjit Singh and Ors. Vs. Union of India and Ors., Writ Petition (C) No. 2806 of 2004 and relying upon the decision of this Court in the case of Pune Municipal Corporation and Anr. Vs. Harakchand Misirimal Solanki and Ors., (2014) 3 SCC 183, the High Court has allowed the said writ petition and has declared that the land acquisition proceedings initiated under the Act, 1894 with respect to the land in question is deemed to have lapsed under Section 24(2) of the Act, 2013 as the physical possession of the subject land was not taken and the compensation has not been paid.\n\nCLAIM:\nPer the High Court's judgment and the counter affidavit, possession could not be taken because a stay in Writ Petition (C) No. 14129 of 2005, continued by this Court until 11.02.2015, was in force.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.87,
+     "partly_supported": 0.13,
+     "not_established": 0,
+     "contradicted": 0
+    },
+    "confidence": 0.83
+   }
+  },
+  "usage": {
+   "input_tokens": 932,
+   "output_tokens": 57,
+   "cost": 3.9144e-05
+  },
+  "id": "gen-dec-1792126270-XwcXtZdkRoFfXglPogBu",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4871,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:10+0530"
+}

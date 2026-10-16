@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_754_771_EN:not_established__r2",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "358061890abc5fc4e2dfb4188238c26add6333310ac7dbb142713249191e43ab",
+ "state_chars": 1618,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n16. The law consistently laid down by this Court can be summarized as under: (i) (ii) The object of examination of the accused under Section 313 is to enable the accused to explain any circumstance appearing against him in the evidence; (iii) The Court must ordinarily eschew material circumstances not put to the accused from consideration while dealing with the case of the particular accused; (iv) The failure to put material circumstances to the accused amounts to a serious irregularity. It will vitiate the trial if it is shown to have prejudiced the accused; (v) If any irregularity in putting the material circumstance to the accused does not result in failure of justice, it becomes 2023 SCC OnLine SC 174. a curable defect. However, while deciding whether the defect can be cured, one of the considerations will be the passage of time from the date of the incident; (vi) In case such irregularity is curable, even the appellate court can question the accused on the material circumstance which is not put to him; and (vii) In a given case, the case can be remanded to the Trial Court from the stage of recording the supplementary statement of the concerned accused under Section 313 of CrPC. (viii) While deciding the question whether prejudice has been caused to the accused because of the omission, the delay in raising the contention is only one of the several factors to be considered.\n\nCLAIM:\nThe Court summarised that the explanation given by the accused under Section 313 amounts to evidence which the Court must weigh equally with the prosecution evidence in the trial of the accused.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.01,
+     "not_established": 0.96,
+     "contradicted": 0.03
+    },
+    "confidence": 0.95
+   }
+  },
+  "usage": {
+   "input_tokens": 909,
+   "output_tokens": 61,
+   "cost": 3.8178e-05
+  },
+  "id": "gen-dec-1792126296-Ud446MCkWYaZnIQoETDM",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5319,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:36+0530"
+}

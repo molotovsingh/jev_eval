@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_845_860_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "ae8b995f92c97e20f2f9e0f66aedb0527dd7bd50cf49bfec97789d8cbaa56a0a",
+ "state_chars": 1905,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n2. This appeal is at the instance of a Convict-Accused and is directed against the judgement and order passed by the Madurai bench of Madras High Court dated 28.10.2015 in Criminal Appeal (MD) No.334 of 2013 whereunder the High Court dismissed the appeal filed by the appellant herein thereby affirming the judgement and order of conviction and sentence passed by the First Additional District Judge (NCR) Tiruchirappalli in Case No.226 of 2010. 3. The facts in brief, shorn of unnecessary details leading to the filing of this appeal are as under: 4. The case of the prosecution was that the deceased Sangeetha was in love with the appellant and she was unhappy with the conduct of the appellant and her mother had also warned them in this regard. It is further case of prosecution that deceased stopped seeing the appellant and broke her relationship with the appellant and deceased was talking to her neighbour one Mr. Sudhakar and being agitated with the said turn of events, appellant is said to have trespassed into the house of the deceased on 19.06.2010 at about 10.30 p.m. and questioned her conduct of talking to another person. It is stated by the prosecution that appellant in a fit of rage, held the deceased by her ears and dashed her head against the wall and fled away from the spot. PW-1 and PW-2 had admitted the deceased to the hospital and after three days the complaint was lodged resulting in registration of FIR No.1659 of 2010 for the offence punishable under Sections 294(b), 448, 323 and 506(1) of the Indian Penal Code (hereinafter referred to as “IPC”) and Section 4 of the Tamil Nadu Prohibition of Harassment of Women Act against the appellant.\n\nCLAIM:\nThe prosecution alleged that the appellant, angered by Sangeetha talking to Sudhakar, entered her house and dashed her head against the wall, having earlier threatened her mother with harm for warning them.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.04914229140350181,
+     "partly_supported": 0.2385049723528448,
+     "not_established": 0.10304753480757702,
+     "contradicted": 0.6093052014360762
+    },
+    "confidence": 0.47907360191476833
+   }
+  },
+  "usage": {
+   "input_tokens": 703,
+   "output_tokens": 0,
+   "cost": 2.9526e-05
+  },
+  "id": "gen-dec-1792126102-mSI8S14eYmgDAd8lQFoX",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5498,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:22+0530"
+}

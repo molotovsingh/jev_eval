@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_1181_1190_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "c2333769065dac20794dfa248e659e44c3d02a26d49857124d2fa5d114fe2a20",
+ "state_chars": 258,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court found that earlier judgments against petitioner No.1 had a salutary counselling effect on him, prompting self-introspection, so that this writ petition was a rare departure from his otherwise correct approach.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 610,
+   "output_tokens": 61,
+   "cost": 2.562e-05
+  },
+  "id": "gen-dec-1792126320-gVXKExPjbtcuGNdqQsIt",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5046,
+ "error": null,
+ "ended_at": "2026-10-16T10:22:00+0530"
+}

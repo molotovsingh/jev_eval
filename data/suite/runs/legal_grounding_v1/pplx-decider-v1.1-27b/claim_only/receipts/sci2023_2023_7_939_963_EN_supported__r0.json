@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_7_939_963_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "7a45b000c6bf858ac584d39a9d3e3790c741169519ae8156c615f90d337e6be9",
+ "state_chars": 235,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nMr Venugopal contended that the new LA Act sets no ceiling once the Government extends the 12-month period under the second proviso to Section 19(7), leaving the Highways Act no different from it.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.02903458564811944,
+     "partly_supported": 0.0513019750631696,
+     "not_established": 0.8989153354648605,
+     "contradicted": 0.020748103823850457
+    },
+    "confidence": 0.8652204472864806
+   }
+  },
+  "usage": {
+   "input_tokens": 363,
+   "output_tokens": 1,
+   "cost": 7.26e-06
+  },
+  "id": "gen-dec-1792126202-0qkWl7xPEfirN1T2gJZq",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6427,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:03+0530"
+}

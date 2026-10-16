@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_471_486_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "c39e08cfb7db493343648f8bc924661682513c54a4a73e06f21651c02a8e5008",
+ "state_chars": 1436,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n14. Moving on to the other relevant aspects of the matter emanating from the observations and directions in the order impugned, we are clearly of the view that even if we do not disturb the relief of award of modified marks as granted to the writ petitioner, the other observations and directions in the impugned order dated 21.05.2019 cannot be approved. 15. Having gone through the impugned order dated 21.05.2019, we are constrained to observe that major part of the observations occurring in paragraphs 17 to 28 thereof had been rather unnecessary. At any rate, in the adjudicatory process dealing with a prayer for issuance of a writ of mandamus with reference to the grievance of the writ petitioner and the facts emerging on record, the observations as to the status of teachers in the society and other co-related observations were, in our view, not even required. Be that as it may, even if we assume that the High Court was impelled to make such observations for its anguish in view of the infirmities referable to the original examiner, imposition of costs in the sum of Rs. 1 lakh on the appellant-University does not appear congruent to the subject-matter of the petition and consistent with role of the University.\n\nCLAIM:\nThe Court held that the appellant-University may recover the Rs. 1 lakh costs from the original examiner, whose infirmities caused the anguish of the High Court in the impugned order.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.0055662007,
+     "partly_supported": 0.022159375,
+     "not_established": 0.2561621,
+     "contradicted": 0.7161123
+    },
+    "confidence": 0.6214831
+   }
+  },
+  "usage": {
+   "input_tokens": 621,
+   "output_tokens": 0,
+   "cost": 6.21e-06
+  },
+  "id": "gen-dec-1792126615-dPGaYzK2IUpTNBB2TsQd",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.533,
+ "error": null,
+ "ended_at": "2026-10-16T10:26:55+0530"
+}

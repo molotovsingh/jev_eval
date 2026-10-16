@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_775_823_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "8cbf1728cb1949b4c40d451dfa6a62cbaf85bfc7365f7bc9c9da7c9b1dab5fa9",
+ "state_chars": 236,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court clarified that its direction also covers the petitioner's satisfaction of the other requirements under the relevant rules, on which it expressed a firm opinion in the petitioner's favour.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06939098927621579,
+     "partly_supported": 0.08046731678345358,
+     "not_established": 0.7419354302409032,
+     "contradicted": 0.10820626369942735
+    },
+    "confidence": 0.655913906987871
+   }
+  },
+  "usage": {
+   "input_tokens": 298,
+   "output_tokens": 0,
+   "cost": 1.2516e-05
+  },
+  "id": "gen-dec-1792126128-qVVLAmxYAfUjbY6onbLI",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6904,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:48+0530"
+}

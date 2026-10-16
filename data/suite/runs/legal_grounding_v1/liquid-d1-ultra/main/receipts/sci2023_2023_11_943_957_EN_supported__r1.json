@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_943_957_EN:supported__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "74df0287e5a99bb9f7545ee78bc68ea32b7646e4ff012a975fd3722ed8d3085f",
+ "state_chars": 2144,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n9. It is contended by Mr. Vinay Navare, Ld. Senior Counsel, on behalf of the petitioner that the basis for this change of stand appears to be the Ministry of Home Affairs Notification dated 04.03.20213, under the head (Parity with Non-Resident Indians in the matter of admission to NEET) indicated an exception that OCI card holder are ineligible for admissions to seats exclusively reserved for Indian citizens. 10. Mr. Navare argued that the notification was the subject matter of a judgment of this court in Anushka Rengunthwar & Ors. V. Union of India & Ors. It was submitted that this court recognized that the Central government could issue the notification of the kind which it did on 04.03.2021 in regard to the matters, enumerated or provided for. Yet at the same time, the Court categorically ruled that retrospective effect could not be given to that notification and that despite it seemingly on its application it did have an element of retroactive application. The court ruled that the OCI card holder status meant that persons like petitioner are treated as overseas citizens of India and Sections 7A to 7D of the Citizenship Act, 1955, (hereafter “the 1955 Act”) enacted the procedure for their registration and cancellation, keeping in mind that the earlier notification dated 11.04.2005, 05.01.2007 and 05.01.2009 had enabled such OCI cardholders to apply for educational institutions in India and the state could not deny them such benefits abruptly. It was emphasized that the Court, therefore, declared that the operation of notification which provided for supersession of earlier notifications and clause 4 (ii) and its proviso and explanation could operate only prospectively in respect of OCI Card holder who have secured admission consequently on.03.2021.It was submitted that in the present case the OCI card was issued to the petitioner prior to that date,i.e., on 02.11.2015.\n\nCLAIM:\nMr Navare submitted that this Court in Anushka Rengunthwar held the notification of 04.03.2021 could operate only prospectively for OCI card holders, and that the petitioner's card, issued on 02.11.2015, predated it.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.7328105326066148,
+     "partly_supported": 0.23545015466131022,
+     "not_established": 0.0074333070014785925,
+     "contradicted": 0.024306005730596384
+    },
+    "confidence": 0.6437473768088197
+   }
+  },
+  "usage": {
+   "input_tokens": 746,
+   "output_tokens": 0,
+   "cost": 3.1332e-05
+  },
+  "id": "gen-dec-1792126058-WoOpAj6Exv3uZghII8a2",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5428,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:39+0530"
+}

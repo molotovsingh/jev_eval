@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_241_260_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "c2f64cadc36b2ea01b72d910f2696321eac3fe7cd669092d2023ea9c2e7e4f6d",
+ "state_chars": 1046,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n10. It was argued that the credibility of PW1 as an eyewitness cannot be questioned; she was, in fact, also a victim of the attack and had received injuries on her leg, due to an axe blow given by one of the accused/appellants. Likewise, learned counsel stated that PW2, another brother of the deceased, had corroborated the evidence of PW1 on all material aspects. He had seen both accused, armed in the manner deposed to by PW1, attacking the deceased. Further, PW3, the wife of the deceased also corroborated the testimonies of the other two witnesses. Though she did not witness the actual assault, she had seen the two appellants armed with axes. PW4, sister-in-law of PW3, too, deposed that Vrindawan was attacked by the accused whilst he was engaged in cleaning near the septic tank and that the two appellants attacked him with axes.\n\nCLAIM:\nCounsel stated that the axes used by the two appellants were recovered near the septic tank, which corroborated the testimonies of PW1, PW2, PW3 and PW4 on the attack on Vrindawan.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.55,
+     "not_established": 0.43,
+     "contradicted": 0.02
+    },
+    "confidence": 0.4
+   }
+  },
+  "usage": {
+   "input_tokens": 807,
+   "output_tokens": 59,
+   "cost": 3.3894e-05
+  },
+  "id": "gen-dec-1792126299-LOOAyCxvyOOq62z5fmO4",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.526,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:39+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_502_516_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "05e6fa0668d0c651d8355c0a45f70e2105ae892018b58483dc06df30ae2a39b8",
+ "state_chars": 229,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court recorded that the High Court granted bail to Vikas Vishnoi on 14 February 2022 in F.I.R. No. 134 of 2020, and this Court found the grant of bail to all three respondents erroneous.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08837233262857239,
+     "partly_supported": 0.08411578551944168,
+     "not_established": 0.7026620350868082,
+     "contradicted": 0.1248498467651777
+    },
+    "confidence": 0.6035493801157443
+   }
+  },
+  "usage": {
+   "input_tokens": 311,
+   "output_tokens": 0,
+   "cost": 1.3062e-05
+  },
+  "id": "gen-dec-1792126128-DKiwY5T5twNo1OgdB9pP",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5854,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:48+0530"
+}

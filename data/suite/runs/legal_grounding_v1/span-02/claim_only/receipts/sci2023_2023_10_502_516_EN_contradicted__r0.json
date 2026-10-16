@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_502_516_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "64c11500349742fab3378eb0d4c4a8210326365750d9aa6f765095629aea55b3",
+ "state_chars": 238,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court recorded that the High Court, by judgment dated 14 February 2022, granted bail to Budharam and Rajendra Bishnoi, while Vikas Vishnoi was granted bail by the judgment dated 02 February 2023.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0014180223,
+     "partly_supported": 0.00418673,
+     "not_established": 0.992527,
+     "contradicted": 0.0018682476
+    },
+    "confidence": 0.990036
+   }
+  },
+  "usage": {
+   "input_tokens": 373,
+   "output_tokens": 0,
+   "cost": 3.73e-06
+  },
+  "id": "gen-dec-1792126805-oDyUK72hyypagrHyGfaj",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5644,
+ "error": null,
+ "ended_at": "2026-10-16T10:30:05+0530"
+}

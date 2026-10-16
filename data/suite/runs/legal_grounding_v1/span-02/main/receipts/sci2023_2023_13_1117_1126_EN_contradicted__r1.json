@@ -1,0 +1,13 @@
+{
+ "job": "sci2023:2023_13_1117_1126_EN:contradicted__r1",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "e472ac243cd9ae6e885627fb0fc8fe5404662621a3d423ddf9e56740d079d094",
+ "state_chars": 1011,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n13. Bearing in mind the above situation as it has emerged across the country in the High Courts, we nominate Mr Gaurav Agrawal and Mr K Parameshwar, counsel, as amici curiae. The amici curiae are requested to collate all the information which has been provided in the affidavits which have been filed before this Court in a tabulated chart so that further effective orders can be passed by this Court. The amici curiae may also distribute the work in connection with the High Courts between them and individually contact the Registrars General/Registrars (IT) of the High Courts so that necessary information can be placed before this Court in that regard. The amici curiae shall also place before this Court the steps which have been taken by all the High Courts to facilitate e-filing.\n\nCLAIM:\nThe Court asked the amici curiae to rely only on the affidavits already filed and barred them from contacting the Registrars General or Registrars (IT) of the High Courts for any further information.",
+ "ok": false,
+ "latency_s": 2.5286,
+ "error": "HTTP 429: {\"error\":{\"message\":\"HTTP 429: {\\\"detail\\\":\\\"Request was throttled.\\\"}\",\"code\":429}}",
+ "ended_at": "2026-10-16T10:22:24+0530"
+}

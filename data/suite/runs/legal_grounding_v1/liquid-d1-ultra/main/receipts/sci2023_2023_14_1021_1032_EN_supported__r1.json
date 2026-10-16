@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_14_1021_1032_EN:supported__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "aa26c8c685c3b43c583721ed1946e9313153a033f37215d06d320bfad4034153",
+ "state_chars": 1484,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n15. A perusal of the above extracted portion of the deposition would indicate that the appellant was claiming her right to Plot No.230 situate at Tezu township since her late husband had made it clear that the said plot is meant for the appellant. The challenge was therefore raised as a pressure tactics to secure the documents of the said property from Smt. Dangwimsai Pul i.e., the first wife. Therefore, it was her clear understanding that the remaining properties will belong to the first wife of Late Khaliko Pul and her entitlement was to Plot No.230 mentioned above. While weighing the entire case in the background of the evidence tendered and arriving at a decision based on preponderance of probability, the explanation put forth by the appellant in the fact situation herein will have to be accepted as plausible since the appellant while filing her nomination in Form No.26 and indicating the details of the properties standing in her name has indicated Plot No.230 in Tezu township, to which she was laying claim based on the assurance given to her by her late husband during his lifetime and has not laid claim to any other property which stood in the name of her deceased husband, to which, as contended by her the first wife has succeeded.\n\nCLAIM:\nBecause the appellant's Form No.26 disclosed only Plot No.230 in Tezu township, which her late husband had assured her, the Court found plausible her explanation that the challenge was a pressure tactic.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.5138799693902847,
+     "partly_supported": 0.3462192257974528,
+     "not_established": 0.03401941971851907,
+     "contradicted": 0.10588138509374345
+    },
+    "confidence": 0.35183995918704625
+   }
+  },
+  "usage": {
+   "input_tokens": 561,
+   "output_tokens": 0,
+   "cost": 2.3562e-05
+  },
+  "id": "gen-dec-1792126078-J8MV43R36ucYqytbMHQS",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.594,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:58+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_942_984_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "aceb1e77c25369ba22827b9a8f4a405c468e0b3c0755099d2dd56bb863a34c61",
+ "state_chars": 261,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe prosecution's key witness was PW-1 Basheera, the informant and the appellant's mother-in-law, while PW-12 Thiru G. Ayyanar started the investigation and PW-14 D. Sivasubramanian completed it and filed the charge-sheet.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.10105497971113034,
+     "partly_supported": 0.05588457547449235,
+     "not_established": 0.8035037259188613,
+     "contradicted": 0.0395567188955161
+    },
+    "confidence": 0.7380049678918151
+   }
+  },
+  "usage": {
+   "input_tokens": 321,
+   "output_tokens": 0,
+   "cost": 1.3482e-05
+  },
+  "id": "gen-dec-1792126119-ZRRHHgKl7blE4qr8hVc3",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5992,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:39+0530"
+}

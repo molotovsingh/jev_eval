@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_724_742_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "1768a1e8e181d7597d49c3b028a0a60e442b27459b3ef636dceb3e2dc22fd6ef",
+ "state_chars": 227,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the entire 3429 sq.m. was rightly treated as vacant land, so the appellants may retain only 500 sq.m. and the Competent Authority correctly determined the surplus land.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06065644725248257,
+     "partly_supported": 0.03889802627246764,
+     "not_established": 0.8301069766585061,
+     "contradicted": 0.07033854981654375
+    },
+    "confidence": 0.7734759688780081
+   }
+  },
+  "usage": {
+   "input_tokens": 304,
+   "output_tokens": 0,
+   "cost": 1.2768e-05
+  },
+  "id": "gen-dec-1792126116-ZLSfzzhAIZh8vVtoTMqd",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5527,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:36+0530"
+}

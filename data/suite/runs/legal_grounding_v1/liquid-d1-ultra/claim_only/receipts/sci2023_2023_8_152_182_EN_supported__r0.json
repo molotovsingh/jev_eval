@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_8_152_182_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "aa8d7c7aaa28a0e5140bffb35bb9e545c86302bcb8fc33020d70e8a38512e0a2",
+ "state_chars": 217,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nPW 2 said she remained unaware of her daughter's assailant until 14.6.2010, yet in Court claimed she gave the appellant a match box when he asked in the early hours of 12.6.2010.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07459198726644195,
+     "partly_supported": 0.04553067007156515,
+     "not_established": 0.7975451266390532,
+     "contradicted": 0.08233221602293977
+    },
+    "confidence": 0.7300601688520709
+   }
+  },
+  "usage": {
+   "input_tokens": 313,
+   "output_tokens": 0,
+   "cost": 1.3146e-05
+  },
+  "id": "gen-dec-1792126127-WJdO2XcuRdQdhPFvv6IW",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.599,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:48+0530"
+}

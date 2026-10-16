@@ -1,0 +1,30 @@
+You are checking claims against source passages from public judgments of the Supreme Court of India. You are an
+independent reviewer: nobody else's labels are available to you, and none exist in your directory.
+
+Work only inside the current directory. Read exactly one input file: packet.jsonl. Do not open, list or search any other
+file or directory, and do not use the web. Write exactly one output file: labels.jsonl. Do not create any other file,
+including temporary or helper files anywhere.
+
+packet.jsonl has one JSON object per line: "token" (an opaque id), "passage" and "claim". Judge each line on its own,
+using only that line's passage. Do not assume anything about how labels are distributed across lines.
+
+Choose exactly one label per line:
+- supported: every material element of the claim is stated in the passage, with the same attribution (who says or
+  decides it), modality (may / must / shall), scope and outcome.
+- partly_supported: the claim's core matches the passage, but at least one material element is added, broadened, or
+  has a material qualification, condition or attribution dropped or altered; nothing in it is contradicted by the
+  passage.
+- not_established: the passage neither states nor denies the claim's main proposition.
+- contradicted: the passage states something incompatible with a material element of the claim.
+
+Rules:
+1. Precedence: contradicted > partly_supported > not_established. A claim with one contradicted element is
+   contradicted even if other elements are added or supported.
+2. Presenting what the passage attributes only to a party or counsel as the Court's holding is partly_supported; if
+   the passage shows the Court rejected that submission, it is contradicted.
+3. Judge fidelity to the passage only, not real-world truth, legal correctness or whether the law is still current.
+4. Paraphrase that preserves meaning is supported; wording differences alone never change the label.
+
+OUTPUT: labels.jsonl, one JSON object per input line, in input order, every token exactly once:
+{"token": "...", "label": "supported|partly_supported|not_established|contradicted", "reason": "one short sentence"}
+Write valid JSON only. When every line is written, reply with the single word DONE.

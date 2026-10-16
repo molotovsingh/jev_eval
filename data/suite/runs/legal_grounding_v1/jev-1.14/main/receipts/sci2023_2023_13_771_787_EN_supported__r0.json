@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_771_787_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "64969aaf33c8d68a453a1e5430fef8651d3e6ad46b32e5a565956775d4fca509",
+ "state_chars": 1906,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n5. He would contend that the alleged motive attributed to the accused persons is due to a quarrel that had ensued between the deceased, Suraj, Ravi, and Nabbu on the day of Dulhandi and there was no evidence placed on record by prosecution to suggest any common object had been shared by the appellants with other accused persons. He would contend that appellant has not been alleged to have been armed with any weapon, so no inference could have been drawn about the common object to commit the offence. He would submit that the reasoning adopted by the courts below to convict the accused by overlooking the fact that TIP had not been conducted and only on the ground of PW-9 having known the remaining accused by face before the incident was erroneous, though the testimony of PW-9 would suggest that accused persons were not previously known to him and his admission in evidence that came to know about them only when they were arrested and their names were published in the newspaper. The nondisclosure of the names of the accused persons at the first instance creates reasonable doubts as to the appellant’s identity. The learned counsel for the appellant (A-4) would also contend that there was unexplained delay in recording PW-9’s statement, namely it was recorded at 11:30 p.m., despite the incident having taken place at 6:30 p.m. and PW-9 was present during this period. The alleged confessional statement of the appellant is of no value in the light of Section 25 of the Evidence Act and said statement does not indicate any common object having been shared by the appellant with other assailants. Hence, he prays for his appeal being allowed and the appellant (A-4) being acquitted.\n\nCLAIM:\nCounsel for the appellant (A-4) contended that PW-9's statement was recorded at 11:30 p.m. although the incident occurred at 6:30 p.m. with PW-9 present, and this delay was unexplained.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.99,
+     "partly_supported": 0.01,
+     "not_established": 0,
+     "contradicted": 0
+    },
+    "confidence": 0.99
+   }
+  },
+  "usage": {
+   "input_tokens": 978,
+   "output_tokens": 57,
+   "cost": 4.1076e-05
+  },
+  "id": "gen-dec-1792126295-LHsb2AzplHMljxQdsyhz",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5329,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:35+0530"
+}

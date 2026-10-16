@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_507_519_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "5cf5081c21e7a8df5a09f30bb84e5e95905b3d85cfcf39aa69b7cedf00354d8e",
+ "state_chars": 220,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that the High Court may still entertain and act on a Section 482 Cr.P.C. petition to quash an FIR, even where police file a chargesheet while the petition is pending.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.05965573750206681,
+     "partly_supported": 0.03825628683789841,
+     "not_established": 0.8577251359924198,
+     "contradicted": 0.04436283966761498
+    },
+    "confidence": 0.8103001813232265
+   }
+  },
+  "usage": {
+   "input_tokens": 302,
+   "output_tokens": 0,
+   "cost": 1.2684e-05
+  },
+  "id": "gen-dec-1792126125-IU9MJRsJ5siIfEKvkxoc",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6124,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:45+0530"
+}

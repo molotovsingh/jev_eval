@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_502_516_EN:not_established__r1",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "588f5d88334b70a8563267e52cb06643afc857c2144db887b17cb8306fcb8c0c",
+ "state_chars": 1232,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n11. Thereafter, respondent-accused, Vikas Vishnoi filed a second bail application, being S.B. Criminal Miscellaneous Bail Application Nos. 16016 of 2021, before the High Court. By the impugned judgment dated 14 February, 2022, the High Court granted him bail in connection with F.I.R. No. 134 of 2020 registered at Police Station Mandore, District Jodhpur, Rajasthan. 12. Subsequently, the High Court vide impugned judgment dated 02 February, 2023 allowed S.B. Criminal Miscellaneous Bail Nos. 4265 of 2022 and 4823 of 2022 and thereby granted bail to the respondentsaccused herein, namely, Budharam and Rajendra Bishnoi respectively. Being aggrieved, the appellant-informant has preferred these appeals before this Court. 13. We have heard Sri Pradeep Chhindra, learned counsel appearing for the appellant, Sri B.S. Rajesh Agrajit, learned counsel appearing for the State alongwith Sri Asad Alvi, Sri Hamid Irfan and Sri Nishant Bishnoi and Ms. Srishti Prabhakar, learned counsel appearing for the respondents-accused.\n\nCLAIM:\nThe Court recorded that the first bail application of Vikas Vishnoi was rejected by the High Court because Budharam and Rajendra Bishnoi were named alongside him in F.I.R. No. 134 of 2020.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.002162552916464834,
+     "partly_supported": 0.07504174097241804,
+     "not_established": 0.882103468022506,
+     "contradicted": 0.04069223808861116
+    },
+    "confidence": 0.8428046240300081
+   }
+  },
+  "usage": {
+   "input_tokens": 650,
+   "output_tokens": 1,
+   "cost": 1.3e-05
+  },
+  "id": "gen-dec-1792126188-FsU79eLyJiYTc2juGje8",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5854,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:49+0530"
+}

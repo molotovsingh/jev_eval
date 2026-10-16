@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_724_742_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "73e24b6af7fe17cb524bf01c2cecf4c8244c24de0f66ff6f1477327b75f2a5cb",
+ "state_chars": 259,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThis Court upheld the SRA procedure in Ram Chandra Mahadev Jagpat, Pramila Singh Suman and Balasaheb Torbole, holding the 70% consent of eligible hutment-dwellers to be a mandatory statutory condition under the Slum Act.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.053502568246280205,
+     "partly_supported": 0.043915656080923994,
+     "not_established": 0.8490792074265157,
+     "contradicted": 0.053502568246280205
+    },
+    "confidence": 0.7987722765686875
+   }
+  },
+  "usage": {
+   "input_tokens": 318,
+   "output_tokens": 0,
+   "cost": 1.3356e-05
+  },
+  "id": "gen-dec-1792126114-LAh9JBfXFXjCbwksKW4e",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.597,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:35+0530"
+}

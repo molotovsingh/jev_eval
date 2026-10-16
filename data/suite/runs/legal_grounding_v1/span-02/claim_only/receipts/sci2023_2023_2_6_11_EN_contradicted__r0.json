@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_6_11_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "31f54840ff3c212a4f1bb9fe7dc839beb961cad17137b6d4b0519713c86e0c6b",
+ "state_chars": 241,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe appellant submitted that after completion of investigation the police filed a chargesheet against him along with Pannelal @ Panna Lal and Ombeer Singh, and he was then examined during trial as PW-6.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.006110302,
+     "partly_supported": 0.010248574,
+     "not_established": 0.98142475,
+     "contradicted": 0.00221638
+    },
+    "confidence": 0.975233
+   }
+  },
+  "usage": {
+   "input_tokens": 362,
+   "output_tokens": 0,
+   "cost": 3.62e-06
+  },
+  "id": "gen-dec-1792126763-eL8M4j2OSEcHXsUlbNGO",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.4727,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:23+0530"
+}

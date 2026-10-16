@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_1181_1190_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "34c33d8721a0f7e6a5541c6613a2c3d53575579b302da89f03ffc4aca17c3b97",
+ "state_chars": 1163,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n20. If one may say the indulgence to the junior members of the Bar, in a sense, is more than to the senior members because it is also part of the duty of the Bench to help with the evolution of the Bar. The underlying principle for ages has been that the credit should go to the junior counsel without the discredit going to him, and through ages, many lawyers have learnt in this process, including the persons who now form the Bench. 21. We have, thus, not the slightest hesitation in coming to the conclusion that this writ petition is a misadventure largely of petitioner No.1 in continuation of some of his past misadventures. It appears that the judgments and orders passed earlier do not seem to have had any salutary or counselling effect on petitioner No.1 for any self-introspection, but he seeks to carry on a vilification campaign against all and sundry. Obviously, the system is not able to correct petitioner No.1 in his approach.\n\nCLAIM:\nThe Court noted that the earlier judgments and orders against petitioner No.1 were each passed after counselling by senior members of the Bar, who had advised self-introspection on his approach.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.0055997963,
+     "partly_supported": 0.15410842,
+     "not_established": 0.022838725,
+     "contradicted": 0.8174531
+    },
+    "confidence": 0.75660414
+   }
+  },
+  "usage": {
+   "input_tokens": 551,
+   "output_tokens": 0,
+   "cost": 5.51e-06
+  },
+  "id": "gen-dec-1792126565-hJWHwj7tCdt2xCDL0Hpj",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.6379,
+ "error": null,
+ "ended_at": "2026-10-16T10:26:06+0530"
+}

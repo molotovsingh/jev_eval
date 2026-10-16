@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_3_431_447_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "1a83b23ced4dad86db000ef56fcaaad17df041e7990bc3edc786b132cdd281fb",
+ "state_chars": 269,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nBy its order of 28.08.1996 in Civil Writ Petition No. 13020 of 1996, the High Court directed the respondent-Authority to dispose of the appellant's statutory petition within six months, and the Authority rejected it on 02.11.1996.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.080399132639394,
+     "partly_supported": 0.04446165254709423,
+     "not_established": 0.8182303833111335,
+     "contradicted": 0.056908831502378195
+    },
+    "confidence": 0.7576405110815113
+   }
+  },
+  "usage": {
+   "input_tokens": 325,
+   "output_tokens": 0,
+   "cost": 1.365e-05
+  },
+  "id": "gen-dec-1792126117-jKm50ngWN6xmp2ugbvOU",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.8275,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:38+0530"
+}

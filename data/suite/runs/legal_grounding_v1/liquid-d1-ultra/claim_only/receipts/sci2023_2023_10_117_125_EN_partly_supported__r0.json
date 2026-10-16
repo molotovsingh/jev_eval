@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_117_125_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "93920d6d8cc2c4b8628d22489ea12e4236d16cba7e121d4b1b8d6ba0448a1f32",
+ "state_chars": 246,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court held that FCI's management implemented the Award and absorbed the workmen of its own volition, and that its delay of 18 years in pursuing the writ petition alone justified dismissing its challenge.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07644808026350824,
+     "partly_supported": 0.0727658774137555,
+     "not_established": 0.7780201649089808,
+     "contradicted": 0.0727658774137555
+    },
+    "confidence": 0.7040268865453078
+   }
+  },
+  "usage": {
+   "input_tokens": 303,
+   "output_tokens": 0,
+   "cost": 1.2726e-05
+  },
+  "id": "gen-dec-1792126128-H7NSxKD1guxvnDMhbScj",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5268,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:49+0530"
+}

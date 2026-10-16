@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_327_353_EN:supported__r1",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "3d7dd976c706fc96df56f27fe6ac25cbe54bab5b257e0843ecf7370e71d037a6",
+ "state_chars": 2165,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n8. It is the case on behalf of the appellant that therefore in the case of BCCI (supra), the decision which has been subsequently followed in the case of Ssangyong Engg. & Construction Co. Ltd. (supra) and other decisions, it has been specifically observed and held that the Amendment Act, 2015 is prospective in nature. It is the case on behalf of the appellant that while taking a contrary view in the cases of Parmar Constructions Company (supra) and Pardeep Vinod Construction Company (supra), this Court had not noticed and/or considered the binding decision of this Court in the case of BCCI (supra) and therefore the decisions of this Court in the cases of Parmar Constructions Company (supra) and Pardeep Vinod Construction Company (supra) are per incuriam. It is also the case on behalf of the appellant that so far as the decision in the case of Aravali Power Company Private Limited (supra), which was considered by this Court in the case of Parmar Constructions Company (supra) is concerned, in the said decision also, there is no reference to the decision in the case of BCCI (supra). It is also the case on behalf of the appellant that though in the case of S.P. Singla Constrictions Private Limited (supra), there is a reference to the decision in the case of BCCI (supra), but in the said decision paragraphs 38 and 39 are not referred to and/or considered and except reproduction of para 37, there is no further discussion in the case of BCCI (supra). Therefore, it is the specific case on behalf of the appellant that as the decisions in the cases of Parmar Constructions Company (supra) and Pardeep Vinod Construction Company (supra) are per incuriam, we must hold that in the present case Amendment Act, 2015 shall be applicable and therefore the High Court has committed a very serious error in opining on accord and satisfaction which is not permissible as per the Amendment Act, 2015, i.e., Section 11(6A).\n\nCLAIM:\nThe appellant contends that Parmar Constructions Company and Pardeep Vinod Construction Company are per incuriam since they overlooked the binding BCCI decision, so the Amendment Act, 2015 must govern this case.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.88003707,
+     "partly_supported": 0.1132775,
+     "not_established": 0.004037092,
+     "contradicted": 0.0026483124
+    },
+    "confidence": 0.84004945
+   }
+  },
+  "usage": {
+   "input_tokens": 806,
+   "output_tokens": 0,
+   "cost": 8.06e-06
+  },
+  "id": "gen-dec-1792126482-f2vhshiv9xpNtFYuz0bA",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 2.3242,
+ "error": null,
+ "ended_at": "2026-10-16T10:24:44+0530"
+}

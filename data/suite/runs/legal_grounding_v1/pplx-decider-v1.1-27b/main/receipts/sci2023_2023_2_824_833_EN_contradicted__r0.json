@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_824_833_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "3685b235211821a194a24d94b4c8641cb82f00ef59726825ee703069be47260b",
+ "state_chars": 2049,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n2. Feeling aggrieved and dissatisfied with the impugned judgment and order dated 23.09.2022 passed by the High Court of Gujarat at Ahmedabad in Criminal Appeal Nos. 1215/2022 and 1216/2022, by which, the Division Bench of the High Court has dismissed the said appeals and has refused to release the appellant – accused on statutory bail (default bail) under Section 167(2) of the Cr.PC, the original accused has preferred the present appeals. 3. The facts leading to the present appeals in a nutshell are as under: 3.1 That the accused came to be arrested on 29.01.2022. The 90 days period as provided under Section 167 of the Cr.PC, therefore, was to expire on 29.04.2022. However, on 22.04.2022, the Investigating Officer prayed for extension of time to complete the investigation which came to be granted by the learned Trial Court by granting extension of 30 days period. The accused came to be informed about the extension on 23.04.2022 itself. On 22.05.2022, the Investigating Officer again prayed for further extension which came to be allowed by the learned Trial Court on 22.05.2022. At this stage, it is required to be noted that on 22.05.2022, the second extension was granted in the presence of the accused. In the meantime, the accused submitted the default bail application on 10.05.2022 on the ground that at the time when the first extension was granted on 22.04.2022, the same was not in the presence of the accused and the accused was not kept present and therefore, first extension was bad in law and therefore, the accused acquired right to get the default bail on 10.05.2022. The learned Trial Court rejected the said application(s). The Division Bench of the High Court by the impugned judgment and order has dismissed the appeals. Hence, the present appeals at the instance of the original accused.\n\nCLAIM:\nThe accused was arrested on 29.01.2022 and the 90 days were to expire on 29.04.2022; the first extension on 22.04.2022 was granted in his presence, while the second on 22.05.2022 was granted without him.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.0028648551088977727,
+     "partly_supported": 0.007494379695417417,
+     "not_established": 0.0008899061670269298,
+     "contradicted": 0.9887508590286578
+    },
+    "confidence": 0.9850011453715437
+   }
+  },
+  "usage": {
+   "input_tokens": 886,
+   "output_tokens": 1,
+   "cost": 1.772e-05
+  },
+  "id": "gen-dec-1792126183-1rDCYIktqb4gd2PeddMT",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5704,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:43+0530"
+}

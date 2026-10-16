@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_886_936_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "623f2c3a8b49d6e298f6467b9ce557ef6e52955cb129cb9fcf819d0a4ebcfa56",
+ "state_chars": 236,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nMr Jayesh Gaurav, appearing for the convict, argued that the conviction rests essentially on the testimony of PW 1 Sushil Kumar, with no other evidence on record linking the appellant to the crime.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.02649144,
+     "partly_supported": 0.023259947,
+     "not_established": 0.9474549,
+     "contradicted": 0.0027936848
+    },
+    "confidence": 0.9299399
+   }
+  },
+  "usage": {
+   "input_tokens": 362,
+   "output_tokens": 0,
+   "cost": 3.62e-06
+  },
+  "id": "gen-dec-1792126761-1Qkql80tKOMMUNAOBLpp",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5674,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:22+0530"
+}

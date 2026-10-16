@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_103_140_EN:supported__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "9a510aff95b03504624abc2e99774b81e886a1206a5306821f7d131e4aa6b610",
+ "state_chars": 1062,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n7. Even during the currency of the license agreement, plaintiff has paid other amounts also for and on behalf of the defendant No. 1 towards wages to the workers, revenue taxes, electricity bills, excise duty, etc. 8. The cause of action has arisen because in lieu of all these financial help from plaintiff, defendant No. 1 entered into tripartite agreement and subsequently amended tripartite agreement with plaintiff and defendant No. 2 Bank, whereby defendant No. 1 mortgaged the suit property with defendant No. 2 Bank and stood as guarantor towards the corporate loan which was obtained by plaintiff in its name to help out the defendant No. 1, wherein it has been specifically agreed by defendant No. 1 that unless all and full legitimate dues of the plaintiff has been paid up, plaintiff shall enjoy the possession of the suit property.\n\nCLAIM:\nIn return for the plaintiff's financial help, defendant No. 1 mortgaged the suit property to defendant No. 2 Bank and guaranteed the corporate loan that the plaintiff had taken in its own name.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.9799561207092835,
+     "partly_supported": 0.01904190789517767,
+     "not_established": 0.00035547054262741185,
+     "contradicted": 0.0006465008529115135
+    },
+    "confidence": 0.973274827612378
+   }
+  },
+  "usage": {
+   "input_tokens": 532,
+   "output_tokens": 1,
+   "cost": 1.064e-05
+  },
+  "id": "gen-dec-1792126157-82eNrUVC37QeUQAFmlpC",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5625,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:17+0530"
+}

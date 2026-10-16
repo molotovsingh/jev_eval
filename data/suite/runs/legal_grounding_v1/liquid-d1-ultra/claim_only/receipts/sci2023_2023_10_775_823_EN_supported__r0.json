@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_775_823_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "ac7b94ebc196ae8907d71efda656ddc0715e66a0fa0edcb53cb559cad0f110bf",
+ "state_chars": 255,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court clarified that its direction addressed only whether the reservation policy applies to promotion, and that it expressed no opinion on whether the petitioner meets other requirements under the relevant rules.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.040716747708479446,
+     "partly_supported": 0.03511208670229278,
+     "not_established": 0.9128897414403014,
+     "contradicted": 0.011281424148926373
+    },
+    "confidence": 0.8838529885870686
+   }
+  },
+  "usage": {
+   "input_tokens": 297,
+   "output_tokens": 0,
+   "cost": 1.2474e-05
+  },
+  "id": "gen-dec-1792126127-OV43dwb03AkqQW8PfxCj",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6036,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:48+0530"
+}

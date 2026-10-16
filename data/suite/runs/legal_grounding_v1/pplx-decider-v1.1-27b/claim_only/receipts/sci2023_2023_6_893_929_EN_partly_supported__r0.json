@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_893_929_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "98a7bc5bd3061ace28293f89df3a145dd5701e9a302ad092403049b19117d61b",
+ "state_chars": 283,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court found the amendment hard to follow because of poor pleadings, but understood that Gulab Chand, the Defendant's father, held a Rs. 700 mortgage from Harihar Prasad, which the Plaintiffs later redeemed after the Defendant's father died.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06252892736895838,
+     "partly_supported": 0.09854326564558909,
+     "not_established": 0.8095029058521636,
+     "contradicted": 0.029424901133288942
+    },
+    "confidence": 0.7460038744695514
+   }
+  },
+  "usage": {
+   "input_tokens": 371,
+   "output_tokens": 1,
+   "cost": 7.42e-06
+  },
+  "id": "gen-dec-1792126209-9iRjvhlTA3WFTlXMhX7O",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5683,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:09+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_103_140_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "0b2694cb9846c06ce72d4e28d98685951541dd9df2beacfe1dad69e9ce3c7b66",
+ "state_chars": 258,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nDefendant No. 2 Bank sanctioned the corporate loan to the plaintiff only after the tripartite agreement was amended to record defendant No. 1's guarantee, and the plaintiff then used that loan to pay the workers' wages.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.035251895846638064,
+     "partly_supported": 0.06314487918261524,
+     "not_established": 0.8761119842254363,
+     "contradicted": 0.025491240745310336
+    },
+    "confidence": 0.8348159789672485
+   }
+  },
+  "usage": {
+   "input_tokens": 364,
+   "output_tokens": 1,
+   "cost": 7.28e-06
+  },
+  "id": "gen-dec-1792126207-HcnkNcIcAXGYIYM6m0zE",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.633,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:08+0530"
+}

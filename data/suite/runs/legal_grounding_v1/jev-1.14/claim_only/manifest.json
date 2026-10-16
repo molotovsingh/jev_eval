@@ -1,0 +1,25 @@
+{
+ "suite_run_version": 1,
+ "fixture": "legal_grounding_v1",
+ "fixture_fingerprint": "63c1530a052dd7255ae42a9b00e367e425c08f70a29893f733214ef3c202a724",
+ "fixture_files": {
+  "items": "3998b28ccce5a47db7621553843666dedc40249e63dc9bef887168d5c761d651",
+  "questions": "62c70300bb298d7fda0a1c9bea0f6061888cef7924f480de6e027c01272e00c4",
+  "audit": "20ce0f25d5edb4391364b2532d0732868268b684d0b8760cb39e0aa68ce67b3d"
+ },
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "mode": "claim_only",
+ "repeats": 1,
+ "model_id": "jev-1.14",
+ "model_spec": {
+  "adapter": "openrouter_decisions",
+  "request_model": "typesafe/jev-1.14",
+  "required_build": "typesafe/jev-1.14-20261014",
+  "notes": "TypeSafe Jev 1.14, successor to jev-1.13. $0.042/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "request_cap": 224,
+ "usd_cap": 1.0,
+ "created": "2026-10-16T10:21:52+0530",
+ "code_git_sha": "ba6173fbf5ae5e975a43d641d75c656b578caaaa",
+ "pinned_build": "typesafe/jev-1.14-20261014"
+}

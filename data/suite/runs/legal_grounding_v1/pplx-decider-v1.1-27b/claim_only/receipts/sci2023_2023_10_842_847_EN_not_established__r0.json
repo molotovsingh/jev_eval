@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_842_847_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "fc0785acd290e58cf9d265eda74e785833d31a93636d1bfb6948539b8d2447de",
+ "state_chars": 234,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nMr PS Patwalia argued that the High Court's directions of 27 April 2023 were beyond its powers and that the Central Government's notification of 8 May 2023 under Section 6(5) could not cure them.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.02122797508909742,
+     "partly_supported": 0.040028148939634745,
+     "not_established": 0.9269995840438846,
+     "contradicted": 0.011744291927383264
+    },
+    "confidence": 0.9026661120585128
+   }
+  },
+  "usage": {
+   "input_tokens": 371,
+   "output_tokens": 1,
+   "cost": 7.42e-06
+  },
+  "id": "gen-dec-1792126203-K7JpVN8Yfxhm2b8LA4E7",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 1.7828,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:04+0530"
+}

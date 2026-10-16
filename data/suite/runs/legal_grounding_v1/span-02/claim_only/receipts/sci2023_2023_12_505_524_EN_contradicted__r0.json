@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_505_524_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "794c4b93e6e16c9e814a0f2963c4943584ef81e7f446b8fd8fa4536f69123c57",
+ "state_chars": 244,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel pointed to the respondent State's own material showing that the Jail Advisory Board found the petitioner, aged 57, to be hardworking, disciplined and reformed, and prayed for his premature release.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.006556549,
+     "partly_supported": 0.012638923,
+     "not_established": 0.9791569,
+     "contradicted": 0.0016476427
+    },
+    "confidence": 0.9722092
+   }
+  },
+  "usage": {
+   "input_tokens": 361,
+   "output_tokens": 0,
+   "cost": 3.61e-06
+  },
+  "id": "gen-dec-1792126779-RvjU3u4nL6Gje8CiPu1V",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5303,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:40+0530"
+}

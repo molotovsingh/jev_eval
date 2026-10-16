@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_943_1026_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "97c6799b40c7ca08a21fa81286512ad661390c61c222b07e948bc44fc8033b43",
+ "state_chars": 260,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe clause in the Bathinda Railway Transhipment case required the party invoking arbitration to state its claims with figures and furnish, in the Arbitrator's name, a deposit-at-call for ten percent of the amount claimed.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.06901853781191325,
+     "partly_supported": 0.05392270701206602,
+     "not_established": 0.8145287985891574,
+     "contradicted": 0.0625299565868633
+    },
+    "confidence": 0.7527050647855432
+   }
+  },
+  "usage": {
+   "input_tokens": 307,
+   "output_tokens": 0,
+   "cost": 1.2894e-05
+  },
+  "id": "gen-dec-1792126117-yRjP4Ua7SZYuLfaaSO8b",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7675,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:38+0530"
+}

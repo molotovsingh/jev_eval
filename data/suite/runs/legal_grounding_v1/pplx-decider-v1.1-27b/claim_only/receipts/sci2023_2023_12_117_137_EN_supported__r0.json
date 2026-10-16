@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_117_137_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "0f6b7f6d294d7f84218852346fdb8bd3c6c6f8813c9507380ab16dacfd7bb57b",
+ "state_chars": 246,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court observed that the dismissal order rested on the original petitioner admitting guilt before the SSFC, so it first looked at the BSF Act, 1968 and BSF Rules, 1969 provisions on Security Force Courts.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.027379005487931603,
+     "partly_supported": 0.05253759289791397,
+     "not_established": 0.9067121859126295,
+     "contradicted": 0.013371215701525102
+    },
+    "confidence": 0.875616247883506
+   }
+  },
+  "usage": {
+   "input_tokens": 367,
+   "output_tokens": 1,
+   "cost": 7.34e-06
+  },
+  "id": "gen-dec-1792126207-Ki0iaTcRLrXwsAdnF3PA",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6516,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:07+0530"
+}

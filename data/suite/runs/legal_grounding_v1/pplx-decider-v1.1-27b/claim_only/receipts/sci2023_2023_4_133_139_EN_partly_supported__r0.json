@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_4_133_139_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "dbdf6b14ca556c624c75816dcb4fc3d52c8ee312ac5c8dd9d480fb39ce1a73d4",
+ "state_chars": 234,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nCounsel argued that no charge was framed for the demands of 6th and 13th August 2004, and the Court accepted that this defect caused grave prejudice to the appellant and set aside his conviction.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.022930524970402856,
+     "partly_supported": 0.08799210125641072,
+     "not_established": 0.848203074550227,
+     "contradicted": 0.040874299222959404
+    },
+    "confidence": 0.7976040994003027
+   }
+  },
+  "usage": {
+   "input_tokens": 363,
+   "output_tokens": 1,
+   "cost": 7.26e-06
+  },
+  "id": "gen-dec-1792126215-mFpHwnaO99G2j1s6cqPk",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6373,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:15+0530"
+}

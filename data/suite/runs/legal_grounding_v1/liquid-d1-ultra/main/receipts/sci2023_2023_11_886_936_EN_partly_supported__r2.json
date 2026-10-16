@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_886_936_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "290cd1fb0ecde7a839b175d1daba92c497e22441d1b2900cfa0589419a643e3f",
+ "state_chars": 1227,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n14. Mr. Jayesh Gaurav, the learned counsel appearing for the appellant convict vehemently submitted that the Courts below committed a serious error in holding that the prosecution was successful in establishing its case against the appellant convict beyond reasonable doubt. He submitted that the conviction of the appellant convict is essentially based on the evidence of the PW 1 – Sushil Kumar. According to the learned counsel, there is no other evidence on record to connect the appellant convict with the alleged crime. 15. The learned counsel laid much stress on the fact that the case of the prosecution is one of robbery and murder. The time of the alleged incident is early in the morning at 3.30. He argued that although the incident occurred at a vegetable market, yet there were no sufficient lights in that area to enable the assailants to easily identify or to put it in other words, the PW 1 as an injured eye witness must not have had the occasion to even have a bare glimpse of the appellant.\n\nCLAIM:\nThe Court found that the lack of sufficient light at the vegetable market meant PW 1 could not have identified the appellant, and therefore the conviction resting on his evidence cannot stand.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.021183757210077394,
+     "partly_supported": 0.35319566513065925,
+     "not_established": 0.1953212979872961,
+     "contradicted": 0.4302992796719672
+    },
+    "confidence": 0.2403990395626229
+   }
+  },
+  "usage": {
+   "input_tokens": 509,
+   "output_tokens": 0,
+   "cost": 2.1378e-05
+  },
+  "id": "gen-dec-1792126068-BlF1HbwB5LNtGgvlxdcP",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6766,
+ "error": null,
+ "ended_at": "2026-10-16T10:17:48+0530"
+}

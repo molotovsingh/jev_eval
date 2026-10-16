@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_14_1021_1032_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "f3c2e5f05da02a67da2f2744cf44404a0a86c6677d85579e45c1571a06143a5f",
+ "state_chars": 232,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nSmt. Dangwimsai Pul, the first wife of Late Khaliko Pul, handed over the documents of Plot No.230 in Tezu township to the appellant after the appellant withdrew her challenge to the properties.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.01604057405082239,
+     "partly_supported": 0.04220315579193914,
+     "not_established": 0.9275880878083346,
+     "contradicted": 0.014168182348903838
+    },
+    "confidence": 0.9034507837444461
+   }
+  },
+  "usage": {
+   "input_tokens": 363,
+   "output_tokens": 1,
+   "cost": 7.26e-06
+  },
+  "id": "gen-dec-1792126207-hj0ma1aiFL1I7lhPHd9G",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6231,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:08+0530"
+}

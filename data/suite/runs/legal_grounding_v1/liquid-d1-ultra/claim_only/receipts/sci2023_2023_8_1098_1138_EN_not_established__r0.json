@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_8_1098_1138_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "b8e6a2aaef72729eafd9206639a3128d0f7a0dee02f9591ef71e7d496f5b2c9e",
+ "state_chars": 232,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the second appellant, the District Registrar, had imposed a penalty on Respondents 1 and 2 for registering the sale deed without including the value of plant and machinery.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.07279719998593037,
+     "partly_supported": 0.04668370897265314,
+     "not_established": 0.8177424268566732,
+     "contradicted": 0.06277666418474336
+    },
+    "confidence": 0.7569899024755643
+   }
+  },
+  "usage": {
+   "input_tokens": 302,
+   "output_tokens": 0,
+   "cost": 1.2684e-05
+  },
+  "id": "gen-dec-1792126121-6L6mRVOtW8eIjKnOzLSM",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.8636,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:42+0530"
+}

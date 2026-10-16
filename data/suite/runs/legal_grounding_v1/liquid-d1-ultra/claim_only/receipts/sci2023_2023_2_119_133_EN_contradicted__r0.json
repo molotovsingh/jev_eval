@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_119_133_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "db743d5104abba9ee7e214eab1bf855a4d7576ce84bfa0f9f38caef51d48449a",
+ "state_chars": 248,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Explanation to Exception 4 makes it material which party offered the provocation or committed the first assault, and the Court held on that basis that the appellant was entitled to the exception's benefit.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.04674020646157215,
+     "partly_supported": 0.03651713022653982,
+     "not_established": 0.8187321124257937,
+     "contradicted": 0.09801055088609437
+    },
+    "confidence": 0.7583094832343916
+   }
+  },
+  "usage": {
+   "input_tokens": 302,
+   "output_tokens": 0,
+   "cost": 1.2684e-05
+  },
+  "id": "gen-dec-1792126112-D0vKlOfgEWQdvS8tqpsk",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5562,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:33+0530"
+}

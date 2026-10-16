@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_117_125_EN:supported__r2",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "b2be3e564efcdf166f3dc76d22b757fbf7fcaff390e73770d478adbd4b26e7e4",
+ "state_chars": 1685,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n15. In the case on hand, the management of FCI filed a writ petition challenging the Award passed by the Tribunal but having secured conditional interim relief therein, the management chose to implement the impugned Award though it was under no compulsion to do so. As pointed out hereinbefore, the management did not stop short at just reinstating the workmen in service but went further and absorbed them in regular service. Such absorption in service was not at all required under the interim order dated 05.08.1999 and was, therefore, squarely attributable to the will and volition of the management of FCI itself. In effect, the management of FCI, be it for whatever reason, chose to acquiesce with and accept the Award in its entirety, though it made such compliance subject to the result of the writ petition. Its somnolence, thereafter, in taking timely measures for expeditious disposal of the writ THEIR WORKMEN THROUGH THE JOINT SECRETARY (WELFARE), FCI petition compounded the matter further, leading to the passing of 18 long years, which conclusively weighed with the learned Judge and, in our considered opinion, rightly so. A party to a proceeding cannot be permitted to challenge the same but thereafter abide by it out of its own free will; garner benefit from it; get the opposite party to effectively alter its position; and then press its challenge after the passage of a considerable length of time.\n\nCLAIM:\nThe Court held that FCI's management, having secured conditional interim relief, voluntarily implemented the Award and absorbed the workmen, then let 18 years pass without expediting the writ petition, which weighed with the learned Judge.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "supported",
+    "probabilities": {
+     "supported": 0.9617062035974081,
+     "partly_supported": 0.03679915100746685,
+     "not_established": 0.00045755981877967667,
+     "contradicted": 0.001037085576345166
+    },
+    "confidence": 0.9489416047965441
+   }
+  },
+  "usage": {
+   "input_tokens": 659,
+   "output_tokens": 1,
+   "cost": 1.318e-05
+  },
+  "id": "gen-dec-1792126190-3sHO1W2DswvxFAmpqV7p",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6679,
+ "error": null,
+ "ended_at": "2026-10-16T10:19:51+0530"
+}

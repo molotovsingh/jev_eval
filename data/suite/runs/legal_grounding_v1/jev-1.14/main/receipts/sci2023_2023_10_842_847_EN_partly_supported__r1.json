@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_10_842_847_EN:partly_supported__r1",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "850a027c854d10fdc2f4f3ebc89575e3c66db5a042e832d6daa70714e2355b38",
+ "state_chars": 1159,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n11. The directions of the High Court in the impugned order were rendered on 27 April 2023. Following this, on 8 May 2023, the Central Government issued a notification in exercise of its power under Section 6(5). The notification which has been issued by the Central Government makes a reference to the order passed by the High Court but, having done so, it proceeds to expressly clarify that the power was also being exercised in terms of the provisions of Section 6(5). Pursuant thereto, six FIRs were registered on 10 May 2023. Cognizance has been taken by the Special Court on 11 May 2023. This sequence of events which has been indicated in the submissions of Mr PS Patwalia, senior counsel and as authenticated in the submission of the Solicitor General, is not in dispute. Hence, as the matter stands, the NIA has exercised its jurisdiction specifically with reference to its powers under Section 6(5).\n\nCLAIM:\nSince the Central Government's notification of 8 May 2023 invoked Section 6(5), the NIA acted within jurisdiction, and the Solicitor General conceded that the High Court's directions of 27 April 2023 were without jurisdiction.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.47,
+     "not_established": 0.04,
+     "contradicted": 0.49
+    },
+    "confidence": 0.32
+   }
+  },
+  "usage": {
+   "input_tokens": 837,
+   "output_tokens": 60,
+   "cost": 3.5154e-05
+  },
+  "id": "gen-dec-1792126269-ImT7JMMZ2rYbm2JftvYG",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5095,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:10+0530"
+}

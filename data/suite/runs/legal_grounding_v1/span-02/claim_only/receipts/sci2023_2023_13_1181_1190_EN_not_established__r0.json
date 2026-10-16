@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_13_1181_1190_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "c5055fc9cfd18218374f31e6991ea6b189020ac44e6f77962503f7ec49170f58",
+ "state_chars": 233,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court noted that the earlier judgments and orders against petitioner No.1 were each passed after counselling by senior members of the Bar, who had advised self-introspection on his approach.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0031222475,
+     "partly_supported": 0.0110722855,
+     "not_established": 0.98468524,
+     "contradicted": 0.0011202304
+    },
+    "confidence": 0.97958034
+   }
+  },
+  "usage": {
+   "input_tokens": 356,
+   "output_tokens": 0,
+   "cost": 3.56e-06
+  },
+  "id": "gen-dec-1792126778-vzteXST7DjInKioD36d9",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5135,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:38+0530"
+}

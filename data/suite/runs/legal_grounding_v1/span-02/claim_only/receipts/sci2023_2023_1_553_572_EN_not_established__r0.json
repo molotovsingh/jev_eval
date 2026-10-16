@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_553_572_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "30f87943c6fbba141baf9d9c28bdcfa324f9c017a2029a45f56035ccd0e6ce0b",
+ "state_chars": 250,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Court recorded that the borrower had challenged the auction sale before the DRAT, Allahabad, alleging that the auction purchasers had paid an inadequate price for the secured property under the SARFAESI Act.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0077161086,
+     "partly_supported": 0.015940905,
+     "not_established": 0.9750923,
+     "contradicted": 0.0012506952
+    },
+    "confidence": 0.9667897
+   }
+  },
+  "usage": {
+   "input_tokens": 359,
+   "output_tokens": 0,
+   "cost": 3.59e-06
+  },
+  "id": "gen-dec-1792126797-mactmy75y4nHLDbSJXO8",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5336,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:58+0530"
+}

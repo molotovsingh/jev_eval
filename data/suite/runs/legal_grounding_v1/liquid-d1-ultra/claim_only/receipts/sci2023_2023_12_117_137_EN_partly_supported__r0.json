@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_12_117_137_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "c84c62a7a95a89ae024a49f73474cc0d29a69b2e381b04d5e0c93ba210145a73",
+ "state_chars": 251,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nSection 64 of the BSF Act provides for General, Petty and Summary Security Force Courts, and the Court held the dismissal invalid because the SSFC had no power to accept an admission of guilt from the petitioner.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.05132173121226738,
+     "partly_supported": 0.04649686484827005,
+     "not_established": 0.8556845390911925,
+     "contradicted": 0.04649686484827005
+    },
+    "confidence": 0.8075793854549232
+   }
+  },
+  "usage": {
+   "input_tokens": 307,
+   "output_tokens": 0,
+   "cost": 1.2894e-05
+  },
+  "id": "gen-dec-1792126118-ax72uQ2KT2tzvrMyDsMj",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5772,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:38+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_11_232_245_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "c5b4d835eed8f0e8ec5479e2a575f16fdbc43167a01fdf0854abdedcd8fd4427",
+ "state_chars": 1555,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n3. The eligibility criterion provided for admission to engineering courses and the same reads as under: “1. Must have secured at least 75% aggregate marks in the Class XII (or equivalent) Board Examination. The aggregate marks for SC, ST and PwD candidates should be at least 65%.’’ The respondent issued the admission brochure for academic year 2023-24 for four reserved categories. The eligibility criterion applicable, inter alia, to sports candidates was mentioned in clause 1(b) which is extracted below: “b. The candidate has secured minimum 75% marks in the Class XII (or equivalent) examination of respective stream and Board.” 4. Seventeen (17) seats were earmarked for the sports category (under the 2% quota). The university received a total of 34 applications -of which 28 applicants fulfilled the eligibility criterion -of securing 75% marks and above. The remaining six applications included that of the appellant who did not secure the basic 75% marks. Further, 16 out of the total 17 seats in the Sports Category have already been allocated to eligible candidates and only 1 seat has fallen vacant as on date in Materials and Metallurgical Engineering branch for which the counselling is scheduled to be held on 10.08.2023. It is acknowledged that the applicable Sports Policy for the UT had been published earlier.\n\nCLAIM:\nThe Court noted that seventeen seats were earmarked under the 2% sports quota, and that of 34 applications received, 20 applicants fulfilled the eligibility criterion of securing 75% marks and above.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0.01,
+     "not_established": 0,
+     "contradicted": 0.99
+    },
+    "confidence": 0.99
+   }
+  },
+  "usage": {
+   "input_tokens": 907,
+   "output_tokens": 60,
+   "cost": 3.8094e-05
+  },
+  "id": "gen-dec-1792126297-aCDIPhZb2gccwP7mmzqf",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.4992,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:37+0530"
+}

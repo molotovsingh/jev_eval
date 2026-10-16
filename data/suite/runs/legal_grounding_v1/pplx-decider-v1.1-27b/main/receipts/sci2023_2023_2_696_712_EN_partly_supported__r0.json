@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_696_712_EN:partly_supported__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "9fe1da8d2d0289f10fd4dee1122f1febb7ed07f2f3837db35a87ffbac417ca05",
+ "state_chars": 1521,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n8. Now, so far as the prayer on behalf of the land owner to remand the matter to the High Court to consider the legality and validity of the subsequent order dated 21.01.2009 cancelling the earlier order dated 07.03.1995 is concerned, at the outset it is required to be noted that the order dated 21.01.2009 was as such not the subject matter of the writ petition before the High Court. No prayer was made to set aside the order dated 21.01.2009 passed by the Assistant Commissioner, Sardar Sarovar Rehabilitation Agency. What was challenged before the High Court was award under Section 11 of the Act, 1894 and the subsequent communication dated 05.04.2010 issued by the Special Land Acquisition Officer calling upon the land owner to remain present in the office of Talati cum Mantri to accept the compensation and to release the land. Be that as it may, assuming that the order dated 21.01.2009 was bad in law and the earlier order dated 07.03.1995 is restored, in that case also, it would not have a bearing on the aspect of deemed lapse under Section 24(2) of the Act, 2013. The fact remains that though the amount of compensation was offered and the original land owner was called upon to accept the compensation as per the consent award, he refused to accept the same.\n\nCLAIM:\nThe Court declined to remand because the 21.01.2009 order was never challenged before the High Court, and the land owner's refusal to accept the offered compensation also means he must bear the costs of these proceedings.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.0235955096349186,
+     "partly_supported": 0.8277503956300944,
+     "not_established": 0.12901639391013137,
+     "contradicted": 0.0196377008248556
+    },
+    "confidence": 0.7703338608401259
+   }
+  },
+  "usage": {
+   "input_tokens": 691,
+   "output_tokens": 1,
+   "cost": 1.382e-05
+  },
+  "id": "gen-dec-1792126134-XC1cv3KwqSbNTS7btEg7",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.5835,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:54+0530"
+}

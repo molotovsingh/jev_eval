@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_4_133_139_EN:partly_supported__r2",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "aa5b97d2ec1007b6f4a89dda7e64489e33c33688ca63e042768e0066875525c1",
+ "state_chars": 1718,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n4. The prosecution examined 12 witnesses. PW-1 N.Dhanam Jeyan was examined to prove the sanction order. As stated earlier, PW2 M.Sundaramoorthy is the complainant and PW-3 Michael is the shadow witness. No other witness is relevant for proving the alleged demand made by the appellant. The complainant (PW-2) did not support the prosecution and was declared as hostile. The appellant examined two defence witnesses, S. Kathiresan and Kalaiselvi to bring on the record audit report of the office in which the appellant was working and a circular issued by the Inspector General of Registration, which required the Sub-Registrar to visit a land subject matter of sale deed for ascertaining its valuation. SUBMISSIONS 5. The learned senior counsel Mr S.Nagamuthu, appearing for the appellant, submitted that there was no charge framed as regards the demands made on 6th August 2004 and 13th August 2004. Inviting our attention to the first charge framed by the Special Court, he urged that the charge is about the alleged demand made on 12th July 2004 when the sale deed was registered. He submitted that even according to the prosecution case, there was no demand made on 12th July 2004 at the time of the registration of the sale deed. He submitted that because of this material defect in the charge and omission to frame a proper charge regarding demand allegedly made on 6th August 2004 and 13th August 2004, grave prejudice has been caused to the appellant, who could not defend himself properly.\n\nCLAIM:\nCounsel argued that no charge was framed for the demands of 6th and 13th August 2004, and the Court accepted that this defect caused grave prejudice to the appellant and set aside his conviction.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "partly_supported",
+    "probabilities": {
+     "supported": 0.052672209016141475,
+     "partly_supported": 0.7208396769257789,
+     "not_established": 0.11603861858347432,
+     "contradicted": 0.11044949547460536
+    },
+    "confidence": 0.6277862359010385
+   }
+  },
+  "usage": {
+   "input_tokens": 648,
+   "output_tokens": 0,
+   "cost": 2.7216e-05
+  },
+  "id": "gen-dec-1792126100-dzfEKDtbWyIFl1dQEDjg",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.7795,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:21+0530"
+}

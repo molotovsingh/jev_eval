@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_1092_1151_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "c0eff2b69670b28087de6df46e8058a98a20a958a6bfe45c8e671886f409b945",
+ "state_chars": 253,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nIn Ireo Grace Realtech a 3-Judge Bench of this Court allowed a claim for compound interest, and this Court approved the proposition of awarding compound interest in cases of monetary refund in real estate dealings.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0030141957,
+     "partly_supported": 0.0110035995,
+     "not_established": 0.984337,
+     "contradicted": 0.001645254
+    },
+    "confidence": 0.97911596
+   }
+  },
+  "usage": {
+   "input_tokens": 363,
+   "output_tokens": 0,
+   "cost": 3.63e-06
+  },
+  "id": "gen-dec-1792126760-sWeCT0EituDdDkN0BNfi",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.4758,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:20+0530"
+}

@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_6_601_634_EN:contradicted__r0",
+ "attempt": 0,
+ "model_requested": "perplexity/pplx-decider-v1.1-27b",
+ "state_sha256": "6c756a7301ffe5b79b068da1b55a816e4d62225567aca4d41aae6ddc2594d9a1",
+ "state_chars": 288,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe Ministry's communication was to tell the States and Union Territories that, if proposals were not sent within eight weeks of receiving it, the Court may consider orders implementing the decision of 21-1-2002 on areas within 10 km of sanctuaries.",
+ "response": {
+  "model": "perplexity/pplx-decider-v1.1-27b-20261006",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.04428505615407933,
+     "partly_supported": 0.05539165069782519,
+     "not_established": 0.878360317504983,
+     "contradicted": 0.021962975643112413
+    },
+    "confidence": 0.8378137566733107
+   }
+  },
+  "usage": {
+   "input_tokens": 374,
+   "output_tokens": 1,
+   "cost": 7.48e-06
+  },
+  "id": "gen-dec-1792126200-RWRZfDXCGA1SciCHex3H",
+  "provider": "Perplexity"
+ },
+ "ok": true,
+ "latency_s": 0.6005,
+ "error": null,
+ "ended_at": "2026-10-16T10:20:01+0530"
+}

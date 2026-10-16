@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_1092_1151_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "f6c5921980ed9d1a141e01265e7b63f2863cf806c17fd79abb4e5f62a445d2f9",
+ "state_chars": 265,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nThe 3-Judge Bench decision in Ireo Grace Realtech directed the opposite party to refund the consumer's money with simple interest at nine percent under the Act of 1986 after finding deficiency in service by the opposite party.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 1,
+     "contradicted": 0
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 617,
+   "output_tokens": 61,
+   "cost": 2.5914e-05
+  },
+  "id": "gen-dec-1792126315-QVTlbPrw2UqjzNDl1acG",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.522,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:55+0530"
+}

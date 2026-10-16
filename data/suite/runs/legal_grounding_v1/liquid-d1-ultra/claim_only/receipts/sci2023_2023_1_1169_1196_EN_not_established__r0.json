@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_1_1169_1196_EN:not_established__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "131975b3170e4fb62dc69a9e4687e3f45f38104e0dad031072d9df65cec12d18",
+ "state_chars": 244,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nMr Salva submitted that the 114 existing employees were granted the pay revision because the Government of Maharashtra and IDBI approved it retrospectively, while the 130 retired employees were refused it.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.08450121674974058,
+     "partly_supported": 0.059812405282102195,
+     "not_established": 0.7791293023995935,
+     "contradicted": 0.07655707556856355
+    },
+    "confidence": 0.7055057365327914
+   }
+  },
+  "usage": {
+   "input_tokens": 298,
+   "output_tokens": 0,
+   "cost": 1.2516e-05
+  },
+  "id": "gen-dec-1792126116-ZvAtEIunSfH3IJr9zhxA",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.5902,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:37+0530"
+}

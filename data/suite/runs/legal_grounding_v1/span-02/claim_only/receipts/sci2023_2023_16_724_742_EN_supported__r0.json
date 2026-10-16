@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_16_724_742_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "respan/span-02",
+ "state_sha256": "908e4678d266d38d97326408ed691f77e7c8141725bbf4e805930df3744f044a",
+ "state_chars": 244,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nSRA's September 1997 Guidelines require that at least 70% of eligible hutment-dwellers in a viable stretch voice willingness to join the scheme and jointly form a cooperative housing society by resolution.",
+ "response": {
+  "model": "respan/span-02-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0016641419,
+     "partly_supported": 0.0034183445,
+     "not_established": 0.993998,
+     "contradicted": 0.0009195419
+    },
+    "confidence": 0.9919973
+   }
+  },
+  "usage": {
+   "input_tokens": 367,
+   "output_tokens": 0,
+   "cost": 3.67e-06
+  },
+  "id": "gen-dec-1792126758-GtSzYtdtkPDunvBhcAfM",
+  "provider": "Respan"
+ },
+ "ok": true,
+ "latency_s": 0.5209,
+ "error": null,
+ "ended_at": "2026-10-16T10:29:18+0530"
+}

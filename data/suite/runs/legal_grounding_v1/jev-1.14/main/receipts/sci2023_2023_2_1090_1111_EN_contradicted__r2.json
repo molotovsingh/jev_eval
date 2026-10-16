@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_1090_1111_EN:contradicted__r2",
+ "attempt": 0,
+ "model_requested": "typesafe/jev-1.14",
+ "state_sha256": "61b584daa82faf0c4a0d9a28ee2c2972114e8d6b7e63a9601a15c162e5985d17",
+ "state_chars": 1348,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n33. Adverting to the facts of the case in hand in light of the principles enunciated by this Court from time to time, it is true that the State of West Bengal has taken a complete u-turn with a view to help the main accused, namely, Respondent No. 2 and it went to the extent of resorting to its powers under Section 321 of CrPC to withdraw the prosecution itself. A plain reading of Section 321, CrPC leaves no room to doubt that it is the Public Prosecutor in-charge of the case who has to apply his mind independently and impartially to form a view for withdrawal from the prosecution with the consent of the court. The procedure followed in the case in hand was completely alien to the scheme of Section 321, CrPC as the decision to withdraw prosecution was taken at the level of the State Government and the Public Prosecutor was merely asked to act upon the said Government notification. The Link Judge also showed tearinghurry in accepting the application of the Public Prosecutor and permitting withdrawal from prosecution even before the date when the case was listed for prosecution evidence.\n\nCLAIM:\nThe Court held that the procedure accorded with Section 321 CrPC, since the Public Prosecutor himself decided on withdrawal, and that the Link Judge allowed it only after the case had been listed for prosecution evidence.",
+ "response": {
+  "model": "typesafe/jev-1.14-20261014",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0,
+     "partly_supported": 0,
+     "not_established": 0,
+     "contradicted": 1
+    },
+    "confidence": 1
+   }
+  },
+  "usage": {
+   "input_tokens": 857,
+   "output_tokens": 60,
+   "cost": 3.5994e-05
+  },
+  "id": "gen-dec-1792126292-w6JVzZCLsKEdP8cd33e6",
+  "provider": "TypeSafe"
+ },
+ "ok": true,
+ "latency_s": 0.5264,
+ "error": null,
+ "ended_at": "2026-10-16T10:21:33+0530"
+}

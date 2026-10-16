@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_2_519_528_EN:contradicted__r1",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "122c129fae8fcc5a406b2d80906b8976dba6939d7ec15a130d036b5c813d0a2e",
+ "state_chars": 1012,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n7. The aggrieved Respondent No. 1, approached the High Court under Section 482, Cr.P.C. and vide impugned order dated 27.01.2020 his petition was allowed and the appellants were summoned to face trial. The High Court observed that the FIR as well as the testimony of Respondent No. 1 during the trial revealed that the insinuations against the Appellants were exactly the same as those attributed to the accused already facing trial. Hence, in the absence of any distinguishable features, the Appellants were also liable to be tried along with Aamir and Akhlima. The High Court further viewed that there existed sufficient grounds for summoning the Appellants as additional accused. 8. Discontented with their summoning by the High Court, the Appellants are before us. B. CONTENTIONS\n\nCLAIM:\nThe High Court dismissed Respondent No. 1's petition under Section 482 Cr.P.C., holding that the appellants' alleged role was distinguishable from that of Aamir and Akhlima, and it refused to summon them.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "contradicted",
+    "probabilities": {
+     "supported": 0.01332564130094614,
+     "partly_supported": 0.003692146844555492,
+     "not_established": 0.006048770421828542,
+     "contradicted": 0.9769334414326698
+    },
+    "confidence": 0.9692445885768931
+   }
+  },
+  "usage": {
+   "input_tokens": 486,
+   "output_tokens": 0,
+   "cost": 2.0412e-05
+  },
+  "id": "gen-dec-1792126106-bPw7BUGzkePeUGuEzmsK",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.6057,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:26+0530"
+}

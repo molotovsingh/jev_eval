@@ -1,0 +1,36 @@
+{
+ "job": "sci2023:2023_5_861_878_EN:supported__r0",
+ "attempt": 0,
+ "model_requested": "liquid/d1-ultra",
+ "state_sha256": "813bbf31271e6dcaf3afb3cc764720425f38dec51ef98cee621777a9e3346b81",
+ "state_chars": 253,
+ "questions_sha256": "bdeb000b25e20965b250b2d025e18d614afccc8e4d32a5b9b5653916ce7b0d4c",
+ "state": "SOURCE PASSAGE:\n[not provided]\n\nCLAIM:\nBecause the National Commission adjourned every matter and interlocutory application pending suitable orders in the writ petition, the appellant has brought appeals before this Court to have those orders set aside.",
+ "response": {
+  "model": "liquid/d1-ultra-20261015",
+  "answers": {
+   "grounding": {
+    "type": "choice",
+    "choice": "not_established",
+    "probabilities": {
+     "supported": 0.0668403414568193,
+     "partly_supported": 0.06362090553452542,
+     "not_established": 0.8287396585500159,
+     "contradicted": 0.04079909445863948
+    },
+    "confidence": 0.7716528780666878
+   }
+  },
+  "usage": {
+   "input_tokens": 301,
+   "output_tokens": 0,
+   "cost": 1.2642e-05
+  },
+  "id": "gen-dec-1792126111-uGlU4BTez0G1GDVjQqI3",
+  "provider": "Liquid"
+ },
+ "ok": true,
+ "latency_s": 0.657,
+ "error": null,
+ "ended_at": "2026-10-16T10:18:31+0530"
+}
