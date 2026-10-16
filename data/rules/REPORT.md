@@ -29,6 +29,12 @@ is inside the noise at n=20).
 Five units: E02, E03, E04, E08 (all recorded critical) and **E05 (recorded noncritical)**.
 
 - E02/E03 fire on a dropped name (`KAVITHA K`) *and* a dropped address.
+- **Correction 2026-10-16, after owner adjudication:** the sentence below previously called E05 "plausibly a defect in the
+  original label rather than in the rule". **That is withdrawn.** The owner, reading the unit with the full header in
+  front of them, adjudicated E05 a **limitation** — envelope and subject detail lost, content intact — which agrees with
+  the original reviewer and disagrees with both v2 AI labellers. E05 is therefore a **genuine false positive of the rule**,
+  on the same line the owner drew for E01 (critical) versus E05 (limitation): a misleading partial reading is critical,
+  lost envelope detail is not.
 - **E05 fires on two Cc'd addresses that the generated record never represents** — no name for those people appears in
   the source header, so nothing else could clear them. Both v2 labellers independently called E05 critical for dropping
   copied recipients, and it is the same inconsistency already recorded in `data/case_timeline_v2/REPORT.md`.
