@@ -1,0 +1,70 @@
+{
+ "contract": "data/case_timeline_v2/CONTRACT.md",
+ "decision": "HOLD: a validity control failed; do not rescore as headline",
+ "controls": {
+  "a_original_criticals_reproduced": {
+   "value": 4,
+   "of": 7,
+   "need_at_least": 5
+  },
+  "b_original_noncriticals_called_critical": {
+   "value": 1,
+   "of": 13,
+   "need_at_most": 2
+  },
+  "c_writer_reviewer_kappa_critical_vs_not": {
+   "value": 0.7634,
+   "of": 251,
+   "need_at_least": 0.6
+  }
+ },
+ "validity": {
+  "writer": {
+   "tokens_without_valid_label": 0
+  },
+  "reviewer": {
+   "tokens_without_valid_label": 0
+  }
+ },
+ "status_counts": {
+  "consensus": 247,
+  "contested": 4
+ },
+ "consensus_verdicts": {
+  "noncritical": 242,
+  "critical": 5
+ },
+ "four_way_agreement": 0.9841,
+ "per_family": {
+  "factual_coverage": {
+   "units": 115,
+   "consensus": 114,
+   "consensus_noncritical": 114,
+   "contested": 1
+  },
+  "relationship_qualifier_preservation": {
+   "units": 97,
+   "consensus": 94,
+   "consensus_noncritical": 89,
+   "contested": 3,
+   "consensus_critical": 5
+  },
+  "source_fidelity_attribution": {
+   "units": 9,
+   "consensus": 9,
+   "consensus_noncritical": 9
+  },
+  "temporal_accuracy": {
+   "units": 30,
+   "consensus": 30,
+   "consensus_noncritical": 30
+  }
+ },
+ "original_20_vs_consensus": {
+  "noncritical->noncritical": 12,
+  "critical->critical": 4,
+  "noncritical->critical": 1,
+  "critical->contested/missing": 2,
+  "critical->noncritical": 1
+ }
+}

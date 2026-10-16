@@ -91,3 +91,13 @@ TypeSafe (Jev 1.14), **Inception** (Mercury Decide, free tier), **DeepInfra** (h
 
 At the owner's instruction ("yes" to running Drex v2.0, hosted Kev-4B and d1-ultra), case-timeline matter text is also sent
 to **SiliconFlow** (hosting Kev-4B, pinned by provider routing) and again to DeepInfra (Drex v2.0) and Liquid AI (d1-ultra).
+
+## Note 2026-10-16: further recipients under the same ruling
+
+At the owner's instruction ("yes" to running the remaining decision models), case-timeline matter text is also sent to
+**Upstage** (Solar Decide, Solar Decide Flash), **Respan** (span-02) and **Together** (tev1-4b-experimental).
+
+## Note 2026-10-16: labelling recipients under the same ruling
+
+For `case_timeline_v2` labelling (owner: "yes"), matter text goes to **Anthropic** (Claude Sonnet 5.5, new recipient) and
+OpenAI (GPT-6.1 Sol). See `data/case_timeline_v2/CONTRACT.md`.

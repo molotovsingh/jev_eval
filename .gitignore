@@ -29,3 +29,6 @@ data/ka2/versions/*/units.jsonl
 __pycache__/
 *.pyc
 .DS_Store
+
+# case_timeline_v2 labelling work: packets, labeller outputs and the token key hold matter text.
+data/case_timeline_v2/work/

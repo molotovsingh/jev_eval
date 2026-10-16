@@ -112,5 +112,53 @@
    "allow_fallbacks": false
   },
   "notes": "Liquid AI d1-ultra, largest d1, released 2026-10-15. Context 32768. $0.042/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "solar-decide": {
+  "adapter": "openrouter_decisions",
+  "request_model": "upstage/solar-decide",
+  "required_build": "upstage/solar-decide-20260928",
+  "provider_routing": {
+   "only": [
+    "Upstage"
+   ],
+   "allow_fallbacks": false
+  },
+  "notes": "Upstage Solar Decide. Context 524288. $0.05/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "solar-decide-flash": {
+  "adapter": "openrouter_decisions",
+  "request_model": "upstage/solar-decide-flash",
+  "required_build": "upstage/solar-decide-flash-20261008",
+  "provider_routing": {
+   "only": [
+    "Upstage"
+   ],
+   "allow_fallbacks": false
+  },
+  "notes": "Upstage Solar Decide Flash. Context 524288. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "span-02": {
+  "adapter": "openrouter_decisions",
+  "request_model": "respan/span-02",
+  "required_build": "respan/span-02-20261015",
+  "provider_routing": {
+   "only": [
+    "Respan"
+   ],
+   "allow_fallbacks": false
+  },
+  "notes": "Respan span-02, released 2026-10-15. Context 131072. $0.01/M input listed. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
+ },
+ "tev1-4b-experimental": {
+  "adapter": "openrouter_decisions",
+  "request_model": "togethercomputer/tev1-4b-experimental",
+  "required_build": "togethercomputer/tev1-4b-experimental-20260923",
+  "provider_routing": {
+   "only": [
+    "Together"
+   ],
+   "allow_fallbacks": false
+  },
+  "notes": "Together tev1-4b (experimental). Context 32768. Case-timeline matter text sent under the owner's 2026-10-15 research ruling."
  }
 }
