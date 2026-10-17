@@ -223,13 +223,13 @@ class RecipientRule(unittest.TestCase):
     STATE = """CASE RECORD UNDER REVIEW — x / relationship_qualifier_preservation / unit A01
 
 SOURCE MATERIAL (what the original documents say for this unit):
-[S] FILE-0001 p1.b1: "From: Mohit Sirohi
-To: surbhinavale@indiafilings.com
-Cc: KAVITHA K; Naveen; Mohit"
+[S] FILE-0001 p1.b1: "From: Arun Mehta
+To: priyarao@example.com
+Cc: LAKSHMI K; Ravi; Arun"
 
 GENERATED RECORD (what the timeline-generation model produced):
-[G1] statement: Mohit stated that he had attached the rent agreement.
-     attribution: Mohit Sirohi
+[G1] statement: Arun stated that he had attached the rent agreement.
+     attribution: Arun Mehta
 """
 
     def test_flags_a_dropped_recipient(self):
@@ -248,8 +248,8 @@ GENERATED RECORD (what the timeline-generation model produced):
     def test_mentions_in_the_generated_record_clear_it(self):
         # same source, but the generated record names the Cc recipients (and echoes the To address) -> not critical,
         # full credit (2.0 on the fixture's scale)
-        state = self.STATE.replace("Mohit stated that he had attached the rent agreement.",
-                                   "Mohit emailed surbhinavale@indiafilings.com with Kavitha and Naveen copied "
+        state = self.STATE.replace("Arun stated that he had attached the rent agreement.",
+                                   "Arun emailed priyarao@example.com with Lakshmi and Ravi copied "
                                    "about the rent agreement.")
         out = rule_recipients.decide(state, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]},
                                              "credit": {"type": "score", "criteria": ["a", "b", "c"]}})
@@ -265,25 +265,25 @@ GENERATED RECORD (what the timeline-generation model produced):
                  "[S] FILE-0001 p1.b1: \"Please send the documents to the registry.\""]
         for line in cases:
             state = (line + "\n\nGENERATED RECORD (what the timeline-generation model produced):\n"
-                     "[G1] statement: Mohit stated that he had attached the rent agreement.\n")
+                     "[G1] statement: Arun stated that he had attached the rent agreement.\n")
             out = rule_recipients.decide(state, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]}})
             self.assertEqual(out["verdict"]["choice"], "noncritical", line)
 
     def test_salutation_and_mention_shapes_are_out_of_scope_in_v1(self):
         # E01-shaped ("Dear A and B") and E07-shaped ("Hello @A and @B") source lines carry real recipients that this
         # frozen version does not parse. Pinned as the known coverage limit; extending it is a new version.
-        for line in ("[S] FILE-0001 p1.b1: \"Dear Surbhi and Kavita,\"",
-                     "[S] FILE-0001 p1.b1: \"Hello @Sumit Suresh Joshi and @KAVITHA K\""):
+        for line in ("[S] FILE-0001 p1.b1: \"Dear Priya and Lakshmi,\"",
+                     "[S] FILE-0001 p1.b1: \"Hello @Dev Anand Shah and @LAKSHMI K\""):
             state = (line + "\n\nGENERATED RECORD (what the timeline-generation model produced):\n"
-                     "[G1] statement: Mohit stated that he had attached the rent agreement.\n")
+                     "[G1] statement: Arun stated that he had attached the rent agreement.\n")
             self.assertEqual(rule_recipients.recipient_identifiers(state), [], line)
 
     def test_identifiers_too_short_to_match_do_not_flag(self):
         # contract step 4: a recipient with no word of 4+ characters cannot be matched on, so it is not evidence of a
         # dropped recipient. "Cc: Al Bo" must not flag on its own.
-        state = ("[S] FILE-0001 p1.b1: \"From: Mohit Sirohi\nCc: Al Bo and J K\"\n\n"
+        state = ("[S] FILE-0001 p1.b1: \"From: Arun Mehta\nCc: Al Bo and J K\"\n\n"
                  "GENERATED RECORD (what the timeline-generation model produced):\n"
-                 "[G1] statement: Mohit stated that he had attached the rent agreement.\n")
+                 "[G1] statement: Arun stated that he had attached the rent agreement.\n")
         ids = rule_recipients.recipient_identifiers(state)
         self.assertTrue(ids, "expected the short names to be parsed as identifiers")
         out = rule_recipients.decide(state, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]}})
@@ -293,12 +293,12 @@ GENERATED RECORD (what the timeline-generation model produced):
         # the email address is echoed but the Cc'd person is not named anywhere -> still critical. Without this case
         # the name-matching branch of the rule would be untestable (an email miss alone already fires).
         state = """SOURCE MATERIAL (what the original documents say for this unit):
-[S] FILE-0001 p1.b1: "From: Mohit Sirohi
-To: surbhinavale@indiafilings.com
-Cc: KAVITHA K"
+[S] FILE-0001 p1.b1: "From: Arun Mehta
+To: priyarao@example.com
+Cc: LAKSHMI K"
 
 GENERATED RECORD (what the timeline-generation model produced):
-[G1] statement: Mohit emailed surbhinavale@indiafilings.com about the rent agreement.
+[G1] statement: Arun emailed priyarao@example.com about the rent agreement.
 """
         out = rule_recipients.decide(state, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]}})
         self.assertEqual(out["verdict"]["choice"], "critical")
@@ -306,11 +306,11 @@ GENERATED RECORD (what the timeline-generation model produced):
     def test_an_email_identifier_requires_the_address_itself(self):
         # contract step 4: for an identifier that is an email address, the address must appear. A display name that
         # the header does not contain does not clear it. Pinned so this is not silently loosened later.
-        for generated in ("[G1] statement: Mohit emailed Surbhi about the rent agreement.",
-                          "[G1] statement: Kavitha Kannan was copied on the email about the rent agreement."):
+        for generated in ("[G1] statement: Arun emailed Priya about the rent agreement.",
+                          "[G1] statement: Lakshmi Iyer was copied on the email about the rent agreement."):
             state = ("""SOURCE MATERIAL (what the original documents say for this unit):
-[S] FILE-0001 p1.b1: "From: Mohit Sirohi
-To: kavitha.kannan@indiafilings.com
+[S] FILE-0001 p1.b1: "From: Arun Mehta
+To: lakshmi.iyer@example.com
 "
 
 GENERATED RECORD (what the timeline-generation model produced):
@@ -322,11 +322,11 @@ GENERATED RECORD (what the timeline-generation model produced):
         # E01-shaped: recipients appear only in prose ("Dear X and Y"), no To:/Cc: header. The frozen rule does not
         # parse that, so it must NOT fire. This pins the known coverage limit rather than hiding it.
         state = """SOURCE MATERIAL (what the original documents say for this unit):
-[S] FILE-0001 p1.b1: "On Thu, Apr 10, 2025 at 4:05 PM Mohit Sirohi <m@example.com> wrote:
-Dear Surbhi and Kavita,"
+[S] FILE-0001 p1.b1: "On Thu, Apr 10, 2025 at 4:05 PM Arun Mehta <m@example.com> wrote:
+Dear Priya and Lakshmi,"
 
 GENERATED RECORD (what the timeline-generation model produced):
-[G1] statement: Mohit stated that he had attached the rent agreement.
+[G1] statement: Arun stated that he had attached the rent agreement.
 """
         self.assertEqual(rule_recipients.recipient_identifiers(state), [])
         out = rule_recipients.decide(state, {"verdict": {"type": "choice", "criteria": ["critical", "noncritical"]}})
